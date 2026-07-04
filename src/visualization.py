@@ -1,0 +1,136 @@
+import networkx as nx
+import matplotlib.pyplot as plt
+from pyvis.network import Network
+
+from config import GRAPH_DIR
+
+
+TYPE_COLORS = {
+    "Paper": "#d9d9d9",
+    "Page": "#f6bd60",
+    "Section": "#f6bd60",
+    "Equation": "#457b9d",
+    "Model": "#457b9d",
+    "Variable": "#8ecae6",
+    "ProcessParameter": "#f4a261",
+    "MaterialProperty": "#90be6d",
+    "BoundaryCondition": "#b56576",
+    "Assumption": "#b56576",
+    "Phenomenon": "#6d597a",
+    "PhysicalLaw": "#6d597a",
+    "PerformanceMetric": "#2a9d8f",
+    "Application": "#ffb703",
+    "Evidence": "#adb5bd",
+    "TreeGroup": "#eeeeee",
+}
+
+
+def hierarchy_pos(G, root=None, width=1.0, vert_gap=0.2, vert_loc=0, xcenter=0.5):
+    if root is None:
+        roots = [n for n, d in G.in_degree() if d == 0]
+        root = roots[0] if roots else list(G.nodes())[0]
+
+    def _hierarchy_pos(G, root, left, right, vert_loc, pos, parent=None):
+        children = list(G.successors(root))
+        if not children:
+            pos[root] = ((left + right) / 2, vert_loc)
+            return pos
+
+        dx = (right - left) / max(len(children), 1)
+        next_left = left
+
+        pos[root] = ((left + right) / 2, vert_loc)
+
+        for child in children:
+            next_right = next_left + dx
+            pos = _hierarchy_pos(
+                G,
+                child,
+                next_left,
+                next_right,
+                vert_loc - vert_gap,
+                pos,
+                root,
+            )
+            next_left = next_right
+
+        return pos
+
+    return _hierarchy_pos(G, root, 0, width, vert_loc, {})
+
+
+def draw_static(G, name: str, tree: bool = False):
+    plt.figure(figsize=(22, 16))
+
+    if tree:
+        roots = [n for n, d in G.in_degree() if d == 0]
+        pos = {}
+
+        if len(roots) <= 1:
+            pos = hierarchy_pos(G)
+        else:
+            offset = 0
+            for root in roots:
+                sub_nodes = nx.descendants(G, root) | {root}
+                sub = G.subgraph(sub_nodes)
+                sub_pos = hierarchy_pos(sub, root=root, xcenter=offset)
+                for k, v in sub_pos.items():
+                    pos[k] = (v[0] + offset, v[1])
+                offset += 1.5
+    else:
+        pos = nx.spring_layout(G, seed=42, k=1.1)
+
+    colors = [TYPE_COLORS.get(G.nodes[n].get("type", ""), "#cccccc") for n in G.nodes]
+
+    nx.draw_networkx_nodes(G, pos, node_size=700, node_color=colors)
+    nx.draw_networkx_edges(G, pos, arrows=True, alpha=0.45)
+    nx.draw_networkx_labels(G, pos, font_size=6)
+
+    edge_labels = nx.get_edge_attributes(G, "relation")
+    nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=5)
+
+    plt.title(name.replace("_", " ").title())
+    plt.axis("off")
+
+    out_path = GRAPH_DIR / f"{name}.png"
+    plt.savefig(out_path, dpi=300, bbox_inches="tight")
+    plt.close()
+
+    print(f"Saved static visualization: {out_path}")
+
+
+def draw_interactive(G, name: str):
+    net = Network(height="850px", width="100%", directed=True, cdn_resources="in_line")
+
+    for node, data in G.nodes(data=True):
+        node_type = data.get("type", "Unknown")
+        net.add_node(
+            node,
+            label=str(data.get("label", node)),
+            title=f"Node: {node}<br>Type: {node_type}",
+            color=TYPE_COLORS.get(node_type, "#cccccc"),
+        )
+
+    for u, v, data in G.edges(data=True):
+        net.add_edge(
+            u,
+            v,
+            label=data.get("relation", ""),
+            title=data.get("evidence", ""),
+        )
+
+    net.repulsion(node_distance=180, spring_length=200)
+
+    out_path = GRAPH_DIR / f"{name}.html"
+    html = net.generate_html()
+    out_path.write_text(html, encoding="utf-8", errors="ignore")
+
+    print(f"Saved interactive visualization: {out_path}")
+
+
+def visualize_graphs(flat_G, tree_G):
+    draw_static(flat_G, "flat_agentic_mkg", tree=False)
+    draw_interactive(flat_G, "flat_agentic_mkg")
+
+    draw_static(tree_G, "tree_agentic_mkg", tree=True)
+    draw_interactive(tree_G, "tree_agentic_mkg")

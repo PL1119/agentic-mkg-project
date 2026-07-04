@@ -1,0 +1,319 @@
+{
+  "corrected_markdown": "Rule-based fallback extraction for paper_01",
+  "verified_equations": [
+    {
+      "id": "paper_01_eq_001",
+      "status": "confirmed",
+      "original_latex": "We construct a hybrid graph \ud835\udc3a= (\ud835\udc49, \ud835\udc38\ud835\udc45\u222a \ud835\udc38\ud835\udc46), where \ud835\udc38\ud835\udc45 denotes relation-based edges from",
+      "corrected_latex": "We construct a hybrid graph \ud835\udc3a= (\ud835\udc49, \ud835\udc38\ud835\udc45\u222a \ud835\udc38\ud835\udc46), where \ud835\udc38\ud835\udc45 denotes relation-based edges from",
+      "issue": "",
+      "evidence": "We construct a hybrid graph \ud835\udc3a= (\ud835\udc49, \ud835\udc38\ud835\udc45\u222a \ud835\udc38\ud835\udc46), where \ud835\udc38\ud835\udc45 denotes relation-based edges from"
+    },
+    {
+      "id": "paper_01_eq_002",
+      "status": "confirmed",
+      "original_latex": "\ud835\udf14\ud835\udc56\ud835\udc57= {",
+      "corrected_latex": "\ud835\udf14\ud835\udc56\ud835\udc57= {",
+      "issue": "",
+      "evidence": "\ud835\udf14\ud835\udc56\ud835\udc57= {"
+    },
+    {
+      "id": "paper_01_eq_003",
+      "status": "confirmed",
+      "original_latex": "where \ud835\udefc= 0.6 , and \ud835\udc5b\ud835\udc56\ud835\udc57 is the number of observed relations between \ud835\udc56 and \ud835\udc57.",
+      "corrected_latex": "where \ud835\udefc= 0.6 , and \ud835\udc5b\ud835\udc56\ud835\udc57 is the number of observed relations between \ud835\udc56 and \ud835\udc57.",
+      "issue": "",
+      "evidence": "where \ud835\udefc= 0.6 , and \ud835\udc5b\ud835\udc56\ud835\udc57 is the number of observed relations between \ud835\udc56 and \ud835\udc57."
+    },
+    {
+      "id": "paper_01_eq_004",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc60\ud835\udc56\ud835\udc5a(\ud835\udc52\ud835\udc56, \ud835\udc52\ud835\udc57) = 1 \u2212 \ud835\udc51\ud835\udc50\ud835\udc5c\ud835\udc60(\ud835\udc52\ud835\udc56, \ud835\udc52\ud835\udc57)",
+      "corrected_latex": "\ud835\udc60\ud835\udc56\ud835\udc5a(\ud835\udc52\ud835\udc56, \ud835\udc52\ud835\udc57) = 1 \u2212 \ud835\udc51\ud835\udc50\ud835\udc5c\ud835\udc60(\ud835\udc52\ud835\udc56, \ud835\udc52\ud835\udc57)",
+      "issue": "",
+      "evidence": "\ud835\udc60\ud835\udc56\ud835\udc5a(\ud835\udc52\ud835\udc56, \ud835\udc52\ud835\udc57) = 1 \u2212 \ud835\udc51\ud835\udc50\ud835\udc5c\ud835\udc60(\ud835\udc52\ud835\udc56, \ud835\udc52\ud835\udc57)"
+    },
+    {
+      "id": "paper_01_eq_005",
+      "status": "confirmed",
+      "original_latex": "Similarity edges are added only among the \ud835\udc58= 10 nearest neighbors whose similarity exceeds",
+      "corrected_latex": "Similarity edges are added only among the \ud835\udc58= 10 nearest neighbors whose similarity exceeds",
+      "issue": "",
+      "evidence": "Similarity edges are added only among the \ud835\udc58= 10 nearest neighbors whose similarity exceeds"
+    },
+    {
+      "id": "paper_01_eq_006",
+      "status": "confirmed",
+      "original_latex": "a threshold of \ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7. This design prioritizes an explicit ontology structure when available,",
+      "corrected_latex": "a threshold of \ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7. This design prioritizes an explicit ontology structure when available,",
+      "issue": "",
+      "evidence": "a threshold of \ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7. This design prioritizes an explicit ontology structure when available,"
+    },
+    {
+      "id": "paper_01_eq_007",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc41(\ud835\udc5e) = {\ud835\udc63 | (\ud835\udc5e, \ud835\udc63) \u2208 \ud835\udc38\ud835\udc45, \ud835\udc63\u2208 \ud835\udc49\ud835\udc63\ud835\udc4e\ud835\udc5f \u222a \ud835\udc49\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d}",
+      "corrected_latex": "\ud835\udc41(\ud835\udc5e) = {\ud835\udc63 | (\ud835\udc5e, \ud835\udc63) \u2208 \ud835\udc38\ud835\udc45, \ud835\udc63\u2208 \ud835\udc49\ud835\udc63\ud835\udc4e\ud835\udc5f \u222a \ud835\udc49\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d}",
+      "issue": "",
+      "evidence": "\ud835\udc41(\ud835\udc5e) = {\ud835\udc63 | (\ud835\udc5e, \ud835\udc63) \u2208 \ud835\udc38\ud835\udc45, \ud835\udc63\u2208 \ud835\udc49\ud835\udc63\ud835\udc4e\ud835\udc5f \u222a \ud835\udc49\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d}"
+    },
+    {
+      "id": "paper_01_eq_008",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc36\ud835\udc5e= {\ud835\udc5e} \u222a  \ud835\udc41(\ud835\udc5e),",
+      "corrected_latex": "\ud835\udc36\ud835\udc5e= {\ud835\udc5e} \u222a  \ud835\udc41(\ud835\udc5e),",
+      "issue": "",
+      "evidence": "\ud835\udc36\ud835\udc5e= {\ud835\udc5e} \u222a  \ud835\udc41(\ud835\udc5e),"
+    },
+    {
+      "id": "paper_01_eq_009",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc50\ud835\udc58=",
+      "corrected_latex": "\ud835\udc50\ud835\udc58=",
+      "issue": "",
+      "evidence": "\ud835\udc50\ud835\udc58="
+    },
+    {
+      "id": "paper_01_eq_010",
+      "status": "confirmed",
+      "original_latex": "(\ud835\udc59+1) = [",
+      "corrected_latex": "(\ud835\udc59+1) = [",
+      "issue": "",
+      "evidence": "(\ud835\udc59+1) = ["
+    },
+    {
+      "id": "paper_01_eq_011",
+      "status": "confirmed",
+      "original_latex": "\ud835\udf03\ud835\udc60\ud835\udc61\ud835\udc5c\ud835\udc5d= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211",
+      "corrected_latex": "\ud835\udf03\ud835\udc60\ud835\udc61\ud835\udc5c\ud835\udc5d= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211",
+      "issue": "",
+      "evidence": "\ud835\udf03\ud835\udc60\ud835\udc61\ud835\udc5c\ud835\udc5d= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211"
+    },
+    {
+      "id": "paper_01_eq_012",
+      "status": "confirmed",
+      "original_latex": "In contrast, \ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2",
+      "corrected_latex": "In contrast, \ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2",
+      "issue": "",
+      "evidence": "In contrast, \ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2"
+    },
+    {
+      "id": "paper_01_eq_013",
+      "status": "confirmed",
+      "original_latex": "clusters, satisfying the stopping criterion  (\ud835\udf03\ud835\udc60\ud835\udc61\ud835\udc5c\ud835\udc5d= 20) with a compression ratio of 6.2%. The",
+      "corrected_latex": "clusters, satisfying the stopping criterion  (\ud835\udf03\ud835\udc60\ud835\udc61\ud835\udc5c\ud835\udc5d= 20) with a compression ratio of 6.2%. The",
+      "issue": "",
+      "evidence": "clusters, satisfying the stopping criterion  (\ud835\udf03\ud835\udc60\ud835\udc61\ud835\udc5c\ud835\udc5d= 20) with a compression ratio of 6.2%. The"
+    },
+    {
+      "id": "paper_01_eq_014",
+      "status": "confirmed",
+      "original_latex": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, \ud835\udefc= 0.6 achieved",
+      "corrected_latex": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, \ud835\udefc= 0.6 achieved",
+      "issue": "",
+      "evidence": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, \ud835\udefc= 0.6 achieved"
+    },
+    {
+      "id": "paper_01_eq_015",
+      "status": "confirmed",
+      "original_latex": "\ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7 and \ud835\udefc= 0.6 were adopted as the final configuration.",
+      "corrected_latex": "\ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7 and \ud835\udefc= 0.6 were adopted as the final configuration.",
+      "issue": "",
+      "evidence": "\ud835\udf03\ud835\udc60\ud835\udc56\ud835\udc5a= 0.7 and \ud835\udefc= 0.6 were adopted as the final configuration."
+    },
+    {
+      "id": "paper_01_eq_016",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc4b= {\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a}",
+      "corrected_latex": "\ud835\udc4b= {\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a}",
+      "issue": "",
+      "evidence": "\ud835\udc4b= {\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a}"
+    },
+    {
+      "id": "paper_01_eq_017",
+      "status": "confirmed",
+      "original_latex": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To",
+      "corrected_latex": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To",
+      "issue": "",
+      "evidence": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To"
+    },
+    {
+      "id": "paper_01_eq_018",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc66= \ud835\udc53(\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a; \ud835\udf03)",
+      "corrected_latex": "\ud835\udc66= \ud835\udc53(\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a; \ud835\udf03)",
+      "issue": "",
+      "evidence": "\ud835\udc66= \ud835\udc53(\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a; \ud835\udf03)"
+    },
+    {
+      "id": "paper_01_eq_019",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc51(\ud835\udc65) = {",
+      "corrected_latex": "\ud835\udc51(\ud835\udc65) = {",
+      "issue": "",
+      "evidence": "\ud835\udc51(\ud835\udc65) = {"
+    },
+    {
+      "id": "paper_01_eq_020",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc51\ud835\udc5b\ud835\udc5c\ud835\udc5f\ud835\udc5a= \u221a\u2211(",
+      "corrected_latex": "\ud835\udc51\ud835\udc5b\ud835\udc5c\ud835\udc5f\ud835\udc5a= \u221a\u2211(",
+      "issue": "",
+      "evidence": "\ud835\udc51\ud835\udc5b\ud835\udc5c\ud835\udc5f\ud835\udc5a= \u221a\u2211("
+    },
+    {
+      "id": "paper_01_eq_021",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc51\ud835\udc56\ud835\udc60\ud835\udc61= exp (\u2212\ud835\udefc\ud835\udc51 \u2219 \ud835\udc51\ud835\udc5b\ud835\udc5c\ud835\udc5f\ud835\udc5a)",
+      "corrected_latex": "\ud835\udc46\ud835\udc51\ud835\udc56\ud835\udc60\ud835\udc61= exp (\u2212\ud835\udefc\ud835\udc51 \u2219 \ud835\udc51\ud835\udc5b\ud835\udc5c\ud835\udc5f\ud835\udc5a)",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc51\ud835\udc56\ud835\udc60\ud835\udc61= exp (\u2212\ud835\udefc\ud835\udc51 \u2219 \ud835\udc51\ud835\udc5b\ud835\udc5c\ud835\udc5f\ud835\udc5a)"
+    },
+    {
+      "id": "paper_01_eq_022",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc53\ud835\udc56\ud835\udc61= \ud835\udc50\ud835\udc59\ud835\udc56\ud835\udc5d(\ud835\udc452, 0, 1)",
+      "corrected_latex": "\ud835\udc46\ud835\udc53\ud835\udc56\ud835\udc61= \ud835\udc50\ud835\udc59\ud835\udc56\ud835\udc5d(\ud835\udc452, 0, 1)",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc53\ud835\udc56\ud835\udc61= \ud835\udc50\ud835\udc59\ud835\udc56\ud835\udc5d(\ud835\udc452, 0, 1)"
+    },
+    {
+      "id": "paper_01_eq_023",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66= 1 \u2212min (1 , \ud835\udc36\ud835\udc3c \ud835\udc64\ud835\udc56\ud835\udc51\ud835\udc61\u210e",
+      "corrected_latex": "\ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66= 1 \u2212min (1 , \ud835\udc36\ud835\udc3c \ud835\udc64\ud835\udc56\ud835\udc51\ud835\udc61\u210e",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66= 1 \u2212min (1 , \ud835\udc36\ud835\udc3c \ud835\udc64\ud835\udc56\ud835\udc51\ud835\udc61\u210e"
+    },
+    {
+      "id": "paper_01_eq_024",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc60\ud835\udc61\ud835\udc4e\ud835\udc5f\ud835\udc61= \ud835\udc46\ud835\udc53\ud835\udc56\ud835\udc61+ \ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66",
+      "corrected_latex": "\ud835\udc46\ud835\udc60\ud835\udc61\ud835\udc4e\ud835\udc5f\ud835\udc61= \ud835\udc46\ud835\udc53\ud835\udc56\ud835\udc61+ \ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc60\ud835\udc61\ud835\udc4e\ud835\udc5f\ud835\udc61= \ud835\udc46\ud835\udc53\ud835\udc56\ud835\udc61+ \ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66"
+    },
+    {
+      "id": "paper_01_eq_025",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b= 1 \u2212min(0.3, 0.05 \u00d7 \ud835\udc41\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b\ud835\udc60).",
+      "corrected_latex": "\ud835\udc46\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b= 1 \u2212min(0.3, 0.05 \u00d7 \ud835\udc41\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b\ud835\udc60).",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b= 1 \u2212min(0.3, 0.05 \u00d7 \ud835\udc41\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b\ud835\udc60)."
+    },
+    {
+      "id": "paper_01_eq_026",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc60\ud835\udc56\ud835\udc54\ud835\udc5b= 1 \u2212\ud835\udc41\ud835\udc5a\ud835\udc56\ud835\udc60\ud835\udc5a\ud835\udc4e\ud835\udc61\ud835\udc50\u210e",
+      "corrected_latex": "\ud835\udc46\ud835\udc60\ud835\udc56\ud835\udc54\ud835\udc5b= 1 \u2212\ud835\udc41\ud835\udc5a\ud835\udc56\ud835\udc60\ud835\udc5a\ud835\udc4e\ud835\udc61\ud835\udc50\u210e",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc60\ud835\udc56\ud835\udc54\ud835\udc5b= 1 \u2212\ud835\udc41\ud835\udc5a\ud835\udc56\ud835\udc60\ud835\udc5a\ud835\udc4e\ud835\udc61\ud835\udc50\u210e"
+    },
+    {
+      "id": "paper_01_eq_027",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc46\ud835\udc5d\u210e\ud835\udc66\ud835\udc60= \ud835\udc46\ud835\udc5f\ud835\udc52\ud835\udc54\ud835\udc56\ud835\udc5a\ud835\udc52 \u00d7 \ud835\udc46\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b \u00d7 \ud835\udc46\ud835\udc60\ud835\udc56\ud835\udc54\ud835\udc5b ,",
+      "corrected_latex": "\ud835\udc46\ud835\udc5d\u210e\ud835\udc66\ud835\udc60= \ud835\udc46\ud835\udc5f\ud835\udc52\ud835\udc54\ud835\udc56\ud835\udc5a\ud835\udc52 \u00d7 \ud835\udc46\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b \u00d7 \ud835\udc46\ud835\udc60\ud835\udc56\ud835\udc54\ud835\udc5b ,",
+      "issue": "",
+      "evidence": "\ud835\udc46\ud835\udc5d\u210e\ud835\udc66\ud835\udc60= \ud835\udc46\ud835\udc5f\ud835\udc52\ud835\udc54\ud835\udc56\ud835\udc5a\ud835\udc52 \u00d7 \ud835\udc46\ud835\udc4e\ud835\udc60\ud835\udc60\ud835\udc62\ud835\udc5a\ud835\udc5d\ud835\udc61\ud835\udc56\ud835\udc5c\ud835\udc5b \u00d7 \ud835\udc46\ud835\udc60\ud835\udc56\ud835\udc54\ud835\udc5b ,"
+    },
+    {
+      "id": "paper_01_eq_028",
+      "status": "confirmed",
+      "original_latex": "where \ud835\udc46\ud835\udc5f\ud835\udc52\ud835\udc54\ud835\udc56\ud835\udc5a\ud835\udc52= 1.0 in the current implementation, as the explicit process regime validation",
+      "corrected_latex": "where \ud835\udc46\ud835\udc5f\ud835\udc52\ud835\udc54\ud835\udc56\ud835\udc5a\ud835\udc52= 1.0 in the current implementation, as the explicit process regime validation",
+      "issue": "",
+      "evidence": "where \ud835\udc46\ud835\udc5f\ud835\udc52\ud835\udc54\ud835\udc56\ud835\udc5a\ud835\udc52= 1.0 in the current implementation, as the explicit process regime validation"
+    },
+    {
+      "id": "paper_01_eq_029",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc36\ud835\udc61\ud835\udc5c\ud835\udc61\ud835\udc4e\ud835\udc59= \ud835\udefc\ud835\udc46\ud835\udc51\ud835\udc56\ud835\udc60\ud835\udc61+ \ud835\udefd\ud835\udc46\ud835\udc60\ud835\udc61\ud835\udc4e\ud835\udc61+ \ud835\udefe\ud835\udc46\ud835\udc5d\u210e\ud835\udc66\ud835\udc60+ \ud835\udeff\ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66.",
+      "corrected_latex": "\ud835\udc36\ud835\udc61\ud835\udc5c\ud835\udc61\ud835\udc4e\ud835\udc59= \ud835\udefc\ud835\udc46\ud835\udc51\ud835\udc56\ud835\udc60\ud835\udc61+ \ud835\udefd\ud835\udc46\ud835\udc60\ud835\udc61\ud835\udc4e\ud835\udc61+ \ud835\udefe\ud835\udc46\ud835\udc5d\u210e\ud835\udc66\ud835\udc60+ \ud835\udeff\ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66.",
+      "issue": "",
+      "evidence": "\ud835\udc36\ud835\udc61\ud835\udc5c\ud835\udc61\ud835\udc4e\ud835\udc59= \ud835\udefc\ud835\udc46\ud835\udc51\ud835\udc56\ud835\udc60\ud835\udc61+ \ud835\udefd\ud835\udc46\ud835\udc60\ud835\udc61\ud835\udc4e\ud835\udc61+ \ud835\udefe\ud835\udc46\ud835\udc5d\u210e\ud835\udc66\ud835\udc60+ \ud835\udeff\ud835\udc46\ud835\udc62\ud835\udc5b\ud835\udc50\ud835\udc52\ud835\udc5f\ud835\udc61\ud835\udc4e\ud835\udc56\ud835\udc5b\ud835\udc61\ud835\udc66."
+    },
+    {
+      "id": "paper_01_eq_030",
+      "status": "confirmed",
+      "original_latex": "In this study, the weights were set to \u03b1 = 0.4, \u03b2 = 0.3, \u03b3 = 0.2, and \u03b4 = 0.1, reflecting the relative",
+      "corrected_latex": "In this study, the weights were set to \u03b1 = 0.4, \u03b2 = 0.3, \u03b3 = 0.2, and \u03b4 = 0.1, reflecting the relative",
+      "issue": "",
+      "evidence": "In this study, the weights were set to \u03b1 = 0.4, \u03b2 = 0.3, \u03b3 = 0.2, and \u03b4 = 0.1, reflecting the relative"
+    },
+    {
+      "id": "paper_01_eq_031",
+      "status": "confirmed",
+      "original_latex": "(1) Jacobian working curve: \ud835\udc36\ud835\udc51= \ud835\udc3e1 ln (",
+      "corrected_latex": "(1) Jacobian working curve: \ud835\udc36\ud835\udc51= \ud835\udc3e1 ln (",
+      "issue": "",
+      "evidence": "(1) Jacobian working curve: \ud835\udc36\ud835\udc51= \ud835\udc3e1 ln ("
+    },
+    {
+      "id": "paper_01_eq_032",
+      "status": "confirmed",
+      "original_latex": "(2) Ration form, \ud835\udc36\ud835\udc51= \ud835\udc3e1",
+      "corrected_latex": "(2) Ration form, \ud835\udc36\ud835\udc51= \ud835\udc3e1",
+      "issue": "",
+      "evidence": "(2) Ration form, \ud835\udc36\ud835\udc51= \ud835\udc3e1"
+    },
+    {
+      "id": "paper_01_eq_033",
+      "status": "confirmed",
+      "original_latex": "(3) Exponential form, \ud835\udc36\ud835\udc51= \ud835\udc3e1 exp (\u2212",
+      "corrected_latex": "(3) Exponential form, \ud835\udc36\ud835\udc51= \ud835\udc3e1 exp (\u2212",
+      "issue": "",
+      "evidence": "(3) Exponential form, \ud835\udc36\ud835\udc51= \ud835\udc3e1 exp (\u2212"
+    },
+    {
+      "id": "paper_01_eq_034",
+      "status": "confirmed",
+      "original_latex": "following C_d = D_p ln(E / E_c),",
+      "corrected_latex": "following C_d = D_p ln(E / E_c),",
+      "issue": "",
+      "evidence": "following C_d = D_p ln(E / E_c),"
+    },
+    {
+      "id": "paper_01_eq_035",
+      "status": "confirmed",
+      "original_latex": "- C_d = D_p ln(E / E_c)",
+      "corrected_latex": "- C_d = D_p ln(E / E_c)",
+      "issue": "",
+      "evidence": "- C_d = D_p ln(E / E_c)"
+    },
+    {
+      "id": "paper_01_eq_036",
+      "status": "confirmed",
+      "original_latex": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\",",
+      "corrected_latex": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\",",
+      "issue": "",
+      "evidence": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\","
+    },
+    {
+      "id": "paper_01_eq_037",
+      "status": "confirmed",
+      "original_latex": "Input variable set \ud835\udc4b = {\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a}",
+      "corrected_latex": "Input variable set \ud835\udc4b = {\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a}",
+      "issue": "",
+      "evidence": "Input variable set \ud835\udc4b = {\ud835\udc651,\u2219 \u2219 \u2219 , \ud835\udc65\ud835\udc5a}"
+    },
+    {
+      "id": "paper_01_eq_038",
+      "status": "confirmed",
+      "original_latex": "Ensure: Set of symbolic equation candidates {\ud835\udc53\ud835\udc56\u0302(\ud835\udc4b)}\ud835\udc56=1",
+      "corrected_latex": "Ensure: Set of symbolic equation candidates {\ud835\udc53\ud835\udc56\u0302(\ud835\udc4b)}\ud835\udc56=1",
+      "issue": "",
+      "evidence": "Ensure: Set of symbolic equation candidates {\ud835\udc53\ud835\udc56\u0302(\ud835\udc4b)}\ud835\udc56=1"
+    },
+    {
+      "id": "paper_01_eq_039",
+      "status": "confirmed",
+      "original_latex": "3: Construct user prompt requesting \ud835\udc40 equations of the form \ud835\udc66= \ud835\udc53(\ud835\udc4b)",
+      "corrected_latex": "3: Construct user prompt requesting \ud835\udc40 equations of the form \ud835\udc66= \ud835\udc53(\ud835\udc4b)",
+      "issue": "",
+      "evidence": "3: Construct user prompt requesting \ud835\udc40 equations of the form \ud835\udc66= \ud835\udc53(\ud835\udc4b)"
+    }
+  ],
+  "verified_triples": [],
+  "report": "Rule-based verification completed. No independent vision/OCR verification was run."
+}

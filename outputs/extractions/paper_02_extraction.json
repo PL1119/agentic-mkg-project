@@ -1,0 +1,299 @@
+{
+  "markdown": "Rule-based fallback extraction for paper_02",
+  "equations": [
+    {
+      "id": "paper_02_eq_001",
+      "page": 3,
+      "latex": "Ae = 0.70",
+      "name": "paper_02_eq_001",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Ae = 0.70"
+    },
+    {
+      "id": "paper_02_eq_002",
+      "page": 3,
+      "latex": "for the thermal model. bAm =",
+      "name": "paper_02_eq_002",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "for the thermal model. bAm ="
+    },
+    {
+      "id": "paper_02_eq_003",
+      "page": 4,
+      "latex": "th =",
+      "name": "paper_02_eq_003",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "th ="
+    },
+    {
+      "id": "paper_02_eq_004",
+      "page": 4,
+      "latex": "qlaser(x, y, z) =",
+      "name": "paper_02_eq_004",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "qlaser(x, y, z) ="
+    },
+    {
+      "id": "paper_02_eq_005",
+      "page": 4,
+      "latex": "In this equation, qlaser =",
+      "name": "paper_02_eq_005",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In this equation, qlaser ="
+    },
+    {
+      "id": "paper_02_eq_006",
+      "page": 4,
+      "latex": "absorptivity of the material. k = k",
+      "name": "paper_02_eq_006",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "absorptivity of the material. k = k"
+    },
+    {
+      "id": "paper_02_eq_007",
+      "page": 4,
+      "latex": "tivity k, density r and heat capacity c. R =",
+      "name": "paper_02_eq_007",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "tivity k, density r and heat capacity c. R ="
+    },
+    {
+      "id": "paper_02_eq_008",
+      "page": 5,
+      "latex": "The normalized enthalpy b =",
+      "name": "paper_02_eq_008",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The normalized enthalpy b ="
+    },
+    {
+      "id": "paper_02_eq_009",
+      "page": 6,
+      "latex": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and",
+      "name": "paper_02_eq_009",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and"
+    },
+    {
+      "id": "paper_02_eq_010",
+      "page": 6,
+      "latex": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).",
+      "name": "paper_02_eq_010",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s)."
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_02_eq_001",
+      "type": "Equation",
+      "description": "Ae = 0.70",
+      "paper_id": "paper_02",
+      "page": 3
+    },
+    {
+      "name": "paper_02_eq_002",
+      "type": "Equation",
+      "description": "for the thermal model. bAm =",
+      "paper_id": "paper_02",
+      "page": 3
+    },
+    {
+      "name": "paper_02_eq_003",
+      "type": "Equation",
+      "description": "th =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "name": "paper_02_eq_004",
+      "type": "Equation",
+      "description": "qlaser(x, y, z) =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "name": "paper_02_eq_005",
+      "type": "Equation",
+      "description": "In this equation, qlaser =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "name": "paper_02_eq_006",
+      "type": "Equation",
+      "description": "absorptivity of the material. k = k",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "name": "paper_02_eq_007",
+      "type": "Equation",
+      "description": "tivity k, density r and heat capacity c. R =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "name": "paper_02_eq_008",
+      "type": "Equation",
+      "description": "The normalized enthalpy b =",
+      "paper_id": "paper_02",
+      "page": 5
+    },
+    {
+      "name": "paper_02_eq_009",
+      "type": "Equation",
+      "description": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and",
+      "paper_id": "paper_02",
+      "page": 6
+    },
+    {
+      "name": "paper_02_eq_010",
+      "type": "Equation",
+      "description": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).",
+      "paper_id": "paper_02",
+      "page": 6
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "Ae = 0.70",
+      "paper_id": "paper_02",
+      "page": 3
+    },
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "Ae = 0.70",
+      "paper_id": "paper_02",
+      "page": 3
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "for the thermal model. bAm =",
+      "paper_id": "paper_02",
+      "page": 3
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "for the thermal model. bAm =",
+      "paper_id": "paper_02",
+      "page": 3
+    },
+    {
+      "source": "paper_02_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "th =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "qlaser(x, y, z) =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "source": "paper_02_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "In this equation, qlaser =",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "source": "paper_02_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "absorptivity of the material. k = k",
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "source": "paper_02_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "tivity k, density r and heat capacity c. R =",
+      "paper_id": "paper_02",
+      "page": 4
+    }
+  ]
+}

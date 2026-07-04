@@ -1,0 +1,1075 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="pages" attr.type="string" />
+  <key id="d6" for="edge" attr.name="paper_ids" attr.type="string" />
+  <key id="d5" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="pages" attr.type="string" />
+  <key id="d2" for="node" attr.name="papers" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="paper_02_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="laser_power">
+      <data key="d0">ProcessParameter</data>
+      <data key="d1" />
+      <data key="d2">paper_05</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="porosity">
+      <data key="d0">PerformanceMetric</data>
+      <data key="d1" />
+      <data key="d2">paper_05</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="paper_02_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_02_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_02_eq_004">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_02_eq_005">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_02_eq_006">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_02_eq_007">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_02</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_03_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="scan_speed">
+      <data key="d0">ProcessParameter</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="paper_03_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="paper_03_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="paper_03_eq_004">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="paper_03_eq_005">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="paper_03_eq_006">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="paper_03_eq_007">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_008">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_009">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_010">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_011">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_012">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_013">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_014">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_015">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_016">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_017">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_018">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_019">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_020">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_021">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_022">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_023">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_024">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_025">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_026">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_027">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_028">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_029">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_030">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_031">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_032">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_033">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_034">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="paper_03_eq_035">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_03_eq_036">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_03_eq_037">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_03_eq_038">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_03_eq_039">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_03_eq_040">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="melt_pool_width">
+      <data key="d0">PerformanceMetric</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="paper_03_eq_041">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="paper_03_eq_042">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="paper_03_eq_043">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="paper_03_eq_044">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_03</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="paper_04_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_04</data>
+      <data key="d3">45</data>
+    </node>
+    <node id="paper_04_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_04</data>
+      <data key="d3">45</data>
+    </node>
+    <node id="paper_04_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_04</data>
+      <data key="d3">45</data>
+    </node>
+    <node id="paper_04_eq_004">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_04</data>
+      <data key="d3">45</data>
+    </node>
+    <node id="paper_05_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_05</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="hatch_distance">
+      <data key="d0">ProcessParameter</data>
+      <data key="d1" />
+      <data key="d2">paper_05</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="paper_05_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_05</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="paper_05_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1" />
+      <data key="d2">paper_05</data>
+      <data key="d3">6</data>
+    </node>
+    <edge source="paper_02_eq_001" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">Ae = 0.70</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_02_eq_001" target="porosity" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">Ae = 0.70</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_02_eq_002" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">for the thermal model. bAm =</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_02_eq_002" target="porosity" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">for the thermal model. bAm =</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_02_eq_003" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">th =</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_02_eq_004" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">qlaser(x, y, z) =</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_02_eq_005" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">In this equation, qlaser =</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_02_eq_006" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">absorptivity of the material. k = k</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_02_eq_007" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">tivity k, density r and heat capacity c. R =</data>
+      <data key="d6">paper_02</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_001" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">˙ρ = −ρ∇· v</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_001" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">˙ρ = −ρ∇· v</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_002" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ ˙v = −∇pI + µ∇2v + ρg + b</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_002" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ ˙v = −∇pI + µ∇2v + ρg + b</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_003" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_003" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_004" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">where ρ is the density, v the velocity, p the pressure, I the unity</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_004" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">where ρ is the density, v the velocity, p the pressure, I the unity</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_005" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">p = c2</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_005" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">p = c2</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_006" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">0 (ρ −ρ0)</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_006" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">0 (ρ −ρ0)</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">2</data>
+    </edge>
+    <edge source="paper_03_eq_007" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">! ˙ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_007" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">! ˙ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_008" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">" ≈ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_008" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">" ≈ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_009" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">¯ρij rij</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_009" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">¯ρij rij</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_010" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_010" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_011" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_011" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_012" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">∇Wij V j +</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_012" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">∇Wij V j +</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_013" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_013" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_014" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">πij∇Wij Vj + g + 1</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_014" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">πij∇Wij Vj + g + 1</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_015" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_015" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_016" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">cp ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_016" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">cp ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_017" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ j</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_017" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ j</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_018" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">πij vji · ∇Wij +</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_018" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">πij vji · ∇Wij +</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_019" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">cp ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_019" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">cp ρi</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_020" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρj</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_020" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρj</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_021" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">|ri −r j|2 + η2 · ∇Wij</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_021" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">|ri −r j|2 + η2 · ∇Wij</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_022" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_022" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_023" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ing the dimension factor and •ij = •i −• j for abbreviation,</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_023" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ing the dimension factor and •ij = •i −• j for abbreviation,</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_024" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">Γi = ,</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_024" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">Γi = ,</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_025" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">SPH free surface problems, and δ = 0.0001 a smoothing param-</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_025" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">SPH free surface problems, and δ = 0.0001 a smoothing param-</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_026" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">the smoothing length h. In Eq. (7), a small parameter η = 0.1h</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_026" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">the smoothing length h. In Eq. (7), a small parameter η = 0.1h</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_027" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">= −1</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_027" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">= −1</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_028" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ˆpi(T) = 0.54 Pa exp</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_028" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ˆpi(T) = 0.54 Pa exp</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_029" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_029" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_030" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_030" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_031" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_031" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_032" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">with a smoothing length of h = 1.2dx for the SPH kernel in all</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_032" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">with a smoothing length of h = 1.2dx for the SPH kernel in all</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_033" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">cases consider a laser power of P = 200 W with a scan speed</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_033" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">cases consider a laser power of P = 200 W with a scan speed</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_034" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">of v = 1.5 m/s.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_034" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">of v = 1.5 m/s.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_03_eq_035" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ0</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_035" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ρ0</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_036" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">Linear density energy (LED = P/v) is considered as a syn-</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_036" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">Linear density energy (LED = P/v) is considered as a syn-</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_037" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_037" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_038" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_038" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_039" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">of v = 3 m/s, the powder bed is characterized by a limited laser</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_039" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">of v = 3 m/s, the powder bed is characterized by a limited laser</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_03_eq_040" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">temperature contours at t = 0.13 ms. The distribution of these</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_040" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">temperature contours at t = 0.13 ms. The distribution of these</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_040" target="melt_pool_width" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">temperature contours at t = 0.13 ms. The distribution of these</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_041" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">with their experimental ﬁndings. In the case of P = 150 W and</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_041" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">with their experimental ﬁndings. In the case of P = 150 W and</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_041" target="melt_pool_width" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">with their experimental ﬁndings. In the case of P = 150 W and</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_042" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">v = 1 m/s, the melt pool width calculated and measured by [34]</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_042" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">v = 1 m/s, the melt pool width calculated and measured by [34]</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_042" target="melt_pool_width" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">v = 1 m/s, the melt pool width calculated and measured by [34]</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">5</data>
+    </edge>
+    <edge source="paper_03_eq_043" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_03_eq_043" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_03_eq_043" target="porosity" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_03_eq_044" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">wf (ε) = −614.2 ε−0.231 + 331.5</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_03_eq_044" target="scan_speed" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">wf (ε) = −614.2 ε−0.231 + 331.5</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_03_eq_044" target="porosity" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">wf (ε) = −614.2 ε−0.231 + 331.5</data>
+      <data key="d6">paper_03</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_04_eq_001" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">layer considering the solideliquid phase change. In Eq. (15),</data>
+      <data key="d6">paper_04</data>
+      <data key="d7">45</data>
+    </edge>
+    <edge source="paper_04_eq_002" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">In Eq. (17), TS and TL are solidus and liquidus temperatures</data>
+      <data key="d6">paper_04</data>
+      <data key="d7">45</data>
+    </edge>
+    <edge source="paper_04_eq_003" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">material, the values of r, cp, and k to be used in Eq. (12) are</data>
+      <data key="d6">paper_04</data>
+      <data key="d7">45</data>
+    </edge>
+    <edge source="paper_04_eq_004" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">determined using same Eq. (13)e(15), except for using rS and kS</data>
+      <data key="d6">paper_04</data>
+      <data key="d7">45</data>
+    </edge>
+    <edge source="paper_05_eq_001" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_05_eq_001" target="hatch_distance" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_05_eq_001" target="porosity" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">3</data>
+    </edge>
+    <edge source="paper_05_eq_002" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">parameters). For visualization, Eq. 1 was transformed in the</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_05_eq_002" target="hatch_distance" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">parameters). For visualization, Eq. 1 was transformed in the</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">4</data>
+    </edge>
+    <edge source="paper_05_eq_003" target="laser_power" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">coefﬁcients of Eq. 1, which indicate whether the respective term has</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_05_eq_003" target="hatch_distance" id="0">
+      <data key="d4">has_input</data>
+      <data key="d5">coefﬁcients of Eq. 1, which indicate whether the respective term has</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">6</data>
+    </edge>
+    <edge source="paper_05_eq_003" target="porosity" id="0">
+      <data key="d4">has_output</data>
+      <data key="d5">coefﬁcients of Eq. 1, which indicate whether the respective term has</data>
+      <data key="d6">paper_05</data>
+      <data key="d7">6</data>
+    </edge>
+  </graph>
+</graphml>

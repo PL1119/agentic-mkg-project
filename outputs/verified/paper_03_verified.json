@@ -1,0 +1,1383 @@
+{
+  "corrected_markdown": "Rule-based fallback extraction for paper_03",
+  "verified_equations": [
+    {
+      "id": "paper_03_eq_001",
+      "status": "confirmed",
+      "original_latex": "\u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v",
+      "corrected_latex": "\u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v",
+      "issue": "",
+      "evidence": "\u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v"
+    },
+    {
+      "id": "paper_03_eq_002",
+      "status": "confirmed",
+      "original_latex": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b",
+      "corrected_latex": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b",
+      "issue": "",
+      "evidence": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b"
+    },
+    {
+      "id": "paper_03_eq_003",
+      "status": "confirmed",
+      "original_latex": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql",
+      "corrected_latex": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql",
+      "issue": "",
+      "evidence": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql"
+    },
+    {
+      "id": "paper_03_eq_004",
+      "status": "confirmed",
+      "original_latex": "where \u03c1 is the density, v the velocity, p the pressure, I the unity",
+      "corrected_latex": "where \u03c1 is the density, v the velocity, p the pressure, I the unity",
+      "issue": "",
+      "evidence": "where \u03c1 is the density, v the velocity, p the pressure, I the unity"
+    },
+    {
+      "id": "paper_03_eq_005",
+      "status": "confirmed",
+      "original_latex": "p = c2",
+      "corrected_latex": "p = c2",
+      "issue": "",
+      "evidence": "p = c2"
+    },
+    {
+      "id": "paper_03_eq_006",
+      "status": "confirmed",
+      "original_latex": "0 (\u03c1 \u2212\u03c10)",
+      "corrected_latex": "0 (\u03c1 \u2212\u03c10)",
+      "issue": "",
+      "evidence": "0 (\u03c1 \u2212\u03c10)"
+    },
+    {
+      "id": "paper_03_eq_007",
+      "status": "confirmed",
+      "original_latex": "! \u02d9\u03c1i",
+      "corrected_latex": "! \u02d9\u03c1i",
+      "issue": "",
+      "evidence": "! \u02d9\u03c1i"
+    },
+    {
+      "id": "paper_03_eq_008",
+      "status": "confirmed",
+      "original_latex": "\" \u2248\u03c1i",
+      "corrected_latex": "\" \u2248\u03c1i",
+      "issue": "",
+      "evidence": "\" \u2248\u03c1i"
+    },
+    {
+      "id": "paper_03_eq_009",
+      "status": "confirmed",
+      "original_latex": "\u00af\u03c1ij rij",
+      "corrected_latex": "\u00af\u03c1ij rij",
+      "issue": "",
+      "evidence": "\u00af\u03c1ij rij"
+    },
+    {
+      "id": "paper_03_eq_010",
+      "status": "confirmed",
+      "original_latex": "\u239e\u239f\u239f\u239f\u239f\u239f\u23a0\u00b7 \u2207Wij Vj",
+      "corrected_latex": "\u239e\u239f\u239f\u239f\u239f\u239f\u23a0\u00b7 \u2207Wij Vj",
+      "issue": "",
+      "evidence": "\u239e\u239f\u239f\u239f\u239f\u239f\u23a0\u00b7 \u2207Wij Vj"
+    },
+    {
+      "id": "paper_03_eq_011",
+      "status": "confirmed",
+      "original_latex": "\u03c1i",
+      "corrected_latex": "\u03c1i",
+      "issue": "",
+      "evidence": "\u03c1i"
+    },
+    {
+      "id": "paper_03_eq_012",
+      "status": "confirmed",
+      "original_latex": "\u2207Wij V j +",
+      "corrected_latex": "\u2207Wij V j +",
+      "issue": "",
+      "evidence": "\u2207Wij V j +"
+    },
+    {
+      "id": "paper_03_eq_013",
+      "status": "confirmed",
+      "original_latex": "\u03c1i",
+      "corrected_latex": "\u03c1i",
+      "issue": "",
+      "evidence": "\u03c1i"
+    },
+    {
+      "id": "paper_03_eq_014",
+      "status": "confirmed",
+      "original_latex": "\u03c0ij\u2207Wij Vj + g + 1",
+      "corrected_latex": "\u03c0ij\u2207Wij Vj + g + 1",
+      "issue": "",
+      "evidence": "\u03c0ij\u2207Wij Vj + g + 1"
+    },
+    {
+      "id": "paper_03_eq_015",
+      "status": "confirmed",
+      "original_latex": "\u03c1i",
+      "corrected_latex": "\u03c1i",
+      "issue": "",
+      "evidence": "\u03c1i"
+    },
+    {
+      "id": "paper_03_eq_016",
+      "status": "confirmed",
+      "original_latex": "cp \u03c1i",
+      "corrected_latex": "cp \u03c1i",
+      "issue": "",
+      "evidence": "cp \u03c1i"
+    },
+    {
+      "id": "paper_03_eq_017",
+      "status": "confirmed",
+      "original_latex": "\u03c1 j",
+      "corrected_latex": "\u03c1 j",
+      "issue": "",
+      "evidence": "\u03c1 j"
+    },
+    {
+      "id": "paper_03_eq_018",
+      "status": "confirmed",
+      "original_latex": "\u03c0ij vji \u00b7 \u2207Wij +",
+      "corrected_latex": "\u03c0ij vji \u00b7 \u2207Wij +",
+      "issue": "",
+      "evidence": "\u03c0ij vji \u00b7 \u2207Wij +"
+    },
+    {
+      "id": "paper_03_eq_019",
+      "status": "confirmed",
+      "original_latex": "cp \u03c1i",
+      "corrected_latex": "cp \u03c1i",
+      "issue": "",
+      "evidence": "cp \u03c1i"
+    },
+    {
+      "id": "paper_03_eq_020",
+      "status": "confirmed",
+      "original_latex": "\u03c1j",
+      "corrected_latex": "\u03c1j",
+      "issue": "",
+      "evidence": "\u03c1j"
+    },
+    {
+      "id": "paper_03_eq_021",
+      "status": "confirmed",
+      "original_latex": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij",
+      "corrected_latex": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij",
+      "issue": "",
+      "evidence": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij"
+    },
+    {
+      "id": "paper_03_eq_022",
+      "status": "confirmed",
+      "original_latex": "in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD be-",
+      "corrected_latex": "in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD be-",
+      "issue": "",
+      "evidence": "in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD be-"
+    },
+    {
+      "id": "paper_03_eq_023",
+      "status": "confirmed",
+      "original_latex": "ing the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,",
+      "corrected_latex": "ing the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,",
+      "issue": "",
+      "evidence": "ing the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,"
+    },
+    {
+      "id": "paper_03_eq_024",
+      "status": "confirmed",
+      "original_latex": "\u0393i = ,",
+      "corrected_latex": "\u0393i = ,",
+      "issue": "",
+      "evidence": "\u0393i = ,"
+    },
+    {
+      "id": "paper_03_eq_025",
+      "status": "confirmed",
+      "original_latex": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing param-",
+      "corrected_latex": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing param-",
+      "issue": "",
+      "evidence": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing param-"
+    },
+    {
+      "id": "paper_03_eq_026",
+      "status": "confirmed",
+      "original_latex": "the smoothing length h. In Eq. (7), a small parameter \u03b7 = 0.1h",
+      "corrected_latex": "the smoothing length h. In Eq. (7), a small parameter \u03b7 = 0.1h",
+      "issue": "",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter \u03b7 = 0.1h"
+    },
+    {
+      "id": "paper_03_eq_027",
+      "status": "confirmed",
+      "original_latex": "= \u22121",
+      "corrected_latex": "= \u22121",
+      "issue": "",
+      "evidence": "= \u22121"
+    },
+    {
+      "id": "paper_03_eq_028",
+      "status": "confirmed",
+      "original_latex": "\u02c6pi(T) = 0.54 Pa exp",
+      "corrected_latex": "\u02c6pi(T) = 0.54 Pa exp",
+      "issue": "",
+      "evidence": "\u02c6pi(T) = 0.54 Pa exp"
+    },
+    {
+      "id": "paper_03_eq_029",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc65\ud835\udc65\ud835\udc65\ud835\udc65= 390 \u00b5m",
+      "corrected_latex": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc65\ud835\udc65\ud835\udc65\ud835\udc65= 390 \u00b5m",
+      "issue": "",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc65\ud835\udc65\ud835\udc65\ud835\udc65= 390 \u00b5m"
+    },
+    {
+      "id": "paper_03_eq_030",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc66\ud835\udc66\ud835\udc66\ud835\udc66= 210 \u00b5m",
+      "corrected_latex": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc66\ud835\udc66\ud835\udc66\ud835\udc66= 210 \u00b5m",
+      "issue": "",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc66\ud835\udc66\ud835\udc66\ud835\udc66= 210 \u00b5m"
+    },
+    {
+      "id": "paper_03_eq_031",
+      "status": "confirmed",
+      "original_latex": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc67\ud835\udc67\ud835\udc67\ud835\udc67= 50 \u00b5m",
+      "corrected_latex": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc67\ud835\udc67\ud835\udc67\ud835\udc67= 50 \u00b5m",
+      "issue": "",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc67\ud835\udc67\ud835\udc67\ud835\udc67= 50 \u00b5m"
+    },
+    {
+      "id": "paper_03_eq_032",
+      "status": "confirmed",
+      "original_latex": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "corrected_latex": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "issue": "",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all"
+    },
+    {
+      "id": "paper_03_eq_033",
+      "status": "confirmed",
+      "original_latex": "cases consider a laser power of P = 200 W with a scan speed",
+      "corrected_latex": "cases consider a laser power of P = 200 W with a scan speed",
+      "issue": "",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed"
+    },
+    {
+      "id": "paper_03_eq_034",
+      "status": "confirmed",
+      "original_latex": "of v = 1.5 m/s.",
+      "corrected_latex": "of v = 1.5 m/s.",
+      "issue": "",
+      "evidence": "of v = 1.5 m/s."
+    },
+    {
+      "id": "paper_03_eq_035",
+      "status": "confirmed",
+      "original_latex": "\u03c10",
+      "corrected_latex": "\u03c10",
+      "issue": "",
+      "evidence": "\u03c10"
+    },
+    {
+      "id": "paper_03_eq_036",
+      "status": "confirmed",
+      "original_latex": "Linear density energy (LED = P/v) is considered as a syn-",
+      "corrected_latex": "Linear density energy (LED = P/v) is considered as a syn-",
+      "issue": "",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn-"
+    },
+    {
+      "id": "paper_03_eq_037",
+      "status": "confirmed",
+      "original_latex": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially",
+      "corrected_latex": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially",
+      "issue": "",
+      "evidence": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially"
+    },
+    {
+      "id": "paper_03_eq_038",
+      "status": "confirmed",
+      "original_latex": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig.",
+      "corrected_latex": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig.",
+      "issue": "",
+      "evidence": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig."
+    },
+    {
+      "id": "paper_03_eq_039",
+      "status": "confirmed",
+      "original_latex": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "corrected_latex": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "issue": "",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser"
+    },
+    {
+      "id": "paper_03_eq_040",
+      "status": "confirmed",
+      "original_latex": "temperature contours at t = 0.13 ms. The distribution of these",
+      "corrected_latex": "temperature contours at t = 0.13 ms. The distribution of these",
+      "issue": "",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these"
+    },
+    {
+      "id": "paper_03_eq_041",
+      "status": "confirmed",
+      "original_latex": "with their experimental \ufb01ndings. In the case of P = 150 W and",
+      "corrected_latex": "with their experimental \ufb01ndings. In the case of P = 150 W and",
+      "issue": "",
+      "evidence": "with their experimental \ufb01ndings. In the case of P = 150 W and"
+    },
+    {
+      "id": "paper_03_eq_042",
+      "status": "confirmed",
+      "original_latex": "v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "corrected_latex": "v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "issue": "",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34]"
+    },
+    {
+      "id": "paper_03_eq_043",
+      "status": "confirmed",
+      "original_latex": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "corrected_latex": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "issue": "",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m."
+    },
+    {
+      "id": "paper_03_eq_044",
+      "status": "confirmed",
+      "original_latex": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "corrected_latex": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "issue": "",
+      "evidence": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5"
+    }
+  ],
+  "verified_triples": [
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "where \u03c1 is the density, v the velocity, p the pressure, I the unity",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "where \u03c1 is the density, v the velocity, p the pressure, I the unity",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "p = c2",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "p = c2",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "0 (\u03c1 \u2212\u03c10)",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "0 (\u03c1 \u2212\u03c10)",
+      "paper_id": "paper_03",
+      "page": 2,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "! \u02d9\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "! \u02d9\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\" \u2248\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\" \u2248\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u00af\u03c1ij rij",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u00af\u03c1ij rij",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u239e\u239f\u239f\u239f\u239f\u239f\u23a0\u00b7 \u2207Wij Vj",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u239e\u239f\u239f\u239f\u239f\u239f\u23a0\u00b7 \u2207Wij Vj",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u2207Wij V j +",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u2207Wij V j +",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c0ij\u2207Wij Vj + g + 1",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c0ij\u2207Wij Vj + g + 1",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "cp \u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "cp \u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1 j",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1 j",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c0ij vji \u00b7 \u2207Wij +",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c0ij vji \u00b7 \u2207Wij +",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "cp \u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "cp \u03c1i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1j",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c1j",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD be-",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD be-",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u0393i = ,",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u0393i = ,",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing param-",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing param-",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter \u03b7 = 0.1h",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter \u03b7 = 0.1h",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "= \u22121",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "= \u22121",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u02c6pi(T) = 0.54 Pa exp",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u02c6pi(T) = 0.54 Pa exp",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc65\ud835\udc65\ud835\udc65\ud835\udc65= 390 \u00b5m",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc65\ud835\udc65\ud835\udc65\ud835\udc65= 390 \u00b5m",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc66\ud835\udc66\ud835\udc66\ud835\udc66= 210 \u00b5m",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc66\ud835\udc66\ud835\udc66\ud835\udc66= 210 \u00b5m",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc67\ud835\udc67\ud835\udc67\ud835\udc67= 50 \u00b5m",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc67\ud835\udc67\ud835\udc67\ud835\udc67= 50 \u00b5m",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c10",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\u03c10",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn-",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn-",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "paper_id": "paper_03",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "with their experimental \ufb01ndings. In the case of P = 150 W and",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "with their experimental \ufb01ndings. In the case of P = 150 W and",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "with their experimental \ufb01ndings. In the case of P = 150 W and",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "paper_id": "paper_03",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "paper_id": "paper_03",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "paper_id": "paper_03",
+      "page": 6,
+      "status": "confirmed"
+    }
+  ],
+  "report": "Rule-based verification completed. No independent vision/OCR verification was run."
+}

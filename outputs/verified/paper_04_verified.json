@@ -1,0 +1,84 @@
+{
+  "corrected_markdown": "Rule-based fallback extraction for paper_04",
+  "verified_equations": [
+    {
+      "id": "paper_04_eq_001",
+      "status": "confirmed",
+      "original_latex": "layer considering the solideliquid phase change. In Eq. (15),",
+      "corrected_latex": "layer considering the solideliquid phase change. In Eq. (15),",
+      "issue": "",
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15),"
+    },
+    {
+      "id": "paper_04_eq_002",
+      "status": "confirmed",
+      "original_latex": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "corrected_latex": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "issue": "",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures"
+    },
+    {
+      "id": "paper_04_eq_003",
+      "status": "confirmed",
+      "original_latex": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "corrected_latex": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "issue": "",
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are"
+    },
+    {
+      "id": "paper_04_eq_004",
+      "status": "confirmed",
+      "original_latex": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "corrected_latex": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "issue": "",
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS"
+    }
+  ],
+  "verified_triples": [
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15),",
+      "paper_id": "paper_04",
+      "page": 45,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "paper_id": "paper_04",
+      "page": 45,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_04_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "paper_id": "paper_04",
+      "page": 45,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_04_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "paper_id": "paper_04",
+      "page": 45,
+      "status": "confirmed"
+    }
+  ],
+  "report": "Rule-based verification completed. No independent vision/OCR verification was run."
+}

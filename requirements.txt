@@ -1,0 +1,10 @@
+pymupdf
+pandas
+networkx
+matplotlib
+pyvis
+python-dotenv
+openai
+numpy
+scikit-learn
+tqdm

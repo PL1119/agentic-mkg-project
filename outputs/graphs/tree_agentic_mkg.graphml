@@ -1,0 +1,1484 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d2" for="node" attr.name="label" attr.type="string" />
+  <key id="d1" for="node" attr.name="layer" attr.type="long" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="paper_02">
+      <data key="d0">Paper</data>
+      <data key="d1">0</data>
+      <data key="d2">paper_02</data>
+    </node>
+    <node id="paper_02_page_3">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 3</data>
+    </node>
+    <node id="paper_02_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_001</data>
+    </node>
+    <node id="paper_02_eq_001_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="laser_power">
+      <data key="d0">ProcessParameter</data>
+      <data key="d1">4</data>
+      <data key="d2">laser_power</data>
+    </node>
+    <node id="paper_02_eq_001_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="porosity">
+      <data key="d0">PerformanceMetric</data>
+      <data key="d1">4</data>
+      <data key="d2">porosity</data>
+    </node>
+    <node id="paper_02_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_002</data>
+    </node>
+    <node id="paper_02_eq_002_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_02_eq_002_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="paper_02_page_4">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 4</data>
+    </node>
+    <node id="paper_02_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_003</data>
+    </node>
+    <node id="paper_02_eq_003_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_02_eq_004">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_004</data>
+    </node>
+    <node id="paper_02_eq_004_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_02_eq_005">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_005</data>
+    </node>
+    <node id="paper_02_eq_005_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_02_eq_006">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_006</data>
+    </node>
+    <node id="paper_02_eq_006_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_02_eq_007">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_02_eq_007</data>
+    </node>
+    <node id="paper_02_eq_007_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03">
+      <data key="d0">Paper</data>
+      <data key="d1">0</data>
+      <data key="d2">paper_03</data>
+    </node>
+    <node id="paper_03_page_2">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 2</data>
+    </node>
+    <node id="paper_03_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_001</data>
+    </node>
+    <node id="paper_03_eq_001_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="scan_speed">
+      <data key="d0">ProcessParameter</data>
+      <data key="d1">4</data>
+      <data key="d2">scan_speed</data>
+    </node>
+    <node id="paper_03_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_002</data>
+    </node>
+    <node id="paper_03_eq_002_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_003</data>
+    </node>
+    <node id="paper_03_eq_003_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_004">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_004</data>
+    </node>
+    <node id="paper_03_eq_004_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_005">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_005</data>
+    </node>
+    <node id="paper_03_eq_005_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_006">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_006</data>
+    </node>
+    <node id="paper_03_eq_006_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_page_3">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 3</data>
+    </node>
+    <node id="paper_03_eq_007">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_007</data>
+    </node>
+    <node id="paper_03_eq_007_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_008">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_008</data>
+    </node>
+    <node id="paper_03_eq_008_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_009">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_009</data>
+    </node>
+    <node id="paper_03_eq_009_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_010">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_010</data>
+    </node>
+    <node id="paper_03_eq_010_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_011">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_011</data>
+    </node>
+    <node id="paper_03_eq_011_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_012">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_012</data>
+    </node>
+    <node id="paper_03_eq_012_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_013">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_013</data>
+    </node>
+    <node id="paper_03_eq_013_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_014">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_014</data>
+    </node>
+    <node id="paper_03_eq_014_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_015">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_015</data>
+    </node>
+    <node id="paper_03_eq_015_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_016">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_016</data>
+    </node>
+    <node id="paper_03_eq_016_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_017">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_017</data>
+    </node>
+    <node id="paper_03_eq_017_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_018">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_018</data>
+    </node>
+    <node id="paper_03_eq_018_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_019">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_019</data>
+    </node>
+    <node id="paper_03_eq_019_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_020">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_020</data>
+    </node>
+    <node id="paper_03_eq_020_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_021">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_021</data>
+    </node>
+    <node id="paper_03_eq_021_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_022">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_022</data>
+    </node>
+    <node id="paper_03_eq_022_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_023">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_023</data>
+    </node>
+    <node id="paper_03_eq_023_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_024">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_024</data>
+    </node>
+    <node id="paper_03_eq_024_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_025">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_025</data>
+    </node>
+    <node id="paper_03_eq_025_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_026">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_026</data>
+    </node>
+    <node id="paper_03_eq_026_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_027">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_027</data>
+    </node>
+    <node id="paper_03_eq_027_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_028">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_028</data>
+    </node>
+    <node id="paper_03_eq_028_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_029">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_029</data>
+    </node>
+    <node id="paper_03_eq_029_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_030">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_030</data>
+    </node>
+    <node id="paper_03_eq_030_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_031">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_031</data>
+    </node>
+    <node id="paper_03_eq_031_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_032">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_032</data>
+    </node>
+    <node id="paper_03_eq_032_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_033">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_033</data>
+    </node>
+    <node id="paper_03_eq_033_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_034">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_034</data>
+    </node>
+    <node id="paper_03_eq_034_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_page_4">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 4</data>
+    </node>
+    <node id="paper_03_eq_035">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_035</data>
+    </node>
+    <node id="paper_03_eq_035_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_036">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_036</data>
+    </node>
+    <node id="paper_03_eq_036_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_037">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_037</data>
+    </node>
+    <node id="paper_03_eq_037_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_038">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_038</data>
+    </node>
+    <node id="paper_03_eq_038_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_039">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_039</data>
+    </node>
+    <node id="paper_03_eq_039_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_page_5">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 5</data>
+    </node>
+    <node id="paper_03_eq_040">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_040</data>
+    </node>
+    <node id="paper_03_eq_040_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_040_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="melt_pool_width">
+      <data key="d0">PerformanceMetric</data>
+      <data key="d1">4</data>
+      <data key="d2">melt_pool_width</data>
+    </node>
+    <node id="paper_03_eq_041">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_041</data>
+    </node>
+    <node id="paper_03_eq_041_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_041_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="paper_03_eq_042">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_042</data>
+    </node>
+    <node id="paper_03_eq_042_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_042_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="paper_03_page_6">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 6</data>
+    </node>
+    <node id="paper_03_eq_043">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_043</data>
+    </node>
+    <node id="paper_03_eq_043_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_043_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="paper_03_eq_044">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_03_eq_044</data>
+    </node>
+    <node id="paper_03_eq_044_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_03_eq_044_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="paper_04">
+      <data key="d0">Paper</data>
+      <data key="d1">0</data>
+      <data key="d2">paper_04</data>
+    </node>
+    <node id="paper_04_page_45">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 45</data>
+    </node>
+    <node id="paper_04_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_04_eq_001</data>
+    </node>
+    <node id="paper_04_eq_001_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_04_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_04_eq_002</data>
+    </node>
+    <node id="paper_04_eq_002_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_04_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_04_eq_003</data>
+    </node>
+    <node id="paper_04_eq_003_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_04_eq_004">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_04_eq_004</data>
+    </node>
+    <node id="paper_04_eq_004_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_05">
+      <data key="d0">Paper</data>
+      <data key="d1">0</data>
+      <data key="d2">paper_05</data>
+    </node>
+    <node id="paper_05_page_3">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 3</data>
+    </node>
+    <node id="paper_05_eq_001">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_05_eq_001</data>
+    </node>
+    <node id="paper_05_eq_001_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="hatch_distance">
+      <data key="d0">ProcessParameter</data>
+      <data key="d1">4</data>
+      <data key="d2">hatch_distance</data>
+    </node>
+    <node id="paper_05_eq_001_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <node id="paper_05_page_4">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 4</data>
+    </node>
+    <node id="paper_05_eq_002">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_05_eq_002</data>
+    </node>
+    <node id="paper_05_eq_002_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_05_page_6">
+      <data key="d0">Page</data>
+      <data key="d1">1</data>
+      <data key="d2">Page 6</data>
+    </node>
+    <node id="paper_05_eq_003">
+      <data key="d0">Equation</data>
+      <data key="d1">2</data>
+      <data key="d2">paper_05_eq_003</data>
+    </node>
+    <node id="paper_05_eq_003_inputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">inputs</data>
+    </node>
+    <node id="paper_05_eq_003_outputs">
+      <data key="d0">TreeGroup</data>
+      <data key="d1">3</data>
+      <data key="d2">outputs</data>
+    </node>
+    <edge source="paper_02" target="paper_02_page_3">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_02" target="paper_02_page_4">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_02_page_3" target="paper_02_eq_001">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_page_3" target="paper_02_eq_002">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_eq_001" target="paper_02_eq_001_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_001" target="paper_02_eq_001_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_02_eq_001_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_02_eq_001_outputs" target="porosity">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_02_eq_002" target="paper_02_eq_002_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_002" target="paper_02_eq_002_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_02_eq_002_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_02_eq_002_outputs" target="porosity">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_02_page_4" target="paper_02_eq_003">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_page_4" target="paper_02_eq_004">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_page_4" target="paper_02_eq_005">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_page_4" target="paper_02_eq_006">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_page_4" target="paper_02_eq_007">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_02_eq_003" target="paper_02_eq_003_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_003_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_02_eq_004" target="paper_02_eq_004_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_004_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_02_eq_005" target="paper_02_eq_005_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_005_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_02_eq_006" target="paper_02_eq_006_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_006_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_02_eq_007" target="paper_02_eq_007_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_02_eq_007_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03" target="paper_03_page_2">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_03" target="paper_03_page_3">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_03" target="paper_03_page_4">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_03" target="paper_03_page_5">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_03" target="paper_03_page_6">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_03_page_2" target="paper_03_eq_001">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_2" target="paper_03_eq_002">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_2" target="paper_03_eq_003">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_2" target="paper_03_eq_004">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_2" target="paper_03_eq_005">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_2" target="paper_03_eq_006">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_eq_001" target="paper_03_eq_001_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_001_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_001_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_002" target="paper_03_eq_002_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_002_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_002_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_003" target="paper_03_eq_003_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_003_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_003_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_004" target="paper_03_eq_004_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_004_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_004_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_005" target="paper_03_eq_005_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_005_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_005_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_006" target="paper_03_eq_006_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_006_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_006_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_007">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_008">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_009">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_010">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_011">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_012">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_013">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_014">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_015">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_016">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_017">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_018">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_019">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_020">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_021">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_022">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_023">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_024">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_025">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_026">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_027">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_028">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_029">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_030">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_031">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_032">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_033">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_3" target="paper_03_eq_034">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_eq_007" target="paper_03_eq_007_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_007_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_007_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_008" target="paper_03_eq_008_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_008_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_008_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_009" target="paper_03_eq_009_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_009_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_009_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_010" target="paper_03_eq_010_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_010_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_010_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_011" target="paper_03_eq_011_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_011_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_011_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_012" target="paper_03_eq_012_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_012_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_012_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_013" target="paper_03_eq_013_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_013_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_013_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_014" target="paper_03_eq_014_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_014_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_014_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_015" target="paper_03_eq_015_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_015_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_015_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_016" target="paper_03_eq_016_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_016_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_016_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_017" target="paper_03_eq_017_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_017_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_017_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_018" target="paper_03_eq_018_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_018_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_018_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_019" target="paper_03_eq_019_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_019_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_019_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_020" target="paper_03_eq_020_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_020_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_020_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_021" target="paper_03_eq_021_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_021_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_021_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_022" target="paper_03_eq_022_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_022_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_022_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_023" target="paper_03_eq_023_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_023_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_023_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_024" target="paper_03_eq_024_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_024_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_024_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_025" target="paper_03_eq_025_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_025_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_025_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_026" target="paper_03_eq_026_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_026_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_026_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_027" target="paper_03_eq_027_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_027_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_027_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_028" target="paper_03_eq_028_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_028_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_028_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_029" target="paper_03_eq_029_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_029_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_029_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_030" target="paper_03_eq_030_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_030_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_030_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_031" target="paper_03_eq_031_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_031_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_031_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_032" target="paper_03_eq_032_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_032_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_032_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_033" target="paper_03_eq_033_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_033_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_033_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_034" target="paper_03_eq_034_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_034_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_034_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_page_4" target="paper_03_eq_035">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_4" target="paper_03_eq_036">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_4" target="paper_03_eq_037">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_4" target="paper_03_eq_038">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_4" target="paper_03_eq_039">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_eq_035" target="paper_03_eq_035_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_035_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_035_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_036" target="paper_03_eq_036_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_036_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_036_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_037" target="paper_03_eq_037_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_037_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_037_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_038" target="paper_03_eq_038_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_038_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_038_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_039" target="paper_03_eq_039_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_039_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_039_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_page_5" target="paper_03_eq_040">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_5" target="paper_03_eq_041">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_5" target="paper_03_eq_042">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_eq_040" target="paper_03_eq_040_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_040" target="paper_03_eq_040_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_03_eq_040_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_040_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_040_outputs" target="melt_pool_width">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_03_eq_041" target="paper_03_eq_041_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_041" target="paper_03_eq_041_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_03_eq_041_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_041_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_041_outputs" target="melt_pool_width">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_03_eq_042" target="paper_03_eq_042_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_042" target="paper_03_eq_042_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_03_eq_042_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_042_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_042_outputs" target="melt_pool_width">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_03_page_6" target="paper_03_eq_043">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_page_6" target="paper_03_eq_044">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_03_eq_043" target="paper_03_eq_043_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_043" target="paper_03_eq_043_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_03_eq_043_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_043_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_043_outputs" target="porosity">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_03_eq_044" target="paper_03_eq_044_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_03_eq_044" target="paper_03_eq_044_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_03_eq_044_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_044_inputs" target="scan_speed">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_03_eq_044_outputs" target="porosity">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_04" target="paper_04_page_45">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_04_page_45" target="paper_04_eq_001">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_04_page_45" target="paper_04_eq_002">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_04_page_45" target="paper_04_eq_003">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_04_page_45" target="paper_04_eq_004">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_04_eq_001" target="paper_04_eq_001_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_04_eq_001_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_04_eq_002" target="paper_04_eq_002_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_04_eq_002_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_04_eq_003" target="paper_04_eq_003_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_04_eq_003_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_04_eq_004" target="paper_04_eq_004_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_04_eq_004_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05" target="paper_05_page_3">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_05" target="paper_05_page_4">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_05" target="paper_05_page_6">
+      <data key="d3">contains_page</data>
+    </edge>
+    <edge source="paper_05_page_3" target="paper_05_eq_001">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_05_eq_001" target="paper_05_eq_001_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_05_eq_001" target="paper_05_eq_001_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_05_eq_001_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05_eq_001_inputs" target="hatch_distance">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05_eq_001_outputs" target="porosity">
+      <data key="d3">has_output</data>
+    </edge>
+    <edge source="paper_05_page_4" target="paper_05_eq_002">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_05_eq_002" target="paper_05_eq_002_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_05_eq_002_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05_eq_002_inputs" target="hatch_distance">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05_page_6" target="paper_05_eq_003">
+      <data key="d3">contains_equation</data>
+    </edge>
+    <edge source="paper_05_eq_003" target="paper_05_eq_003_inputs">
+      <data key="d3">has_inputs</data>
+    </edge>
+    <edge source="paper_05_eq_003" target="paper_05_eq_003_outputs">
+      <data key="d3">has_outputs</data>
+    </edge>
+    <edge source="paper_05_eq_003_inputs" target="laser_power">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05_eq_003_inputs" target="hatch_distance">
+      <data key="d3">has_input</data>
+    </edge>
+    <edge source="paper_05_eq_003_outputs" target="porosity">
+      <data key="d3">has_output</data>
+    </edge>
+  </graph>
+</graphml>

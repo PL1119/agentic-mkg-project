@@ -1,0 +1,44 @@
+from pathlib import Path
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+PAPERS_DIR = PROJECT_ROOT / "papers"
+PROMPTS_DIR = PROJECT_ROOT / "prompts"
+OUTPUTS_DIR = PROJECT_ROOT / "outputs"
+
+TEXT_DIR = OUTPUTS_DIR / "texts"
+IMAGE_DIR = OUTPUTS_DIR / "page_images"
+EXTRACTION_DIR = OUTPUTS_DIR / "extractions"
+VERIFIED_DIR = OUTPUTS_DIR / "verified"
+GRAPH_DIR = OUTPUTS_DIR / "graphs"
+EMBEDDING_DIR = OUTPUTS_DIR / "embeddings"
+
+for folder in [
+    PAPERS_DIR,
+    PROMPTS_DIR,
+    OUTPUTS_DIR,
+    TEXT_DIR,
+    IMAGE_DIR,
+    EXTRACTION_DIR,
+    VERIFIED_DIR,
+    GRAPH_DIR,
+    EMBEDDING_DIR,
+]:
+    folder.mkdir(parents=True, exist_ok=True)
+
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "mock").lower()
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4.1")
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
+
+PAGE_IMAGE_DPI = int(os.getenv("PAGE_IMAGE_DPI", "150"))
+MAX_PAGES_PER_PAPER = os.getenv("MAX_PAGES_PER_PAPER", "")
+
+if MAX_PAGES_PER_PAPER.strip():
+    MAX_PAGES_PER_PAPER = int(MAX_PAGES_PER_PAPER)
+else:
+    MAX_PAGES_PER_PAPER = None

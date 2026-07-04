@@ -1,0 +1,129 @@
+{
+  "markdown": "Rule-based fallback extraction for paper_04",
+  "equations": [
+    {
+      "id": "paper_04_eq_001",
+      "page": 45,
+      "latex": "layer considering the solideliquid phase change. In Eq. (15),",
+      "name": "paper_04_eq_001",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15),"
+    },
+    {
+      "id": "paper_04_eq_002",
+      "page": 45,
+      "latex": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "name": "paper_04_eq_002",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures"
+    },
+    {
+      "id": "paper_04_eq_003",
+      "page": 45,
+      "latex": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "name": "paper_04_eq_003",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are"
+    },
+    {
+      "id": "paper_04_eq_004",
+      "page": 45,
+      "latex": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "name": "paper_04_eq_004",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_04_eq_001",
+      "type": "Equation",
+      "description": "layer considering the solideliquid phase change. In Eq. (15),",
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "name": "paper_04_eq_002",
+      "type": "Equation",
+      "description": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "name": "paper_04_eq_003",
+      "type": "Equation",
+      "description": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "name": "paper_04_eq_004",
+      "type": "Equation",
+      "description": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "paper_id": "paper_04",
+      "page": 45
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15),",
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "source": "paper_04_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "source": "paper_04_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "paper_id": "paper_04",
+      "page": 45
+    }
+  ]
+}

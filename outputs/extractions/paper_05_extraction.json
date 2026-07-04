@@ -1,0 +1,149 @@
+{
+  "markdown": "Rule-based fallback extraction for paper_05",
+  "equations": [
+    {
+      "id": "paper_05_eq_001",
+      "page": 3,
+      "latex": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "name": "paper_05_eq_001",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were"
+    },
+    {
+      "id": "paper_05_eq_002",
+      "page": 4,
+      "latex": "parameters). For visualization, Eq. 1 was transformed in the",
+      "name": "paper_05_eq_002",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the"
+    },
+    {
+      "id": "paper_05_eq_003",
+      "page": 6,
+      "latex": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "name": "paper_05_eq_003",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_05_eq_001",
+      "type": "Equation",
+      "description": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3
+    },
+    {
+      "name": "paper_05_eq_002",
+      "type": "Equation",
+      "description": "parameters). For visualization, Eq. 1 was transformed in the",
+      "paper_id": "paper_05",
+      "page": 4
+    },
+    {
+      "name": "paper_05_eq_003",
+      "type": "Equation",
+      "description": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the",
+      "paper_id": "paper_05",
+      "page": 4
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the",
+      "paper_id": "paper_05",
+      "page": 4
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6
+    }
+  ]
+}

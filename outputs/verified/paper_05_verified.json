@@ -1,0 +1,120 @@
+{
+  "corrected_markdown": "Rule-based fallback extraction for paper_05",
+  "verified_equations": [
+    {
+      "id": "paper_05_eq_001",
+      "status": "confirmed",
+      "original_latex": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "corrected_latex": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "issue": "",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were"
+    },
+    {
+      "id": "paper_05_eq_002",
+      "status": "confirmed",
+      "original_latex": "parameters). For visualization, Eq. 1 was transformed in the",
+      "corrected_latex": "parameters). For visualization, Eq. 1 was transformed in the",
+      "issue": "",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the"
+    },
+    {
+      "id": "paper_05_eq_003",
+      "status": "confirmed",
+      "original_latex": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "corrected_latex": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "issue": "",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has"
+    }
+  ],
+  "verified_triples": [
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "design, see Doehlert, 1970). The coef\ufb01cients a till j of Eq. 1 were",
+      "paper_id": "paper_05",
+      "page": 3,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the",
+      "paper_id": "paper_05",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the",
+      "paper_id": "paper_05",
+      "page": 4,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6,
+      "status": "confirmed"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "coef\ufb01cients of Eq. 1, which indicate whether the respective term has",
+      "paper_id": "paper_05",
+      "page": 6,
+      "status": "confirmed"
+    }
+  ],
+  "report": "Rule-based verification completed. No independent vision/OCR verification was run."
+}
