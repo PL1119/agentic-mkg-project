@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "verification.schema.json",
+  "title": "Codex MKG verification",
+  "type": "object",
+  "required": ["paper_id", "verified_extraction", "issues", "report"],
+  "properties": {
+    "paper_id": {"type": "string", "minLength": 1},
+    "verified_extraction": {"type": "object"},
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item_id", "status", "message"],
+        "properties": {
+          "item_id": {"type": "string"},
+          "status": {"enum": ["confirmed", "corrected", "uncertain", "removed"]},
+          "message": {"type": "string"},
+          "evidence": {"type": "string"}
+        }
+      }
+    },
+    "report": {"type": "string"}
+  }
+}

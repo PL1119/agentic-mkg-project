@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "synthesized_mkg.schema.json",
+  "title": "Synthesized mathematical knowledge graph",
+  "type": "object",
+  "required": ["entities", "triples", "hierarchy"],
+  "properties": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "description", "papers", "pages"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "type": {"type": "string", "minLength": 1},
+          "description": {"type": "string"},
+          "papers": {"type": "array", "items": {"type": "string"}},
+          "pages": {"type": "array", "items": {"type": "integer", "minimum": 1}}
+        }
+      }
+    },
+    "triples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "source_type", "relation", "target", "target_type", "evidence", "paper_ids", "pages"],
+        "properties": {
+          "source": {"type": "string", "minLength": 1},
+          "source_type": {"type": "string", "minLength": 1},
+          "relation": {"type": "string", "minLength": 1},
+          "target": {"type": "string", "minLength": 1},
+          "target_type": {"type": "string", "minLength": 1},
+          "evidence": {"type": "string", "minLength": 1},
+          "paper_ids": {"type": "array", "items": {"type": "string"}},
+          "pages": {"type": "array", "items": {"type": "integer", "minimum": 1}}
+        }
+      }
+    },
+    "hierarchy": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["paper_id", "title", "sections"],
+        "properties": {
+          "paper_id": {"type": "string", "minLength": 1},
+          "title": {"type": "string"},
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "pages", "equations"],
+              "properties": {
+                "id": {"type": "string", "minLength": 1},
+                "name": {"type": "string", "minLength": 1},
+                "pages": {"type": "array", "items": {"type": "integer", "minimum": 1}},
+                "equations": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["name", "type", "page", "inputs", "outputs", "assumptions", "phenomena", "evidence"],
+                    "properties": {
+                      "name": {"type": "string", "minLength": 1},
+                      "type": {"enum": ["Equation", "Model"]},
+                      "page": {"type": "integer", "minimum": 1},
+                      "inputs": {"type": "array", "items": {"type": "string"}},
+                      "outputs": {"type": "array", "items": {"type": "string"}},
+                      "assumptions": {"type": "array", "items": {"type": "string"}},
+                      "phenomena": {"type": "array", "items": {"type": "string"}},
+                      "evidence": {"type": "array", "items": {"type": "string"}}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

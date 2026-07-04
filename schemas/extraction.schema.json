@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "extraction.schema.json",
+  "title": "Codex MKG extraction",
+  "type": "object",
+  "required": ["paper_id", "markdown", "sections", "equations", "entities", "triples"],
+  "properties": {
+    "paper_id": {"type": "string", "minLength": 1},
+    "markdown": {"type": "string"},
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "pages"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "name": {"type": "string", "minLength": 1},
+          "pages": {"type": "array", "items": {"type": "integer", "minimum": 1}}
+        }
+      }
+    },
+    "equations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "page", "section_id", "latex", "name", "variables", "inputs", "outputs", "assumptions", "phenomena", "evidence"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "page": {"type": "integer", "minimum": 1},
+          "section_id": {"type": "string"},
+          "latex": {"type": "string"},
+          "name": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["Equation", "Model"]},
+          "computes": {"type": "string"},
+          "variables": {"type": "array", "items": {"type": "object"}},
+          "inputs": {"type": "array", "items": {"type": "string"}},
+          "outputs": {"type": "array", "items": {"type": "string"}},
+          "assumptions": {"type": "array", "items": {"type": "string"}},
+          "phenomena": {"type": "array", "items": {"type": "string"}},
+          "evidence": {"type": "string"}
+        }
+      }
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "description", "paper_id", "page"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "type": {"type": "string", "minLength": 1},
+          "description": {"type": "string"},
+          "paper_id": {"type": "string", "minLength": 1},
+          "page": {"type": "integer", "minimum": 1},
+          "section_id": {"type": "string"}
+        }
+      }
+    },
+    "triples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "source_type", "relation", "target", "target_type", "evidence", "paper_id", "page"],
+        "properties": {
+          "source": {"type": "string", "minLength": 1},
+          "source_type": {"type": "string", "minLength": 1},
+          "relation": {"type": "string", "minLength": 1},
+          "target": {"type": "string", "minLength": 1},
+          "target_type": {"type": "string", "minLength": 1},
+          "evidence": {"type": "string", "minLength": 1},
+          "paper_id": {"type": "string", "minLength": 1},
+          "page": {"type": "integer", "minimum": 1},
+          "section_id": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,10 @@ import networkx as nx
 import matplotlib.pyplot as plt
 from pyvis.network import Network
 
-from config import GRAPH_DIR
+try:
+    from .config import GRAPH_DIR
+except ImportError:
+    from config import GRAPH_DIR
 
 
 TYPE_COLORS = {
@@ -59,7 +62,7 @@ def hierarchy_pos(G, root=None, width=1.0, vert_gap=0.2, vert_loc=0, xcenter=0.5
     return _hierarchy_pos(G, root, 0, width, vert_loc, {})
 
 
-def draw_static(G, name: str, tree: bool = False):
+def draw_static(G, name: str, tree: bool = False, output_dir=None):
     plt.figure(figsize=(22, 16))
 
     if tree:
@@ -92,14 +95,16 @@ def draw_static(G, name: str, tree: bool = False):
     plt.title(name.replace("_", " ").title())
     plt.axis("off")
 
-    out_path = GRAPH_DIR / f"{name}.png"
+    output_dir = output_dir or GRAPH_DIR
+    output_dir.mkdir(parents=True, exist_ok=True)
+    out_path = output_dir / f"{name}.png"
     plt.savefig(out_path, dpi=300, bbox_inches="tight")
     plt.close()
 
     print(f"Saved static visualization: {out_path}")
 
 
-def draw_interactive(G, name: str):
+def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
     net = Network(height="850px", width="100%", directed=True, cdn_resources="in_line")
 
     for node, data in G.nodes(data=True):
@@ -119,18 +124,26 @@ def draw_interactive(G, name: str):
             title=data.get("evidence", ""),
         )
 
-    net.repulsion(node_distance=180, spring_length=200)
+    if tree:
+        net.set_options("""
+        {"layout":{"hierarchical":{"enabled":true,"direction":"UD","sortMethod":"directed","levelSeparation":150,"nodeSpacing":180}},
+         "physics":{"enabled":false},"edges":{"smooth":{"type":"cubicBezier","forceDirection":"vertical"}}}
+        """)
+    else:
+        net.repulsion(node_distance=180, spring_length=200)
 
-    out_path = GRAPH_DIR / f"{name}.html"
+    output_dir = output_dir or GRAPH_DIR
+    output_dir.mkdir(parents=True, exist_ok=True)
+    out_path = output_dir / f"{name}.html"
     html = net.generate_html()
     out_path.write_text(html, encoding="utf-8", errors="ignore")
 
     print(f"Saved interactive visualization: {out_path}")
 
 
-def visualize_graphs(flat_G, tree_G):
-    draw_static(flat_G, "flat_agentic_mkg", tree=False)
-    draw_interactive(flat_G, "flat_agentic_mkg")
+def visualize_graphs(flat_G, tree_G, output_dir=None):
+    draw_static(flat_G, "flat_agentic_mkg", tree=False, output_dir=output_dir)
+    draw_interactive(flat_G, "flat_agentic_mkg", output_dir=output_dir)
 
-    draw_static(tree_G, "tree_agentic_mkg", tree=True)
-    draw_interactive(tree_G, "tree_agentic_mkg")
+    draw_static(tree_G, "tree_agentic_mkg", tree=True, output_dir=output_dir)
+    draw_interactive(tree_G, "tree_agentic_mkg", tree=True, output_dir=output_dir)

@@ -5,7 +5,10 @@ from typing import Dict, List
 import fitz
 from tqdm import tqdm
 
-from config import PAPERS_DIR, TEXT_DIR, IMAGE_DIR, PAGE_IMAGE_DPI, MAX_PAGES_PER_PAPER
+try:
+    from .config import PAPERS_DIR, TEXT_DIR, IMAGE_DIR, PAGE_IMAGE_DPI, MAX_PAGES_PER_PAPER
+except ImportError:
+    from config import PAPERS_DIR, TEXT_DIR, IMAGE_DIR, PAGE_IMAGE_DPI, MAX_PAGES_PER_PAPER
 
 
 def discover_papers() -> List[Path]:

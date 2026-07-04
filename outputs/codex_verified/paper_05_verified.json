@@ -1,0 +1,218 @@
+{
+  "paper_id": "paper_05",
+  "verified_extraction": {
+    "paper_id": "paper_05",
+    "markdown": "Doehlert response-surface optimization of LPBF parameters for low-porosity commercially pure titanium.",
+    "sections": [
+      {
+        "id": "paper_05_section_optimization",
+        "name": "2.1 Process parameter optimization",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": "paper_05_section_results",
+        "name": "3.1.1 Process parameter optimization",
+        "pages": [
+          6,
+          7
+        ]
+      }
+    ],
+    "equations": [
+      {
+        "id": "paper_05_eq_001",
+        "page": 3,
+        "section_id": "paper_05_section_optimization",
+        "latex": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+        "name": "Porosity response surface",
+        "kind": "Model",
+        "computes": "Predicted LPBF porosity",
+        "variables": [
+          {
+            "symbol": "X1",
+            "meaning": "coded scanning speed",
+            "type": "Variable"
+          },
+          {
+            "symbol": "X2",
+            "meaning": "coded laser power",
+            "type": "Variable"
+          },
+          {
+            "symbol": "X3",
+            "meaning": "coded hatch distance",
+            "type": "Variable"
+          }
+        ],
+        "inputs": [
+          "scanning speed",
+          "laser power",
+          "hatch distance"
+        ],
+        "outputs": [
+          "porosity"
+        ],
+        "assumptions": [
+          "second-order polynomial response surface",
+          "ordinary least-squares fit"
+        ],
+        "phenomena": [
+          "LPBF densification"
+        ],
+        "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+      }
+    ],
+    "entities": [
+      {
+        "name": "Porosity response surface",
+        "type": "Model",
+        "description": "Quadratic Doehlert response surface",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "scanning speed",
+        "type": "ProcessParameter",
+        "description": "Coded variable X1",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "laser power",
+        "type": "ProcessParameter",
+        "description": "Coded variable X2",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "hatch distance",
+        "type": "ProcessParameter",
+        "description": "Coded variable X3",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "porosity",
+        "type": "PerformanceMetric",
+        "description": "Predicted pore fraction",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "second-order polynomial response surface",
+        "type": "Assumption",
+        "description": "Quadratic functional form",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "ordinary least-squares fit",
+        "type": "Assumption",
+        "description": "Regression coefficient estimation",
+        "paper_id": "paper_05",
+        "page": 4,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "name": "LPBF densification",
+        "type": "Phenomenon",
+        "description": "Process-dependent density formation",
+        "paper_id": "paper_05",
+        "page": 6,
+        "section_id": "paper_05_section_results"
+      }
+    ],
+    "triples": [
+      {
+        "source": "Porosity response surface",
+        "source_type": "Model",
+        "relation": "has_input",
+        "target": "scanning speed",
+        "target_type": "ProcessParameter",
+        "evidence": "X1 is coded scanning speed.",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "source": "Porosity response surface",
+        "source_type": "Model",
+        "relation": "has_input",
+        "target": "laser power",
+        "target_type": "ProcessParameter",
+        "evidence": "X2 is coded laser power.",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "source": "Porosity response surface",
+        "source_type": "Model",
+        "relation": "has_input",
+        "target": "hatch distance",
+        "target_type": "ProcessParameter",
+        "evidence": "X3 is coded hatch distance.",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "source": "Porosity response surface",
+        "source_type": "Model",
+        "relation": "has_output",
+        "target": "porosity",
+        "target_type": "PerformanceMetric",
+        "evidence": "The polynomial describes the process-parameter influence on porosity P.",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "source": "Porosity response surface",
+        "source_type": "Model",
+        "relation": "requires_assumption",
+        "target": "second-order polynomial response surface",
+        "target_type": "Assumption",
+        "evidence": "A second-order polynomial function was used.",
+        "paper_id": "paper_05",
+        "page": 3,
+        "section_id": "paper_05_section_optimization"
+      },
+      {
+        "source": "Porosity response surface",
+        "source_type": "Model",
+        "relation": "requires_assumption",
+        "target": "ordinary least-squares fit",
+        "target_type": "Assumption",
+        "evidence": "Coefficients were determined by multiple linear regression using ordinary least squares.",
+        "paper_id": "paper_05",
+        "page": 4,
+        "section_id": "paper_05_section_optimization"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "item_id": "paper_05_eq_001",
+      "status": "confirmed",
+      "message": "Quadratic response surface, coded-variable assignments, and OLS fitting are supported by pages 3-4.",
+      "evidence": "X1, X2, and X3 are scanning speed, laser power, and hatch distance; coefficients are fitted by ordinary least squares."
+    },
+    {
+      "item_id": "paper_05_scope",
+      "status": "uncertain",
+      "message": "The paper reports that the response surface does not completely describe very high porosity and is validated mainly for small specimens.",
+      "evidence": "Pages 6-7 report an omitted 47% porosity point and restrict successful optimization to small cubical samples."
+    }
+  ],
+  "report": "Independent source-text verification completed for paper_05. Supported items were retained; uncertainties and scope limits are recorded above."
+}

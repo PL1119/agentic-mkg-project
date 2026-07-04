@@ -1,0 +1,387 @@
+{
+  "packet_version": "1.0",
+  "agent": "verifier",
+  "paper_id": "paper_02",
+  "prompt_file": "prompts/verifier_agent.md",
+  "schema_file": "schemas/verification.schema.json",
+  "output_file": "outputs/codex_verified/paper_02_verified.json",
+  "instructions": "Independently check the extraction against the supplied page text and images. Return the complete corrected extraction inside verified_extraction.",
+  "extraction": {
+    "paper_id": "paper_02",
+    "markdown": "Analytical LPBF model coupling process-dependent absorptivity with a closed-form moving heat source to predict Ti6Al4V melt-pool geometry.",
+    "sections": [
+      {
+        "id": "paper_02_section_model",
+        "name": "2. Analytical Modeling",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "id": "paper_02_section_validation",
+        "name": "3. Experimental Validation and Discussion",
+        "pages": [
+          4,
+          5
+        ]
+      }
+    ],
+    "equations": [
+      {
+        "id": "paper_02_eq_001",
+        "page": 3,
+        "section_id": "paper_02_section_model",
+        "latex": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+        "name": "Effective absorptivity model",
+        "kind": "Model",
+        "computes": "Process-dependent effective laser absorptivity",
+        "variables": [
+          {
+            "symbol": "A_e",
+            "meaning": "effective absorptivity",
+            "type": "Variable"
+          },
+          {
+            "symbol": "P",
+            "meaning": "laser power",
+            "type": "Variable"
+          },
+          {
+            "symbol": "u",
+            "meaning": "scanning speed",
+            "type": "Variable"
+          }
+        ],
+        "inputs": [
+          "laser power",
+          "scanning speed",
+          "minimum absorptivity",
+          "thermal properties"
+        ],
+        "outputs": [
+          "effective laser absorptivity"
+        ],
+        "assumptions": [
+          "empirical transition/keyhole scaling law"
+        ],
+        "phenomena": [
+          "laser absorption"
+        ],
+        "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+      },
+      {
+        "id": "paper_02_eq_002",
+        "page": 4,
+        "section_id": "paper_02_section_model",
+        "latex": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+        "name": "Point moving heat source model",
+        "kind": "Model",
+        "computes": "Dimensionless temperature field",
+        "variables": [
+          {
+            "symbol": "theta",
+            "meaning": "dimensionless temperature",
+            "type": "Variable"
+          },
+          {
+            "symbol": "R",
+            "meaning": "distance from heat source",
+            "type": "Variable"
+          }
+        ],
+        "inputs": [
+          "laser power",
+          "scanning speed",
+          "effective laser absorptivity",
+          "thermal properties",
+          "initial temperature"
+        ],
+        "outputs": [
+          "temperature field",
+          "melt pool dimensions"
+        ],
+        "assumptions": [
+          "semi-infinite medium",
+          "temperature-independent material properties",
+          "boundary heat loss neglected"
+        ],
+        "phenomena": [
+          "thermal conduction",
+          "melt pool formation"
+        ],
+        "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+      }
+    ],
+    "entities": [
+      {
+        "name": "Effective absorptivity model",
+        "type": "Model",
+        "description": "Scaling-law absorptivity model",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "Point moving heat source model",
+        "type": "Model",
+        "description": "Closed-form LPBF thermal model",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "laser power",
+        "type": "ProcessParameter",
+        "description": "Laser power P",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "scanning speed",
+        "type": "ProcessParameter",
+        "description": "Heat-source speed u",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "effective laser absorptivity",
+        "type": "MaterialProperty",
+        "description": "Process-dependent absorbed fraction",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "thermal properties",
+        "type": "MaterialProperty",
+        "description": "Conductivity, density and heat capacity",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "initial temperature",
+        "type": "BoundaryCondition",
+        "description": "Room or preheating temperature",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "temperature field",
+        "type": "PerformanceMetric",
+        "description": "Predicted temperature distribution",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "melt pool dimensions",
+        "type": "PerformanceMetric",
+        "description": "Width, depth and length",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_validation"
+      },
+      {
+        "name": "semi-infinite medium",
+        "type": "Assumption",
+        "description": "Geometric thermal-domain assumption",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "temperature-independent material properties",
+        "type": "Assumption",
+        "description": "Properties fixed at melting-temperature values",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "boundary heat loss neglected",
+        "type": "Assumption",
+        "description": "No part-boundary loss",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "name": "thermal conduction",
+        "type": "Phenomenon",
+        "description": "Conductive heat transfer",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      }
+    ],
+    "triples": [
+      {
+        "source": "Effective absorptivity model",
+        "source_type": "Model",
+        "relation": "has_input",
+        "target": "laser power",
+        "target_type": "ProcessParameter",
+        "evidence": "P is the laser power.",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Effective absorptivity model",
+        "source_type": "Model",
+        "relation": "has_input",
+        "target": "scanning speed",
+        "target_type": "ProcessParameter",
+        "evidence": "u is the scanning speed.",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Effective absorptivity model",
+        "source_type": "Model",
+        "relation": "has_output",
+        "target": "effective laser absorptivity",
+        "target_type": "MaterialProperty",
+        "evidence": "Ae represents effective absorptivity used by the thermal model.",
+        "paper_id": "paper_02",
+        "page": 3,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "has_input",
+        "target": "effective laser absorptivity",
+        "target_type": "MaterialProperty",
+        "evidence": "Absorptivity is an input for the analytical thermal model.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "has_output",
+        "target": "temperature field",
+        "target_type": "PerformanceMetric",
+        "evidence": "The point moving heat source computes the temperature distribution.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "predicts",
+        "target": "melt pool dimensions",
+        "target_type": "PerformanceMetric",
+        "evidence": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_validation"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "requires_assumption",
+        "target": "semi-infinite medium",
+        "target_type": "Assumption",
+        "evidence": "Derived based on the assumption of a semi-infinite medium.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "requires_assumption",
+        "target": "temperature-independent material properties",
+        "target_type": "Assumption",
+        "evidence": "Material properties are assumed temperature-independent.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "requires_assumption",
+        "target": "boundary heat loss neglected",
+        "target_type": "Assumption",
+        "evidence": "Boundary heat loss is not considered.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      },
+      {
+        "source": "Point moving heat source model",
+        "source_type": "Model",
+        "relation": "related_to",
+        "target": "thermal conduction",
+        "target_type": "Phenomenon",
+        "evidence": "The point heat-source model considers thermal conduction.",
+        "paper_id": "paper_02",
+        "page": 4,
+        "section_id": "paper_02_section_model"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "Citation: Wang, W.; Ning, J.;\nGarmestani, H.; Liang, S.Y. Analytical\nPrediction of Molten Pool\nDimensions in Powder Bed Fusion\nConsidering Process Conditions-\nDependent Laser Absorptivity. Appl.\nSci. 2022, 12, 11926. https://doi.org/\n10.3390/app122311926\nAcademic Editor: Marek Placzek\nReceived: 14 December 2021\nAccepted: 24 October 2022\nPublished: 23 November 2022\nPublisher’s Note: MDPI stays neutral\nwith regard to jurisdictional claims in\npublished maps and institutional afﬁl-\niations.\nCopyright:\n© 2022 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed\nunder\nthe\nterms\nand\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\napplied  \nsciences\nArticle\nAnalytical Prediction of Molten Pool Dimensions in Powder\nBed Fusion Considering Process Conditions-Dependent\nLaser Absorptivity\nWenjia Wang 1,*\n, Jinqiang Ning 2\n, Hamid Garmestani 3 and Steven Y. Liang 2,*\n1\nDepartment of Applied Engineering Technology, North Carolina A&T State University, 1601 E. Market Street,\nGreensboro, NC 27411, USA\n2\nGeorge W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology, 801 Ferst Drive,\nAtlanta, GA 30332, USA\n3\nSchool of Materials Science and Engineering, Georgia Institute of Technology, 771 Ferst Drive NW,\nAtlanta, GA 30332, USA\n*\nCorrespondence: wwang1@ncat.edu (W.W.); steven.liang@me.gatech.edu (S.Y.L.)\nAbstract: This research proposes an analytical method for the prediction of molten pool size in\nlaser-based powder bed fusion (LPBF) additive manufacturing with the consideration of process\nconditions-dependent absorptivity. Under different process conditions, the melting modes in LPBF\nare different, which induces the difference in laser absorptivity. An empirical model of absorptivity\nwas used to calculate the laser absorptivity under various process conditions. An analytical point-\nmoving heat source model was employed to calculate the temperature distribution of the build-in\nLPBF, with absorptivity, material properties, and process conditions as inputs. The molten pool\nwidth, length, and depth were determined by comparing the predicted temperature proﬁle with\nthe melting temperature of the material. To validate the proposed method, the predicted molten\npool width, and depth of Ti6Al4V were compared with the reported experimental measurements\nunder various process conditions. The predicted molten pool widths were very close to the measured\nresults, and the predictions of molten pool depth were also acceptable. The computational time of the\npresented model is less than 200s, which shows better computational efﬁciency than most methods\nbased on numerical iterations, such as the ﬁnite element method (FEM). The sensitivity of molten\npool width and depth to normalized enthalpy w also discussed. The presented analytical method can\nbe a potential tool for the research of molten pool size and related defects in LPBF.\nKeywords: analytical thermal model; molten pool dimensions; laser absorptivity; powder bed fusion;\nhigh computational efﬁciency\n1. Introduction\nIn recent years, laser powder bed fusion (LPBF) additive manufacturing has attracted\nmore and more interest from academia and industries due to its superior advantage in\nproducing complex metallic parts than traditional manufacturing methods [1–5]. In LPBF,\nmetallic parts are fabricated by melting metal powders in a layer-by-layer style [6]. The\nmolten pool dimensions in the manufacturing process are important factors that affect the\nquality of the ﬁnal products. The common defects, such as surface roughness, lack-of-fusion\nporosity, balling, and keyholing are all related to the molten pool behavior in LPBF [1,7–10].\nTherefore, a good prediction model for the molten pool dimensions is necessary for quality\ncontrol in LPBF.\nIt was observed that there are three melting modes in the powder bed fusion pro-\ncess, which are the conduction mode at the low energy density regime, transition mode\nat the medium energy density regime, and keyhole mode at the high energy density\nregime [11–13]. Under different process conditions of LPBF, the laser power absorptivity\nAppl. Sci. 2022, 12, 11926. https://doi.org/10.3390/app122311926\nhttps://www.mdpi.com/journal/applsci\n",
+      "image_path": "outputs/page_images/paper_02/page_001.png"
+    },
+    {
+      "page": 2,
+      "text": "Appl. Sci. 2022, 12, 11926\n2 of 10\nis different due to the difference in melting modes. In the conduction melting mode, the\nvapor depression depth and molten pool depth are small, most laser power is reﬂected by\nthe molten pool surface to the ambient, which induces low laser absorptivity in this process\nregime. In the transition mode, the vapor depression depth increases with the energy\ndensity, the laser has more reﬂections in the vapor hole, which induces an increase in laser\nabsorptivity. When it comes to the keyhole mode melting regime, the absorptivity goes to\nthe highest level and will not change much with the process conditions [11,14–16]. Laser\nabsorptivity has a signiﬁcant inﬂuence on the energy input to the material in LPBF. Thus,\nthe consideration of the difference in laser absorptivity is necessary for the prediction of\nmolten pool under different process conditions. This paper focuses on the laser absorptivity\nin the transition mode and keyhole mode.\nResearchers have developed various methods to study the laser absorptivity and\nmolten pool behavior in LPBF [17–19]. Plenty of experimental techniques have been\nused to measure the absorptivity and investigate the characteristics of the molten pool.\nTrapp et al. [10] employed a direct calorimetric technique to measure the laser absorptivity\nof 316L stainless steel substrate which is coated by a powder layer. Ye et al. [20] used the\nsame experimental technique to study the laser absorptivity of Ti6Al4V powders. The\nsensitivity of absorptivity to laser beam size, the thickness of powder layers, laser power,\nand scanning speed were investigated. Rubenchik et al. [21] developed a calorimetric\napparatus to investigate the laser absorptivity of Ti6Al4V and stainless-steel powders.\nThe effect of temperature on absorptivity was studied. Dilip et al. [22] employed optical\nmicrographs to investigate the molten pool shapes and dimensions of Ti6Al4V in single-\ntrack experiments of the selective laser melting process. Gunenthiram et al. [23] used a\nSA2 Photron–Fastcam high-speed camera to monitor the molten pool behavior in LPBF.\nZhao et al. [24] and Cunningham et al. [1] employed the high-speed x-ray imaging technique\nto observe the molten pool shapes during the powder bed fusion process and measure\nthe molten pool dimensions. These experimental investigations have made signiﬁcant\ncontributions to the research of the powder bed fusion process. However, the complex\nexperimental procedure and high cost of experimental devices hinder the wide adoption of\nthese techniques.\nNumerical methods have been an alternative for the experimental investigation for\nthe study of absorptivity, temperature proﬁle, and evolution of molten pools in LPBF.\nBoley et al. [25] carried out ray-tracing simulations to compute the laser absorptivity of\npowder materials for additive manufacturing processes. Karayagiz et al. [26] developed\na ﬁnite element model to simulate the thermal history in LPBF. A constant metal powder\nabsorptivity was employed in the simulation. Vastola et al. [27] also employed a ﬁnite\nelement method to calculate the temperature proﬁle of the part in additive manufacturing,\nconsidering temperature-dependent material properties. The molten pool dimensions and\ncross-sectional area were obtained through the FEM simulations. Lee et al. [28] developed\na transient model to compute the temperature distribution and molten pool behavior in\nadditive manufacturing. The powder packing pattern was considered by a discrete element\nmethod. Khairallah et al. [29] employed a multi-physics model to simulate the molten pool\nbehavior and defect formation in additive manufacturing processes. Foroozmehr et al. [30]\nproposed a ﬁnite element model for the prediction of temperature proﬁles and molten\npool geometries in parts fabricated by the selective laser melting process. The Optical\nPenetration Depth of laser power was taken into consideration in the model. Lee et al. [31]\ndeveloped a new heat source model for the prediction of molten pool size through a ﬁnite\nelement software. A relationship between laser absorptivity and molten pool depth was\nused in the simulations. Although iteration-based numerical methods can save the cost\nof experimental equipment, the computational cost of these methods is still too high to be\nwidely used by academia and industry.\nTo save computational resources, researchers proposed some efﬁcient analytical mod-\neling methods to study the LPBF process, based on some reasonable assumptions. Fer-\ngani et al. [32] developed an analytical method to study the residual stress in the selective\n",
+      "image_path": "outputs/page_images/paper_02/page_002.png"
+    },
+    {
+      "page": 3,
+      "text": "Appl. Sci. 2022, 12, 11926\n3 of 10\nlaser melting process. Ji et al. [33] predicted the grain size characteristics in metal additive\nmanufacturing using an analytical strategy. Ning et al. [34] proposed a complete analytical\nmethod to compute the part porosity in LPBF induced by lack-of-fusion, and the effect of\npowder packing density was considered. Wang et al. [7] developed a simple analytical\nexpression to estimate the surface roughness of parts built by selective laser melting, with\nthe assumption of a circular molten pool cross-section above the substrate. Ning et al. [35]\nproposed an analytical temperature prediction method based on the point-moving heat\nsource model and a heat loss solution. The heat loss through part boundaries was consid-\nered in that model. Tang et al. [36] and Seidel et al. [37] employed the Rosenthal equation\nto predict the temperature proﬁles and molten pool dimensions in LPBF, with absorptivity\nas constant values. Promoppatum et al. [38] also used the Rosenthal equation to obtain the\nmolten pool size. The sensitivity analysis of predicted results to laser absorption was con-\nducted in that paper. However, there is no reported model in the literature which takes into\naccount the relationship between laser absorptivity and process conditions in the prediction\nof temperature distribution and molten pool shapes. The coefﬁcient of laser absorption\nwill signiﬁcantly be affected by the process conditions in the laser powder bed fusion\nprocess [39,40]. The consideration of process conditions-dependent laser absorptivity will\nsimulate the melting behavior in LPBF better and thus increase the predictive accuracy of\nthe computational models for temperature distribution and molten pool geometries.\nIn this research, the molten pool dimensions of Ti6Al4V in powder bed fusion additive\nmanufacturing were predicted by an analytical thermal model, with the consideration\nof the difference in laser absorptivity under different process conditions. A scaling law-\nbased empirical model for absorptivity was employed to compute the different laser\nabsorptivity in LPBF. A point moving heat source model with a closed-form solution\nwas used to compute the temperature proﬁles in single tracks. The absorptivity, thermal\nproperties of the material, and process conditions were the inputs for the analytical thermal\nmodel. By comparing the calculated temperature distribution with the melting temperature,\nthe molten pool shapes were determined. The predicted molten pool dimensions were\ncompared with experimental measurements of Ti6Al4V to validate the presented analytical\nmethod. The computational time was recorded. The sensitivity of molten pool width and\ndepth to normalized enthalpy were studied.\n2. Analytical Modeling\nThis study presents an analytical strategy to predict the temperature proﬁles and\nestimate the molten pool dimensions in the powder bed fusion process, with the consider-\nation of process conditions-dependent absorptivity. An empirical model was employed\nto correlate the process conditions with the laser absorptivity of powder materials. A\nclosed-form heat source model was used to compute the temperature distribution, based\non the information on material properties, process conditions, and absorptivity. The molten\npool geometries were obtained by comparing the melting temperature of the material with\nthe calculated temperature proﬁles.\nThe empirical model for the calculation of absorptivity was proposed by Ye et al.\nin [20], which was obtained by scaling law and curve ﬁtting of plenty of experimental\nmeasurements of absorptivity of various materials, including Ti6Al4V, 316L stainless steel,\nand Inconel 625. This model captures the change of laser absorptivity in the transition-mode\nregime and keyhole melting regime [20]. It can be expressed as:\nAe = 0.70\n⇣\n1 −e\n−0.66bAmL⇤\nth\n⌘\n(1)\nwhere, Ae represents the effective absorptivity, which will be used as the input absorptivity\nfor the thermal model. bAm =\nAmP\nprcTm\np\nDua3 represents the normalized enthalpy when the\nabsorptivity is the minimum of absorptivity (Am) measured in the transition regime. In\nthis equation, P is the laser power, u is the scanning speed, a denotes the laser beam radius,\n",
+      "image_path": "outputs/page_images/paper_02/page_003.png"
+    },
+    {
+      "page": 4,
+      "text": "Appl. Sci. 2022, 12, 11926\n4 of 10\nr, c Tm are the material properties, density, speciﬁc heat capacity and melting temperature,\nrespectively. L⇤\nth =\n#p\nDa/u\n$\n/a represents the normalized thermal diffusion length [20].\nThe analytical thermal model to calculate the temperature distribution is a point\nmoving heat source model, which was derived by Carslaw et al. in [41] based on the\nassumptions of semi-inﬁnite medium, thermal conduction, and temperature-independent\nmaterial properties. It should be noted that there will be heat loss at part boundaries in\nLPBF through thermal conduction, convection, and radiation [42]. In this thermal model,\nthe boundary heat loss is not considered. The thermal model can be expressed as:\nqlaser(x, y, z) =\nPA\n2pkR(Tm −T0)exp\n✓−u(R + x)\n2k\n◆\n(2)\nIn this equation, qlaser =\nT−T0\nTm−T0 is the dimensionless temperature, T0 and Tm denote the\nmelting temperature and initial temperature (room temperature or preheating temperature),\nrespectively. P and u represent the laser power and moving speed. A represents the laser\nabsorptivity of the material. k = k\nrc is the thermal diffusivity obtained from thermal conduc-\ntivity k, density r and heat capacity c. R =\np\nx2 + y2 + z2 is the distance of the calculated\npoint from the heat source, (x, y, z) represent the coordinate in the calculation domain.\n3. Experimental Validation and Discussion\nIn this research, an analytical modeling strategy was developed for the molten pool\ngeometries prediction in LPBF. The process conditions-dependent laser absorptivity was\ncalculated by an empirical model. The molten pool shapes were determined by comparing\nmelting temperature with the temperature ﬁeld predicted by a closed-form point moving\nheat source model. Ti6Al4V was employed as the material to validate the prediction\naccuracy of the presented analytical method. The experimental measurements of the\nmolten pool size of Ti6Al4V in single-track experiments were used for validation, and were\nreported in [22]. The process conditions and experimental data of molten pool size are\nshown in Table 1. It should be noted that the molten pool dimensions were measured\nthrough image analysis of the optical micrographs of the molten pool cross-sections.\nTable 1. Comparison between experimental [22] and predicted molten pool size of Ti6Al4V.\nCase\nNumber\nPower\n(W)\nScanning\nSpeed\n(mm/s)\nNormalized\nEnthalpy\nCalculated\nAbsorptivity\nMeasured Results\nPredicted Results\nDepth\n(µm)\nWidth\n(µm)\nDepth\n(µm)\nWidth\n(µm)\nLength\n(µm)\n1\n100\n500\n4.6\n0.57\n43.6\n117.9\n54.5\n105.5\n180.9\n2\n100\n750\n3.7\n0.48\n31.9\n98.0\n42.4\n85.4\n145.7\n3\n150\n500\n6.9\n0.65\n100.9\n145.0\n72.7\n145.7\n291.5\n4\n150\n750\n5.6\n0.57\n72.0\n134.4\n58.6\n115.6\n251.3\n5\n150\n1000\n4.9\n0.51\n52.7\n115.3\n46.5\n95.5\n216.1\n6\n150\n1200\n4.4\n0.46\n49.2\n108.1\n42.4\n85.4\n201.0\n7\n195\n500\n8.9\n0.68\n174.9\n192.8\n86.9\n175.9\n386.9\n8\n195\n750\n7.3\n0.62\n110.5\n160.6\n68.7\n135.7\n351.8\n9\n195\n1000\n6.3\n0.57\n81.1\n129.7\n58.6\n115.6\n316.6\n10\n195\n1200\n5.8\n0.53\n63.9\n122.5\n50.5\n95.5\n286.4\nTo calculate the absorptivity under different process conditions, the material properties\nof Ti6Al4V are needed as inputs, which are shown in Table 2. These material properties\nare assumed to be temperature-independent, which are chosen as the values at melting\ntemperature (Tm) of Ti6Al4V. The minimal absorptivity (Am) of Ti6Al4V in the transition\nregime from conduction mode to keyhole mode was measured as 0.45 [43]. The laser beam\nradius is 50 µm [22]. The calculated absorptivity under various process conditions is also\nshown in Table 1. It should be noted that the initial temperature for the LPBF process in\n",
+      "image_path": "outputs/page_images/paper_02/page_004.png"
+    },
+    {
+      "page": 5,
+      "text": "Appl. Sci. 2022, 12, 11926\n5 of 10\nthis study is room temperature. The proposed model can consider the preheating effect by\nchanging the initial temperature to the preheating temperature of the LPBF process.\nTable 2. Material properties of Ti6Al4V [34,44,45].\nName\nSymbol\nValue\nUnit\nDensity\nr\n4198\nkg/m3\nThermal conductivity\nk\n27\nW/(m·°C)\nSpeciﬁc heat\nc\n750\nJ/(kg·°C)\nRoom temperature\nT0\n20\n°C\nBoiling temperature\nTb\n3042\n°C\nMelting temperature\nTm\n1655\n°C\nWith the information on thermal properties, process conditions, and absorptivity, the\npoint moving heat source model was employed to compute the temperature distribution\nand obtain the estimation of molten pool dimensions. Figure 1 shows the temperature\nproﬁles and molten pools of the central cross-section in the x, z plane (x axis is parallel\nto the scanning direction). The predicted molten pool width and depth with different\nabsorptivity are shown in Table 1. The molten pool dimensions increase with the laser\npower and decrease with the scanning speed. To demonstrate the presented method, these\npredicted results were compared with the experimental data, as shown in Figure 2. It can\nbe observed that the predictions of molten pool width are very close to experimental data,\nand the predictions for depth have an acceptable agreement with the experimental results,\nwhich show the good prediction accuracy of the proposed analytical strategy.\nThe normalized enthalpy b =\nAP\nprcTm\np\nDua3 under various process conditions were\ncalculated and shown in Table 1. The sensitivity of the molten pool width and depth to the\nnormalized enthalpy is shown in Figure 3. It can be observed that both the experimental [22]\nand analytical results have a nearly linear relationship with the normalized enthalpy. An\nempirical formula obtained from the linear relationships may be an acceptable alternative\nto predict the molten pool dimensions [46]. A criterion derived by King et al. in [12] was\nemployed to calculate the threshold for the occurrence of the keyhole melting mode, which\ncan be expressed as b > pTb\nTm , where b is the normalized enthalpy, Tb and Tm are the boiling\npoint and the melting point of the material, respectively. When the normalized enthalpy\nis over 5.4, the melting mode of Ti6Al4V will become keyhole mode, which is also shown\nin Figure 3. It can be observed that the predictions for molten pool depth are closer to the\nexperimental results when the normalized enthalpy is lower than the threshold. When the\nprocess conditions enter the keyhole-mode melting regime, the predictions of molten pool\ndepth cannot capture the variation of experimental results very well. This is mainly because\nthe point moving heat source model only considers the thermal conduction [41], however,\nin the keyhole melting regime, the thermal convection plays an important role [11]. In\naddition, the predicted results with uniform absorptivity of 0.45 are shown in Figure 3\nfor comparison, which indicates that considering the variation of laser absorptivity can\nenhance the prediction accuracy. The computational time for the presented method is less\nthan 200 s, which can save plenty of computational resources than ﬁnite element-based\nnumerical methods.\nBy virtue of the acceptable prediction accuracy and high computational efﬁciency,\nthe presented analytical method can work as an efﬁcient tool to predict the molten pool\nshapes and study the related defects in the powder bed fusion processes. In the future,\nthe effects of temperature-dependent material properties and the thermal convection in\nkeyhole regime can be considered to make the predictions more accurate.\n",
+      "image_path": "outputs/page_images/paper_02/page_005.png"
+    },
+    {
+      "page": 6,
+      "text": "Appl. Sci. 2022, 12, 11926\n6 of 10\n(a) \n(b) \nFigure 1. Calculated temperature proﬁles and molten pool shapes. Color bars show the temperature\nvalues. The green shapes are molten pool geometries. (a) Temperature distribution (top) and molten\npool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and\nmolten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).\n(a) \nFigure 2. Cont.\n",
+      "image_path": "outputs/page_images/paper_02/page_006.png"
+    },
+    {
+      "page": 7,
+      "text": "Appl. Sci. 2022, 12, 11926\n7 of 10\n(b) \nFigure 2. Comparison of predicted molten pool size with experimental data. (a): Molten pool width.\n(b): Molten pool depth.\n(a) \n(b) \nFigure 3. Sensitivity of molten pool size to normalized enthalpy. (a): Molten pool width. (b): Molten\npool depth.\n",
+      "image_path": "outputs/page_images/paper_02/page_007.png"
+    },
+    {
+      "page": 8,
+      "text": "Appl. Sci. 2022, 12, 11926\n8 of 10\n4. Conclusions\nIn this study, an analytical modeling method was proposed to predict the molten pool\ndimensions in laser powder bed fusion additive manufacturing, with the consideration\nof process conditions-dependent absorptivity. The absorptivity under different process\nconditions were calculated by an empirical model of laser absorptivity. The temperature\nproﬁles in single tracks were calculated by a point moving heat source model with the\nlaser absorptivity, material thermal properties, and process conditions as inputs. After\ncomparing the predicted temperature distribution and melting temperature of the material,\nthe molten pool dimensions were obtained. Ti6Al4V was used as the material to validate\nthe presented analytical method. The predictions of molten pool width and depth were\ncompared to the experimental measurements of Ti6Al4V. The predicted results show good\nagreement with the experimental data, which indicates the acceptable prediction accuracy\nof the presented model. In addition, the predicted results were compared against the\npredictions with constant absorptivity, which indicates that the consideration of different\nabsorptivity can enhance the accuracy in the molten pool predictions. The computational\ntime of the proposed method is less than 200 s, which is much less than that of FEM-based\nnumerical methods. The sensitivity analysis shows that the molten pool with and depth\nhave a nearly linear relationship with normalized enthalpy. The presented analytical\nmethod can predict acceptable results and save many computational resources, which\nmakes it a potential tool for the study of molten pools and defects in LPBF.\nAuthor Contributions: Conceptualization, W.W.; Data curation, W.W. and J.N.; Formal analysis,\nW.W.; Funding acquisition, H.G. and S.Y.L.; Investigation, W.W.; Methodology, W.W.; Project adminis-\ntration, H.G. and S.Y.L.; Resources, H.G. and S.Y.L.; Software, W.W. and J.N.; Supervision, H.G. and\nS.Y.L.; Validation, W.W.; Visualization, W.W. and J.N.; Writing—original draft, W.W.; Writing—review\n& editing, W.W., J.N., H.G. and S.Y.L. All authors have read and agreed to the published version of\nthe manuscript.\nFunding: This research received no external funding.\nInstitutional Review Board Statement: Not applicable.\nInformed Consent Statement: Not applicable.\nData Availability Statement: Not applicable.\nConﬂicts of Interest: The authors declare no conﬂict of interest.\nReferences\n1.\nCunningham, R.; Zhao, C.; Parab, N.; Kantzos, C.; Pauza, J.; Fezzaa, K.; Sun, T.; Rollett, A.D. Keyhole threshold and morphology\nin laser melting revealed by ultrahigh-speed x-ray imaging. Science 2019, 363, 849–852. [CrossRef]\n2.\nJandaghi, M.R.; Saboori, A.; Iuliano, L.; Pavese, M. On the effect of rapid annealing on the microstructure and mechanical\nbehavior of additively manufactured stainless steel by Laser Powder Bed Fusion. Mater. Sci. Eng. A 2021, 828, 142109. [CrossRef]\n3.\nCaiazzo, F.; Campanelli, S.L.; Cardaropoli, F.; Contuzzi, N.; Sergi, V.; Ludovico, A.D. Manufacturing and characterization of\nsimilar to foam steel components processed through selective laser melting. Int. J. Adv. Manuf. Technol. 2017, 92, 26–2130.\n[CrossRef]\n4.\nCampanelli, S.L.; Contuzzi, N.; Posa, P.; Angelastro, A. Printability and microstructure of selective laser melting of WC/Co/Cr\npowder. Materials 2019, 12, 2397. [CrossRef]\n5.\nCampanelli, S.L.; Contuzzi, N.; Posa, P.; Angelastro, A. Study of the aging treatment on selective laser melted maraging 300 steel.\nMater. Res. Express 2019, 6, 066580. [CrossRef]\n6.\nBayat, M.; Klingaa, C.G.; Mohanty, S.; De Baere, D.; Thorborg, J.; Tiedje, N.S.; Hattel, J.H. Part-scale thermo-mechanical modelling\nof distortions in Laser Powder Bed Fusion—Analysis of the sequential ﬂash heating method with experimental validation. Addit.\nManuf. 2020, 36, 101508. [CrossRef]\n7.\nWang, D.; Liu, Y.; Yang, Y.; Xiao, D. Theoretical and experimental study on surface roughness of 316L stainless steel metal parts\nobtained through selective laser melting. Rapid Prototyp. J. 2016, 22, 706–716. [CrossRef]\n8.\nCoeck, S.; Bisht, M.; Plas, J.; Verbist, F. Prediction of lack of fusion porosity in selective laser melting based on melt pool monitoring\ndata. Addit. Manuf. 2018, 25, 347–356. [CrossRef]\n9.\nLe, K.Q.; Tang, C.; Wong, C.H. On the study of keyhole-mode melting in selective laser melting process. Int. J. Therm. Sci. 2019,\n145, 105992. [CrossRef]\n",
+      "image_path": "outputs/page_images/paper_02/page_008.png"
+    },
+    {
+      "page": 9,
+      "text": "Appl. Sci. 2022, 12, 11926\n9 of 10\n10.\nLi, R.; Liu, J.; Shi, Y.; Wang, L.; Jiang, W. Balling behavior of stainless steel and nickel powder during selective laser melting\nprocess. Int. J. Adv. Manuf. Technol. 2012, 59, 1025–1035. [CrossRef]\n11.\nPatel, S.; Vlasea, M. Melting modes in laser powder bed fusion. Materialia 2020, 9, 100591. [CrossRef]\n12.\nKing, W.E.; Barth, H.D.; Castillo, V.M.; Gallegos, G.F.; Gibbs, J.W.; Hahn, D.E.; Kamath, C.; Rubenchik, A.M. Observation of\nkeyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 2014, 214, 2915–2925.\n[CrossRef]\n13.\nTenbrock, C.; Fischer, F.G.; Wissenbach, K.; Schleifenbaum, J.H.; Wagenblast, P.; Meiners, W.; Wagner, J. Inﬂuence of keyhole\nand conduction mode melting for top-hat shaped beam proﬁles in laser powder bed fusion. J. Mater. Process. Technol. 2020,\n278, 116514. [CrossRef]\n14.\nTrapp, J.; Rubenchik, A.M.; Guss, G.; Matthews, M.J. In situ absorptivity measurements of metallic powders during laser\npowder-bed fusion additive manufacturing. Appl. Mater. Today 2017, 9, 341–349. [CrossRef]\n15.\nSolana, P.; Negro, G. A study of the effect of multiple reﬂections on the shape of the keyhole in the laser processing of materials. J.\nPhys. D Appl. Phys. 1997, 30, 3216. [CrossRef]\n16.\nMatthews, M.; Trapp, J.; Guss, G.; Rubenchik, A. Direct measurements of laser absorptivity during metal melt pool formation\nassociated with powder bed fusion additive manufacturing processes. J. Laser Appl. 2018, 30, 032302. [CrossRef]\n17.\nEttaieb, K.; Lavernhe, S.; Tournier, C. A ﬂash-based thermal simulation of scanning paths in LPBF additive manufacturing. Rapid\nPrototyp. J. 2021, 27, 720–734. [CrossRef]\n18.\nTran, H.C.; Lo, Y.L.; Le, T.N.; Lau, A.K.T.; Lin, H.Y. Multi-scale simulation approach for identifying optimal parameters for\nfabrication ofhigh-density Inconel 718 parts using selective laser melting. Rapid Prototyp. J. 2021, 28, 109–125. [CrossRef]\n19.\nKhorasani, M.; Ghasemi, A.; Leary, M.; O’Neil, W.; Gibson, I.; Cordova, L.; Rolfe, B. Numerical and analytical investigation on\nmeltpool temperature of laser-based powder bed fusion of IN718. Int. J. Heat Mass Transf. 2021, 177, 121477. [CrossRef]\n20.\nYe, J.; Khairallah, S.A.; Rubenchik, A.M.; Crumb, M.F.; Guss, G.; Belak, J.; Matthews, M.J. Energy coupling mechanisms and\nscaling behavior associated with laser powder bed fusion additive manufacturing. Adv. Eng. Mater. 2019, 21, 1900185. [CrossRef]\n21.\nRubenchik, A.; Wu, S.; Mitchell, S.; Golosker, I.; LeBlanc, M.; Peterson, N. Direct measurements of temperature-dependent laser\nabsorptivity of metal powders. Appl. Opt. 2015, 54, 7230–7233. [CrossRef]\n22.\nDilip, J.J.S.; Zhang, S.; Teng, C.; Zeng, K.; Robinson, C.; Pal, D.; Stucker, B. Inﬂuence of processing parameters on the evolution of\nmelt pool, porosity, and microstructures in Ti-6Al-4V alloy parts fabricated by selective laser melting. Prog. Addit. Manuf. 2017, 2,\n157–167. [CrossRef]\n23.\nGunenthiram, V.; Peyre, P.; Schneider, M.; Dal, M.; Coste, F.; Koutiri, I.; Fabbro, R. Experimental analysis of spatter generation and\nmelt-pool behavior during the powder bed laser beam melting process. J. Mater. Process. Technol. 2018, 251, 376–386. [CrossRef]\n24.\nZhao, C.; Fezzaa, K.; Cunningham, R.W.; Wen, H.; De Carlo, F.; Chen, L.; Rollett, A.D.; Sun, T. Real-time monitoring of laser\npowder bed fusion process using high-speed X-ray imaging and diffraction. Sci. Rep. 2017, 7, 1–11. [CrossRef]\n25.\nBoley, C.D.; Khairallah, S.A.; Rubenchik, A.M. Calculation of laser absorption by metal powders in additive manufacturing. Appl.\nOpt. 2015, 54, 2477–2482. [CrossRef]\n26.\nKarayagiz, K.; Elwany, A.; Tapia, G.; Franco, B.; Johnson, L.; Ma, J.; Karaman, I.; Arróyave, R. Numerical and experimental\nanalysis of heat distribution in the laser powder bed fusion of Ti-6Al-4V. IISE Trans. 2019, 51, 136–152. [CrossRef]\n27.\nVastola, G.; Pei, Q.X.; Zhang, Y.W. Predictive model for porosity in powder-bed fusion additive manufacturing at high beam\nenergy regime. Addit. Manuf. 2018, 22, 817–822. [CrossRef]\n28.\nLee, Y.S.; Zhang, W. Modeling of heat transfer, ﬂuid ﬂow and solidiﬁcation microstructure of nickel-base superalloy fabricated by\nlaser powder bed fusion. Addit. Manuf. 2016, 12, 178–188. [CrossRef]\n29.\nKhairallah, S.A.; Martin, A.A.; Lee, J.R.I.; Guss, G.; Calta, N.P.; Hammons, J.A.; Nielsen, M.H.; Chaput, K.; Schwalbach, E.; Shah,\nM.N.; et al. Controlling interdependent meso-nanosecond dynamics and defect generation in metal 3D printing. Science 2020, 368,\n660–665. [CrossRef]\n30.\nForoozmehr, A.; Badrossamay, M.; Foroozmehr, E.; Golabi, S.I. Finite element simulation of selective laser melting process\nconsidering optical penetration depth of laser in powder bed. Mater. Des. 2016, 89, 255–263. [CrossRef]\n31.\nLee, K.H.; Yun, G.J. A Novel Heat Source Model for Analysis of Melt Pool Evolution in Selective Laser Melting Process. Addit.\nManuf. 2020, 36, 101497. [CrossRef]\n32.\nFergani, O.; Berto, F.; Welo, T.; Liang, S.Y. Analytical modelling of residual stress in additive manufacturing. Fatigue Fract. Eng.\nMater. Struct. 2017, 40, 971–978. [CrossRef]\n33.\nJi, X.; Mirkoohi, E.; Ning, J.; Liang, S.Y. Analytical modeling of post-printing grain size in metal additive manufacturing. Opt.\nLasers Eng. 2020, 124, 105805. [CrossRef]\n34.\nNing, J.; Wang, W.; Zamorano, B.; Liang, S.Y. Analytical modeling of lack-of-fusion porosity in metal additive manufacturing.\nAppl. Phys. A 2019, 125, 797. [CrossRef]\n35.\nNing, J.; Sievers, D.E.; Garmestani, H.; Liang, S.Y. Analytical modeling of in-process temperature in powder feed metal additive\nmanufacturing considering heat transfer boundary condition. Int. J. Precis. Eng. Manuf.-Green Technol. 2019, 7, 585–593. [CrossRef]\n36.\nTang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39–48.\n[CrossRef]\n37.\nSeidel, C.; Zaeh, M.F. Multi-scale modelling approach for contributing to reduced distortion in parts made by laser-based powder\nbed fusion. Procedia CIRP 2018, 67, 197–202. [CrossRef]\n",
+      "image_path": "outputs/page_images/paper_02/page_009.png"
+    },
+    {
+      "page": 10,
+      "text": "Appl. Sci. 2022, 12, 11926\n10 of 10\n38.\nPromoppatum, P.; Yao, S.C.; Pistorius, P.C.; Rollett, A.D. A comprehensive comparison of the analytical and numerical prediction\nof the thermal history and solidiﬁcation microstructure of Inconel 718 products made by laser powder-bed fusion. Engineering\n2017, 3, 685–694. [CrossRef]\n39.\nWang, W.; Garmestani, H.; Liang, S.Y. Prediction of molten pool size and vapor depression depth in keyhole melting mode of\nlaser powder bed fusion. Int. J. Adv. Manuf. Technol. 2022, 119, 6215–6223. [CrossRef]\n40.\nWang, W.; Ning, J.; Liang, S.Y. Analytical Prediction of Balling, Lack-of-Fusion and Keyholing Thresholds in Powder Bed Fusion.\nAppl. Sci. 2021, 11, 12053. [CrossRef]\n41.\nCarslaw, H.; Jaeger, J. Conduction of Heat in Solids; Chapter 10; Oxford Science Publication: Oxford, UK, 1990.\n42.\nWang, W.; Ning, J.; Liang, S.Y. Prediction of lack-of-fusion porosity in laser powder-bed fusion considering boundary conditions\nand sensitivity to laser power absorption. Int. J. Adv. Manuf. Technol. 2021, 112, 61–70. [CrossRef]\n43.\nYe, J.; Rubenchik, A.M.; Crumb, M.F.; Guss, G.; Matthews, M.J. Laser absorption and scaling behavior in powder bed fusion\nadditive manufacturing of metals. In Proceedings of the CLEO: Science and Innovations (pp. JW2A-117), San Jose, CA, USA,\n13–18 May 2018; Optical Society of America: Rochester, NY, USA, 2018.\n44.\nRoberts, I.A.; Wang, C.J.; Esterlein, R.; Stanford, M.; Mynors, D.J. A three-dimensional ﬁnite element analysis of the temperature\nﬁeld during laser melting of metal powders in additive layer manufacturing. Int. J. Mach. Tools Manuf. 2009, 49, 916–923.\n[CrossRef]\n45.\nRai, R.; Elmer, J.W.; Palmer, T.A.; DebRoy, T. Heat transfer and ﬂuid ﬂow during keyhole mode laser welding of tantalum,\nTi–6Al–4V, 304L stainless steel and vanadium. J. Phys. D Appl. Phys. 2007, 40, 5753. [CrossRef]\n46.\nRubenchik, A.M.; King, W.E.; Wu, S.S. Scaling laws for the additive manufacturing. J. Mater. Process. Technol. 2018, 257, 234–243.\n[CrossRef]\n",
+      "image_path": "outputs/page_images/paper_02/page_010.png"
+    }
+  ]
+}

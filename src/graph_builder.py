@@ -2,7 +2,10 @@ import json
 import pandas as pd
 import networkx as nx
 
-from config import GRAPH_DIR
+try:
+    from .config import GRAPH_DIR
+except ImportError:
+    from config import GRAPH_DIR
 
 
 def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
@@ -33,10 +36,12 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
     return G
 
 
-def save_graph(G: nx.MultiDiGraph, name: str):
-    graphml_path = GRAPH_DIR / f"{name}.graphml"
-    nodes_path = GRAPH_DIR / f"{name}_nodes.csv"
-    edges_path = GRAPH_DIR / f"{name}_edges.csv"
+def save_graph(G: nx.MultiDiGraph, name: str, output_dir=None):
+    output_dir = output_dir or GRAPH_DIR
+    output_dir.mkdir(parents=True, exist_ok=True)
+    graphml_path = output_dir / f"{name}.graphml"
+    nodes_path = output_dir / f"{name}_nodes.csv"
+    edges_path = output_dir / f"{name}_edges.csv"
 
     nx.write_graphml(G, graphml_path)
 
@@ -58,9 +63,9 @@ def save_graph(G: nx.MultiDiGraph, name: str):
     print(f"Saved edges: {edges_path}")
 
 
-def build_and_save_flat_graph(synthesized: dict):
+def build_and_save_flat_graph(synthesized: dict, output_dir=None):
     G = build_flat_graph(synthesized)
-    save_graph(G, "flat_agentic_mkg")
+    save_graph(G, "flat_agentic_mkg", output_dir=output_dir)
     print("Flat graph nodes:", G.number_of_nodes())
     print("Flat graph edges:", G.number_of_edges())
     return G

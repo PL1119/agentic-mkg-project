@@ -1,0 +1,32 @@
+{
+  "paper_id": "paper_03",
+  "markdown": "SPH simulation of LPBF melt-pool geometry, emphasizing recoil pressure, thermocapillary flow, and linear energy density.",
+  "sections": [{"id": "paper_03_section_model", "name": "2. Numerical method", "pages": [2, 3]}, {"id": "paper_03_section_results", "name": "3. Results and discussion", "pages": [3, 4, 5, 6]}],
+  "equations": [
+    {"id": "paper_03_eq_001", "page": 3, "section_id": "paper_03_section_model", "latex": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i", "name": "Evaporation recoil force", "kind": "Model", "computes": "Recoil force per unit particle mass", "variables": [{"symbol": "p_hat(T)", "meaning": "temperature-dependent recoil pressure", "type": "Variable"}, {"symbol": "A_i", "meaning": "particle surface area", "type": "Variable"}], "inputs": ["surface temperature", "particle surface area", "surface normal"], "outputs": ["evaporation recoil force"], "assumptions": ["surface particle exposed to evaporation"], "phenomena": ["recoil pressure", "keyhole formation"], "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation."},
+    {"id": "paper_03_eq_002", "page": 3, "section_id": "paper_03_section_model", "latex": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]", "name": "Temperature-dependent recoil pressure", "kind": "Equation", "computes": "Surface recoil pressure", "variables": [{"symbol": "T", "meaning": "surface temperature", "type": "Variable"}, {"symbol": "T_v", "meaning": "boiling temperature", "type": "Variable"}], "inputs": ["surface temperature", "boiling temperature", "enthalpy of evaporation", "ambient pressure"], "outputs": ["recoil pressure"], "assumptions": [], "phenomena": ["metal evaporation", "recoil pressure"], "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."}
+  ],
+  "entities": [
+    {"name": "Evaporation recoil force", "type": "Model", "description": "SPH surface-force contribution", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "Temperature-dependent recoil pressure", "type": "Equation", "description": "Evaporation pressure relation", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "surface temperature", "type": "Variable", "description": "Temperature T at a free-surface particle", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "particle surface area", "type": "Variable", "description": "SPH particle surface area", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "surface normal", "type": "Variable", "description": "Particle outward normal", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "boiling temperature", "type": "MaterialProperty", "description": "Material boiling temperature", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "enthalpy of evaporation", "type": "MaterialProperty", "description": "Evaporation enthalpy", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "ambient pressure", "type": "BoundaryCondition", "description": "Surrounding pressure", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "evaporation recoil force", "type": "PerformanceMetric", "description": "Force imposed on surface particle", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"name": "recoil pressure", "type": "Phenomenon", "description": "Vapor-induced pressure on melt surface", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_results"},
+    {"name": "keyhole formation", "type": "Phenomenon", "description": "Deep vapor depression generation", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_results"},
+    {"name": "metal evaporation", "type": "Phenomenon", "description": "Surface vaporization", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"}
+  ],
+  "triples": [
+    {"source": "Temperature-dependent recoil pressure", "source_type": "Equation", "relation": "has_input", "target": "surface temperature", "target_type": "Variable", "evidence": "The recoil pressure is calculated as a function of T.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"source": "Temperature-dependent recoil pressure", "source_type": "Equation", "relation": "has_input", "target": "boiling temperature", "target_type": "MaterialProperty", "evidence": "Tv is the boiling temperature.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"source": "Temperature-dependent recoil pressure", "source_type": "Equation", "relation": "has_output", "target": "recoil pressure", "target_type": "Phenomenon", "evidence": "The equation calculates the temperature-dependent recoil pressure term.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"source": "Evaporation recoil force", "source_type": "Model", "relation": "has_input", "target": "particle surface area", "target_type": "Variable", "evidence": "Ai is the surface area of particle i.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"source": "Evaporation recoil force", "source_type": "Model", "relation": "has_input", "target": "surface normal", "target_type": "Variable", "evidence": "ni is the surface normal.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"source": "Evaporation recoil force", "source_type": "Model", "relation": "has_output", "target": "evaporation recoil force", "target_type": "PerformanceMetric", "evidence": "The force is included in the momentum equation of particle i.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
+    {"source": "recoil pressure", "source_type": "Phenomenon", "relation": "influences_positive", "target": "keyhole formation", "target_type": "Phenomenon", "evidence": "Recoil pressure induced by evaporation is the main mechanism of keyhole generation.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_results"}
+  ]
+}

@@ -1,8 +1,12 @@
 import networkx as nx
 import pandas as pd
 
-from config import GRAPH_DIR
-from ontology import TREE_GROUPS
+try:
+    from .config import GRAPH_DIR
+    from .ontology import TREE_GROUPS
+except ImportError:
+    from config import GRAPH_DIR
+    from ontology import TREE_GROUPS
 
 
 def type_to_group(entity_type: str) -> str:
@@ -13,6 +17,9 @@ def type_to_group(entity_type: str) -> str:
 
 
 def build_tree_graph(synthesized: dict) -> nx.DiGraph:
+    if synthesized.get("hierarchy"):
+        return build_explicit_tree_graph(synthesized["hierarchy"])
+
     G = nx.DiGraph()
 
     paper_nodes = {}
@@ -68,10 +75,71 @@ def build_tree_graph(synthesized: dict) -> nx.DiGraph:
     return G
 
 
-def save_tree_graph(G: nx.DiGraph):
-    graphml_path = GRAPH_DIR / "tree_agentic_mkg.graphml"
-    nodes_path = GRAPH_DIR / "tree_agentic_mkg_nodes.csv"
-    edges_path = GRAPH_DIR / "tree_agentic_mkg_edges.csv"
+def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
+    """Build a strict contextual tree from the synthesizer's hierarchy artifact."""
+    G = nx.DiGraph()
+    group_names = ("inputs", "outputs", "assumptions", "phenomena", "evidence")
+    leaf_types = {
+        "inputs": "Variable",
+        "outputs": "PerformanceMetric",
+        "assumptions": "Assumption",
+        "phenomena": "Phenomenon",
+        "evidence": "Evidence",
+    }
+
+    for paper in hierarchy:
+        paper_id = paper["paper_id"]
+        paper_node = f"paper::{paper_id}"
+        G.add_node(paper_node, type="Paper", layer=0, label=paper.get("title") or paper_id)
+
+        for section_index, section in enumerate(paper.get("sections", [])):
+            section_id = section.get("id") or f"section_{section_index + 1}"
+            section_node = f"{paper_node}::section::{section_id}"
+            G.add_node(section_node, type="Section", layer=1, label=section.get("name") or section_id)
+            G.add_edge(paper_node, section_node, relation="contains_section")
+
+            page_nodes = {}
+            for page in section.get("pages", []):
+                page_node = f"{section_node}::page::{page}"
+                page_nodes[page] = page_node
+                G.add_node(page_node, type="Page", layer=2, label=f"Page {page}")
+                G.add_edge(section_node, page_node, relation="contains_page")
+
+            for equation_index, equation in enumerate(section.get("equations", [])):
+                page = equation["page"]
+                page_node = page_nodes.get(page)
+                if page_node is None:
+                    page_node = f"{section_node}::page::{page}"
+                    G.add_node(page_node, type="Page", layer=2, label=f"Page {page}")
+                    G.add_edge(section_node, page_node, relation="contains_page")
+                    page_nodes[page] = page_node
+
+                equation_node = f"{page_node}::equation::{equation_index + 1}"
+                equation_type = equation.get("type", "Equation")
+                G.add_node(equation_node, type=equation_type, layer=3, label=equation["name"])
+                G.add_edge(page_node, equation_node, relation="contains_equation")
+
+                for group_name in group_names:
+                    values = equation.get(group_name, [])
+                    if not values:
+                        continue
+                    group_node = f"{equation_node}::group::{group_name}"
+                    G.add_node(group_node, type="TreeGroup", layer=4, label=group_name.title())
+                    G.add_edge(equation_node, group_node, relation=f"has_{group_name}")
+                    for value_index, value in enumerate(values):
+                        leaf_node = f"{group_node}::leaf::{value_index + 1}"
+                        G.add_node(leaf_node, type=leaf_types[group_name], layer=5, label=str(value))
+                        G.add_edge(group_node, leaf_node, relation=f"contains_{group_name.rstrip('s')}")
+
+    return G
+
+
+def save_tree_graph(G: nx.DiGraph, output_dir=None):
+    output_dir = output_dir or GRAPH_DIR
+    output_dir.mkdir(parents=True, exist_ok=True)
+    graphml_path = output_dir / "tree_agentic_mkg.graphml"
+    nodes_path = output_dir / "tree_agentic_mkg_nodes.csv"
+    edges_path = output_dir / "tree_agentic_mkg_edges.csv"
 
     nx.write_graphml(G, graphml_path)
 
@@ -86,7 +154,7 @@ def save_tree_graph(G: nx.DiGraph):
     print(f"Tree edges: {G.number_of_edges()}")
 
 
-def build_and_save_tree_graph(synthesized: dict):
+def build_and_save_tree_graph(synthesized: dict, output_dir=None):
     G = build_tree_graph(synthesized)
-    save_tree_graph(G)
+    save_tree_graph(G, output_dir=output_dir)
     return G

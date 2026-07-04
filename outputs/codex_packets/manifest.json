@@ -1,0 +1,13 @@
+{
+  "workflow_version": "1.0",
+  "paper_count": 5,
+  "extractor_prompt": "prompts/extractor_prompt.md",
+  "packets": [
+    "outputs/codex_packets/paper_01_extractor_packet.json",
+    "outputs/codex_packets/paper_02_extractor_packet.json",
+    "outputs/codex_packets/paper_03_extractor_packet.json",
+    "outputs/codex_packets/paper_04_extractor_packet.json",
+    "outputs/codex_packets/paper_05_extractor_packet.json"
+  ],
+  "extraction_output_dir": "outputs/codex_extractions"
+}
