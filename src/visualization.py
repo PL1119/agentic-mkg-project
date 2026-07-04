@@ -1,4 +1,6 @@
 import networkx as nx
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from pyvis.network import Network
 
@@ -109,12 +111,15 @@ def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
 
     for node, data in G.nodes(data=True):
         node_type = data.get("type", "Unknown")
-        net.add_node(
-            node,
-            label=str(data.get("label", node)),
-            title=f"Node: {node}<br>Type: {node_type}",
-            color=TYPE_COLORS.get(node_type, "#cccccc"),
-        )
+        node_kwargs = {
+            "label": str(data.get("label", node)),
+            "title": f"Node: {node}<br>Type: {node_type}",
+            "color": TYPE_COLORS.get(node_type, "#cccccc"),
+        }
+        if tree:
+            # Preserve the explicit Paper -> Section -> Page -> Equation -> Group -> Leaf order.
+            node_kwargs["level"] = int(data.get("layer", 0))
+        net.add_node(node, **node_kwargs)
 
     for u, v, data in G.edges(data=True):
         net.add_edge(
@@ -126,8 +131,8 @@ def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
 
     if tree:
         net.set_options("""
-        {"layout":{"hierarchical":{"enabled":true,"direction":"UD","sortMethod":"directed","levelSeparation":150,"nodeSpacing":180}},
-         "physics":{"enabled":false},"edges":{"smooth":{"type":"cubicBezier","forceDirection":"vertical"}}}
+        {"layout":{"hierarchical":{"enabled":true,"direction":"UD","sortMethod":"directed","shakeTowards":"roots","levelSeparation":150,"nodeSpacing":180}},
+         "physics":{"enabled":false},"edges":{"smooth":{"enabled":true,"type":"cubicBezier","forceDirection":"vertical","roundness":0.35}}}
         """)
     else:
         net.repulsion(node_distance=180, spring_length=200)

@@ -1,0 +1,75 @@
+node,type,description,papers,pages
+Equation-centered cluster,Model,Equation plus adjacent modeling components,paper_01,14
+Distance-based confidence,Equation,Exponential distance penalty,paper_01,20
+Total extrapolation confidence,Model,Weighted confidence aggregation,paper_01,22
+Jacobs working curve,Model,Cure-depth working curve,paper_01,28
+normalized extrapolation distance,Variable,Distance outside normalized training bounds,paper_01,20
+distance decay rate,Variable,Controls confidence decay,paper_01,20
+distance confidence score,PerformanceMetric,Distance component of confidence,paper_01,20;22
+radiant exposure,ProcessParameter,Incident exposure E,paper_01,28
+cure depth,PerformanceMetric,Photopolymerized resin depth,paper_01,28
+photopolymerization curing,Phenomenon,Exposure-driven resin curing,paper_01,28
+equation node,Variable,Input to Equation-centered cluster,paper_01,14
+adjacent variables and assumptions,Variable,Input to Equation-centered cluster,paper_01,14
+cluster has at least three members,Assumption,Assumption for Equation-centered cluster,paper_01,14
+training bounds define extrapolation distance,Assumption,Assumption for Distance-based confidence,paper_01,20
+extrapolation confidence decay,Phenomenon,Phenomenon represented by Distance-based confidence,paper_01,20
+statistical confidence score,Variable,Input to Total extrapolation confidence,paper_01,22
+physics confidence score,Variable,Input to Total extrapolation confidence,paper_01,22
+uncertainty confidence score,Variable,Input to Total extrapolation confidence,paper_01,22
+total confidence score,PerformanceMetric,Output of Total extrapolation confidence,paper_01,22
+confidence weights are user-defined,Assumption,Assumption for Total extrapolation confidence,paper_01,22
+extrapolation reliability,Phenomenon,Phenomenon represented by Total extrapolation confidence,paper_01,22
+vat photopolymerization working-curve regime,Assumption,Assumption for Jacobs working curve,paper_01,28
+Effective absorptivity model,Model,Scaling-law absorptivity model,paper_02,3
+Point moving heat source model,Model,Closed-form LPBF thermal model,paper_02,4
+laser power,ProcessParameter,Laser power P,paper_02;paper_04;paper_05,3;4;45
+scanning speed,ProcessParameter,Heat-source speed u,paper_02;paper_05,3;4
+effective laser absorptivity,MaterialProperty,Process-dependent absorbed fraction,paper_02,3;4
+thermal properties,MaterialProperty,"Conductivity, density and heat capacity",paper_02,3;4
+initial temperature,BoundaryCondition,Room or preheating temperature,paper_02,4
+temperature field,PerformanceMetric,Predicted temperature distribution,paper_02;paper_04,4;44;45
+melt pool dimensions,PerformanceMetric,"Width, depth and length",paper_02,4
+semi-infinite medium,Assumption,Geometric thermal-domain assumption,paper_02,4
+temperature-independent material properties,Assumption,Properties fixed at melting-temperature values,paper_02,4
+boundary heat loss neglected,Assumption,No part-boundary loss,paper_02,4
+thermal conduction,Phenomenon,Conductive heat transfer,paper_02,4
+minimum absorptivity,Variable,Input to Effective absorptivity model,paper_02,3
+empirical transition/keyhole scaling law,Assumption,Assumption for Effective absorptivity model,paper_02,3
+laser absorption,Phenomenon,Phenomenon represented by Effective absorptivity model,paper_02;paper_04,3;45
+melt pool formation,Phenomenon,Phenomenon represented by Point moving heat source model,paper_02,4
+Evaporation recoil force,PerformanceMetric,SPH surface-force contribution,paper_03,3
+Temperature-dependent recoil pressure,Equation,Evaporation pressure relation,paper_03,3
+surface temperature,Variable,Temperature T at a free-surface particle,paper_03,3
+particle surface area,Variable,SPH particle surface area,paper_03,3
+surface normal,Variable,Particle outward normal,paper_03,3
+boiling temperature,MaterialProperty,Material boiling temperature,paper_03,3
+enthalpy of evaporation,MaterialProperty,Evaporation enthalpy,paper_03,3
+ambient pressure,BoundaryCondition,Surrounding pressure,paper_03,3
+recoil pressure,Phenomenon,Vapor-induced pressure on melt surface,paper_03,3
+keyhole formation,Phenomenon,Deep vapor depression generation,paper_03,3
+metal evaporation,Phenomenon,Surface vaporization,paper_03,3
+surface particle exposed to evaporation,Assumption,Assumption for Evaporation recoil force,paper_03,3
+Three-dimensional heat conduction equation,Equation,Transient thermal balance,paper_04,44
+Thermofluid energy transport,Equation,Powder/liquid energy conservation,paper_04,45
+Gaussian laser heat source,Model,Radial Gaussian flux,paper_04,45
+thermal conductivity,MaterialProperty,Conductivity k,paper_04,44;45
+material density,MaterialProperty,Density rho,paper_04,44;45
+specific heat capacity,MaterialProperty,Heat capacity Cp,paper_04,44;45
+heat source velocity,ProcessParameter,Velocity V,paper_04,44
+molten metal velocity,Variable,Flow velocity u,paper_04,45
+laser absorptance,MaterialProperty,Absorptance A,paper_04,45
+beam radius,ProcessParameter,Effective radius R,paper_04,45
+radial distance,Variable,Distance r from spot center,paper_04,45
+laser heat source,Variable,Heat input q,paper_04,45
+phase-averaged thermophysical properties,Assumption,Mixture properties averaged by liquid fraction,paper_04,45
+Gaussian beam profile,Assumption,Laser intensity follows Gaussian distribution,paper_04,45
+heat conduction,Phenomenon,Conductive heat flow,paper_04,44
+energy transport,Phenomenon,Advective and conductive energy transport,paper_04,45
+melting and solidification,Phenomenon,Solid-liquid phase change,paper_04,45
+Porosity response surface,Model,Quadratic Doehlert response surface,paper_05,3
+hatch distance,ProcessParameter,Coded variable X3,paper_05,3
+porosity,PerformanceMetric,Predicted pore fraction,paper_05,3
+second-order polynomial response surface,Assumption,Quadratic functional form,paper_05,3
+ordinary least-squares fit,Assumption,Regression coefficient estimation,paper_05,3;4
+LPBF densification,Phenomenon,Process-dependent density formation,paper_05,3;6

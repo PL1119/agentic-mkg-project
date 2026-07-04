@@ -1,0 +1,204 @@
+node,type,layer,label
+paper::paper_01,Paper,0,Equation-Based Predictive and Reliable Additive Manufacturing
+paper::paper_01::section::paper_01_section_clustering,Section,1,2.4 Hierarchical MKG construction
+paper::paper_01::section::paper_01_section_clustering::page::14,Page,2,Page 14
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1,Model,3,Equation-centered cluster
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::inputs::leaf::1,Variable,5,equation node
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::inputs::leaf::2,Variable,5,adjacent variables and assumptions
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::outputs::leaf::1,PerformanceMetric,5,Equation-centered cluster
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::assumptions::leaf::1,Assumption,5,cluster has at least three members
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_01::section::paper_01_section_clustering::page::14::equation::1::group::evidence::leaf::1,Evidence,5,"An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3."
+paper::paper_01::section::paper_01_section_confidence,Section,1,2.7 Confidence scoring framework
+paper::paper_01::section::paper_01_section_confidence::page::19,Page,2,Page 19
+paper::paper_01::section::paper_01_section_confidence::page::20,Page,2,Page 20
+paper::paper_01::section::paper_01_section_confidence::page::21,Page,2,Page 21
+paper::paper_01::section::paper_01_section_confidence::page::22,Page,2,Page 22
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1,Equation,3,Distance-based confidence
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::inputs::leaf::1,Variable,5,normalized extrapolation distance
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::inputs::leaf::2,Variable,5,distance decay rate
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::outputs::leaf::1,PerformanceMetric,5,distance confidence score
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::assumptions::leaf::1,Assumption,5,training bounds define extrapolation distance
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::phenomena::leaf::1,Phenomenon,5,extrapolation confidence decay
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_01::section::paper_01_section_confidence::page::20::equation::1::group::evidence::leaf::1,Evidence,5,The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2,Model,3,Total extrapolation confidence
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::inputs,TreeGroup,4,Inputs
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::inputs::leaf::1,Variable,5,distance confidence score
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::inputs::leaf::2,Variable,5,statistical confidence score
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::inputs::leaf::3,Variable,5,physics confidence score
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::inputs::leaf::4,Variable,5,uncertainty confidence score
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::outputs,TreeGroup,4,Outputs
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::outputs::leaf::1,PerformanceMetric,5,total confidence score
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::assumptions::leaf::1,Assumption,5,confidence weights are user-defined
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::phenomena::leaf::1,Phenomenon,5,extrapolation reliability
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::evidence,TreeGroup,4,Evidence
+paper::paper_01::section::paper_01_section_confidence::page::22::equation::2::group::evidence::leaf::1,Evidence,5,The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.
+paper::paper_01::section::paper_01_section_case,Section,1,3.3 Equation-based extrapolation
+paper::paper_01::section::paper_01_section_case::page::28,Page,2,Page 28
+paper::paper_01::section::paper_01_section_case::page::28::equation::1,Model,3,Jacobs working curve
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::inputs::leaf::1,Variable,5,radiant exposure
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::outputs::leaf::1,PerformanceMetric,5,cure depth
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::assumptions::leaf::1,Assumption,5,vat photopolymerization working-curve regime
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::phenomena::leaf::1,Phenomenon,5,photopolymerization curing
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_01::section::paper_01_section_case::page::28::equation::1::group::evidence::leaf::1,Evidence,5,"Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure."
+paper::paper_02,Paper,0,Analytical Modeling of Molten Pool Dimensions in Powder Bed Fusion
+paper::paper_02::section::paper_02_section_model,Section,1,2. Analytical Modeling
+paper::paper_02::section::paper_02_section_model::page::3,Page,2,Page 3
+paper::paper_02::section::paper_02_section_model::page::4,Page,2,Page 4
+paper::paper_02::section::paper_02_section_model::page::3::equation::1,Model,3,Effective absorptivity model
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::inputs::leaf::1,Variable,5,laser power
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::inputs::leaf::2,Variable,5,scanning speed
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::inputs::leaf::3,Variable,5,minimum absorptivity
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::inputs::leaf::4,Variable,5,thermal properties
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::outputs::leaf::1,PerformanceMetric,5,effective laser absorptivity
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::assumptions::leaf::1,Assumption,5,empirical transition/keyhole scaling law
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::phenomena::leaf::1,Phenomenon,5,laser absorption
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_02::section::paper_02_section_model::page::3::equation::1::group::evidence::leaf::1,Evidence,5,The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.
+paper::paper_02::section::paper_02_section_model::page::4::equation::2,Model,3,Point moving heat source model
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::inputs,TreeGroup,4,Inputs
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::inputs::leaf::1,Variable,5,laser power
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::inputs::leaf::2,Variable,5,scanning speed
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::inputs::leaf::3,Variable,5,effective laser absorptivity
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::inputs::leaf::4,Variable,5,thermal properties
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::inputs::leaf::5,Variable,5,initial temperature
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::outputs,TreeGroup,4,Outputs
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::outputs::leaf::1,PerformanceMetric,5,temperature field
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::outputs::leaf::2,PerformanceMetric,5,melt pool dimensions
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::assumptions::leaf::1,Assumption,5,semi-infinite medium
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::assumptions::leaf::2,Assumption,5,temperature-independent material properties
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::assumptions::leaf::3,Assumption,5,boundary heat loss neglected
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::phenomena::leaf::1,Phenomenon,5,thermal conduction
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::phenomena::leaf::2,Phenomenon,5,melt pool formation
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::evidence,TreeGroup,4,Evidence
+paper::paper_02::section::paper_02_section_model::page::4::equation::2::group::evidence::leaf::1,Evidence,5,"The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+paper::paper_02::section::paper_02_section_validation,Section,1,3. Experimental Validation and Discussion
+paper::paper_02::section::paper_02_section_validation::page::4,Page,2,Page 4
+paper::paper_02::section::paper_02_section_validation::page::5,Page,2,Page 5
+paper::paper_03,Paper,0,SPH Modeling of Melt Pool Geometry in LPBF
+paper::paper_03::section::paper_03_section_model,Section,1,2. Numerical method
+paper::paper_03::section::paper_03_section_model::page::2,Page,2,Page 2
+paper::paper_03::section::paper_03_section_model::page::3,Page,2,Page 3
+paper::paper_03::section::paper_03_section_model::page::3::equation::1,Model,3,Evaporation recoil force
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::inputs::leaf::1,Variable,5,surface temperature
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::inputs::leaf::2,Variable,5,particle surface area
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::inputs::leaf::3,Variable,5,surface normal
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::outputs::leaf::1,PerformanceMetric,5,Evaporation recoil force
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::assumptions::leaf::1,Assumption,5,surface particle exposed to evaporation
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::phenomena::leaf::1,Phenomenon,5,recoil pressure
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::phenomena::leaf::2,Phenomenon,5,keyhole formation
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_03::section::paper_03_section_model::page::3::equation::1::group::evidence::leaf::1,Evidence,5,An additional force per unit mass associated with recoil pressure is included in the momentum equation.
+paper::paper_03::section::paper_03_section_model::page::3::equation::2,Equation,3,Temperature-dependent recoil pressure
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::inputs,TreeGroup,4,Inputs
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::inputs::leaf::1,Variable,5,surface temperature
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::inputs::leaf::2,Variable,5,boiling temperature
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::inputs::leaf::3,Variable,5,enthalpy of evaporation
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::inputs::leaf::4,Variable,5,ambient pressure
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::outputs,TreeGroup,4,Outputs
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::outputs::leaf::1,PerformanceMetric,5,recoil pressure
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::phenomena::leaf::1,Phenomenon,5,metal evaporation
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::phenomena::leaf::2,Phenomenon,5,recoil pressure
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::evidence,TreeGroup,4,Evidence
+paper::paper_03::section::paper_03_section_model::page::3::equation::2::group::evidence::leaf::1,Evidence,5,The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.
+paper::paper_03::section::paper_03_section_results,Section,1,3. Results and discussion
+paper::paper_03::section::paper_03_section_results::page::3,Page,2,Page 3
+paper::paper_03::section::paper_03_section_results::page::4,Page,2,Page 4
+paper::paper_03::section::paper_03_section_results::page::5,Page,2,Page 5
+paper::paper_03::section::paper_03_section_results::page::6,Page,2,Page 6
+paper::paper_04,Paper,0,"Laser Powder Bed Fusion: Process, Properties, Defects and Numerical Modelling"
+paper::paper_04::section::paper_04_section_thermal,Section,1,7.1 Governing equation for heat transfer analysis
+paper::paper_04::section::paper_04_section_thermal::page::44,Page,2,Page 44
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1,Equation,3,Three-dimensional heat conduction equation
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::inputs::leaf::1,Variable,5,thermal conductivity
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::inputs::leaf::2,Variable,5,material density
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::inputs::leaf::3,Variable,5,specific heat capacity
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::inputs::leaf::4,Variable,5,heat source velocity
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::outputs::leaf::1,PerformanceMetric,5,temperature field
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::phenomena::leaf::1,Phenomenon,5,heat conduction
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_04::section::paper_04_section_thermal::page::44::equation::1::group::evidence::leaf::1,Evidence,5,The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed.
+paper::paper_04::section::paper_04_section_fluid,Section,1,7.3 Governing equation for thermo fluid analysis
+paper::paper_04::section::paper_04_section_fluid::page::45,Page,2,Page 45
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1,Equation,3,Thermofluid energy transport
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::inputs::leaf::1,Variable,5,molten metal velocity
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::inputs::leaf::2,Variable,5,thermal conductivity
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::inputs::leaf::3,Variable,5,material density
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::inputs::leaf::4,Variable,5,specific heat capacity
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::inputs::leaf::5,Variable,5,laser heat source
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::outputs::leaf::1,PerformanceMetric,5,temperature field
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::assumptions::leaf::1,Assumption,5,phase-averaged thermophysical properties
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::phenomena::leaf::1,Phenomenon,5,energy transport
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::phenomena::leaf::2,Phenomenon,5,melting and solidification
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_04::section::paper_04_section_fluid::page::45::equation::1::group::evidence::leaf::1,Evidence,5,"The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+paper::paper_04::section::paper_04_section_laser,Section,1,7.4 Modelling of laser energy
+paper::paper_04::section::paper_04_section_laser::page::45,Page,2,Page 45
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1,Model,3,Gaussian laser heat source
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::inputs::leaf::1,Variable,5,laser power
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::inputs::leaf::2,Variable,5,laser absorptance
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::inputs::leaf::3,Variable,5,beam radius
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::inputs::leaf::4,Variable,5,radial distance
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::outputs::leaf::1,PerformanceMetric,5,laser heat source
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::assumptions::leaf::1,Assumption,5,Gaussian beam profile
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::phenomena::leaf::1,Phenomenon,5,laser absorption
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_04::section::paper_04_section_laser::page::45::equation::1::group::evidence::leaf::1,Evidence,5,Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.
+paper::paper_05,Paper,0,Process Parameter Optimization for LPBF of Commercially Pure Titanium
+paper::paper_05::section::paper_05_section_optimization,Section,1,2.1 Process parameter optimization
+paper::paper_05::section::paper_05_section_optimization::page::3,Page,2,Page 3
+paper::paper_05::section::paper_05_section_optimization::page::4,Page,2,Page 4
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1,Model,3,Porosity response surface
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::inputs,TreeGroup,4,Inputs
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::inputs::leaf::1,Variable,5,scanning speed
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::inputs::leaf::2,Variable,5,laser power
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::inputs::leaf::3,Variable,5,hatch distance
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::outputs,TreeGroup,4,Outputs
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::outputs::leaf::1,PerformanceMetric,5,porosity
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::assumptions,TreeGroup,4,Assumptions
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::assumptions::leaf::1,Assumption,5,second-order polynomial response surface
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::assumptions::leaf::2,Assumption,5,ordinary least-squares fit
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::phenomena,TreeGroup,4,Phenomena
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::phenomena::leaf::1,Phenomenon,5,LPBF densification
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::evidence,TreeGroup,4,Evidence
+paper::paper_05::section::paper_05_section_optimization::page::3::equation::1::group::evidence::leaf::1,Evidence,5,A second-order polynomial function was used to describe the influence of three process parameters on porosity.
+paper::paper_05::section::paper_05_section_results,Section,1,3.1.1 Process parameter optimization
+paper::paper_05::section::paper_05_section_results::page::6,Page,2,Page 6
+paper::paper_05::section::paper_05_section_results::page::7,Page,2,Page 7
