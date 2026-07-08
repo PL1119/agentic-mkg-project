@@ -2,7 +2,7 @@ import json
 import re
 from typing import Dict, List
 
-from config import PROMPTS_DIR, GRAPH_DIR
+from config import PROMPTS_DIR, CODEX_SYNTHESIZED_DIR
 from llm_client import LLMClient
 from ontology import valid_entity_type, valid_relation_type
 
@@ -88,7 +88,7 @@ def run_synthesizer(verified_outputs: List[Dict], client: LLMClient | None = Non
             user_prompt=json.dumps(verified_outputs, indent=2),
         )
 
-    out_path = GRAPH_DIR / "synthesized_mkg.json"
+    out_path = CODEX_SYNTHESIZED_DIR / "synthesized_mkg.json"
     out_path.write_text(json.dumps(result, indent=2), encoding="utf-8")
 
     print(f"Agent 3 synthesized MKG saved: {out_path}")

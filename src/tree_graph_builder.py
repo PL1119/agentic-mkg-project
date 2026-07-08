@@ -2,11 +2,11 @@ import networkx as nx
 import pandas as pd
 
 try:
-    from .config import GRAPH_DIR
+    from .config import CODEX_GRAPH_DIR
     from .ontology import TREE_GROUPS
     from .graph_builder import build_equation_detail_html, build_generic_detail_html
 except ImportError:
-    from config import GRAPH_DIR
+    from config import CODEX_GRAPH_DIR
     from ontology import TREE_GROUPS
     from graph_builder import build_equation_detail_html, build_generic_detail_html
 
@@ -314,7 +314,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
 
 
 def save_tree_graph(G: nx.DiGraph, output_dir=None):
-    output_dir = output_dir or GRAPH_DIR
+    output_dir = output_dir or CODEX_GRAPH_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     graphml_path = output_dir / "tree_agentic_mkg.graphml"
     nodes_path = output_dir / "tree_agentic_mkg_nodes.csv"

@@ -4,9 +4,9 @@ import pandas as pd
 import networkx as nx
 
 try:
-    from .config import GRAPH_DIR
+    from .config import CODEX_GRAPH_DIR
 except ImportError:
-    from config import GRAPH_DIR
+    from config import CODEX_GRAPH_DIR
 
 
 def build_node_title(node_id: str, node_type: str, data: dict) -> str:
@@ -189,7 +189,7 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
 
 
 def save_graph(G: nx.MultiDiGraph, name: str, output_dir=None):
-    output_dir = output_dir or GRAPH_DIR
+    output_dir = output_dir or CODEX_GRAPH_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     graphml_path = output_dir / f"{name}.graphml"
     nodes_path = output_dir / f"{name}_nodes.csv"

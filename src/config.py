@@ -14,12 +14,13 @@ TEXT_DIR = OUTPUTS_DIR / "texts"
 IMAGE_DIR = OUTPUTS_DIR / "page_images"
 EXTRACTION_DIR = OUTPUTS_DIR / "extractions"
 VERIFIED_DIR = OUTPUTS_DIR / "verified"
-GRAPH_DIR = OUTPUTS_DIR / "graphs"
 EMBEDDING_DIR = OUTPUTS_DIR / "embeddings"
 CODEX_PACKET_DIR = OUTPUTS_DIR / "codex_packets"
 CODEX_EXTRACTION_DIR = OUTPUTS_DIR / "codex_extractions"
 CODEX_VERIFIED_DIR = OUTPUTS_DIR / "codex_verified"
 CODEX_SYNTHESIZED_DIR = OUTPUTS_DIR / "codex_synthesized"
+CODEX_GRAPH_DIR = CODEX_SYNTHESIZED_DIR / "graphs"
+GRAPH_DIR = CODEX_GRAPH_DIR
 
 for folder in [
     PAPERS_DIR,
@@ -29,12 +30,12 @@ for folder in [
     IMAGE_DIR,
     EXTRACTION_DIR,
     VERIFIED_DIR,
-    GRAPH_DIR,
     EMBEDDING_DIR,
     CODEX_PACKET_DIR,
     CODEX_EXTRACTION_DIR,
     CODEX_VERIFIED_DIR,
     CODEX_SYNTHESIZED_DIR,
+    CODEX_GRAPH_DIR,
 ]:
     folder.mkdir(parents=True, exist_ok=True)
 

@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
 
-from config import GRAPH_DIR, EMBEDDING_DIR
+from config import EMBEDDING_DIR
 from llm_client import LLMClient
 
 

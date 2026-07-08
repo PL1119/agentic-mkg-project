@@ -5,9 +5,9 @@ import matplotlib.pyplot as plt
 from pyvis.network import Network
 
 try:
-    from .config import GRAPH_DIR
+    from .config import CODEX_GRAPH_DIR
 except ImportError:
-    from config import GRAPH_DIR
+    from config import CODEX_GRAPH_DIR
 
 
 TYPE_COLORS = {
@@ -258,7 +258,7 @@ def draw_static(G, name: str, tree: bool = False, output_dir=None):
     plt.title(name.replace("_", " ").title())
     plt.axis("off")
 
-    output_dir = output_dir or GRAPH_DIR
+    output_dir = output_dir or CODEX_GRAPH_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     out_path = output_dir / f"{name}.png"
     plt.savefig(out_path, dpi=300, bbox_inches="tight")
@@ -320,7 +320,7 @@ def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
     else:
         net.repulsion(node_distance=180, spring_length=200)
 
-    output_dir = output_dir or GRAPH_DIR
+    output_dir = output_dir or CODEX_GRAPH_DIR
     output_dir.mkdir(parents=True, exist_ok=True)
     out_path = output_dir / f"{name}.html"
     html = net.generate_html()

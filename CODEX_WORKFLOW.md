@@ -14,7 +14,7 @@ You are the main orchestrator for a Codex subagent workflow. The primary user pa
 8. Keep stable internal IDs for provenance. Use `equation_name` for equation/model display labels and `node_name` for graph-entity display labels wherever the schemas require them.
 9. Return JSON artifacts only, with no Markdown fences or commentary inside JSON files.
 10. Run the validator after each stage. Correct artifacts until validation passes before continuing.
-11. Never edit files in `outputs/extractions/`, `outputs/verified/`, or `outputs/graphs/`; those belong to the existing mock/API baseline.
+11. Never edit files in `outputs/extractions/` or `outputs/verified/`; those belong to the existing mock/API baseline.
 12. Do not revert or overwrite unrelated concurrent edits anywhere else in the repository.
 
 ## Subagent sequence
