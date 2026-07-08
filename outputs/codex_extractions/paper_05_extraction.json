@@ -1,24 +1,673 @@
 {
   "paper_id": "paper_05",
-  "markdown": "Doehlert response-surface optimization of LPBF parameters for low-porosity commercially pure titanium.",
-  "sections": [{"id": "paper_05_section_optimization", "name": "2.1 Process parameter optimization", "pages": [3, 4]}, {"id": "paper_05_section_results", "name": "3.1.1 Process parameter optimization", "pages": [6, 7]}],
-  "equations": [{"id": "paper_05_eq_001", "page": 3, "section_id": "paper_05_section_optimization", "latex": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j", "name": "Porosity response surface", "kind": "Model", "computes": "Predicted LPBF porosity", "variables": [{"symbol": "X1", "meaning": "coded scanning speed", "type": "Variable"}, {"symbol": "X2", "meaning": "coded laser power", "type": "Variable"}, {"symbol": "X3", "meaning": "coded hatch distance", "type": "Variable"}], "inputs": ["scanning speed", "laser power", "hatch distance"], "outputs": ["porosity"], "assumptions": ["second-order polynomial response surface", "ordinary least-squares fit"], "phenomena": ["LPBF densification"], "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity."}],
+  "markdown": "# paper_05\n\nThis paper optimizes LPBF parameters for commercially pure titanium using a Doehlert response surface and then evaluates alloy-development routes for reducing anisotropy in titanium implant materials. The paper reports an optimized LPBF setting with high relative density and strong tensile properties, and it proposes Ti-0.44O-0.5Fe-0.08C-0.4Si-0.1Au-0.1B-0.1Y as a promising candidate alloy for lower-anisotropy LPBF medical implants.",
+  "sections": [
+    {
+      "id": "paper_05_section_01",
+      "name": "Abstract",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_05_section_02",
+      "name": "1 Introduction",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "paper_05_section_03",
+      "name": "2 Materials and methods",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "paper_05_section_04",
+      "name": "3.1 LPBF of CP titanium",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "paper_05_section_05",
+      "name": "3.2 Alloy development",
+      "pages": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "paper_05_section_06",
+      "name": "4.1 LPBF of CP titanium grade 1",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "paper_05_section_07",
+      "name": "4.2 Alloy development",
+      "pages": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "paper_05_section_08",
+      "name": "5 Conclusion",
+      "pages": [
+        17,
+        18
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_05_eq_001",
+      "page": 3,
+      "section_id": "paper_05_section_03",
+      "latex": "P = aX_1 + bX_2 + cX_3 + dX_1^2 + eX_2^2 + fX_3^2 + gX_1X_2 + hX_1X_3 + iX_2X_3 + j",
+      "equation_name": "Second-order porosity response surface",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [
+        {
+          "symbol": "P",
+          "meaning": "porosity",
+          "type": "Variable"
+        },
+        {
+          "symbol": "X_1",
+          "meaning": "coded scanning speed",
+          "type": "Variable"
+        },
+        {
+          "symbol": "X_2",
+          "meaning": "coded laser power",
+          "type": "Variable"
+        },
+        {
+          "symbol": "X_3",
+          "meaning": "coded hatch distance",
+          "type": "Variable"
+        },
+        {
+          "symbol": "a",
+          "meaning": "linear coefficient for coded scanning speed",
+          "type": "Variable"
+        },
+        {
+          "symbol": "b",
+          "meaning": "linear coefficient for coded laser power",
+          "type": "Variable"
+        },
+        {
+          "symbol": "c",
+          "meaning": "linear coefficient for coded hatch distance",
+          "type": "Variable"
+        },
+        {
+          "symbol": "d",
+          "meaning": "quadratic coefficient for coded scanning speed",
+          "type": "Variable"
+        },
+        {
+          "symbol": "e",
+          "meaning": "quadratic coefficient for coded laser power",
+          "type": "Variable"
+        },
+        {
+          "symbol": "f",
+          "meaning": "quadratic coefficient for coded hatch distance",
+          "type": "Variable"
+        },
+        {
+          "symbol": "g",
+          "meaning": "interaction coefficient for coded scanning speed and coded laser power",
+          "type": "Variable"
+        },
+        {
+          "symbol": "h",
+          "meaning": "interaction coefficient for coded scanning speed and coded hatch distance",
+          "type": "Variable"
+        },
+        {
+          "symbol": "i",
+          "meaning": "interaction coefficient for coded laser power and coded hatch distance",
+          "type": "Variable"
+        },
+        {
+          "symbol": "j",
+          "meaning": "intercept term",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "scanning_speed",
+        "laser_power",
+        "hatch_distance"
+      ],
+      "outputs": [
+        "porosity"
+      ],
+      "assumptions": [
+        "second_order_polynomial_response_surface"
+      ],
+      "phenomena": [
+        "lpbf_densification"
+      ],
+      "evidence": "A second order polynomial function was used to describe the influence of the three process parameters on the porosity, P."
+    }
+  ],
   "entities": [
-    {"name": "Porosity response surface", "type": "Model", "description": "Quadratic Doehlert response surface", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"name": "scanning speed", "type": "ProcessParameter", "description": "Coded variable X1", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"name": "laser power", "type": "ProcessParameter", "description": "Coded variable X2", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"name": "hatch distance", "type": "ProcessParameter", "description": "Coded variable X3", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"name": "porosity", "type": "PerformanceMetric", "description": "Predicted pore fraction", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"name": "second-order polynomial response surface", "type": "Assumption", "description": "Quadratic functional form", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"name": "ordinary least-squares fit", "type": "Assumption", "description": "Regression coefficient estimation", "paper_id": "paper_05", "page": 4, "section_id": "paper_05_section_optimization"},
-    {"name": "LPBF densification", "type": "Phenomenon", "description": "Process-dependent density formation", "paper_id": "paper_05", "page": 6, "section_id": "paper_05_section_results"}
+    {
+      "name": "scanning_speed",
+      "node_name": "Scanning speed",
+      "type": "ProcessParameter",
+      "description": "LPBF scan speed; in Eq. 1 it appears as coded variable X1.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "Laser power",
+      "type": "ProcessParameter",
+      "description": "LPBF laser power; in Eq. 1 it appears as coded variable X2.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "name": "hatch_distance",
+      "node_name": "Hatch distance",
+      "type": "ProcessParameter",
+      "description": "Distance between parallel scan tracks; in Eq. 1 it appears as coded variable X3.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "name": "porosity",
+      "node_name": "Porosity",
+      "type": "PerformanceMetric",
+      "description": "Measured or predicted pore fraction used to optimize LPBF processing.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "name": "second_order_polynomial_response_surface",
+      "node_name": "Second-order polynomial response surface",
+      "type": "Assumption",
+      "description": "Assumption that porosity can be approximated by a quadratic response surface in coded process parameters.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "name": "lpbf_densification",
+      "node_name": "LPBF densification",
+      "type": "Phenomenon",
+      "description": "Densification behavior of LPBF-processed commercially pure titanium under varied processing conditions.",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "relative_density",
+      "node_name": "Relative density",
+      "type": "PerformanceMetric",
+      "description": "Relative density achieved after LPBF printing, reported up to approximately 99.9% in optimized conditions.",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "rotating_scanning_pattern",
+      "node_name": "Rotating scanning pattern",
+      "type": "ProcessParameter",
+      "description": "Rotated LPBF scan strategy used during verification after process optimization.",
+      "paper_id": "paper_05",
+      "page": 4,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "name": "massive_martensite",
+      "node_name": "Massive martensite",
+      "type": "Phenomenon",
+      "description": "The as-printed CP titanium microstructure was interpreted as massive martensite.",
+      "paper_id": "paper_05",
+      "page": 8,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "texture_anisotropy",
+      "node_name": "Texture anisotropy",
+      "type": "MaterialProperty",
+      "description": "Texture-driven anisotropy inferred from XRD intensity ratios and discussed in relation to LPBF and alloy design.",
+      "paper_id": "paper_05",
+      "page": 8,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "oxygen_content",
+      "node_name": "Oxygen content",
+      "type": "MaterialProperty",
+      "description": "Measured oxygen concentration in LPBF-processed CP titanium specimens.",
+      "paper_id": "paper_05",
+      "page": 9,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "nitrogen_content",
+      "node_name": "Nitrogen content",
+      "type": "MaterialProperty",
+      "description": "Measured nitrogen concentration in LPBF-processed CP titanium specimens.",
+      "paper_id": "paper_05",
+      "page": 9,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "yield_strength",
+      "node_name": "Yield strength",
+      "type": "PerformanceMetric",
+      "description": "Average yield tensile strength of the LPBF-processed CP titanium specimens.",
+      "paper_id": "paper_05",
+      "page": 9,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "ultimate_tensile_strength",
+      "node_name": "Ultimate tensile strength",
+      "type": "PerformanceMetric",
+      "description": "Average ultimate tensile strength of the LPBF-processed CP titanium specimens.",
+      "paper_id": "paper_05",
+      "page": 9,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "name": "elongation_after_fracture",
+      "node_name": "Elongation after fracture",
+      "type": "PerformanceMetric",
+      "description": "Ductility metric reported for LPBF-processed CP titanium specimens.",
+      "paper_id": "paper_05",
+      "page": 10,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "name": "yttrium_addition",
+      "node_name": "Yttrium addition",
+      "type": "ProcessParameter",
+      "description": "Addition of yttrium to the base titanium alloy during alloy-development experiments.",
+      "paper_id": "paper_05",
+      "page": 11,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "name": "boron_addition",
+      "node_name": "Boron addition",
+      "type": "ProcessParameter",
+      "description": "Addition of boron to the base titanium alloy to promote growth restriction and lower anisotropy.",
+      "paper_id": "paper_05",
+      "page": 16,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "name": "microstructure_refinement",
+      "node_name": "Microstructure refinement",
+      "type": "Phenomenon",
+      "description": "Refinement of beta grains, alpha colonies, or related solidification features caused by alloying additions.",
+      "paper_id": "paper_05",
+      "page": 11,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "name": "columnar_prior_beta_grains",
+      "node_name": "Columnar prior beta grains",
+      "type": "Phenomenon",
+      "description": "Elongated prior beta grains associated with epitaxial growth and increased anisotropy risk.",
+      "paper_id": "paper_05",
+      "page": 11,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "name": "equiaxed_prior_beta_grains",
+      "node_name": "Equiaxed prior beta grains",
+      "type": "Phenomenon",
+      "description": "Equiaxed prior beta grains inferred for the B- and Y-containing alloy and desired for lower anisotropy.",
+      "paper_id": "paper_05",
+      "page": 16,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "name": "constitutional_supercooling",
+      "node_name": "Constitutional supercooling",
+      "type": "Phenomenon",
+      "description": "Growth-restriction-driven supercooling used as the alloy-design strategy to reduce anisotropy.",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "name": "y2o3_formation",
+      "node_name": "Y2O3 formation",
+      "type": "Phenomenon",
+      "description": "Formation of Y2O3-containing particles or structures in yttrium-containing titanium alloys.",
+      "paper_id": "paper_05",
+      "page": 13,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "name": "tib_precipitation",
+      "node_name": "TiB precipitation",
+      "type": "Phenomenon",
+      "description": "Inferred TiB precipitation associated with boron-enriched regions in the B- and Y-containing alloy.",
+      "paper_id": "paper_05",
+      "page": 16,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "name": "hardness",
+      "node_name": "Hardness",
+      "type": "PerformanceMetric",
+      "description": "Vickers hardness measured for the conventionally melted alloy variants.",
+      "paper_id": "paper_05",
+      "page": 13,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "name": "burgers_orientation_relationship",
+      "node_name": "Burgers orientation relationship",
+      "type": "PhysicalLaw",
+      "description": "Orientation relationship by which beta texture predetermines alpha texture after allotropic transformation.",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "name": "small_cp_titanium_components_without_dynamic_loads",
+      "node_name": "Small CP titanium components without dynamic loads",
+      "type": "Application",
+      "description": "Application regime suggested as achievable for optimized LPBF-processed CP titanium.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "name": "medical_implants",
+      "node_name": "Medical implants",
+      "type": "Application",
+      "description": "Target application domain for both optimized CP titanium processing and the proposed lower-anisotropy alloy.",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "name": "candidate_alloy_ti_0_44o_0_5fe_0_08c_0_4si_0_1au_0_1b_0_1y",
+      "node_name": "Ti-0.44O-0.5Fe-0.08C-0.4Si-0.1Au-0.1B-0.1Y",
+      "type": "Model",
+      "description": "Proposed candidate alloy composition for LPBF medical implants with lower anisotropy.",
+      "paper_id": "paper_05",
+      "page": 17,
+      "section_id": "paper_05_section_08"
+    }
   ],
   "triples": [
-    {"source": "Porosity response surface", "source_type": "Model", "relation": "has_input", "target": "scanning speed", "target_type": "ProcessParameter", "evidence": "X1 is coded scanning speed.", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"source": "Porosity response surface", "source_type": "Model", "relation": "has_input", "target": "laser power", "target_type": "ProcessParameter", "evidence": "X2 is coded laser power.", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"source": "Porosity response surface", "source_type": "Model", "relation": "has_input", "target": "hatch distance", "target_type": "ProcessParameter", "evidence": "X3 is coded hatch distance.", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"source": "Porosity response surface", "source_type": "Model", "relation": "has_output", "target": "porosity", "target_type": "PerformanceMetric", "evidence": "The polynomial describes the process-parameter influence on porosity P.", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"source": "Porosity response surface", "source_type": "Model", "relation": "requires_assumption", "target": "second-order polynomial response surface", "target_type": "Assumption", "evidence": "A second-order polynomial function was used.", "paper_id": "paper_05", "page": 3, "section_id": "paper_05_section_optimization"},
-    {"source": "Porosity response surface", "source_type": "Model", "relation": "requires_assumption", "target": "ordinary least-squares fit", "target_type": "Assumption", "evidence": "Coefficients were determined by multiple linear regression using ordinary least squares.", "paper_id": "paper_05", "page": 4, "section_id": "paper_05_section_optimization"}
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scanning_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "X1, X2, and X3 being the coded values of the scanning speed, laser power, and hatch distance, respectively.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "X1, X2, and X3 being the coded values of the scanning speed, laser power, and hatch distance, respectively.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "X1, X2, and X3 being the coded values of the scanning speed, laser power, and hatch distance, respectively.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "A second order polynomial function was used to describe the influence of the three process parameters on the porosity, P.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "second_order_polynomial_response_surface",
+      "target_type": "Assumption",
+      "evidence": "A second order polynomial function was used to describe the influence of the three process parameters on the porosity, P.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_03"
+    },
+    {
+      "source": "rotating_scanning_pattern",
+      "source_type": "ProcessParameter",
+      "relation": "influences_negative",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "A rotating scanning pattern ... can lead, among other possible influences on properties or microstructure to lower porosity.",
+      "paper_id": "paper_05",
+      "page": 7,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "source": "porosity",
+      "source_type": "PerformanceMetric",
+      "relation": "influences_negative",
+      "target": "relative_density",
+      "target_type": "PerformanceMetric",
+      "evidence": "Several combinations of laser power, scanning speed, and hatch distance can lead to a high relative density in the as-printed state.",
+      "paper_id": "paper_05",
+      "page": 7,
+      "section_id": "paper_05_section_04"
+    },
+    {
+      "source": "oxygen_content",
+      "source_type": "MaterialProperty",
+      "relation": "influences_positive",
+      "target": "yield_strength",
+      "target_type": "PerformanceMetric",
+      "evidence": "The higher YTS and UTS ... can be explained ... by the higher initial oxygen and iron content ... This might be further increased by the pickup of considerable amounts of oxygen and nitrogen during LPBF processing.",
+      "paper_id": "paper_05",
+      "page": 15,
+      "section_id": "paper_05_section_06"
+    },
+    {
+      "source": "nitrogen_content",
+      "source_type": "MaterialProperty",
+      "relation": "influences_positive",
+      "target": "yield_strength",
+      "target_type": "PerformanceMetric",
+      "evidence": "This might be further increased by the pickup of considerable amounts of oxygen and nitrogen during LPBF processing.",
+      "paper_id": "paper_05",
+      "page": 15,
+      "section_id": "paper_05_section_06"
+    },
+    {
+      "source": "burgers_orientation_relationship",
+      "source_type": "PhysicalLaw",
+      "relation": "related_to",
+      "target": "texture_anisotropy",
+      "target_type": "MaterialProperty",
+      "evidence": "This beta-texture thereby determines the alpha- or alpha'-texture after allotropic transformation due to the Burgers orientation relationship.",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "source": "yttrium_addition",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "microstructure_refinement",
+      "target_type": "Phenomenon",
+      "evidence": "Compared to the base alloy ... the microstructure was refined with yttrium additions as expected, especially in combination with boron.",
+      "paper_id": "paper_05",
+      "page": 11,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "source": "yttrium_addition",
+      "source_type": "ProcessParameter",
+      "relation": "related_to",
+      "target": "y2o3_formation",
+      "target_type": "Phenomenon",
+      "evidence": "It can be assumed that the bright particles visible in the SEM images are Y2O3 according to the EDS analyses performed.",
+      "paper_id": "paper_05",
+      "page": 16,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "source": "yttrium_addition",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "columnar_prior_beta_grains",
+      "target_type": "Phenomenon",
+      "evidence": "The propensity for the formation of long columnar prior beta-grains ... seems to increase with increasing yttrium content.",
+      "paper_id": "paper_05",
+      "page": 12,
+      "section_id": "paper_05_section_05"
+    },
+    {
+      "source": "boron_addition",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "equiaxed_prior_beta_grains",
+      "target_type": "Phenomenon",
+      "evidence": "The microstructure shown in Figure 11A strongly suggests the presence of equiaxed prior beta-grains.",
+      "paper_id": "paper_05",
+      "page": 16,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "source": "constitutional_supercooling",
+      "source_type": "Phenomenon",
+      "relation": "influences_positive",
+      "target": "equiaxed_prior_beta_grains",
+      "target_type": "Phenomenon",
+      "evidence": "A constitutionally supercooled zone in front of the solidification front ... activating the nuclei.",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "source": "equiaxed_prior_beta_grains",
+      "source_type": "Phenomenon",
+      "relation": "influences_negative",
+      "target": "texture_anisotropy",
+      "target_type": "MaterialProperty",
+      "evidence": "These are desired in order to obtain (more) isotropic mechanical properties.",
+      "paper_id": "paper_05",
+      "page": 16,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "source": "columnar_prior_beta_grains",
+      "source_type": "Phenomenon",
+      "relation": "influences_positive",
+      "target": "texture_anisotropy",
+      "target_type": "MaterialProperty",
+      "evidence": "Long, columnar prior beta-grains ... are thus detrimental ... since the crystal lattice of columnar prior beta-grains ... exhibits a preferred orientation.",
+      "paper_id": "paper_05",
+      "page": 17,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "source": "candidate_alloy_ti_0_44o_0_5fe_0_08c_0_4si_0_1au_0_1b_0_1y",
+      "source_type": "Model",
+      "relation": "supported_by",
+      "target": "microstructure_refinement",
+      "target_type": "Phenomenon",
+      "evidence": "The new alloy exhibits refined microstructure and improved solidification due to the use of oxygen, carbon, iron, silicon, yttrium, and boron.",
+      "paper_id": "paper_05",
+      "page": 17,
+      "section_id": "paper_05_section_08"
+    },
+    {
+      "source": "candidate_alloy_ti_0_44o_0_5fe_0_08c_0_4si_0_1au_0_1b_0_1y",
+      "source_type": "Model",
+      "relation": "supported_by",
+      "target": "equiaxed_prior_beta_grains",
+      "target_type": "Phenomenon",
+      "evidence": "The obtained equiaxed prior beta-grains on Ti-0.44O-0.5Fe-0.08C-0.4Si-0.1Au-0.1B-0.1Y are promising.",
+      "paper_id": "paper_05",
+      "page": 17,
+      "section_id": "paper_05_section_07"
+    },
+    {
+      "source": "candidate_alloy_ti_0_44o_0_5fe_0_08c_0_4si_0_1au_0_1b_0_1y",
+      "source_type": "Model",
+      "relation": "related_to",
+      "target": "medical_implants",
+      "target_type": "Application",
+      "evidence": "A new titanium alloy ... is proposed as a potential candidate for LPBF processing of medical implants with lower anisotropy and higher biocompatibility.",
+      "paper_id": "paper_05",
+      "page": 17,
+      "section_id": "paper_05_section_08"
+    },
+    {
+      "source": "small_cp_titanium_components_without_dynamic_loads",
+      "source_type": "Application",
+      "relation": "supported_by",
+      "target": "relative_density",
+      "target_type": "PerformanceMetric",
+      "evidence": "Based on this, LPBF printing of small CP titanium components directly usable in applications without dynamic loads might be achievable.",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_02"
+    },
+    {
+      "source": "small_cp_titanium_components_without_dynamic_loads",
+      "source_type": "Application",
+      "relation": "supported_by",
+      "target": "yield_strength",
+      "target_type": "PerformanceMetric",
+      "evidence": "Tensile specimens processed with these settings exhibit a very high average YTS and UTS ... together with an average ductility of approximately 24%.",
+      "paper_id": "paper_05",
+      "page": 17,
+      "section_id": "paper_05_section_08"
+    }
   ]
 }

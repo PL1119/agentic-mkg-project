@@ -9,9 +9,10 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["name", "type", "description", "papers", "pages"],
+        "required": ["name", "node_name", "type", "description", "papers", "pages"],
         "properties": {
           "name": {"type": "string", "minLength": 1},
+          "node_name": {"type": "string", "minLength": 1},
           "type": {"type": "string", "minLength": 1},
           "description": {"type": "string"},
           "papers": {"type": "array", "items": {"type": "string"}},
@@ -57,9 +58,10 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "required": ["name", "type", "page", "inputs", "outputs", "assumptions", "phenomena", "evidence"],
+                    "required": ["id", "equation_name", "type", "page", "inputs", "outputs", "assumptions", "phenomena", "evidence"],
                     "properties": {
-                      "name": {"type": "string", "minLength": 1},
+                      "id": {"type": "string", "minLength": 1},
+                      "equation_name": {"type": "string", "minLength": 1},
                       "type": {"enum": ["Equation", "Model"]},
                       "page": {"type": "integer", "minimum": 1},
                       "inputs": {"type": "array", "items": {"type": "string"}},

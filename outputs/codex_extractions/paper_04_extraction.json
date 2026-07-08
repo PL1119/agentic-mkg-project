@@ -1,43 +1,1716 @@
 {
   "paper_id": "paper_04",
-  "markdown": "LPBF review covering process-property relationships and governing thermal, thermofluid, mechanical, and laser-source equations.",
-  "sections": [{"id": "paper_04_section_thermal", "name": "7.1 Governing equation for heat transfer analysis", "pages": [44]}, {"id": "paper_04_section_fluid", "name": "7.3 Governing equation for thermo fluid analysis", "pages": [45]}, {"id": "paper_04_section_laser", "name": "7.4 Modelling of laser energy", "pages": [45]}],
+  "markdown": "# paper_04\n\n## Process parameters\n\nSection 4.1.1 defines laser energy density as a function of laser power, scan speed, hatch spacing, and layer thickness.\n\n## Numerical modelling\n\nSection 7.1 gives transient heat-transfer, conductivity, boundary-condition, and initial-condition equations for LPBF thermal analysis.\n\nSection 7.2 gives strain-displacement, strain decomposition, and incremental stress relations for mechanical analysis.\n\nSection 7.3 gives thermo-fluid mass, energy, mixture-property, and liquid-fraction equations.\n\nSection 7.4 models laser energy input with a Gaussian heat source.",
+  "sections": [
+    {
+      "id": "paper_04_section_01",
+      "name": "4. LPBF process parameters",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_04_section_02",
+      "name": "4.1. Effects of LPBF process parameters on densification",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_04_section_03",
+      "name": "4.1.1. Effects of laser processing parameters on densification",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_04_section_04",
+      "name": "7. Numerical modelling, optimization, and machine learning techniques",
+      "pages": [
+        44,
+        45,
+        46
+      ]
+    },
+    {
+      "id": "paper_04_section_05",
+      "name": "7.1. Governing equation for heat transfer analysis",
+      "pages": [
+        44
+      ]
+    },
+    {
+      "id": "paper_04_section_06",
+      "name": "7.2. Governing equation of mechanical analysis",
+      "pages": [
+        45
+      ]
+    },
+    {
+      "id": "paper_04_section_07",
+      "name": "7.3. Governing equation for thermo fluid analysis",
+      "pages": [
+        45
+      ]
+    },
+    {
+      "id": "paper_04_section_08",
+      "name": "7.4. Modelling of laser energy",
+      "pages": [
+        45
+      ]
+    }
+  ],
   "equations": [
-    {"id": "paper_04_eq_001", "page": 44, "section_id": "paper_04_section_thermal", "latex": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)", "name": "Three-dimensional heat conduction equation", "kind": "Equation", "computes": "Transient temperature history", "variables": [{"symbol": "T", "meaning": "temperature", "type": "Variable"}, {"symbol": "k_m", "meaning": "thermal conductivity", "type": "Variable"}], "inputs": ["thermal conductivity", "material density", "specific heat capacity", "heat source velocity"], "outputs": ["temperature field"], "assumptions": [], "phenomena": ["heat conduction"], "evidence": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."},
-    {"id": "paper_04_eq_002", "page": 45, "section_id": "paper_04_section_fluid", "latex": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q", "name": "Thermofluid energy transport", "kind": "Equation", "computes": "Energy transport in powder and molten metal", "variables": [{"symbol": "u", "meaning": "molten metal velocity", "type": "Variable"}, {"symbol": "q", "meaning": "heat source", "type": "Variable"}], "inputs": ["molten metal velocity", "thermal conductivity", "material density", "specific heat capacity", "laser heat source"], "outputs": ["temperature field"], "assumptions": ["phase-averaged thermophysical properties"], "phenomena": ["energy transport", "melting and solidification"], "evidence": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."},
-    {"id": "paper_04_eq_003", "page": 45, "section_id": "paper_04_section_laser", "latex": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)", "name": "Gaussian laser heat source", "kind": "Model", "computes": "Radial laser heat flux", "variables": [{"symbol": "P", "meaning": "laser power", "type": "Variable"}, {"symbol": "R", "meaning": "effective beam radius", "type": "Variable"}], "inputs": ["laser power", "laser absorptance", "beam radius", "radial distance"], "outputs": ["laser heat source"], "assumptions": ["Gaussian beam profile"], "phenomena": ["laser absorption"], "evidence": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."}
+    {
+      "id": "paper_04_eq_001",
+      "page": 18,
+      "section_id": "paper_04_section_03",
+      "latex": "\\varepsilon = \\frac{P}{u h d}",
+      "equation_name": "Laser energy density",
+      "kind": "Equation",
+      "computes": "laser_energy_density",
+      "variables": [
+        {
+          "symbol": "\\varepsilon",
+          "meaning": "laser energy density",
+          "type": "Variable"
+        },
+        {
+          "symbol": "P",
+          "meaning": "laser power",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "u",
+          "meaning": "scan speed",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "h",
+          "meaning": "hatch spacing",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "d",
+          "meaning": "layer thickness",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "laser_power",
+        "scan_speed",
+        "hatch_spacing",
+        "layer_thickness"
+      ],
+      "outputs": [
+        "laser_energy_density"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "lpbf_densification"
+      ],
+      "evidence": "The individual parameters of laser power (P), scan speed (u), hatch spacing (h) and layer thickness (d) can be combined to form a single equation: e = P/(u.h.d)."
+    },
+    {
+      "id": "paper_04_eq_002",
+      "page": 44,
+      "section_id": "paper_04_section_05",
+      "latex": "k_m\\left(\\frac{\\partial^2 T}{\\partial x^2} + \\frac{\\partial^2 T}{\\partial y^2} + \\frac{\\partial^2 T}{\\partial z^2}\\right) = \\rho C_p\\left(\\frac{\\partial T}{\\partial t} - V \\frac{\\partial T}{\\partial y}\\right)",
+      "equation_name": "Three-dimensional heat conduction equation",
+      "kind": "Equation",
+      "computes": "temperature_field",
+      "variables": [
+        {
+          "symbol": "k_m",
+          "meaning": "effective thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T",
+          "meaning": "temperature",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "material density",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "C_p",
+          "meaning": "specific heat",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "V",
+          "meaning": "velocity vector magnitude along scan direction",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "effective_thermal_conductivity",
+        "material_density",
+        "specific_heat_capacity",
+        "velocity_vector"
+      ],
+      "outputs": [
+        "temperature_field"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "heat_transfer"
+      ],
+      "evidence": "The heat conduction governing equation in three dimensions is given as ... where V is the velocity vector, rho is the density of the material, Cp represents the specific heat, T is the temperature, km represents the thermal conductivity."
+    },
+    {
+      "id": "paper_04_eq_003",
+      "page": 44,
+      "section_id": "paper_04_section_05",
+      "latex": "k_m = \\begin{cases} k_o, & T < T_m \\\\ k_o + k', & T \\geq T_m \\end{cases}",
+      "equation_name": "Effective thermal conductivity relation",
+      "kind": "Equation",
+      "computes": "effective_thermal_conductivity",
+      "variables": [
+        {
+          "symbol": "k_m",
+          "meaning": "effective thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "k_o",
+          "meaning": "base thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "k'",
+          "meaning": "additional convection-related conductivity term",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T_m",
+          "meaning": "melting point",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "base_thermal_conductivity",
+        "convection_augmentation",
+        "melting_temperature"
+      ],
+      "outputs": [
+        "effective_thermal_conductivity"
+      ],
+      "assumptions": [
+        "solid_liquid_phase_change"
+      ],
+      "phenomena": [
+        "heat_transfer"
+      ],
+      "evidence": "The thermal conductivity which will compensate the flow of fluid in the molten metal is given as km = ko for T < Tm and ko + k' for T >= Tm."
+    },
+    {
+      "id": "paper_04_eq_004",
+      "page": 44,
+      "section_id": "paper_04_section_05",
+      "latex": "k_n \\frac{\\partial T}{\\partial n} - q + h(T - T_o) + \\sigma \\varepsilon (T^4 - T_o^4) = 0",
+      "equation_name": "Natural thermal boundary condition",
+      "kind": "Equation",
+      "computes": "surface_heat_balance",
+      "variables": [
+        {
+          "symbol": "k_n",
+          "meaning": "surface-normal thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "q",
+          "meaning": "imposed surface heat flux",
+          "type": "BoundaryCondition"
+        },
+        {
+          "symbol": "h",
+          "meaning": "convection heat transfer coefficient",
+          "type": "BoundaryCondition"
+        },
+        {
+          "symbol": "T_o",
+          "meaning": "ambient temperature",
+          "type": "BoundaryCondition"
+        },
+        {
+          "symbol": "\\sigma",
+          "meaning": "Stefan-Boltzmann constant",
+          "type": "PhysicalLaw"
+        },
+        {
+          "symbol": "\\varepsilon",
+          "meaning": "surface emissivity",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "normal_thermal_conductivity",
+        "heat_flux",
+        "convective_heat_transfer_coefficient",
+        "ambient_temperature",
+        "stefan_boltzmann_constant",
+        "surface_emissivity"
+      ],
+      "outputs": [
+        "surface_heat_balance"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "heat_transfer"
+      ],
+      "evidence": "The natural boundary condition is mathematically represented as ... where sigma represents the Stefan-Boltzmann constant, epsilon represents the emissivity, kn is thermal conductivity normal to the surface, q is the imposed heat flux, h is the convection heat transfer coefficient and To is the ambient temperature."
+    },
+    {
+      "id": "paper_04_eq_005",
+      "page": 44,
+      "section_id": "paper_04_section_05",
+      "latex": "T(x, y, z, 0) = T_o",
+      "equation_name": "Initial temperature condition",
+      "kind": "Equation",
+      "computes": "temperature_field",
+      "variables": [
+        {
+          "symbol": "T_o",
+          "meaning": "initial temperature",
+          "type": "BoundaryCondition"
+        }
+      ],
+      "inputs": [
+        "initial_temperature"
+      ],
+      "outputs": [
+        "temperature_field"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "heat_transfer"
+      ],
+      "evidence": "The initial condition is set to be t = 0 for the analysis of transient heat transfer as T(x, y, z, 0) = To."
+    },
+    {
+      "id": "paper_04_eq_006",
+      "page": 45,
+      "section_id": "paper_04_section_06",
+      "latex": "\\varepsilon_x = \\frac{\\partial u}{\\partial x}, \\; \\varepsilon_y = \\frac{\\partial v}{\\partial y}, \\; \\varepsilon_z = \\frac{\\partial w}{\\partial z}",
+      "equation_name": "Normal strain components",
+      "kind": "Equation",
+      "computes": "normal_strain_components",
+      "variables": [
+        {
+          "symbol": "u, v, w",
+          "meaning": "displacements along x, y, and z",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\varepsilon_x, \\varepsilon_y, \\varepsilon_z",
+          "meaning": "normal strain components",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "displacement_field"
+      ],
+      "outputs": [
+        "normal_strain_components"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "elastoplastic_deformation"
+      ],
+      "evidence": "u, v and w represent the displacements along the x, y and z direction. ex, ey and ez represents the normal strains in x, y and z directions respectively."
+    },
+    {
+      "id": "paper_04_eq_007",
+      "page": 45,
+      "section_id": "paper_04_section_06",
+      "latex": "\\gamma_{xy} = \\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}, \\; \\gamma_{yz} = \\frac{\\partial v}{\\partial z} + \\frac{\\partial w}{\\partial y}, \\; \\gamma_{zx} = \\frac{\\partial w}{\\partial x} + \\frac{\\partial u}{\\partial z}",
+      "equation_name": "Shear strain components",
+      "kind": "Equation",
+      "computes": "shear_strain_components",
+      "variables": [
+        {
+          "symbol": "\\gamma_{xy}, \\gamma_{yz}, \\gamma_{zx}",
+          "meaning": "shear strain components",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "displacement_field"
+      ],
+      "outputs": [
+        "shear_strain_components"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "elastoplastic_deformation"
+      ],
+      "evidence": "gxy, gyz and gzx represents the shear strain in xy, yz, and zx planes respectively."
+    },
+    {
+      "id": "paper_04_eq_008",
+      "page": 45,
+      "section_id": "paper_04_section_06",
+      "latex": "\\{d\\varepsilon\\} = \\{d\\varepsilon^t\\} + \\{d\\varepsilon^p\\} + \\{d\\varepsilon^e\\}",
+      "equation_name": "Incremental total strain decomposition",
+      "kind": "Equation",
+      "computes": "total_strain_increment",
+      "variables": [
+        {
+          "symbol": "\\{d\\varepsilon\\}",
+          "meaning": "total strain increment",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\{d\\varepsilon^t\\}",
+          "meaning": "thermal strain increment",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\{d\\varepsilon^p\\}",
+          "meaning": "plastic strain increment",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\{d\\varepsilon^e\\}",
+          "meaning": "elastic strain increment",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "thermal_strain_increment",
+        "plastic_strain_increment",
+        "elastic_strain_increment"
+      ],
+      "outputs": [
+        "total_strain_increment"
+      ],
+      "assumptions": [
+        "isotropic_material"
+      ],
+      "phenomena": [
+        "elastoplastic_deformation"
+      ],
+      "evidence": "The sum of the incremental plastic strain, incremental thermal strain and incremental elastic strain gives the increment of the total strain."
+    },
+    {
+      "id": "paper_04_eq_009",
+      "page": 45,
+      "section_id": "paper_04_section_06",
+      "latex": "\\{d\\sigma\\} = [D_{ep}]\\{d\\varepsilon\\} - [D^e]\\{\\alpha\\}(\\Delta T)",
+      "equation_name": "Incremental stress relation",
+      "kind": "Equation",
+      "computes": "stress_increment",
+      "variables": [
+        {
+          "symbol": "\\{d\\sigma\\}",
+          "meaning": "stress increment",
+          "type": "Variable"
+        },
+        {
+          "symbol": "[D_{ep}]",
+          "meaning": "elastoplastic stiffness matrix",
+          "type": "Model"
+        },
+        {
+          "symbol": "[D^e]",
+          "meaning": "elasticity matrix",
+          "type": "Model"
+        },
+        {
+          "symbol": "\\{\\alpha\\}",
+          "meaning": "thermal expansion vector",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "\\Delta T",
+          "meaning": "temperature increment",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "elastoplastic_stiffness_matrix",
+        "total_strain_increment",
+        "elasticity_matrix",
+        "thermal_expansion_coefficient"
+      ],
+      "outputs": [
+        "stress_increment"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "elastoplastic_deformation"
+      ],
+      "evidence": "The incremental stress can be mathematically represented according to the Prandtl-Reuss flow rule and Von-Mises yield criteria."
+    },
+    {
+      "id": "paper_04_eq_010",
+      "page": 45,
+      "section_id": "paper_04_section_06",
+      "latex": "[D_{ep}] = \\left([D^e] - [D^e]\\left\\{\\frac{\\partial f}{\\partial \\sigma}\\right\\}\\left\\{\\frac{\\partial f}{\\partial \\sigma}\\right\\}^T [D^e] \\frac{1}{3G + E_T}\\right)",
+      "equation_name": "Elastoplastic stiffness matrix",
+      "kind": "Equation",
+      "computes": "elastoplastic_stiffness_matrix",
+      "variables": [
+        {
+          "symbol": "[D_{ep}]",
+          "meaning": "elastoplastic stiffness matrix",
+          "type": "Model"
+        },
+        {
+          "symbol": "[D^e]",
+          "meaning": "elasticity matrix",
+          "type": "Model"
+        },
+        {
+          "symbol": "\\partial f / \\partial \\sigma",
+          "meaning": "yield function gradient",
+          "type": "Variable"
+        },
+        {
+          "symbol": "G",
+          "meaning": "shear modulus",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "E_T",
+          "meaning": "plastic modulus or local slope between stress and plastic strain",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "elasticity_matrix",
+        "yield_function_gradient",
+        "shear_modulus",
+        "plastic_modulus"
+      ],
+      "outputs": [
+        "elastoplastic_stiffness_matrix"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "elastoplastic_deformation"
+      ],
+      "evidence": "where [De] is the elasticity matrix ... ET is the local slope between stress and plastic strain ... G represents the shear modulus."
+    },
+    {
+      "id": "paper_04_eq_011",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "\\nabla \\mathbf{u} = 0",
+      "equation_name": "Mass transport continuity",
+      "kind": "Equation",
+      "computes": "mass_transport_balance",
+      "variables": [
+        {
+          "symbol": "\\mathbf{u}",
+          "meaning": "molten metal flow velocity vector",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "molten_metal_velocity"
+      ],
+      "outputs": [
+        "mass_transport_balance"
+      ],
+      "assumptions": [
+        "incompressible_molten_flow"
+      ],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "The equation to represent the mass transport is nabla u = 0 where u represents the molten metal flow velocity vector."
+    },
+    {
+      "id": "paper_04_eq_012",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "\\frac{\\partial (\\rho C_p T)}{\\partial t} + \\mathbf{u} \\cdot \\nabla (\\rho C_p T) = \\nabla \\cdot (k \\nabla T) + q",
+      "equation_name": "Energy transport equation",
+      "kind": "Equation",
+      "computes": "temperature_field",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "meaning": "mixture density",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "C_p",
+          "meaning": "specific heat capacity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T",
+          "meaning": "temperature",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mathbf{u}",
+          "meaning": "molten metal flow velocity vector",
+          "type": "Variable"
+        },
+        {
+          "symbol": "k",
+          "meaning": "thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "q",
+          "meaning": "heat source term",
+          "type": "BoundaryCondition"
+        }
+      ],
+      "inputs": [
+        "mixture_density",
+        "effective_heat_capacity",
+        "molten_metal_velocity",
+        "mixture_thermal_conductivity",
+        "gaussian_surface_heat_flux"
+      ],
+      "outputs": [
+        "temperature_field"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "The equation for the energy transport is ... where rho is the mixture density, T is the temperature, Cp is the specific heat capacity and k is the thermal conductivity."
+    },
+    {
+      "id": "paper_04_eq_013",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "\\rho = (1 - f_L)\\rho_p + f_L\\rho_L",
+      "equation_name": "Mixture density relation",
+      "kind": "Equation",
+      "computes": "mixture_density",
+      "variables": [
+        {
+          "symbol": "f_L",
+          "meaning": "liquid fraction",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\rho_p",
+          "meaning": "powder layer density",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "\\rho_L",
+          "meaning": "liquid metal density",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "liquid_fraction",
+        "powder_density",
+        "liquid_metal_density"
+      ],
+      "outputs": [
+        "mixture_density"
+      ],
+      "assumptions": [
+        "solid_liquid_phase_change"
+      ],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "During melting in the powder layer, the values of rho, Cp, and k are determined by averaging the values in the liquid and powder phase. rho = (1 - fL) rho_p + fL rho_L."
+    },
+    {
+      "id": "paper_04_eq_014",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "k = (1 - f_L)k_p + f_L k_L",
+      "equation_name": "Mixture thermal conductivity relation",
+      "kind": "Equation",
+      "computes": "mixture_thermal_conductivity",
+      "variables": [
+        {
+          "symbol": "k_p",
+          "meaning": "powder thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "k_L",
+          "meaning": "liquid thermal conductivity",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "liquid_fraction",
+        "powder_thermal_conductivity",
+        "liquid_thermal_conductivity"
+      ],
+      "outputs": [
+        "mixture_thermal_conductivity"
+      ],
+      "assumptions": [
+        "solid_liquid_phase_change"
+      ],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "k = (1 - fL) k_p + fL k_L."
+    },
+    {
+      "id": "paper_04_eq_015",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "C_p = \\frac{1}{\\rho}\\left\\{(1 - f_L)\\rho_p C_{pS} + f_L \\rho_L C_{pL}\\right\\} + \\frac{L\\,\\partial \\alpha_m}{\\partial T}",
+      "equation_name": "Effective heat capacity with phase change",
+      "kind": "Equation",
+      "computes": "effective_heat_capacity",
+      "variables": [
+        {
+          "symbol": "C_{pS}",
+          "meaning": "specific heat of solid powder",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "C_{pL}",
+          "meaning": "specific heat of liquid metal",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "L",
+          "meaning": "latent heat of phase change",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "\\alpha_m",
+          "meaning": "mass fraction",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "mixture_density",
+        "liquid_fraction",
+        "powder_density",
+        "solid_powder_heat_capacity",
+        "liquid_metal_density",
+        "liquid_metal_heat_capacity",
+        "latent_heat_of_phase_change",
+        "mass_fraction"
+      ],
+      "outputs": [
+        "effective_heat_capacity"
+      ],
+      "assumptions": [
+        "solid_liquid_phase_change"
+      ],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "The eq. (15) approximates the effective specific heat capacity of the powder layer considering the solid-liquid phase change."
+    },
+    {
+      "id": "paper_04_eq_016",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "\\alpha_m = \\frac{1}{2}\\left(\\frac{f_L\\rho_L - (1 - f_L)\\rho_p}{f_L\\rho_L + (1 - f_L)\\rho_p}\\right)",
+      "equation_name": "Mass fraction relation",
+      "kind": "Equation",
+      "computes": "mass_fraction",
+      "variables": [
+        {
+          "symbol": "\\alpha_m",
+          "meaning": "mass fraction",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "liquid_fraction",
+        "powder_density",
+        "liquid_metal_density"
+      ],
+      "outputs": [
+        "mass_fraction"
+      ],
+      "assumptions": [
+        "solid_liquid_phase_change"
+      ],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "alpha_m is the mass fraction given as ..."
+    },
+    {
+      "id": "paper_04_eq_017",
+      "page": 45,
+      "section_id": "paper_04_section_07",
+      "latex": "f_L = \\begin{cases} 0, & T < T_S \\\\ \\frac{T - T_S}{T_L - T_S}, & T_S \\leq T \\leq T_L \\\\ 1, & T > T_L \\end{cases}",
+      "equation_name": "Liquid fraction relation",
+      "kind": "Equation",
+      "computes": "liquid_fraction",
+      "variables": [
+        {
+          "symbol": "T_S",
+          "meaning": "solidus temperature",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T_L",
+          "meaning": "liquidus temperature",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "temperature_field",
+        "solidus_temperature",
+        "liquidus_temperature"
+      ],
+      "outputs": [
+        "liquid_fraction"
+      ],
+      "assumptions": [
+        "solid_liquid_phase_change"
+      ],
+      "phenomena": [
+        "thermo_fluid_transport"
+      ],
+      "evidence": "The liquid fraction fL is calculated as 0 for T < TS, (T - TS)/(TL - TS) for TS <= T <= TL, and 1 for T > TL."
+    },
+    {
+      "id": "paper_04_eq_018",
+      "page": 45,
+      "section_id": "paper_04_section_08",
+      "latex": "q = \\frac{2AP}{\\pi R^2} \\exp\\left(-\\frac{2r^2}{R^2}\\right)",
+      "equation_name": "Gaussian laser heat source",
+      "kind": "Equation",
+      "computes": "gaussian_surface_heat_flux",
+      "variables": [
+        {
+          "symbol": "A",
+          "meaning": "laser energy absorptance of material",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "P",
+          "meaning": "laser power",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "r",
+          "meaning": "radial distance from a point on the powder bed surface to the center of the laser spot",
+          "type": "Variable"
+        },
+        {
+          "symbol": "R",
+          "meaning": "effective laser radius",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "laser_absorptance",
+        "laser_power",
+        "radial_distance",
+        "effective_laser_radius"
+      ],
+      "outputs": [
+        "gaussian_surface_heat_flux"
+      ],
+      "assumptions": [
+        "gaussian_heat_source"
+      ],
+      "phenomena": [
+        "laser_energy_absorption"
+      ],
+      "evidence": "LPBF process typically uses laser as a heat source to melt the powders ... laser energy hence is modelled generally according to the Gaussian distribution and its equation is given as q = 2AP/(pi R^2) exp(-2r^2/R^2)."
+    }
   ],
   "entities": [
-    {"name": "Three-dimensional heat conduction equation", "type": "Equation", "description": "Transient thermal balance", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "Thermofluid energy transport", "type": "Equation", "description": "Powder/liquid energy conservation", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"name": "Gaussian laser heat source", "type": "Model", "description": "Radial Gaussian flux", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "thermal conductivity", "type": "MaterialProperty", "description": "Conductivity k", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "material density", "type": "MaterialProperty", "description": "Density rho", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "specific heat capacity", "type": "MaterialProperty", "description": "Heat capacity Cp", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "heat source velocity", "type": "ProcessParameter", "description": "Velocity V", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "molten metal velocity", "type": "Variable", "description": "Flow velocity u", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"name": "laser power", "type": "ProcessParameter", "description": "Power P", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "laser absorptance", "type": "MaterialProperty", "description": "Absorptance A", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "beam radius", "type": "ProcessParameter", "description": "Effective radius R", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "radial distance", "type": "Variable", "description": "Distance r from spot center", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "laser heat source", "type": "Variable", "description": "Heat input q", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "temperature field", "type": "PerformanceMetric", "description": "Temperature history", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "phase-averaged thermophysical properties", "type": "Assumption", "description": "Mixture properties averaged by liquid fraction", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"name": "Gaussian beam profile", "type": "Assumption", "description": "Laser intensity follows Gaussian distribution", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"name": "heat conduction", "type": "Phenomenon", "description": "Conductive heat flow", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"name": "energy transport", "type": "Phenomenon", "description": "Advective and conductive energy transport", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"name": "melting and solidification", "type": "Phenomenon", "description": "Solid-liquid phase change", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"name": "laser absorption", "type": "Phenomenon", "description": "Absorbed Gaussian laser energy", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"}
+    {
+      "name": "laser_power",
+      "node_name": "Laser Power",
+      "type": "ProcessParameter",
+      "description": "Laser power input used in LPBF processing and Gaussian heat-source modeling.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "name": "scan_speed",
+      "node_name": "Scan Speed",
+      "type": "ProcessParameter",
+      "description": "Laser scanning speed used in the laser energy density relation.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "name": "hatch_spacing",
+      "node_name": "Hatch Spacing",
+      "type": "ProcessParameter",
+      "description": "Spacing between adjacent scan tracks in LPBF.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "name": "layer_thickness",
+      "node_name": "Layer Thickness",
+      "type": "ProcessParameter",
+      "description": "Powder layer thickness used in the laser energy density expression.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "name": "laser_energy_density",
+      "node_name": "Laser Energy Density",
+      "type": "ProcessParameter",
+      "description": "Combined process parameter computed from power, scan speed, hatch spacing, and layer thickness.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "name": "lpbf_densification",
+      "node_name": "LPBF Densification",
+      "type": "Phenomenon",
+      "description": "Densification behavior of LPBF parts influenced by laser energy density.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_02"
+    },
+    {
+      "name": "heat_transfer",
+      "node_name": "Heat Transfer",
+      "type": "PhysicalLaw",
+      "description": "Thermal transport by conduction, convection, and radiation during LPBF modeling.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "temperature_field",
+      "node_name": "Temperature Field",
+      "type": "Variable",
+      "description": "Transient temperature distribution in the deposited material and powder bed.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "velocity_vector",
+      "node_name": "Velocity Vector",
+      "type": "Variable",
+      "description": "Velocity term used in the transient heat transfer equation.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "effective_thermal_conductivity",
+      "node_name": "Effective Thermal Conductivity",
+      "type": "MaterialProperty",
+      "description": "Thermal conductivity term used in heat-transfer analysis and adjusted above melting temperature.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "material_density",
+      "node_name": "Material Density",
+      "type": "MaterialProperty",
+      "description": "Density term used in the heat conduction equation.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "specific_heat_capacity",
+      "node_name": "Specific Heat Capacity",
+      "type": "MaterialProperty",
+      "description": "Specific heat term used in transient heat transfer.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "base_thermal_conductivity",
+      "node_name": "Base Thermal Conductivity",
+      "type": "MaterialProperty",
+      "description": "Baseline conductivity k_o used below and above melting.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "convection_augmentation",
+      "node_name": "Convection Augmentation Term",
+      "type": "MaterialProperty",
+      "description": "Additional conductivity term k' introduced to compensate molten flow effects.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "melting_temperature",
+      "node_name": "Melting Temperature",
+      "type": "MaterialProperty",
+      "description": "Melting-point threshold used in the piecewise conductivity model.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "heat_flux",
+      "node_name": "Imposed Heat Flux",
+      "type": "BoundaryCondition",
+      "description": "Imposed heat flux at the surface in the natural thermal boundary condition.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "convective_heat_transfer_coefficient",
+      "node_name": "Convective Heat Transfer Coefficient",
+      "type": "BoundaryCondition",
+      "description": "Convective exchange coefficient in the thermal boundary condition.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "ambient_temperature",
+      "node_name": "Ambient Temperature",
+      "type": "BoundaryCondition",
+      "description": "Ambient or surroundings temperature used in boundary and initial conditions.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "stefan_boltzmann_constant",
+      "node_name": "Stefan-Boltzmann Constant",
+      "type": "PhysicalLaw",
+      "description": "Radiative heat-transfer constant appearing in the boundary condition.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "surface_emissivity",
+      "node_name": "Surface Emissivity",
+      "type": "MaterialProperty",
+      "description": "Surface emissivity used in the radiative boundary term.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "normal_thermal_conductivity",
+      "node_name": "Normal Thermal Conductivity",
+      "type": "MaterialProperty",
+      "description": "Thermal conductivity normal to the surface in the boundary condition.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "surface_heat_balance",
+      "node_name": "Surface Heat Balance",
+      "type": "BoundaryCondition",
+      "description": "Boundary-condition balance between conduction, imposed flux, convection, and radiation.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "initial_temperature",
+      "node_name": "Initial Temperature",
+      "type": "BoundaryCondition",
+      "description": "Initial temperature value assigned at the start of transient heat transfer.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "name": "displacement_field",
+      "node_name": "Displacement Field",
+      "type": "Variable",
+      "description": "Displacements u, v, and w along the x, y, and z directions.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "normal_strain_components",
+      "node_name": "Normal Strain Components",
+      "type": "Variable",
+      "description": "Normal strain terms ex, ey, and ez derived from displacement gradients.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "shear_strain_components",
+      "node_name": "Shear Strain Components",
+      "type": "Variable",
+      "description": "Shear strain terms gxy, gyz, and gzx derived from displacement gradients.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "thermal_strain_increment",
+      "node_name": "Thermal Strain Increment",
+      "type": "Variable",
+      "description": "Incremental strain contribution from thermal loading.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "plastic_strain_increment",
+      "node_name": "Plastic Strain Increment",
+      "type": "Variable",
+      "description": "Incremental plastic strain contribution in mechanical analysis.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "elastic_strain_increment",
+      "node_name": "Elastic Strain Increment",
+      "type": "Variable",
+      "description": "Incremental elastic strain contribution in mechanical analysis.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "total_strain_increment",
+      "node_name": "Total Strain Increment",
+      "type": "Variable",
+      "description": "Total incremental strain obtained by summing thermal, plastic, and elastic parts.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "stress_increment",
+      "node_name": "Stress Increment",
+      "type": "Variable",
+      "description": "Incremental stress computed from elastoplastic stiffness, strain increment, and thermal loading.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "elastoplastic_stiffness_matrix",
+      "node_name": "Elastoplastic Stiffness Matrix",
+      "type": "Model",
+      "description": "Constitutive matrix used in the incremental stress relation.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "elasticity_matrix",
+      "node_name": "Elasticity Matrix",
+      "type": "Model",
+      "description": "Elastic constitutive matrix appearing in the elastoplastic stiffness definition.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "yield_function_gradient",
+      "node_name": "Yield Function Gradient",
+      "type": "Variable",
+      "description": "Gradient of the yield function with respect to stress.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "shear_modulus",
+      "node_name": "Shear Modulus",
+      "type": "MaterialProperty",
+      "description": "Material shear modulus G used in the elastoplastic stiffness expression.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "plastic_modulus",
+      "node_name": "Plastic Modulus",
+      "type": "MaterialProperty",
+      "description": "Local slope ET between stress and plastic strain.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "thermal_expansion_coefficient",
+      "node_name": "Thermal Expansion Coefficient",
+      "type": "MaterialProperty",
+      "description": "Thermal expansion vector or coefficient used in the stress increment relation.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "elastoplastic_deformation",
+      "node_name": "Elastoplastic Deformation",
+      "type": "Phenomenon",
+      "description": "Mechanical response described through strain-displacement and constitutive relations.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "isotropic_material",
+      "node_name": "Isotropic Material Assumption",
+      "type": "Assumption",
+      "description": "Thermal strains are considered equal in three directions by assuming isotropic material behavior.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "name": "molten_metal_velocity",
+      "node_name": "Molten Metal Velocity",
+      "type": "Variable",
+      "description": "Flow velocity vector in the thermo-fluid transport equations.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "mass_transport_balance",
+      "node_name": "Mass Transport Balance",
+      "type": "BoundaryCondition",
+      "description": "Continuity relation for molten-metal flow in the thermo-fluid model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "mixture_density",
+      "node_name": "Mixture Density",
+      "type": "MaterialProperty",
+      "description": "Effective density of the powder-liquid mixture during phase change.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "powder_density",
+      "node_name": "Powder Density",
+      "type": "MaterialProperty",
+      "description": "Density of the powder layer in the thermo-fluid phase-mixture model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "liquid_metal_density",
+      "node_name": "Liquid Metal Density",
+      "type": "MaterialProperty",
+      "description": "Density of the liquid metal phase in the thermo-fluid model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "mixture_thermal_conductivity",
+      "node_name": "Mixture Thermal Conductivity",
+      "type": "MaterialProperty",
+      "description": "Effective conductivity of the powder-liquid mixture.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "powder_thermal_conductivity",
+      "node_name": "Powder Thermal Conductivity",
+      "type": "MaterialProperty",
+      "description": "Thermal conductivity of the powder phase.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "liquid_thermal_conductivity",
+      "node_name": "Liquid Thermal Conductivity",
+      "type": "MaterialProperty",
+      "description": "Thermal conductivity of the liquid metal phase.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "effective_heat_capacity",
+      "node_name": "Effective Heat Capacity",
+      "type": "MaterialProperty",
+      "description": "Effective heat capacity accounting for latent heat during solid-liquid phase change.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "solid_powder_heat_capacity",
+      "node_name": "Solid Powder Heat Capacity",
+      "type": "MaterialProperty",
+      "description": "Specific heat of solid powder used in the effective heat-capacity model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "liquid_metal_heat_capacity",
+      "node_name": "Liquid Metal Heat Capacity",
+      "type": "MaterialProperty",
+      "description": "Specific heat of liquid metal used in the effective heat-capacity model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "latent_heat_of_phase_change",
+      "node_name": "Latent Heat of Phase Change",
+      "type": "MaterialProperty",
+      "description": "Latent heat term L used in the effective heat-capacity model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "mass_fraction",
+      "node_name": "Mass Fraction",
+      "type": "Variable",
+      "description": "Phase-mixture mass fraction term used in the thermo-fluid heat-capacity relation.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "liquid_fraction",
+      "node_name": "Liquid Fraction",
+      "type": "Variable",
+      "description": "Liquid phase fraction defined between solidus and liquidus temperatures.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "solidus_temperature",
+      "node_name": "Solidus Temperature",
+      "type": "MaterialProperty",
+      "description": "Lower temperature threshold for the solid-liquid transition.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "liquidus_temperature",
+      "node_name": "Liquidus Temperature",
+      "type": "MaterialProperty",
+      "description": "Upper temperature threshold for the solid-liquid transition.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "solid_liquid_phase_change",
+      "node_name": "Solid-Liquid Phase Change Assumption",
+      "type": "Assumption",
+      "description": "Mixture properties are averaged across powder and liquid phases during melting and solidification.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "incompressible_molten_flow",
+      "node_name": "Incompressible Molten Flow Assumption",
+      "type": "Assumption",
+      "description": "Mass transport is modeled with a zero-divergence continuity equation.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "thermo_fluid_transport",
+      "node_name": "Thermo-Fluid Transport",
+      "type": "Phenomenon",
+      "description": "Coupled mass, momentum, and energy transport in powder and molten domains.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "name": "gaussian_surface_heat_flux",
+      "node_name": "Gaussian Surface Heat Flux",
+      "type": "Variable",
+      "description": "Gaussian laser heat-source intensity applied on the powder bed surface.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "name": "laser_absorptance",
+      "node_name": "Laser Absorptance",
+      "type": "MaterialProperty",
+      "description": "Material absorptance factor A in the Gaussian heat-source model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "name": "radial_distance",
+      "node_name": "Radial Distance",
+      "type": "Variable",
+      "description": "Distance from a surface point to the center of the laser spot.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "name": "effective_laser_radius",
+      "node_name": "Effective Laser Radius",
+      "type": "ProcessParameter",
+      "description": "Effective radius of the laser spot in the Gaussian heat-source model.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "name": "gaussian_heat_source",
+      "node_name": "Gaussian Heat Source Assumption",
+      "type": "Assumption",
+      "description": "Laser energy input is modeled with a Gaussian spatial distribution centered on the laser spot.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "name": "laser_energy_absorption",
+      "node_name": "Laser Energy Absorption",
+      "type": "Phenomenon",
+      "description": "Energy deposition from the laser into the powder bed as a Gaussian heat source.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    }
   ],
   "triples": [
-    {"source": "Three-dimensional heat conduction equation", "source_type": "Equation", "relation": "has_input", "target": "thermal conductivity", "target_type": "MaterialProperty", "evidence": "km represents thermal conductivity.", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"source": "Three-dimensional heat conduction equation", "source_type": "Equation", "relation": "has_input", "target": "heat source velocity", "target_type": "ProcessParameter", "evidence": "V is the velocity vector.", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"source": "Three-dimensional heat conduction equation", "source_type": "Equation", "relation": "has_output", "target": "temperature field", "target_type": "PerformanceMetric", "evidence": "Transient analysis determines temperature history at each point.", "paper_id": "paper_04", "page": 44, "section_id": "paper_04_section_thermal"},
-    {"source": "Thermofluid energy transport", "source_type": "Equation", "relation": "has_input", "target": "molten metal velocity", "target_type": "Variable", "evidence": "u represents the molten metal flow velocity vector.", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"source": "Thermofluid energy transport", "source_type": "Equation", "relation": "requires_assumption", "target": "phase-averaged thermophysical properties", "target_type": "Assumption", "evidence": "rho, Cp, and k are determined by averaging liquid and powder phase values.", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_fluid"},
-    {"source": "Gaussian laser heat source", "source_type": "Model", "relation": "has_input", "target": "laser power", "target_type": "ProcessParameter", "evidence": "P is laser power.", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"source": "Gaussian laser heat source", "source_type": "Model", "relation": "has_input", "target": "laser absorptance", "target_type": "MaterialProperty", "evidence": "A is laser energy absorptance.", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"source": "Gaussian laser heat source", "source_type": "Model", "relation": "has_output", "target": "laser heat source", "target_type": "Variable", "evidence": "q is the Gaussian laser heat input.", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"},
-    {"source": "Gaussian laser heat source", "source_type": "Model", "relation": "requires_assumption", "target": "Gaussian beam profile", "target_type": "Assumption", "evidence": "Laser energy is modeled according to Gaussian distribution.", "paper_id": "paper_04", "page": 45, "section_id": "paper_04_section_laser"}
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "The individual parameters of laser power (P), scan speed (u), hatch spacing (h) and layer thickness (d) can be combined to form a single equation.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "The individual parameters of laser power (P), scan speed (u), hatch spacing (h) and layer thickness (d) can be combined to form a single equation.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "laser_energy_density",
+      "target_type": "ProcessParameter",
+      "evidence": "where, e is nothing but the laser energy density.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "source": "laser_energy_density",
+      "source_type": "ProcessParameter",
+      "relation": "influences",
+      "target": "lpbf_densification",
+      "target_type": "Phenomenon",
+      "evidence": "The variation in the parameter of laser energy density ... influences the densification of the part fabricated through LPBF.",
+      "paper_id": "paper_04",
+      "page": 18,
+      "section_id": "paper_04_section_03"
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "temperature_field",
+      "target_type": "Variable",
+      "evidence": "The transient thermal analysis must determine the temperature history at each specific point of the deposited material over the substrate and across the powder bed.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "effective_thermal_conductivity",
+      "target_type": "MaterialProperty",
+      "evidence": "km represents the thermal conductivity.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "source": "paper_04_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "effective_thermal_conductivity",
+      "target_type": "MaterialProperty",
+      "evidence": "The thermal conductivity which will compensate the flow of fluid in the molten metal is given as km = ...",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "source": "paper_04_eq_004",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "surface_heat_balance",
+      "target_type": "BoundaryCondition",
+      "evidence": "The natural boundary condition is mathematically represented as ...",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "source": "paper_04_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "initial_temperature",
+      "target_type": "BoundaryCondition",
+      "evidence": "The initial condition is set to be t = 0 ... T(x, y, z, 0) = To.",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_05"
+    },
+    {
+      "source": "paper_04_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "displacement_field",
+      "target_type": "Variable",
+      "evidence": "u, v and w represent the displacements along the x, y and z direction.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_006",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "normal_strain_components",
+      "target_type": "Variable",
+      "evidence": "ex, ey and ez represents the normal strains in x, y and z directions respectively.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_007",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "shear_strain_components",
+      "target_type": "Variable",
+      "evidence": "gxy, gyz and gzx represents the shear strain in xy, yz, and zx planes respectively.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_008",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "total_strain_increment",
+      "target_type": "Variable",
+      "evidence": "The sum of the incremental plastic strain, incremental thermal strain and incremental elastic strain gives the increment of the total strain.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_008",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "isotropic_material",
+      "target_type": "Assumption",
+      "evidence": "The thermal strains are considered to be equal in three directions considering isotropic material.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_009",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "stress_increment",
+      "target_type": "Variable",
+      "evidence": "The incremental stress can be mathematically represented according to the Prandtl-Reuss flow rule and Von-Mises yield criteria.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_010",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "elastoplastic_stiffness_matrix",
+      "target_type": "Model",
+      "evidence": "where [De] is the elasticity matrix ... ET is the local slope between stress and plastic strain ... G represents the shear modulus.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_06"
+    },
+    {
+      "source": "paper_04_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "molten_metal_velocity",
+      "target_type": "Variable",
+      "evidence": "where u represents the molten metal flow velocity vector.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_011",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "incompressible_molten_flow",
+      "target_type": "Assumption",
+      "evidence": "The equation to represent the mass transport is nabla u = 0.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "gaussian_surface_heat_flux",
+      "target_type": "Variable",
+      "evidence": "The equation for the energy transport is ... + q.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_013",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "mixture_density",
+      "target_type": "MaterialProperty",
+      "evidence": "rho = (1 - fL) rho_p + fL rho_L.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_014",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "mixture_thermal_conductivity",
+      "target_type": "MaterialProperty",
+      "evidence": "k = (1 - fL) k_p + fL k_L.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_015",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "effective_heat_capacity",
+      "target_type": "MaterialProperty",
+      "evidence": "The eq. (15) approximates the effective specific heat capacity of the powder layer considering the solid-liquid phase change.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_016",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "mass_fraction",
+      "target_type": "Variable",
+      "evidence": "alpha_m is the mass fraction given as ...",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_017",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "liquid_fraction",
+      "target_type": "Variable",
+      "evidence": "The liquid fraction fL is calculated as 0 for T < TS, (T - TS)/(TL - TS) for TS <= T <= TL, and 1 for T > TL.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_017",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "solid_liquid_phase_change",
+      "target_type": "Assumption",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures of the material.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    },
+    {
+      "source": "paper_04_eq_018",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "gaussian_surface_heat_flux",
+      "target_type": "Variable",
+      "evidence": "laser energy hence is modelled generally according to the Gaussian distribution and its equation is given as q = 2AP/(pi R^2) exp(-2r^2/R^2).",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "source": "paper_04_eq_018",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "gaussian_heat_source",
+      "target_type": "Assumption",
+      "evidence": "LPBF process typically uses laser as a heat source to melt the powders ... the laser energy hence is modelled generally according to the Gaussian distribution.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_08"
+    },
+    {
+      "source": "gaussian_surface_heat_flux",
+      "source_type": "Variable",
+      "relation": "related_to",
+      "target": "temperature_field",
+      "target_type": "Variable",
+      "evidence": "The equation for the energy transport is ... = nabla.(k nabla T) + q.",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_07"
+    }
   ]
 }

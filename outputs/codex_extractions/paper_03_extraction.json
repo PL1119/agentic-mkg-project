@@ -1,32 +1,1458 @@
 {
   "paper_id": "paper_03",
-  "markdown": "SPH simulation of LPBF melt-pool geometry, emphasizing recoil pressure, thermocapillary flow, and linear energy density.",
-  "sections": [{"id": "paper_03_section_model", "name": "2. Numerical method", "pages": [2, 3]}, {"id": "paper_03_section_results", "name": "3. Results and discussion", "pages": [3, 4, 5, 6]}],
+  "markdown": "# Effect of Process Parameters on Melt Pool Geometry in Laser Powder Bed Fusion of Metals: A Numerical Investigation\n\nThis paper studies single-track LPBF of Inconel 718 with a 3D smoothed particle hydrodynamics (SPH) model. The governing mass, momentum, and energy balances are combined with a Beer-Lambert volumetric laser heat source, a simplified equation of state, Marangoni surface tension, and evaporation-induced recoil pressure.\n\nThe main process parameters are laser power `P`, scan speed `v`, and linear energy density `LED = P/v`. Reported results show that increasing laser power increases melt pool width and depth, increasing scan speed decreases melt pool dimensions, and laser power has a stronger effect than scan speed. Recoil pressure produces a wider and deeper melt pool, and a fitted relation is provided for final solidified track width as a function of LED.",
+  "sections": [
+    {
+      "id": "paper_03_section_01",
+      "name": "Introduction",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "paper_03_section_02",
+      "name": "Methodology",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "paper_03_section_03",
+      "name": "Results and discussion",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "paper_03_section_04",
+      "name": "Effect of recoil pressure",
+      "pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "paper_03_section_05",
+      "name": "Effect of linear energy density",
+      "pages": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "paper_03_section_06",
+      "name": "Conclusion",
+      "pages": [
+        6
+      ]
+    }
+  ],
   "equations": [
-    {"id": "paper_03_eq_001", "page": 3, "section_id": "paper_03_section_model", "latex": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i", "name": "Evaporation recoil force", "kind": "Model", "computes": "Recoil force per unit particle mass", "variables": [{"symbol": "p_hat(T)", "meaning": "temperature-dependent recoil pressure", "type": "Variable"}, {"symbol": "A_i", "meaning": "particle surface area", "type": "Variable"}], "inputs": ["surface temperature", "particle surface area", "surface normal"], "outputs": ["evaporation recoil force"], "assumptions": ["surface particle exposed to evaporation"], "phenomena": ["recoil pressure", "keyhole formation"], "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation."},
-    {"id": "paper_03_eq_002", "page": 3, "section_id": "paper_03_section_model", "latex": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]", "name": "Temperature-dependent recoil pressure", "kind": "Equation", "computes": "Surface recoil pressure", "variables": [{"symbol": "T", "meaning": "surface temperature", "type": "Variable"}, {"symbol": "T_v", "meaning": "boiling temperature", "type": "Variable"}], "inputs": ["surface temperature", "boiling temperature", "enthalpy of evaporation", "ambient pressure"], "outputs": ["recoil pressure"], "assumptions": [], "phenomena": ["metal evaporation", "recoil pressure"], "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."}
+    {
+      "id": "paper_03_eq_001",
+      "page": 2,
+      "section_id": "paper_03_section_02",
+      "latex": "\\dot{\\rho} = -\\rho \\, \\nabla \\cdot \\mathbf{v}",
+      "equation_name": "Mass conservation law",
+      "kind": "Equation",
+      "computes": "density",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "meaning": "density",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mathbf{v}",
+          "meaning": "velocity",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "density",
+        "velocity"
+      ],
+      "outputs": [
+        "density"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The equations governing the LPBF process consist of the mass, momentum, and energy conservation laws given by: rho dot = - rho nabla dot v."
+    },
+    {
+      "id": "paper_03_eq_002",
+      "page": 2,
+      "section_id": "paper_03_section_02",
+      "latex": "\\rho \\, \\dot{\\mathbf{v}} = -\\nabla p \\, \\mathbf{I} + \\mu \\, \\nabla^2 \\mathbf{v} + \\rho \\, \\mathbf{g} + \\mathbf{b}",
+      "equation_name": "Momentum conservation law",
+      "kind": "Equation",
+      "computes": "velocity",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "meaning": "density",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mathbf{v}",
+          "meaning": "velocity",
+          "type": "Variable"
+        },
+        {
+          "symbol": "p",
+          "meaning": "pressure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mu",
+          "meaning": "dynamic viscosity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "\\mathbf{g}",
+          "meaning": "gravitational acceleration",
+          "type": "BoundaryCondition"
+        },
+        {
+          "symbol": "\\mathbf{b}",
+          "meaning": "volumetric body forces",
+          "type": "BoundaryCondition"
+        }
+      ],
+      "inputs": [
+        "density",
+        "pressure",
+        "velocity",
+        "dynamic_viscosity",
+        "gravity",
+        "body_force",
+        "recoil_pressure"
+      ],
+      "outputs": [
+        "velocity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "marangoni_surface_tension",
+        "recoil_pressure"
+      ],
+      "evidence": "rho v dot = - grad p I + mu grad^2 v + rho g + b."
+    },
+    {
+      "id": "paper_03_eq_003",
+      "page": 2,
+      "section_id": "paper_03_section_02",
+      "latex": "\\rho \\, c_p \\, \\dot{T} = \\tau : \\nabla \\mathbf{v} + \\nabla \\cdot (k \\nabla T) + Q_l",
+      "equation_name": "Energy conservation law",
+      "kind": "Equation",
+      "computes": "temperature",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "meaning": "density",
+          "type": "Variable"
+        },
+        {
+          "symbol": "c_p",
+          "meaning": "specific heat capacity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T",
+          "meaning": "temperature",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\tau",
+          "meaning": "shear stress tensor",
+          "type": "Variable"
+        },
+        {
+          "symbol": "k",
+          "meaning": "thermal conductivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "Q_l",
+          "meaning": "laser heat source term",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "density",
+        "specific_heat_capacity",
+        "velocity",
+        "thermal_conductivity",
+        "laser_heat_input"
+      ],
+      "outputs": [
+        "temperature"
+      ],
+      "assumptions": [
+        "beer_lambert_volumetric_heat_source"
+      ],
+      "phenomena": [
+        "heat_transfer"
+      ],
+      "evidence": "rho cp T dot = tau : grad v + div(k grad T) + Q_l."
+    },
+    {
+      "id": "paper_03_eq_004",
+      "page": 2,
+      "section_id": "paper_03_section_02",
+      "latex": "p = c_0^2 (\\rho - \\rho_0)",
+      "equation_name": "Simplified equation of state",
+      "kind": "Equation",
+      "computes": "pressure",
+      "variables": [
+        {
+          "symbol": "p",
+          "meaning": "pressure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "c_0",
+          "meaning": "artificial speed of sound",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "density",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\rho_0",
+          "meaning": "reference density",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "density",
+        "reference_density",
+        "artificial_speed_of_sound"
+      ],
+      "outputs": [
+        "pressure"
+      ],
+      "assumptions": [
+        "simplified_equation_of_state"
+      ],
+      "phenomena": [],
+      "evidence": "Also, a simplified equation of state as: p = c_0^2 (rho - rho_0) is taken to link the pressure with the density and to maintain the incompressibility condition."
+    },
+    {
+      "id": "paper_03_eq_005",
+      "page": 3,
+      "section_id": "paper_03_section_02",
+      "latex": "\\langle \\dot{\\rho}_i \\rangle \\approx \\rho_i \\sum_j \\left( \\mathbf{v}_{ij} + 2 \\delta h c_0 \\frac{\\bar{\\rho}_{ij} \\mathbf{r}_{ij}}{|\\mathbf{r}_i - \\mathbf{r}_j|^2 + \\eta^2} \\right) \\cdot \\nabla W_{ij} \\, V_j",
+      "equation_name": "SPH semi-discrete mass balance",
+      "kind": "Equation",
+      "computes": "density",
+      "variables": [
+        {
+          "symbol": "\\rho_i",
+          "meaning": "particle density",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mathbf{v}_{ij}",
+          "meaning": "relative particle velocity",
+          "type": "Variable"
+        },
+        {
+          "symbol": "W_{ij}",
+          "meaning": "SPH kernel",
+          "type": "Model"
+        },
+        {
+          "symbol": "h",
+          "meaning": "smoothing length",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "density",
+        "velocity",
+        "smoothing_length",
+        "wendland_quintic_kernel"
+      ],
+      "outputs": [
+        "density"
+      ],
+      "assumptions": [
+        "delta_sph_smoothing"
+      ],
+      "phenomena": [],
+      "evidence": "By applying the SPH approximations to the differential operators listed in Eqs. (1)-(3), a semi-discretized set of equations can be written for particle i as ..."
+    },
+    {
+      "id": "paper_03_eq_006",
+      "page": 3,
+      "section_id": "paper_03_section_02",
+      "latex": "\\langle \\dot{\\mathbf{v}}_i \\rangle \\approx \\sum_j -\\frac{1}{\\rho_i} \\left( \\frac{p_j}{\\Gamma_i} + \\frac{p_i}{\\Gamma_j} \\right) \\nabla W_{ij} V_j + \\sum_j \\frac{1}{\\rho_i} \\left( \\frac{2 \\mu_i \\mu_j}{\\mu_i + \\mu_j} \\right) \\pi_{ij} \\nabla W_{ij} V_j + \\mathbf{g} + \\frac{1}{\\rho_i} \\mathbf{b}_i",
+      "equation_name": "SPH semi-discrete momentum balance",
+      "kind": "Equation",
+      "computes": "velocity",
+      "variables": [
+        {
+          "symbol": "\\mathbf{v}_i",
+          "meaning": "particle velocity",
+          "type": "Variable"
+        },
+        {
+          "symbol": "p_i",
+          "meaning": "particle pressure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mu_i",
+          "meaning": "particle viscosity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "\\Gamma_i",
+          "meaning": "renormalization coefficient",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "pressure",
+        "density",
+        "dynamic_viscosity",
+        "gravity",
+        "body_force",
+        "recoil_pressure",
+        "marangoni_surface_tension"
+      ],
+      "outputs": [
+        "velocity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "marangoni_surface_tension",
+        "recoil_pressure"
+      ],
+      "evidence": "The current implementation additionally improves our previous 2D work by including a recoil pressure term in the SPH momentum equation."
+    },
+    {
+      "id": "paper_03_eq_007",
+      "page": 3,
+      "section_id": "paper_03_section_02",
+      "latex": "\\langle \\dot{T}_i \\rangle \\approx \\sum_j \\frac{1}{c_p \\rho_i} \\left( \\frac{\\mu_i \\mu_j}{\\mu_i + \\mu_j} \\right) \\frac{m_i}{\\rho_j} \\pi_{ij} \\, \\mathbf{v}_{ji} \\cdot \\nabla W_{ij} + \\sum_j \\frac{1}{c_p \\rho_i} \\left( \\frac{4 k_i k_j}{k_i + k_j} \\right) \\frac{m_i}{\\rho_j} T_{ij} \\frac{\\mathbf{r}_{ij}}{|\\mathbf{r}_i - \\mathbf{r}_j|^2 + \\eta^2} \\cdot \\nabla W_{ij}",
+      "equation_name": "SPH semi-discrete energy balance",
+      "kind": "Equation",
+      "computes": "temperature",
+      "variables": [
+        {
+          "symbol": "T_i",
+          "meaning": "particle temperature",
+          "type": "Variable"
+        },
+        {
+          "symbol": "c_p",
+          "meaning": "specific heat capacity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "k_i",
+          "meaning": "particle thermal conductivity",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "temperature",
+        "specific_heat_capacity",
+        "thermal_conductivity",
+        "dynamic_viscosity",
+        "velocity"
+      ],
+      "outputs": [
+        "temperature"
+      ],
+      "assumptions": [
+        "cleary_multiphase_heat_transfer_discretization"
+      ],
+      "phenomena": [
+        "heat_transfer"
+      ],
+      "evidence": "Please note that an adaptation of Cleary's multi-phase SPH scheme has been used for discretizing the Laplace operator in the heat transfer equation."
+    },
+    {
+      "id": "paper_03_eq_008",
+      "page": 3,
+      "section_id": "paper_03_section_02",
+      "latex": "\\mathbf{F}_i^{\\mathrm{evap}} = -\\frac{1}{m_i} \\, \\hat{p}_i(T) \\, A_i \\, \\mathbf{n}_i",
+      "equation_name": "Recoil pressure force per unit mass",
+      "kind": "Equation",
+      "computes": "recoil_pressure",
+      "variables": [
+        {
+          "symbol": "\\mathbf{F}_i^{\\mathrm{evap}}",
+          "meaning": "evaporation-induced force per unit mass",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\hat{p}_i(T)",
+          "meaning": "temperature-dependent recoil pressure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "A_i",
+          "meaning": "surface area of particle i",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\mathbf{n}_i",
+          "meaning": "surface normal of particle i",
+          "type": "BoundaryCondition"
+        }
+      ],
+      "inputs": [
+        "temperature",
+        "surface_area",
+        "surface_normal"
+      ],
+      "outputs": [
+        "recoil_pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "evaporation",
+        "recoil_pressure"
+      ],
+      "evidence": "an additional force per unit mass associated with the recoil pressure, p-hat, is included in the momentum equation of particle i as ..."
+    },
+    {
+      "id": "paper_03_eq_009",
+      "page": 3,
+      "section_id": "paper_03_section_02",
+      "latex": "\\hat{p}_i(T) = 0.54 \\, P_a \\, \\exp \\left[ -\\frac{H_v M_m}{R} \\left( \\frac{1}{T} - \\frac{1}{T_v} \\right) \\right]_i",
+      "equation_name": "Temperature-dependent recoil pressure",
+      "kind": "Equation",
+      "computes": "recoil_pressure",
+      "variables": [
+        {
+          "symbol": "P_a",
+          "meaning": "ambient pressure",
+          "type": "BoundaryCondition"
+        },
+        {
+          "symbol": "H_v",
+          "meaning": "enthalpy of evaporation",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "M_m",
+          "meaning": "molar mass",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "R",
+          "meaning": "molar gas constant",
+          "type": "PhysicalLaw"
+        },
+        {
+          "symbol": "T_v",
+          "meaning": "boiling temperature",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "ambient_pressure",
+        "heat_of_evaporation",
+        "molar_mass",
+        "molar_gas_constant",
+        "temperature",
+        "boiling_temperature"
+      ],
+      "outputs": [
+        "recoil_pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "evaporation",
+        "recoil_pressure"
+      ],
+      "evidence": "p-hat_i(T) = 0.54 P_a exp[-H_v M_m / R (1/T - 1/T_v)]_i."
+    },
+    {
+      "id": "paper_03_eq_010",
+      "page": 6,
+      "section_id": "paper_03_section_05",
+      "latex": "w_f(\\varepsilon) = -614.2 \\, \\varepsilon^{-0.231} + 331.5",
+      "equation_name": "Final solidified track width fit",
+      "kind": "Equation",
+      "computes": "final_track_width",
+      "variables": [
+        {
+          "symbol": "w_f",
+          "meaning": "final re-solidified track width",
+          "type": "PerformanceMetric"
+        },
+        {
+          "symbol": "\\varepsilon",
+          "meaning": "linear energy density",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "linear_energy_density"
+      ],
+      "outputs": [
+        "final_track_width"
+      ],
+      "assumptions": [
+        "led_fit_validity_range"
+      ],
+      "phenomena": [],
+      "evidence": "The fitted data for the final width wf are in this case represented by a power approximation of second order, expressed by: wf(epsilon) = -614.2 epsilon^-0.231 + 331.5."
+    }
   ],
   "entities": [
-    {"name": "Evaporation recoil force", "type": "Model", "description": "SPH surface-force contribution", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "Temperature-dependent recoil pressure", "type": "Equation", "description": "Evaporation pressure relation", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "surface temperature", "type": "Variable", "description": "Temperature T at a free-surface particle", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "particle surface area", "type": "Variable", "description": "SPH particle surface area", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "surface normal", "type": "Variable", "description": "Particle outward normal", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "boiling temperature", "type": "MaterialProperty", "description": "Material boiling temperature", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "enthalpy of evaporation", "type": "MaterialProperty", "description": "Evaporation enthalpy", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "ambient pressure", "type": "BoundaryCondition", "description": "Surrounding pressure", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "evaporation recoil force", "type": "PerformanceMetric", "description": "Force imposed on surface particle", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"name": "recoil pressure", "type": "Phenomenon", "description": "Vapor-induced pressure on melt surface", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_results"},
-    {"name": "keyhole formation", "type": "Phenomenon", "description": "Deep vapor depression generation", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_results"},
-    {"name": "metal evaporation", "type": "Phenomenon", "description": "Surface vaporization", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"}
+    {
+      "name": "paper_03",
+      "node_name": "Effect of Process Parameters on Melt Pool Geometry in Laser Powder Bed Fusion of Metals: A Numerical Investigation",
+      "type": "Paper",
+      "description": "Paper reporting a 3D SPH numerical investigation of how LPBF process parameters affect melt pool geometry in Inconel 718.",
+      "paper_id": "paper_03",
+      "page": 1,
+      "section_id": "paper_03_section_01"
+    },
+    {
+      "name": "laser_powder_bed_fusion",
+      "node_name": "Laser powder bed fusion",
+      "type": "Application",
+      "description": "Additive manufacturing process in which a scanning laser fuses powder layer by layer.",
+      "paper_id": "paper_03",
+      "page": 1,
+      "section_id": "paper_03_section_01"
+    },
+    {
+      "name": "three_dimensional_sph_model",
+      "node_name": "3D SPH model",
+      "type": "Model",
+      "description": "Three-dimensional smoothed particle hydrodynamics simulation framework used for single-track LPBF.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "wendland_quintic_kernel",
+      "node_name": "Wendland quintic kernel",
+      "type": "Model",
+      "description": "SPH kernel function used with smoothing length h.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "density",
+      "node_name": "Density",
+      "type": "Variable",
+      "description": "Density field rho used in the conservation laws and equation of state.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "velocity",
+      "node_name": "Velocity",
+      "type": "Variable",
+      "description": "Velocity field v governing melt pool flow and SPH particle motion.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "pressure",
+      "node_name": "Pressure",
+      "type": "Variable",
+      "description": "Pressure field linked to density through a simplified equation of state.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "temperature",
+      "node_name": "Temperature",
+      "type": "Variable",
+      "description": "Temperature field controlling energy balance and recoil pressure.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "artificial_speed_of_sound",
+      "node_name": "Artificial speed of sound",
+      "type": "Variable",
+      "description": "Artificial sound speed c0 used in the simplified equation of state to maintain near-incompressibility.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "laser_heat_input",
+      "node_name": "Laser heat input",
+      "type": "ProcessParameter",
+      "description": "Volumetric heat input term Q_l generated by the laser beam.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "beer_lambert_volumetric_heat_source",
+      "node_name": "Beer-Lambert volumetric heat source",
+      "type": "Assumption",
+      "description": "Assumption that laser thermal input follows a Beer-Lambert-law volumetric heat source model.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "simplified_equation_of_state",
+      "node_name": "Simplified equation of state assumption",
+      "type": "Assumption",
+      "description": "Assumption that pressure and density are linked by p = c0^2 (rho - rho0).",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "delta_sph_smoothing",
+      "node_name": "delta-SPH smoothing",
+      "type": "Assumption",
+      "description": "Numerical smoothing with delta = 0.0001 used in the delta-SPH scheme.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "cleary_multiphase_heat_transfer_discretization",
+      "node_name": "Cleary multiphase heat-transfer discretization",
+      "type": "Assumption",
+      "description": "Adaptation of Cleary's multi-phase SPH scheme used for the Laplace operator in the heat transfer equation.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "smoothing_length",
+      "node_name": "Smoothing length",
+      "type": "ProcessParameter",
+      "description": "SPH smoothing length h, set to 1.2dx in general and 1.8dx for surface and molten particles.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "dynamic_viscosity",
+      "node_name": "Dynamic viscosity",
+      "type": "MaterialProperty",
+      "description": "Dynamic viscosity of Inconel 718 liquid phase, listed as 0.0076 Pa s for Tl <= T.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "thermal_conductivity",
+      "node_name": "Thermal conductivity",
+      "type": "MaterialProperty",
+      "description": "Temperature-dependent thermal conductivity k of Inconel 718.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "specific_heat_capacity",
+      "node_name": "Specific heat capacity",
+      "type": "MaterialProperty",
+      "description": "Temperature-dependent specific heat capacity cp of Inconel 718.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "reference_density",
+      "node_name": "Reference density",
+      "type": "MaterialProperty",
+      "description": "Reference density rho0 of Inconel 718, listed as 7733 kg/m^3.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "boiling_temperature",
+      "node_name": "Boiling temperature",
+      "type": "MaterialProperty",
+      "description": "Boiling point Tv of Inconel 718, listed as 3104 K.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "heat_of_evaporation",
+      "node_name": "Heat of evaporation",
+      "type": "MaterialProperty",
+      "description": "Heat of evaporation Hv used in the recoil pressure expression.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "molar_mass",
+      "node_name": "Molar mass",
+      "type": "MaterialProperty",
+      "description": "Molar mass Mm used in the recoil pressure expression.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_03"
+    },
+    {
+      "name": "molar_gas_constant",
+      "node_name": "Molar gas constant",
+      "type": "PhysicalLaw",
+      "description": "Molar gas constant R used in the exponential recoil pressure relation.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "ambient_pressure",
+      "node_name": "Ambient pressure",
+      "type": "BoundaryCondition",
+      "description": "Ambient pressure Pa used in the recoil pressure model.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "surface_area",
+      "node_name": "Surface area",
+      "type": "Variable",
+      "description": "Particle surface area Ai used in the evaporation force term.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "surface_normal",
+      "node_name": "Surface normal",
+      "type": "BoundaryCondition",
+      "description": "Particle surface normal ni used in the evaporation force term.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "gravity",
+      "node_name": "Gravitational acceleration",
+      "type": "BoundaryCondition",
+      "description": "Gravitational acceleration g appearing in the momentum balance.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "body_force",
+      "node_name": "Volumetric body force",
+      "type": "BoundaryCondition",
+      "description": "Generic body-force term b appearing in the momentum balance.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "heat_transfer",
+      "node_name": "Heat transfer",
+      "type": "Phenomenon",
+      "description": "Thermal transport phenomenon captured by the energy equation and SPH discretization.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "evaporation",
+      "node_name": "Evaporation",
+      "type": "Phenomenon",
+      "description": "Evaporation at the melt pool surface that induces recoil pressure.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "recoil_pressure",
+      "node_name": "Recoil pressure",
+      "type": "Phenomenon",
+      "description": "Evaporation-induced recoil pressure acting on melt pool surface particles and affecting melt pool geometry.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_04"
+    },
+    {
+      "name": "marangoni_surface_tension",
+      "node_name": "Marangoni surface tension",
+      "type": "Phenomenon",
+      "description": "Thermo-capillary surface tension effect included to model melt pool flow.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "Laser power",
+      "type": "ProcessParameter",
+      "description": "Input laser power P varied in the parametric study.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "scan_speed",
+      "node_name": "Scan speed",
+      "type": "ProcessParameter",
+      "description": "Laser scan speed v varied in the parametric study.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "linear_energy_density",
+      "node_name": "Linear energy density",
+      "type": "ProcessParameter",
+      "description": "Synthetic parameter LED = P/v used to represent the combined influence of laser power and scan speed.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "melt_pool_geometry",
+      "node_name": "Melt pool geometry",
+      "type": "PerformanceMetric",
+      "description": "Overall melt pool geometry examined through width, depth, and cross-sectional shape.",
+      "paper_id": "paper_03",
+      "page": 1,
+      "section_id": "paper_03_section_01"
+    },
+    {
+      "name": "melt_pool_width",
+      "node_name": "Melt pool width",
+      "type": "PerformanceMetric",
+      "description": "Width of the melt pool reported in the process-parameter study.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "melt_pool_depth",
+      "node_name": "Melt pool depth",
+      "type": "PerformanceMetric",
+      "description": "Depth of the melt pool reported in the process-parameter study.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "final_track_width",
+      "node_name": "Final solidified track width",
+      "type": "PerformanceMetric",
+      "description": "Final re-solidified track width wf fitted as a function of LED.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "keyhole_regime",
+      "node_name": "Keyhole regime",
+      "type": "Phenomenon",
+      "description": "Higher-energy melt pool regime associated with widening of the melted region and deeper laser penetration.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "led_fit_validity_range",
+      "node_name": "LED fit validity range",
+      "type": "Assumption",
+      "description": "Assumption that the fitted final-width relation is valid only over the LED range shown in Fig. 7.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "name": "evidence_recoil_pressure_wider_deeper",
+      "node_name": "Evidence: recoil pressure widens and deepens the melt pool",
+      "type": "Evidence",
+      "description": "The paper reports that including recoil pressure produces a 40% wider and 11% deeper melt pool.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_04"
+    },
+    {
+      "name": "evidence_power_speed_trends",
+      "node_name": "Evidence: power and scan-speed trends",
+      "type": "Evidence",
+      "description": "The paper reports that increasing laser power increases melt pool dimensions, increasing scan speed decreases them, and power has the stronger effect.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_06"
+    }
   ],
   "triples": [
-    {"source": "Temperature-dependent recoil pressure", "source_type": "Equation", "relation": "has_input", "target": "surface temperature", "target_type": "Variable", "evidence": "The recoil pressure is calculated as a function of T.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"source": "Temperature-dependent recoil pressure", "source_type": "Equation", "relation": "has_input", "target": "boiling temperature", "target_type": "MaterialProperty", "evidence": "Tv is the boiling temperature.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"source": "Temperature-dependent recoil pressure", "source_type": "Equation", "relation": "has_output", "target": "recoil pressure", "target_type": "Phenomenon", "evidence": "The equation calculates the temperature-dependent recoil pressure term.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"source": "Evaporation recoil force", "source_type": "Model", "relation": "has_input", "target": "particle surface area", "target_type": "Variable", "evidence": "Ai is the surface area of particle i.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"source": "Evaporation recoil force", "source_type": "Model", "relation": "has_input", "target": "surface normal", "target_type": "Variable", "evidence": "ni is the surface normal.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"source": "Evaporation recoil force", "source_type": "Model", "relation": "has_output", "target": "evaporation recoil force", "target_type": "PerformanceMetric", "evidence": "The force is included in the momentum equation of particle i.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_model"},
-    {"source": "recoil pressure", "source_type": "Phenomenon", "relation": "influences_positive", "target": "keyhole formation", "target_type": "Phenomenon", "evidence": "Recoil pressure induced by evaporation is the main mechanism of keyhole generation.", "paper_id": "paper_03", "page": 3, "section_id": "paper_03_section_results"}
+    {
+      "source": "paper_03",
+      "source_type": "Paper",
+      "relation": "uses_model",
+      "target": "three_dimensional_sph_model",
+      "target_type": "Model",
+      "evidence": "In this paper, we report the results of applying an in-house 3D SPH code to simulate the laser powder bed fusion of Inconel 718.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "three_dimensional_sph_model",
+      "source_type": "Model",
+      "relation": "related_to",
+      "target": "laser_powder_bed_fusion",
+      "target_type": "Application",
+      "evidence": "The paper studies a single-track LPBF process using a 3D SPH model.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "three_dimensional_sph_model",
+      "source_type": "Model",
+      "relation": "requires_assumption",
+      "target": "beer_lambert_volumetric_heat_source",
+      "target_type": "Assumption",
+      "evidence": "The term Ql represents the input thermal energy generated by the laser beam, which is considered here to follow a volumetric heat source modeling approach based on the Beer-Lambert law.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "three_dimensional_sph_model",
+      "source_type": "Model",
+      "relation": "requires_assumption",
+      "target": "simplified_equation_of_state",
+      "target_type": "Assumption",
+      "evidence": "Also, a simplified equation of state as: p = c0^2 (rho - rho0) is taken to link the pressure with the density and to maintain the incompressibility condition.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "three_dimensional_sph_model",
+      "source_type": "Model",
+      "relation": "requires_assumption",
+      "target": "delta_sph_smoothing",
+      "target_type": "Assumption",
+      "evidence": "delta = 0.0001 a smoothing parameter for the delta-SPH scheme of Antuono et al.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "three_dimensional_sph_model",
+      "source_type": "Model",
+      "relation": "requires_assumption",
+      "target": "cleary_multiphase_heat_transfer_discretization",
+      "target_type": "Assumption",
+      "evidence": "an adaptation of Cleary's multi-phase SPH scheme has been used for discretizing the Laplace operator in the heat transfer equation",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "three_dimensional_sph_model",
+      "source_type": "Model",
+      "relation": "uses_model",
+      "target": "wendland_quintic_kernel",
+      "target_type": "Model",
+      "evidence": "The SPH kernel W is considered to be a Wendland quintic kernel with the smoothing length h.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "Variable",
+      "evidence": "rho dot = - rho nabla dot v.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "velocity",
+      "target_type": "Variable",
+      "evidence": "rho dot = - rho nabla dot v.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "density",
+      "target_type": "Variable",
+      "evidence": "rho dot = - rho nabla dot v.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "pressure",
+      "target_type": "Variable",
+      "evidence": "rho v dot = - grad p I + mu grad^2 v + rho g + b.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "dynamic_viscosity",
+      "target_type": "MaterialProperty",
+      "evidence": "rho v dot = - grad p I + mu grad^2 v + rho g + b.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_boundary_condition",
+      "target": "gravity",
+      "target_type": "BoundaryCondition",
+      "evidence": "rho v dot = - grad p I + mu grad^2 v + rho g + b.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_boundary_condition",
+      "target": "body_force",
+      "target_type": "BoundaryCondition",
+      "evidence": "rho v dot = - grad p I + mu grad^2 v + rho g + b.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "velocity",
+      "target_type": "Variable",
+      "evidence": "rho v dot = - grad p I + mu grad^2 v + rho g + b.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "specific_heat_capacity",
+      "target_type": "MaterialProperty",
+      "evidence": "rho cp T dot = tau : grad v + div(k grad T) + Ql.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "thermal_conductivity",
+      "target_type": "MaterialProperty",
+      "evidence": "rho cp T dot = tau : grad v + div(k grad T) + Ql.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_heat_input",
+      "target_type": "ProcessParameter",
+      "evidence": "The term Ql represents the input thermal energy generated by the laser beam.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "temperature",
+      "target_type": "Variable",
+      "evidence": "rho cp T dot = tau : grad v + div(k grad T) + Ql.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "Variable",
+      "evidence": "p = c0^2 (rho - rho0).",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "reference_density",
+      "target_type": "MaterialProperty",
+      "evidence": "p = c0^2 (rho - rho0).",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "artificial_speed_of_sound",
+      "target_type": "Variable",
+      "evidence": "where c0 is the (artificial) speed of sound.",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "pressure",
+      "target_type": "Variable",
+      "evidence": "p = c0^2 (rho - rho0).",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "Variable",
+      "evidence": "additional force per unit mass associated with the recoil pressure ...",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "surface_area",
+      "target_type": "Variable",
+      "evidence": "wherein Ai is the surface area of particle i",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_boundary_condition",
+      "target": "surface_normal",
+      "target_type": "BoundaryCondition",
+      "evidence": "ni its surface normal",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "Phenomenon",
+      "evidence": "force per unit mass associated with the recoil pressure",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_boundary_condition",
+      "target": "ambient_pressure",
+      "target_type": "BoundaryCondition",
+      "evidence": "where Pa is the ambient pressure",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "heat_of_evaporation",
+      "target_type": "MaterialProperty",
+      "evidence": "Hv the enthalpy of evaporation",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "molar_mass",
+      "target_type": "MaterialProperty",
+      "evidence": "Mm the molar weight",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "molar_gas_constant",
+      "target_type": "PhysicalLaw",
+      "evidence": "R the molar gas constant",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "boiling_temperature",
+      "target_type": "MaterialProperty",
+      "evidence": "Tv the boiling temperature",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "Phenomenon",
+      "evidence": "This term acts on the SPH particle located on the melt pool surface.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "linear_energy_density",
+      "target_type": "ProcessParameter",
+      "evidence": "where epsilon denotes the LED in J/m.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "final_track_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The fitted data for the final width wf are in this case represented by a power approximation of second order.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "led_fit_validity_range",
+      "target_type": "Assumption",
+      "evidence": "Please note that the fitting is only valid in the range of LED values shown in Fig. 7.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "recoil_pressure",
+      "source_type": "Phenomenon",
+      "relation": "influences_positive",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "the inclusion of recoil pressure in this SPH model produces a 40% wider ... melt pool",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_04"
+    },
+    {
+      "source": "recoil_pressure",
+      "source_type": "Phenomenon",
+      "relation": "influences_positive",
+      "target": "melt_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "the inclusion of recoil pressure in this SPH model produces ... 11% deeper melt pool",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_04"
+    },
+    {
+      "source": "marangoni_surface_tension",
+      "source_type": "Phenomenon",
+      "relation": "influences",
+      "target": "melt_pool_geometry",
+      "target_type": "PerformanceMetric",
+      "evidence": "Surface tension and thermo-capillary forces play a pivotal role in modeling LPBF processes as they significantly affect the geometry of the melt pool.",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_02"
+    },
+    {
+      "source": "laser_power",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The left plot indicates that using a higher laser power results in a wider ... melt pool.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "laser_power",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "melt_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The left plot indicates that using a higher laser power results in a ... deeper melt pool.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "scan_speed",
+      "source_type": "ProcessParameter",
+      "relation": "influences_negative",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The effect of scan speed is the opposite, meaning larger melt pool dimensions are obtained by decreasing the scan speed.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "scan_speed",
+      "source_type": "ProcessParameter",
+      "relation": "influences_negative",
+      "target": "melt_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The effect of scan speed is the opposite, meaning larger melt pool dimensions are obtained by decreasing the scan speed.",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "linear_energy_density",
+      "source_type": "ProcessParameter",
+      "relation": "defines",
+      "target": "final_track_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "the nine data points ... are plotted alongside a fitted curve to represent the trend of wp over the LED ratios",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "linear_energy_density",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "melt_pool_geometry",
+      "target_type": "PerformanceMetric",
+      "evidence": "more material is brought into the melt pool region as the value of LED increases",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "linear_energy_density",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "keyhole_regime",
+      "target_type": "Phenomenon",
+      "evidence": "Further increase of the power causes the melt pool dynamics to enter the keyhole regime",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "keyhole_regime",
+      "source_type": "Phenomenon",
+      "relation": "influences_positive",
+      "target": "melt_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "leading to widening of the melted region and deeper penetration of the laser",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_05"
+    },
+    {
+      "source": "evidence_recoil_pressure_wider_deeper",
+      "source_type": "Evidence",
+      "relation": "supported_by",
+      "target": "recoil_pressure",
+      "target_type": "Phenomenon",
+      "evidence": "a 40% wider and 11% deeper melt pool",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_04"
+    },
+    {
+      "source": "evidence_power_speed_trends",
+      "source_type": "Evidence",
+      "relation": "supported_by",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "Increasing P increases the melt pool dimensions.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_06"
+    },
+    {
+      "source": "evidence_power_speed_trends",
+      "source_type": "Evidence",
+      "relation": "supported_by",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "Increasing v decreases the melt pool dimensions.",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_06"
+    }
   ]
 }

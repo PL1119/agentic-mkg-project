@@ -1,18 +1,48 @@
 # Codex-Orchestrated No-API MKG Workflow
 
-You are the orchestration layer for a three-agent Mathematical Knowledge Graph pipeline. No OpenAI API call, API key, `src/llm_client.py`, or mock agent output is used in this workflow. Work stage by stage and write only schema-valid JSON artifacts to the paths declared in each packet.
+You are the main orchestrator for a Codex subagent workflow. The primary user path is simple: PDFs go in `papers/`, then the user says `Follow prompt.md`. From there, spawn focused subagents stage by stage, keep their contexts clean, and preserve the existing pipeline behavior exactly: same commands, same schemas, same artifact paths, and no use of the legacy API or mock-agent outputs.
 
 ## Non-negotiable rules
 
-1. Read `src/ontology.py` and all three files in `prompts/` before producing agent output.
-2. Treat Extractor, Verifier, and Synthesizer as separate roles. Do not let the Verifier silently reuse the Extractor's conclusions.
-3. Process every manifest paper and every supplied page. Use the referenced page PNG when equation text or symbols are ambiguous.
-4. Preserve paper, section, page, equation/model, and evidence provenance.
-5. Return JSON artifacts only—no Markdown fences or commentary inside JSON files.
-6. Run the validator after each stage. Correct artifacts until validation passes before continuing.
-7. Never edit files in `outputs/extractions/`, `outputs/verified/`, or `outputs/graphs/`; those belong to the existing mock/API baseline.
+1. Start with a repository review subagent before running commands.
+2. Use separate subagents for repository review, packet preparation, extraction, verification, synthesis, validation, and graph generation.
+3. Give each subagent only the files it needs for its task. Do not load unrelated repository files into that subagent's context.
+4. Read `src/ontology.py` and the prompt file for the current stage before producing agent output.
+5. Treat Extractor, Verifier, and Synthesizer as separate roles. Do not let the Verifier silently reuse the Extractor's conclusions.
+6. Process every manifest paper and every supplied page. Use the referenced page PNG when equation text or symbols are ambiguous.
+7. Preserve paper, section, page, equation/model, and evidence provenance.
+8. Keep stable internal IDs for provenance. Use `equation_name` for equation/model display labels and `node_name` for graph-entity display labels wherever the schemas require them.
+9. Return JSON artifacts only, with no Markdown fences or commentary inside JSON files.
+10. Run the validator after each stage. Correct artifacts until validation passes before continuing.
+11. Never edit files in `outputs/extractions/`, `outputs/verified/`, or `outputs/graphs/`; those belong to the existing mock/API baseline.
+12. Do not revert or overwrite unrelated concurrent edits anywhere else in the repository.
 
-## Stage 0 — Prepare extractor packets
+## Subagent sequence
+
+### Repository review subagent
+
+Review only the workflow-critical files needed to understand the pipeline layout before execution:
+
+- `README.md`
+- `CODEX_WORKFLOW.md`
+- `prompt.md`
+- `src/ontology.py`
+- the relevant files in `prompts/`
+
+Confirm the workflow still targets the Codex artifact directories and not the mock/API outputs.
+
+### Packet preparation subagent
+
+Use only:
+
+- `CODEX_WORKFLOW.md`
+- `prompt.md`
+- `prompts/packet_preparation_agent.md`
+- the packet files in `outputs/codex_packets/` after they are generated
+
+Run the stage preparation commands exactly as written below. Do not change packet structure manually.
+
+## Stage 0 - Prepare extractor packets
 
 Run:
 
@@ -20,7 +50,26 @@ Run:
 python -m src.prepare_codex_packets extractor
 ```
 
-Read `outputs/codex_packets/manifest.json`, then process each listed extractor packet using `prompts/extractor_prompt.md`. Write each result to the packet's `output_file`.
+Read `outputs/codex_packets/manifest.json`, then process each listed extractor packet using `prompts/extractor_prompt.md`.
+
+### Extraction subagent
+
+Use only:
+
+- `src/ontology.py`
+- `prompts/extractor_prompt.md`
+- the current extractor packet
+- the page images and text referenced by that packet
+
+Write each result to the packet's `output_file`.
+
+### Validation subagent
+
+Use only:
+
+- `prompts/validation_agent.md`
+- the extraction outputs
+- `schemas/extraction.schema.json` only if needed for debugging
 
 Validate:
 
@@ -28,7 +77,11 @@ Validate:
 python -m src.validate_codex_outputs extraction
 ```
 
-## Stage 1 — Independent verification
+If validation fails, return to the extraction subagent with only the failing packet and the minimum necessary evidence.
+
+## Stage 1 - Independent verification
+
+### Packet preparation subagent
 
 Run:
 
@@ -36,7 +89,24 @@ Run:
 python -m src.prepare_codex_packets verifier
 ```
 
-For every `*_verifier_packet.json`, act as Agent 2 using `prompts/verifier_agent.md`. Check claims against the original page text and images. Write the complete corrected extraction under `verified_extraction` to the declared output path.
+### Verification subagent
+
+Use only:
+
+- `src/ontology.py`
+- `prompts/verifier_agent.md`
+- the current `*_verifier_packet.json`
+- the cited page text and page images referenced by that packet
+
+For every verifier packet, act as Agent 2 using `prompts/verifier_agent.md`. Check claims against the original page text and images. Write the complete corrected extraction under `verified_extraction` to the declared output path.
+
+### Validation subagent
+
+Use only:
+
+- `prompts/validation_agent.md`
+- the verification outputs
+- `schemas/verification.schema.json` only if needed for debugging
 
 Validate:
 
@@ -44,7 +114,11 @@ Validate:
 python -m src.validate_codex_outputs verification
 ```
 
-## Stage 2 — Synthesis
+If validation fails, return to the verification subagent with only the failing packet and the minimum necessary evidence.
+
+## Stage 2 - Synthesis
+
+### Packet preparation subagent
 
 Run:
 
@@ -52,19 +126,35 @@ Run:
 python -m src.prepare_codex_packets synthesizer
 ```
 
+### Synthesis subagent
+
+Use only:
+
+- `src/ontology.py`
+- `prompts/synthesizer_agent.md`
+- `outputs/codex_packets/synthesizer_packet.json`
+
 Apply `prompts/synthesizer_agent.md` to `outputs/codex_packets/synthesizer_packet.json`. Write the result to `outputs/codex_synthesized/synthesized_mkg.json`. Preserve the flat entities/triples contract and construct the explicit hierarchy:
 
 ```text
 Paper
-└── Section
-    └── Page
-        └── Equation or Model
-            ├── Inputs
-            ├── Outputs
-            ├── Assumptions
-            ├── Phenomena
-            └── Evidence
+`-- Section
+    `-- Page
+        `-- Equation or Model
+            |-- Inputs
+            |-- Outputs
+            |-- Assumptions
+            |-- Phenomena
+            `-- Evidence
 ```
+
+### Validation subagent
+
+Use only:
+
+- `prompts/validation_agent.md`
+- `outputs/codex_synthesized/synthesized_mkg.json`
+- `schemas/synthesized_mkg.schema.json` only if needed for debugging
 
 Validate:
 
@@ -72,7 +162,16 @@ Validate:
 python -m src.validate_codex_outputs synthesis
 ```
 
-## Stage 3 — Deterministic graph generation
+If validation fails, return to the synthesis subagent with only the synthesized packet, the failing artifact, and the minimum necessary validator feedback.
+
+## Stage 3 - Deterministic graph generation
+
+### Graph generation subagent
+
+Use only:
+
+- `prompts/graph_generation_agent.md`
+- `outputs/codex_synthesized/synthesized_mkg.json`
 
 Run:
 
@@ -80,8 +179,14 @@ Run:
 python -m src.generate_codex_graphs
 ```
 
-This stage performs no language-model work. It deterministically writes flat and tree GraphML, CSV, PNG, and HTML files beneath `outputs/codex_synthesized/graphs/`. The tree visualization uses a fixed hierarchical layout with physics disabled.
+This stage performs no language-model reasoning about paper content. It deterministically writes flat and tree GraphML, CSV, PNG, and HTML files beneath `outputs/codex_synthesized/graphs/`.
 
 ## Completion check
 
-Run `python -m src.validate_codex_outputs all`. Report the artifact counts, validation result, and graph paths. Do not claim completion if any paper is missing or any validation command fails.
+Use the validation subagent to run:
+
+```powershell
+python -m src.validate_codex_outputs all
+```
+
+Report the artifact counts, validation result, and graph paths. Do not claim completion if any paper is missing or any validation command fails.

@@ -29,7 +29,6 @@
         "page": 3,
         "section_id": "paper_03_section_model",
         "latex": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
-        "name": "Evaporation recoil force",
         "kind": "Model",
         "computes": "Recoil force per unit particle mass",
         "variables": [
@@ -59,14 +58,14 @@
           "recoil pressure",
           "keyhole formation"
         ],
-        "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation."
+        "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation.",
+        "equation_name": "Evaporation recoil force"
       },
       {
         "id": "paper_03_eq_002",
         "page": 3,
         "section_id": "paper_03_section_model",
         "latex": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
-        "name": "Temperature-dependent recoil pressure",
         "kind": "Equation",
         "computes": "Surface recoil pressure",
         "variables": [
@@ -95,25 +94,28 @@
           "metal evaporation",
           "recoil pressure"
         ],
-        "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+        "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.",
+        "equation_name": "Temperature-dependent recoil pressure"
       }
     ],
     "entities": [
       {
-        "name": "Evaporation recoil force",
+        "name": "paper_03_eq_001",
         "type": "Model",
         "description": "SPH surface-force contribution",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "Evaporation recoil force"
       },
       {
-        "name": "Temperature-dependent recoil pressure",
+        "name": "paper_03_eq_002",
         "type": "Equation",
         "description": "Evaporation pressure relation",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "Temperature-dependent recoil pressure"
       },
       {
         "name": "surface temperature",
@@ -121,7 +123,8 @@
         "description": "Temperature T at a free-surface particle",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "surface temperature"
       },
       {
         "name": "particle surface area",
@@ -129,7 +132,8 @@
         "description": "SPH particle surface area",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "particle surface area"
       },
       {
         "name": "surface normal",
@@ -137,7 +141,8 @@
         "description": "Particle outward normal",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "surface normal"
       },
       {
         "name": "boiling temperature",
@@ -145,7 +150,8 @@
         "description": "Material boiling temperature",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "boiling temperature"
       },
       {
         "name": "enthalpy of evaporation",
@@ -153,7 +159,8 @@
         "description": "Evaporation enthalpy",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "enthalpy of evaporation"
       },
       {
         "name": "ambient pressure",
@@ -161,7 +168,8 @@
         "description": "Surrounding pressure",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "ambient pressure"
       },
       {
         "name": "evaporation recoil force",
@@ -169,7 +177,8 @@
         "description": "Force imposed on surface particle",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "evaporation recoil force"
       },
       {
         "name": "recoil pressure",
@@ -177,7 +186,8 @@
         "description": "Vapor-induced pressure on melt surface",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_results"
+        "section_id": "paper_03_section_results",
+        "node_name": "recoil pressure"
       },
       {
         "name": "keyhole formation",
@@ -185,7 +195,8 @@
         "description": "Deep vapor depression generation",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_results"
+        "section_id": "paper_03_section_results",
+        "node_name": "keyhole formation"
       },
       {
         "name": "metal evaporation",
@@ -193,12 +204,13 @@
         "description": "Surface vaporization",
         "paper_id": "paper_03",
         "page": 3,
-        "section_id": "paper_03_section_model"
+        "section_id": "paper_03_section_model",
+        "node_name": "metal evaporation"
       }
     ],
     "triples": [
       {
-        "source": "Temperature-dependent recoil pressure",
+        "source": "paper_03_eq_002",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "surface temperature",
@@ -209,7 +221,7 @@
         "section_id": "paper_03_section_model"
       },
       {
-        "source": "Temperature-dependent recoil pressure",
+        "source": "paper_03_eq_002",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "boiling temperature",
@@ -220,7 +232,7 @@
         "section_id": "paper_03_section_model"
       },
       {
-        "source": "Temperature-dependent recoil pressure",
+        "source": "paper_03_eq_002",
         "source_type": "Equation",
         "relation": "has_output",
         "target": "recoil pressure",
@@ -231,7 +243,7 @@
         "section_id": "paper_03_section_model"
       },
       {
-        "source": "Evaporation recoil force",
+        "source": "paper_03_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "particle surface area",
@@ -242,7 +254,7 @@
         "section_id": "paper_03_section_model"
       },
       {
-        "source": "Evaporation recoil force",
+        "source": "paper_03_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "surface normal",
@@ -253,7 +265,7 @@
         "section_id": "paper_03_section_model"
       },
       {
-        "source": "Evaporation recoil force",
+        "source": "paper_03_eq_001",
         "source_type": "Model",
         "relation": "has_output",
         "target": "evaporation recoil force",

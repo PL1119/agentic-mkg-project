@@ -1,39 +1,39 @@
 source,target,relation,evidence,paper_ids,pages
-Distance-based confidence,normalized extrapolation distance,has_input,Sdist = exp(-alpha_d dnorm).,paper_01,20
-Distance-based confidence,distance decay rate,has_input,alpha_d controls the rate at which confidence decreases.,paper_01,20
-Distance-based confidence,distance confidence score,has_output,The normalized extrapolation distance was mapped to a confidence score.,paper_01,20
-Jacobs working curve,radiant exposure,has_input,E represents radiant exposure.,paper_01,28
-Jacobs working curve,cure depth,has_output,Cd denotes cure depth.,paper_01,28
-Jacobs working curve,photopolymerization curing,related_to,The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.,paper_01,28
-Effective absorptivity model,laser power,has_input,P is the laser power.,paper_02,3
-Effective absorptivity model,scanning speed,has_input,u is the scanning speed.,paper_02,3
-Effective absorptivity model,effective laser absorptivity,has_output,Ae represents effective absorptivity used by the thermal model.,paper_02,3
-Point moving heat source model,effective laser absorptivity,has_input,Absorptivity is an input for the analytical thermal model.,paper_02,4
-Point moving heat source model,temperature field,has_output,The point moving heat source computes the temperature distribution.,paper_02,4
-Point moving heat source model,melt pool dimensions,predicts,Melt pool shapes are determined by comparing the calculated temperature with melting temperature.,paper_02,4
-Point moving heat source model,semi-infinite medium,requires_assumption,Derived based on the assumption of a semi-infinite medium.,paper_02,4
-Point moving heat source model,temperature-independent material properties,requires_assumption,Material properties are assumed temperature-independent.,paper_02,4
-Point moving heat source model,boundary heat loss neglected,requires_assumption,Boundary heat loss is not considered.,paper_02,4
-Point moving heat source model,thermal conduction,related_to,The point heat-source model considers thermal conduction.,paper_02,4
-Evaporation recoil force,particle surface area,has_input,Ai is the surface area of particle i.,paper_03,3
-Evaporation recoil force,surface normal,has_input,ni is the surface normal.,paper_03,3
-Evaporation recoil force,Evaporation recoil force,has_output,The force is included in the momentum equation of particle i.,paper_03,3
-Temperature-dependent recoil pressure,surface temperature,has_input,The recoil pressure is calculated as a function of T.,paper_03,3
-Temperature-dependent recoil pressure,boiling temperature,has_input,Tv is the boiling temperature.,paper_03,3
-Temperature-dependent recoil pressure,recoil pressure,has_output,The equation calculates the temperature-dependent recoil pressure term.,paper_03,3
+paper_01_eq_002,normalized extrapolation distance,has_input,Sdist = exp(-alpha_d dnorm).,paper_01,20
+paper_01_eq_002,distance decay rate,has_input,alpha_d controls the rate at which confidence decreases.,paper_01,20
+paper_01_eq_002,distance confidence score,has_output,The normalized extrapolation distance was mapped to a confidence score.,paper_01,20
+paper_01_eq_004,radiant exposure,has_input,E represents radiant exposure.,paper_01,28
+paper_01_eq_004,cure depth,has_output,Cd denotes cure depth.,paper_01,28
+paper_01_eq_004,photopolymerization curing,related_to,The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.,paper_01,28
+paper_02_eq_001,laser power,has_input,P is the laser power.,paper_02,3
+paper_02_eq_001,scanning speed,has_input,u is the scanning speed.,paper_02,3
+paper_02_eq_001,effective laser absorptivity,has_output,Ae represents effective absorptivity used by the thermal model.,paper_02,3
+paper_02_eq_002,effective laser absorptivity,has_input,Absorptivity is an input for the analytical thermal model.,paper_02,4
+paper_02_eq_002,temperature field,has_output,The point moving heat source computes the temperature distribution.,paper_02,4
+paper_02_eq_002,melt pool dimensions,predicts,Melt pool shapes are determined by comparing the calculated temperature with melting temperature.,paper_02,4
+paper_02_eq_002,semi-infinite medium,requires_assumption,Derived based on the assumption of a semi-infinite medium.,paper_02,4
+paper_02_eq_002,temperature-independent material properties,requires_assumption,Material properties are assumed temperature-independent.,paper_02,4
+paper_02_eq_002,boundary heat loss neglected,requires_assumption,Boundary heat loss is not considered.,paper_02,4
+paper_02_eq_002,thermal conduction,related_to,The point heat-source model considers thermal conduction.,paper_02,4
+paper_03_eq_001,particle surface area,has_input,Ai is the surface area of particle i.,paper_03,3
+paper_03_eq_001,surface normal,has_input,ni is the surface normal.,paper_03,3
+paper_03_eq_001,Evaporation recoil force,has_output,The force is included in the momentum equation of particle i.,paper_03,3
+paper_03_eq_002,surface temperature,has_input,The recoil pressure is calculated as a function of T.,paper_03,3
+paper_03_eq_002,boiling temperature,has_input,Tv is the boiling temperature.,paper_03,3
+paper_03_eq_002,recoil pressure,has_output,The equation calculates the temperature-dependent recoil pressure term.,paper_03,3
 recoil pressure,keyhole formation,influences_positive,Recoil pressure induced by evaporation is the main mechanism of keyhole generation.,paper_03,3
-Three-dimensional heat conduction equation,thermal conductivity,has_input,km represents thermal conductivity.,paper_04,44
-Three-dimensional heat conduction equation,heat source velocity,has_input,V is the velocity vector.,paper_04,44
-Three-dimensional heat conduction equation,temperature field,has_output,Transient analysis determines temperature history at each point.,paper_04,44
-Thermofluid energy transport,molten metal velocity,has_input,u represents the molten metal flow velocity vector.,paper_04,45
-Thermofluid energy transport,phase-averaged thermophysical properties,requires_assumption,"rho, Cp, and k are determined by averaging liquid and powder phase values.",paper_04,45
-Gaussian laser heat source,laser power,has_input,P is laser power.,paper_04,45
-Gaussian laser heat source,laser absorptance,has_input,A is laser energy absorptance.,paper_04,45
-Gaussian laser heat source,laser heat source,has_output,q is the Gaussian laser heat input.,paper_04,45
-Gaussian laser heat source,Gaussian beam profile,requires_assumption,Laser energy is modeled according to Gaussian distribution.,paper_04,45
-Porosity response surface,scanning speed,has_input,X1 is coded scanning speed.,paper_05,3
-Porosity response surface,laser power,has_input,X2 is coded laser power.,paper_05,3
-Porosity response surface,hatch distance,has_input,X3 is coded hatch distance.,paper_05,3
-Porosity response surface,porosity,has_output,The polynomial describes the process-parameter influence on porosity P.,paper_05,3
-Porosity response surface,second-order polynomial response surface,requires_assumption,A second-order polynomial function was used.,paper_05,3
-Porosity response surface,ordinary least-squares fit,requires_assumption,Coefficients were determined by multiple linear regression using ordinary least squares.,paper_05,4
+paper_04_eq_001,thermal conductivity,has_input,km represents thermal conductivity.,paper_04,44
+paper_04_eq_001,heat source velocity,has_input,V is the velocity vector.,paper_04,44
+paper_04_eq_001,temperature field,has_output,Transient analysis determines temperature history at each point.,paper_04,44
+paper_04_eq_002,molten metal velocity,has_input,u represents the molten metal flow velocity vector.,paper_04,45
+paper_04_eq_002,phase-averaged thermophysical properties,requires_assumption,"rho, Cp, and k are determined by averaging liquid and powder phase values.",paper_04,45
+paper_04_eq_003,laser power,has_input,P is laser power.,paper_04,45
+paper_04_eq_003,laser absorptance,has_input,A is laser energy absorptance.,paper_04,45
+paper_04_eq_003,laser heat source,has_output,q is the Gaussian laser heat input.,paper_04,45
+paper_04_eq_003,Gaussian beam profile,requires_assumption,Laser energy is modeled according to Gaussian distribution.,paper_04,45
+paper_05_eq_001,scanning speed,has_input,X1 is coded scanning speed.,paper_05,3
+paper_05_eq_001,laser power,has_input,X2 is coded laser power.,paper_05,3
+paper_05_eq_001,hatch distance,has_input,X3 is coded hatch distance.,paper_05,3
+paper_05_eq_001,porosity,has_output,The polynomial describes the process-parameter influence on porosity P.,paper_05,3
+paper_05_eq_001,second-order polynomial response surface,requires_assumption,A second-order polynomial function was used.,paper_05,3
+paper_05_eq_001,ordinary least-squares fit,requires_assumption,Coefficients were determined by multiple linear regression using ordinary least squares.,paper_05,4

@@ -35,7 +35,6 @@
         "page": 14,
         "section_id": "paper_01_section_clustering",
         "latex": "C_q = {q} \\cup N(q)",
-        "name": "Equation-centered cluster",
         "kind": "Model",
         "computes": "Local equation-centric cluster",
         "variables": [
@@ -61,14 +60,14 @@
           "cluster has at least three members"
         ],
         "phenomena": [],
-        "evidence": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3."
+        "evidence": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+        "equation_name": "Equation-centered cluster"
       },
       {
         "id": "paper_01_eq_002",
         "page": 20,
         "section_id": "paper_01_section_confidence",
         "latex": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
-        "name": "Distance-based confidence",
         "kind": "Equation",
         "computes": "Confidence penalty from normalized extrapolation distance",
         "variables": [
@@ -96,14 +95,14 @@
         "phenomena": [
           "extrapolation confidence decay"
         ],
-        "evidence": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm)."
+        "evidence": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).",
+        "equation_name": "Distance-based confidence"
       },
       {
         "id": "paper_01_eq_003",
         "page": 22,
         "section_id": "paper_01_section_confidence",
         "latex": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
-        "name": "Total extrapolation confidence",
         "kind": "Model",
         "computes": "Relative extrapolation reliability",
         "variables": [
@@ -128,14 +127,14 @@
         "phenomena": [
           "extrapolation reliability"
         ],
-        "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components."
+        "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.",
+        "equation_name": "Total extrapolation confidence"
       },
       {
         "id": "paper_01_eq_004",
         "page": 28,
         "section_id": "paper_01_section_case",
         "latex": "C_d=K_1\\ln(E/K_2)",
-        "name": "Jacobs working curve",
         "kind": "Model",
         "computes": "Resin cure depth",
         "variables": [
@@ -162,41 +161,46 @@
         "phenomena": [
           "photopolymerization curing"
         ],
-        "evidence": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure."
+        "evidence": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure.",
+        "equation_name": "Jacobs working curve"
       }
     ],
     "entities": [
       {
-        "name": "Equation-centered cluster",
+        "name": "paper_01_eq_001",
         "type": "Model",
         "description": "Equation plus adjacent modeling components",
         "paper_id": "paper_01",
         "page": 14,
-        "section_id": "paper_01_section_clustering"
+        "section_id": "paper_01_section_clustering",
+        "node_name": "Equation-centered cluster"
       },
       {
-        "name": "Distance-based confidence",
+        "name": "paper_01_eq_002",
         "type": "Equation",
         "description": "Exponential distance penalty",
         "paper_id": "paper_01",
         "page": 20,
-        "section_id": "paper_01_section_confidence"
+        "section_id": "paper_01_section_confidence",
+        "node_name": "Distance-based confidence"
       },
       {
-        "name": "Total extrapolation confidence",
+        "name": "paper_01_eq_003",
         "type": "Model",
         "description": "Weighted confidence aggregation",
         "paper_id": "paper_01",
         "page": 22,
-        "section_id": "paper_01_section_confidence"
+        "section_id": "paper_01_section_confidence",
+        "node_name": "Total extrapolation confidence"
       },
       {
-        "name": "Jacobs working curve",
+        "name": "paper_01_eq_004",
         "type": "Model",
         "description": "Cure-depth working curve",
         "paper_id": "paper_01",
         "page": 28,
-        "section_id": "paper_01_section_case"
+        "section_id": "paper_01_section_case",
+        "node_name": "Jacobs working curve"
       },
       {
         "name": "normalized extrapolation distance",
@@ -204,7 +208,8 @@
         "description": "Distance outside normalized training bounds",
         "paper_id": "paper_01",
         "page": 20,
-        "section_id": "paper_01_section_confidence"
+        "section_id": "paper_01_section_confidence",
+        "node_name": "normalized extrapolation distance"
       },
       {
         "name": "distance decay rate",
@@ -212,7 +217,8 @@
         "description": "Controls confidence decay",
         "paper_id": "paper_01",
         "page": 20,
-        "section_id": "paper_01_section_confidence"
+        "section_id": "paper_01_section_confidence",
+        "node_name": "distance decay rate"
       },
       {
         "name": "distance confidence score",
@@ -220,7 +226,8 @@
         "description": "Distance component of confidence",
         "paper_id": "paper_01",
         "page": 20,
-        "section_id": "paper_01_section_confidence"
+        "section_id": "paper_01_section_confidence",
+        "node_name": "distance confidence score"
       },
       {
         "name": "radiant exposure",
@@ -228,7 +235,8 @@
         "description": "Incident exposure E",
         "paper_id": "paper_01",
         "page": 28,
-        "section_id": "paper_01_section_case"
+        "section_id": "paper_01_section_case",
+        "node_name": "radiant exposure"
       },
       {
         "name": "cure depth",
@@ -236,7 +244,8 @@
         "description": "Photopolymerized resin depth",
         "paper_id": "paper_01",
         "page": 28,
-        "section_id": "paper_01_section_case"
+        "section_id": "paper_01_section_case",
+        "node_name": "cure depth"
       },
       {
         "name": "photopolymerization curing",
@@ -244,12 +253,13 @@
         "description": "Exposure-driven resin curing",
         "paper_id": "paper_01",
         "page": 28,
-        "section_id": "paper_01_section_case"
+        "section_id": "paper_01_section_case",
+        "node_name": "photopolymerization curing"
       }
     ],
     "triples": [
       {
-        "source": "Distance-based confidence",
+        "source": "paper_01_eq_002",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "normalized extrapolation distance",
@@ -260,7 +270,7 @@
         "section_id": "paper_01_section_confidence"
       },
       {
-        "source": "Distance-based confidence",
+        "source": "paper_01_eq_002",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "distance decay rate",
@@ -271,7 +281,7 @@
         "section_id": "paper_01_section_confidence"
       },
       {
-        "source": "Distance-based confidence",
+        "source": "paper_01_eq_002",
         "source_type": "Equation",
         "relation": "has_output",
         "target": "distance confidence score",
@@ -282,7 +292,7 @@
         "section_id": "paper_01_section_confidence"
       },
       {
-        "source": "Jacobs working curve",
+        "source": "paper_01_eq_004",
         "source_type": "Model",
         "relation": "has_input",
         "target": "radiant exposure",
@@ -293,7 +303,7 @@
         "section_id": "paper_01_section_case"
       },
       {
-        "source": "Jacobs working curve",
+        "source": "paper_01_eq_004",
         "source_type": "Model",
         "relation": "has_output",
         "target": "cure depth",
@@ -304,7 +314,7 @@
         "section_id": "paper_01_section_case"
       },
       {
-        "source": "Jacobs working curve",
+        "source": "paper_01_eq_004",
         "source_type": "Model",
         "relation": "related_to",
         "target": "photopolymerization curing",

@@ -27,7 +27,6 @@
         "page": 3,
         "section_id": "paper_02_section_model",
         "latex": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
-        "name": "Effective absorptivity model",
         "kind": "Model",
         "computes": "Process-dependent effective laser absorptivity",
         "variables": [
@@ -62,14 +61,14 @@
         "phenomena": [
           "laser absorption"
         ],
-        "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+        "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.",
+        "equation_name": "Effective absorptivity model"
       },
       {
         "id": "paper_02_eq_002",
         "page": 4,
         "section_id": "paper_02_section_model",
         "latex": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
-        "name": "Point moving heat source model",
         "kind": "Model",
         "computes": "Dimensionless temperature field",
         "variables": [
@@ -104,25 +103,28 @@
           "thermal conduction",
           "melt pool formation"
         ],
-        "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+        "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered.",
+        "equation_name": "Point moving heat source model"
       }
     ],
     "entities": [
       {
-        "name": "Effective absorptivity model",
+        "name": "paper_02_eq_001",
         "type": "Model",
         "description": "Scaling-law absorptivity model",
         "paper_id": "paper_02",
         "page": 3,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "Effective absorptivity model"
       },
       {
-        "name": "Point moving heat source model",
+        "name": "paper_02_eq_002",
         "type": "Model",
         "description": "Closed-form LPBF thermal model",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "Point moving heat source model"
       },
       {
         "name": "laser power",
@@ -130,7 +132,8 @@
         "description": "Laser power P",
         "paper_id": "paper_02",
         "page": 3,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "laser power"
       },
       {
         "name": "scanning speed",
@@ -138,7 +141,8 @@
         "description": "Heat-source speed u",
         "paper_id": "paper_02",
         "page": 3,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "scanning speed"
       },
       {
         "name": "effective laser absorptivity",
@@ -146,7 +150,8 @@
         "description": "Process-dependent absorbed fraction",
         "paper_id": "paper_02",
         "page": 3,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "effective laser absorptivity"
       },
       {
         "name": "thermal properties",
@@ -154,7 +159,8 @@
         "description": "Conductivity, density and heat capacity",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "thermal properties"
       },
       {
         "name": "initial temperature",
@@ -162,7 +168,8 @@
         "description": "Room or preheating temperature",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "initial temperature"
       },
       {
         "name": "temperature field",
@@ -170,7 +177,8 @@
         "description": "Predicted temperature distribution",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "temperature field"
       },
       {
         "name": "melt pool dimensions",
@@ -178,7 +186,8 @@
         "description": "Width, depth and length",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_validation"
+        "section_id": "paper_02_section_validation",
+        "node_name": "melt pool dimensions"
       },
       {
         "name": "semi-infinite medium",
@@ -186,7 +195,8 @@
         "description": "Geometric thermal-domain assumption",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "semi-infinite medium"
       },
       {
         "name": "temperature-independent material properties",
@@ -194,7 +204,8 @@
         "description": "Properties fixed at melting-temperature values",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "temperature-independent material properties"
       },
       {
         "name": "boundary heat loss neglected",
@@ -202,7 +213,8 @@
         "description": "No part-boundary loss",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "boundary heat loss neglected"
       },
       {
         "name": "thermal conduction",
@@ -210,12 +222,13 @@
         "description": "Conductive heat transfer",
         "paper_id": "paper_02",
         "page": 4,
-        "section_id": "paper_02_section_model"
+        "section_id": "paper_02_section_model",
+        "node_name": "thermal conduction"
       }
     ],
     "triples": [
       {
-        "source": "Effective absorptivity model",
+        "source": "paper_02_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "laser power",
@@ -226,7 +239,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Effective absorptivity model",
+        "source": "paper_02_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "scanning speed",
@@ -237,7 +250,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Effective absorptivity model",
+        "source": "paper_02_eq_001",
         "source_type": "Model",
         "relation": "has_output",
         "target": "effective laser absorptivity",
@@ -248,7 +261,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "has_input",
         "target": "effective laser absorptivity",
@@ -259,7 +272,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "has_output",
         "target": "temperature field",
@@ -270,7 +283,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "predicts",
         "target": "melt pool dimensions",
@@ -281,7 +294,7 @@
         "section_id": "paper_02_section_validation"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "requires_assumption",
         "target": "semi-infinite medium",
@@ -292,7 +305,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "requires_assumption",
         "target": "temperature-independent material properties",
@@ -303,7 +316,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "requires_assumption",
         "target": "boundary heat loss neglected",
@@ -314,7 +327,7 @@
         "section_id": "paper_02_section_model"
       },
       {
-        "source": "Point moving heat source model",
+        "source": "paper_02_eq_002",
         "source_type": "Model",
         "relation": "related_to",
         "target": "thermal conduction",

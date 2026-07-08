@@ -1,35 +1,2148 @@
 {
   "paper_id": "paper_01",
-  "markdown": "Equation-centric AM-MKG framework with equation clustering, extrapolation confidence scoring, and vat-photopolymerization model examples.",
+  "markdown": "# Mathematical Knowledge Graph-Driven Framework for Equation-Based Predictive and Reliable Additive Manufacturing\n\nThis paper proposes an ontology-guided, equation-centric framework for additive manufacturing knowledge extraction, hierarchical mathematical knowledge graph construction, MKG-guided equation retrieval and generation, and confidence-aware extrapolation assessment. The extracted equations cover hierarchical graph construction, retrieval/query setup, symbolic fitting, confidence scoring, and cure-depth models used for vat photopolymerization extrapolation.",
   "sections": [
-    {"id": "paper_01_section_clustering", "name": "2.4 Hierarchical MKG construction", "pages": [14]},
-    {"id": "paper_01_section_confidence", "name": "2.7 Confidence scoring framework", "pages": [19, 20, 21, 22]},
-    {"id": "paper_01_section_case", "name": "3.3 Equation-based extrapolation", "pages": [28]}
+    {
+      "id": "paper_01_section_01",
+      "name": "Abstract",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "paper_01_section_02",
+      "name": "1. Introduction",
+      "pages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "paper_01_section_03",
+      "name": "2.1 Overall framework architecture",
+      "pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "paper_01_section_04",
+      "name": "2.2 AM-MKG ontology design",
+      "pages": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "paper_01_section_05",
+      "name": "2.3 Knowledge graph construction pipeline",
+      "pages": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "paper_01_section_06",
+      "name": "2.4 Hierarchical structuring and embedding",
+      "pages": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "paper_01_section_07",
+      "name": "2.4.4 Hierarchical structure construction",
+      "pages": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "paper_01_section_08",
+      "name": "2.5 MKG-RAG for equation retrieval",
+      "pages": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": "paper_01_section_09",
+      "name": "2.6 Equation discovery and extrapolation modeling",
+      "pages": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": "paper_01_section_10",
+      "name": "2.7 Confidence scoring framework",
+      "pages": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "id": "paper_01_section_11",
+      "name": "2.8 Data source and experimental setup",
+      "pages": [
+        23,
+        24
+      ]
+    },
+    {
+      "id": "paper_01_section_12",
+      "name": "3. Results",
+      "pages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "id": "paper_01_section_13",
+      "name": "4. Discussion",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "id": "paper_01_section_14",
+      "name": "5. Conclusions",
+      "pages": [
+        32,
+        33
+      ]
+    }
   ],
   "equations": [
-    {"id": "paper_01_eq_001", "page": 14, "section_id": "paper_01_section_clustering", "latex": "C_q = {q} \\cup N(q)", "name": "Equation-centered cluster", "kind": "Model", "computes": "Local equation-centric cluster", "variables": [{"symbol": "q", "meaning": "equation node", "type": "Variable"}, {"symbol": "N(q)", "meaning": "adjacent variables and assumptions", "type": "Variable"}], "inputs": ["equation node", "adjacent variables and assumptions"], "outputs": ["equation-centered cluster"], "assumptions": ["cluster has at least three members"], "phenomena": [], "evidence": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3."},
-    {"id": "paper_01_eq_002", "page": 20, "section_id": "paper_01_section_confidence", "latex": "S_{dist}=\\exp(-\\alpha_d d_{norm})", "name": "Distance-based confidence", "kind": "Equation", "computes": "Confidence penalty from normalized extrapolation distance", "variables": [{"symbol": "d_norm", "meaning": "normalized extrapolation distance", "type": "Variable"}, {"symbol": "alpha_d", "meaning": "confidence decay-rate parameter", "type": "Variable"}], "inputs": ["normalized extrapolation distance", "distance decay rate"], "outputs": ["distance confidence score"], "assumptions": ["training bounds define extrapolation distance"], "phenomena": ["extrapolation confidence decay"], "evidence": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm)."},
-    {"id": "paper_01_eq_003", "page": 22, "section_id": "paper_01_section_confidence", "latex": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}", "name": "Total extrapolation confidence", "kind": "Model", "computes": "Relative extrapolation reliability", "variables": [{"symbol": "alpha,beta,gamma,delta", "meaning": "user-defined component weights", "type": "Variable"}], "inputs": ["distance confidence score", "statistical confidence score", "physics confidence score", "uncertainty confidence score"], "outputs": ["total confidence score"], "assumptions": ["confidence weights are user-defined"], "phenomena": ["extrapolation reliability"], "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components."},
-    {"id": "paper_01_eq_004", "page": 28, "section_id": "paper_01_section_case", "latex": "C_d=K_1\\ln(E/K_2)", "name": "Jacobs working curve", "kind": "Model", "computes": "Resin cure depth", "variables": [{"symbol": "C_d", "meaning": "cure depth", "type": "Variable"}, {"symbol": "E", "meaning": "radiant exposure", "type": "Variable"}], "inputs": ["radiant exposure"], "outputs": ["cure depth"], "assumptions": ["vat photopolymerization working-curve regime"], "phenomena": ["photopolymerization curing"], "evidence": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure."}
+    {
+      "id": "paper_01_eq_001",
+      "page": 13,
+      "section_id": "paper_01_section_07",
+      "latex": "\\omega_{ij} = \\begin{cases} n_{ij}\\alpha, & (i,j) \\in E_R \\\\ (1-\\alpha)\\,\\mathrm{sim}(e_i,e_j), & (i,j) \\in E_S \\text{ and } (i,j) \\notin E_R \\\\ 0, & \\text{otherwise} \\end{cases}",
+      "equation_name": "Hybrid graph edge weight",
+      "kind": "Equation",
+      "computes": "hybrid_edge_weight_omega_ij",
+      "variables": [
+        {
+          "symbol": "\\omega_{ij}",
+          "meaning": "edge weight between nodes i and j in the hybrid graph",
+          "type": "Variable"
+        },
+        {
+          "symbol": "n_{ij}",
+          "meaning": "number of observed relations between nodes i and j",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\alpha",
+          "meaning": "relation-versus-similarity weighting coefficient",
+          "type": "Variable"
+        },
+        {
+          "symbol": "e_i",
+          "meaning": "embedding of node i",
+          "type": "Variable"
+        },
+        {
+          "symbol": "e_j",
+          "meaning": "embedding of node j",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "relation_count_n_ij",
+        "alpha_relation_weight",
+        "entity_embedding_e_i",
+        "entity_embedding_e_j",
+        "embedding_similarity"
+      ],
+      "outputs": [
+        "hybrid_edge_weight_omega_ij"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "For a node pair (i, j), the edge weight is defined as omega_ij with relation-based and similarity-based cases."
+    },
+    {
+      "id": "paper_01_eq_002",
+      "page": 13,
+      "section_id": "paper_01_section_07",
+      "latex": "\\mathrm{sim}(e_i,e_j) = 1 - d_{\\cos}(e_i,e_j)",
+      "equation_name": "Cosine similarity",
+      "kind": "Equation",
+      "computes": "embedding_similarity",
+      "variables": [
+        {
+          "symbol": "\\mathrm{sim}(e_i,e_j)",
+          "meaning": "similarity between node embeddings",
+          "type": "Variable"
+        },
+        {
+          "symbol": "e_i",
+          "meaning": "embedding of node i",
+          "type": "Variable"
+        },
+        {
+          "symbol": "e_j",
+          "meaning": "embedding of node j",
+          "type": "Variable"
+        },
+        {
+          "symbol": "d_{\\cos}",
+          "meaning": "cosine distance",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "entity_embedding_e_i",
+        "entity_embedding_e_j"
+      ],
+      "outputs": [
+        "embedding_similarity"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Cosine similarity is computed as sim(e_i, e_j) = 1 - d_cos(e_i, e_j)."
+    },
+    {
+      "id": "paper_01_eq_003",
+      "page": 14,
+      "section_id": "paper_01_section_07",
+      "latex": "N(q) = \\{ v \\mid (q,v) \\in E_R,\\ v \\in V_{var} \\cup V_{assump} \\}",
+      "equation_name": "Adjacent variable-assumption set",
+      "kind": "Equation",
+      "computes": "adjacent_variable_assumption_set",
+      "variables": [
+        {
+          "symbol": "N(q)",
+          "meaning": "adjacent variables and assumptions of equation q",
+          "type": "Variable"
+        },
+        {
+          "symbol": "q",
+          "meaning": "equation node",
+          "type": "Variable"
+        },
+        {
+          "symbol": "v",
+          "meaning": "adjacent variable or assumption node",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "equation_node_q"
+      ],
+      "outputs": [
+        "adjacent_variable_assumption_set"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "For each equation, the adjacent variables and assumptions are identified as N(q)."
+    },
+    {
+      "id": "paper_01_eq_004",
+      "page": 14,
+      "section_id": "paper_01_section_07",
+      "latex": "C_q = \\{q\\} \\cup N(q)",
+      "equation_name": "Equation-centered cluster",
+      "kind": "Equation",
+      "computes": "adjacent_modeling_cluster_c_q",
+      "variables": [
+        {
+          "symbol": "C_q",
+          "meaning": "equation-centered cluster around equation q",
+          "type": "Variable"
+        },
+        {
+          "symbol": "q",
+          "meaning": "equation node",
+          "type": "Variable"
+        },
+        {
+          "symbol": "N(q)",
+          "meaning": "adjacent variable-assumption set",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "equation_node_q",
+        "adjacent_variable_assumption_set"
+      ],
+      "outputs": [
+        "adjacent_modeling_cluster_c_q"
+      ],
+      "assumptions": [
+        "minimum_cluster_size_three"
+      ],
+      "phenomena": [],
+      "evidence": "An equation-centered cluster is defined as C_q = {q} union N(q), and created whenever |C_q| >= 3."
+    },
+    {
+      "id": "paper_01_eq_005",
+      "page": 14,
+      "section_id": "paper_01_section_07",
+      "latex": "c_k = \\frac{1}{|C_k|} \\sum_{i \\in C_k} e_i",
+      "equation_name": "Cluster centroid embedding",
+      "kind": "Equation",
+      "computes": "cluster_centroid_c_k",
+      "variables": [
+        {
+          "symbol": "c_k",
+          "meaning": "centroid embedding of cluster C_k",
+          "type": "Variable"
+        },
+        {
+          "symbol": "C_k",
+          "meaning": "cluster k",
+          "type": "Variable"
+        },
+        {
+          "symbol": "e_i",
+          "meaning": "embedding of entity i",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "entity_embedding_e_i"
+      ],
+      "outputs": [
+        "cluster_centroid_c_k"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "For each cluster C_k, the centroid embedding is computed as c_k = 1/|C_k| sum e_i."
+    },
+    {
+      "id": "paper_01_eq_006",
+      "page": 14,
+      "section_id": "paper_01_section_07",
+      "latex": "e_k^{(l+1)} = \\left[ \\begin{array}{c} 0_{384} \\\\ \\mathrm{TextEmbed}(s_k) \\end{array} \\right]",
+      "equation_name": "Next-layer cluster embedding",
+      "kind": "Equation",
+      "computes": "cluster_embedding_e_k_next",
+      "variables": [
+        {
+          "symbol": "e_k^{(l+1)}",
+          "meaning": "cluster embedding for the next hierarchy layer",
+          "type": "Variable"
+        },
+        {
+          "symbol": "s_k",
+          "meaning": "one-sentence semantic summary for cluster k",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "cluster_summary_s_k"
+      ],
+      "outputs": [
+        "cluster_embedding_e_k_next"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The new embedding for the next layer is constructed from a zero 384-vector and TextEmbed(s_k)."
+    },
+    {
+      "id": "paper_01_eq_007",
+      "page": 16,
+      "section_id": "paper_01_section_08",
+      "latex": "X = \\{x_1, \\cdots, x_m\\}",
+      "equation_name": "Input variable set",
+      "kind": "Equation",
+      "computes": "input_variable_set_x",
+      "variables": [
+        {
+          "symbol": "X",
+          "meaning": "set of user-specified input variables",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x_i",
+          "meaning": "individual input variable",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "input_variable_x_i"
+      ],
+      "outputs": [
+        "input_variable_set_x"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The retrieval process was conditioned on a set of user-specified input variables X = {x1, ..., xm}."
+    },
+    {
+      "id": "paper_01_eq_008",
+      "page": 19,
+      "section_id": "paper_01_section_09",
+      "latex": "y = f(x_1, \\cdots, x_m; \\theta)",
+      "equation_name": "Fitting function form",
+      "kind": "Equation",
+      "computes": "target_variable_y",
+      "variables": [
+        {
+          "symbol": "y",
+          "meaning": "target variable predicted by the fitted function",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x_i",
+          "meaning": "input variable",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\theta",
+          "meaning": "set of unknown parameters",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "input_variable_x_i",
+        "parameter_set_theta"
+      ],
+      "outputs": [
+        "target_variable_y"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "A callable function compatible with non-linear least squares fitting was constructed in the form y = f(x1, ..., xm; theta)."
+    },
+    {
+      "id": "paper_01_eq_009",
+      "page": 20,
+      "section_id": "paper_01_section_10",
+      "latex": "d(x) = \\begin{cases} x - x_{max}, & x > x_{max} \\\\ x_{min} - x, & x < x_{min} \\\\ 0, & \\text{otherwise} \\end{cases}",
+      "equation_name": "Extrapolation distance",
+      "kind": "Equation",
+      "computes": "extrapolation_distance_d_x",
+      "variables": [
+        {
+          "symbol": "d(x)",
+          "meaning": "distance of evaluation point x outside the training domain",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x",
+          "meaning": "evaluation variable",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x_{min}",
+          "meaning": "minimum training-domain value",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x_{max}",
+          "meaning": "maximum training-domain value",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "input_variable_x_i",
+        "training_range_min_x_min",
+        "training_range_max_x_max"
+      ],
+      "outputs": [
+        "extrapolation_distance_d_x"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "extrapolation"
+      ],
+      "evidence": "For variable x with training [x_min, x_max], the extrapolation distance is defined as d(x)."
+    },
+    {
+      "id": "paper_01_eq_010",
+      "page": 20,
+      "section_id": "paper_01_section_10",
+      "latex": "d_{norm} = \\sqrt{\\sum_i \\left( \\frac{d(x_i)}{x_{max,i} - x_{min,i}} \\right)^2}",
+      "equation_name": "Normalized extrapolation distance",
+      "kind": "Equation",
+      "computes": "normalized_extrapolation_distance_d_norm",
+      "variables": [
+        {
+          "symbol": "d_{norm}",
+          "meaning": "single normalized multivariate extrapolation distance",
+          "type": "Variable"
+        },
+        {
+          "symbol": "d(x_i)",
+          "meaning": "distance for input variable x_i",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x_{max,i}",
+          "meaning": "maximum training value for input variable i",
+          "type": "Variable"
+        },
+        {
+          "symbol": "x_{min,i}",
+          "meaning": "minimum training value for input variable i",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "extrapolation_distance_d_x",
+        "training_range_min_x_min",
+        "training_range_max_x_max"
+      ],
+      "outputs": [
+        "normalized_extrapolation_distance_d_norm"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "extrapolation"
+      ],
+      "evidence": "For multivariate extrapolation, individual distances are normalized by training ranges and combined with a Euclidean formulation."
+    },
+    {
+      "id": "paper_01_eq_011",
+      "page": 20,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{dist} = \\exp(-\\alpha_d \\cdot d_{norm})",
+      "equation_name": "Distance-based confidence",
+      "kind": "Equation",
+      "computes": "distance_confidence_s_dist",
+      "variables": [
+        {
+          "symbol": "S_{dist}",
+          "meaning": "distance-based confidence score",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\alpha_d",
+          "meaning": "distance-decay rate parameter",
+          "type": "Variable"
+        },
+        {
+          "symbol": "d_{norm}",
+          "meaning": "normalized extrapolation distance",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "alpha_distance_decay",
+        "normalized_extrapolation_distance_d_norm"
+      ],
+      "outputs": [
+        "distance_confidence_s_dist"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "extrapolation"
+      ],
+      "evidence": "The normalized extrapolation distance was mapped to a confidence score using an exponential decay function."
+    },
+    {
+      "id": "paper_01_eq_012",
+      "page": 21,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{fit} = \\mathrm{clip}(R^2, 0, 1)",
+      "equation_name": "Fit-quality confidence",
+      "kind": "Equation",
+      "computes": "fit_confidence_s_fit",
+      "variables": [
+        {
+          "symbol": "S_{fit}",
+          "meaning": "confidence score derived from model fit quality",
+          "type": "Variable"
+        },
+        {
+          "symbol": "R^2",
+          "meaning": "coefficient of determination on training data",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "fit_quality_r_squared"
+      ],
+      "outputs": [
+        "fit_confidence_s_fit"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The model fit quality was quantified using R^2 and constrained to the range [0,1]."
+    },
+    {
+      "id": "paper_01_eq_013",
+      "page": 21,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{uncertainty} = 1 - \\min\\left(1, \\frac{CI\\ width}{\\sigma_y}\\right)",
+      "equation_name": "Prediction uncertainty score",
+      "kind": "Equation",
+      "computes": "uncertainty_score_s_uncertainty",
+      "variables": [
+        {
+          "symbol": "S_{uncertainty}",
+          "meaning": "confidence score derived from predictive uncertainty",
+          "type": "Variable"
+        },
+        {
+          "symbol": "CI\\ width",
+          "meaning": "95 percent prediction confidence interval width",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\sigma_y",
+          "meaning": "standard deviation of the target variable in training data",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "prediction_interval_width",
+        "target_std_sigma_y"
+      ],
+      "outputs": [
+        "uncertainty_score_s_uncertainty"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "A 95 percent prediction confidence interval was computed, and the uncertainty score was defined relative to sigma_y."
+    },
+    {
+      "id": "paper_01_eq_014",
+      "page": 21,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{stat} = \\frac{S_{fit} + S_{uncertainty}}{2}",
+      "equation_name": "Statistical confidence",
+      "kind": "Equation",
+      "computes": "statistical_confidence_s_stat",
+      "variables": [
+        {
+          "symbol": "S_{stat}",
+          "meaning": "combined statistical confidence component",
+          "type": "Variable"
+        },
+        {
+          "symbol": "S_{fit}",
+          "meaning": "fit-quality confidence",
+          "type": "Variable"
+        },
+        {
+          "symbol": "S_{uncertainty}",
+          "meaning": "uncertainty confidence score",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "fit_confidence_s_fit",
+        "uncertainty_score_s_uncertainty"
+      ],
+      "outputs": [
+        "statistical_confidence_s_stat"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The statistical confidence component was computed as the arithmetic mean of the fit quality score and uncertainty score."
+    },
+    {
+      "id": "paper_01_eq_015",
+      "page": 22,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{assumption} = 1 - \\min(0.3, 0.05 \\times N_{assumptions})",
+      "equation_name": "Assumption penalty score",
+      "kind": "Equation",
+      "computes": "assumption_score_s_assumption",
+      "variables": [
+        {
+          "symbol": "S_{assumption}",
+          "meaning": "confidence penalty based on number of assumptions",
+          "type": "Variable"
+        },
+        {
+          "symbol": "N_{assumptions}",
+          "meaning": "number of modeling assumptions involved",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "assumption_count_n_assumptions"
+      ],
+      "outputs": [
+        "assumption_score_s_assumption"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "A confidence penalty is applied based on the number of assumptions involved."
+    },
+    {
+      "id": "paper_01_eq_016",
+      "page": 22,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{sign} = 1 - \\frac{N_{mismatch}}{N_{matched}}",
+      "equation_name": "Sign consistency score",
+      "kind": "Equation",
+      "computes": "sign_consistency_score_s_sign",
+      "variables": [
+        {
+          "symbol": "S_{sign}",
+          "meaning": "consistency score comparing fitted parameter signs with knowledge-graph influence signs",
+          "type": "Variable"
+        },
+        {
+          "symbol": "N_{mismatch}",
+          "meaning": "number of sign mismatches",
+          "type": "Variable"
+        },
+        {
+          "symbol": "N_{matched}",
+          "meaning": "number of matched influence sign comparisons",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "mismatch_count_n_mismatch",
+        "matched_count_n_matched"
+      ],
+      "outputs": [
+        "sign_consistency_score_s_sign"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The signs of fitted model parameters were compared with influence signs specified in the knowledge graph to assess consistency."
+    },
+    {
+      "id": "paper_01_eq_017",
+      "page": 22,
+      "section_id": "paper_01_section_10",
+      "latex": "S_{phys} = S_{regime} \\times S_{assumption} \\times S_{sign}",
+      "equation_name": "Physics- and knowledge-graph-based confidence",
+      "kind": "Equation",
+      "computes": "physics_kg_confidence_s_phys",
+      "variables": [
+        {
+          "symbol": "S_{phys}",
+          "meaning": "physics- and knowledge-graph-based confidence component",
+          "type": "Variable"
+        },
+        {
+          "symbol": "S_{regime}",
+          "meaning": "regime validity score",
+          "type": "Variable"
+        },
+        {
+          "symbol": "S_{assumption}",
+          "meaning": "assumption penalty score",
+          "type": "Variable"
+        },
+        {
+          "symbol": "S_{sign}",
+          "meaning": "sign consistency score",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "regime_score_s_regime",
+        "assumption_score_s_assumption",
+        "sign_consistency_score_s_sign"
+      ],
+      "outputs": [
+        "physics_kg_confidence_s_phys"
+      ],
+      "assumptions": [
+        "process_regime_validation_not_yet_incorporated"
+      ],
+      "phenomena": [],
+      "evidence": "The physics- and knowledge-graph-based confidence component is computed multiplicatively; S_regime = 1.0 in the current implementation."
+    },
+    {
+      "id": "paper_01_eq_018",
+      "page": 22,
+      "section_id": "paper_01_section_10",
+      "latex": "C_{total} = \\alpha S_{dist} + \\beta S_{stat} + \\gamma S_{phys} + \\delta S_{uncertainty}",
+      "equation_name": "Final confidence score",
+      "kind": "Equation",
+      "computes": "total_confidence_c_total",
+      "variables": [
+        {
+          "symbol": "C_{total}",
+          "meaning": "final extrapolation confidence score",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\alpha",
+          "meaning": "weight for distance-based confidence",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\beta",
+          "meaning": "weight for statistical confidence",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\gamma",
+          "meaning": "weight for physics-based confidence",
+          "type": "Variable"
+        },
+        {
+          "symbol": "\\delta",
+          "meaning": "weight for uncertainty confidence",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "alpha_confidence_weight",
+        "beta_confidence_weight",
+        "gamma_confidence_weight",
+        "delta_confidence_weight",
+        "distance_confidence_s_dist",
+        "statistical_confidence_s_stat",
+        "physics_kg_confidence_s_phys",
+        "uncertainty_score_s_uncertainty"
+      ],
+      "outputs": [
+        "total_confidence_c_total"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "extrapolation"
+      ],
+      "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components."
+    },
+    {
+      "id": "paper_01_eq_019",
+      "page": 28,
+      "section_id": "paper_01_section_12",
+      "latex": "C_d = K_1 \\ln\\left(\\frac{E}{K_2}\\right)",
+      "equation_name": "Jacobian working curve",
+      "kind": "Equation",
+      "computes": "cure_depth",
+      "variables": [
+        {
+          "symbol": "C_d",
+          "meaning": "cure depth",
+          "type": "Variable"
+        },
+        {
+          "symbol": "E",
+          "meaning": "radiant exposure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "K_1",
+          "meaning": "fitted coefficient for cure-depth scaling",
+          "type": "Variable"
+        },
+        {
+          "symbol": "K_2",
+          "meaning": "fitted coefficient in the exposure normalization term",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "radiant_exposure",
+        "k_1",
+        "k_2"
+      ],
+      "outputs": [
+        "cure_depth"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "vat_photopolymerization",
+        "monotonic_saturation_behavior"
+      ],
+      "evidence": "Equation summary: Jacobian working curve, C_d = K_1 ln(E / K_2), where C_d denotes cure depth and E represents radiant exposure."
+    },
+    {
+      "id": "paper_01_eq_020",
+      "page": 28,
+      "section_id": "paper_01_section_12",
+      "latex": "C_d = K_1 \\frac{E}{K_2 + E}",
+      "equation_name": "Ration form",
+      "kind": "Equation",
+      "computes": "cure_depth",
+      "variables": [
+        {
+          "symbol": "C_d",
+          "meaning": "cure depth",
+          "type": "Variable"
+        },
+        {
+          "symbol": "E",
+          "meaning": "radiant exposure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "K_1",
+          "meaning": "fitted coefficient for cure-depth scaling",
+          "type": "Variable"
+        },
+        {
+          "symbol": "K_2",
+          "meaning": "fitted coefficient in the denominator",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "radiant_exposure",
+        "k_1",
+        "k_2"
+      ],
+      "outputs": [
+        "cure_depth"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "vat_photopolymerization",
+        "monotonic_saturation_behavior"
+      ],
+      "evidence": "Equation summary: Ration form, C_d = K_1 E / (K_2 + E)."
+    },
+    {
+      "id": "paper_01_eq_021",
+      "page": 28,
+      "section_id": "paper_01_section_12",
+      "latex": "C_d = K_1 \\exp\\left(-\\frac{K_2}{E}\\right)",
+      "equation_name": "Exponential form",
+      "kind": "Equation",
+      "computes": "cure_depth",
+      "variables": [
+        {
+          "symbol": "C_d",
+          "meaning": "cure depth",
+          "type": "Variable"
+        },
+        {
+          "symbol": "E",
+          "meaning": "radiant exposure",
+          "type": "Variable"
+        },
+        {
+          "symbol": "K_1",
+          "meaning": "fitted coefficient for cure-depth scaling",
+          "type": "Variable"
+        },
+        {
+          "symbol": "K_2",
+          "meaning": "fitted coefficient in the exponent",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "radiant_exposure",
+        "k_1",
+        "k_2"
+      ],
+      "outputs": [
+        "cure_depth"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "vat_photopolymerization",
+        "monotonic_saturation_behavior"
+      ],
+      "evidence": "Equation summary: Exponential form, C_d = K_1 exp(-K_2 / E)."
+    }
   ],
   "entities": [
-    {"name": "Equation-centered cluster", "type": "Model", "description": "Equation plus adjacent modeling components", "paper_id": "paper_01", "page": 14, "section_id": "paper_01_section_clustering"},
-    {"name": "Distance-based confidence", "type": "Equation", "description": "Exponential distance penalty", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"name": "Total extrapolation confidence", "type": "Model", "description": "Weighted confidence aggregation", "paper_id": "paper_01", "page": 22, "section_id": "paper_01_section_confidence"},
-    {"name": "Jacobs working curve", "type": "Model", "description": "Cure-depth working curve", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"},
-    {"name": "normalized extrapolation distance", "type": "Variable", "description": "Distance outside normalized training bounds", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"name": "distance decay rate", "type": "Variable", "description": "Controls confidence decay", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"name": "distance confidence score", "type": "PerformanceMetric", "description": "Distance component of confidence", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"name": "radiant exposure", "type": "ProcessParameter", "description": "Incident exposure E", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"},
-    {"name": "cure depth", "type": "PerformanceMetric", "description": "Photopolymerized resin depth", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"},
-    {"name": "photopolymerization curing", "type": "Phenomenon", "description": "Exposure-driven resin curing", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"}
+    {
+      "name": "hybrid_edge_weight_omega_ij",
+      "node_name": "hybrid graph edge weight omega_ij",
+      "type": "Variable",
+      "description": "Edge weight assigned between nodes in the hybrid graph combining relation counts and embedding similarity.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "relation_count_n_ij",
+      "node_name": "relation count n_ij",
+      "type": "Variable",
+      "description": "Number of observed ontology relations between node i and node j.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "alpha_relation_weight",
+      "node_name": "alpha relation weight",
+      "type": "Variable",
+      "description": "Weighting coefficient prioritizing explicit ontology relations in the hybrid graph edge definition.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "entity_embedding_e_i",
+      "node_name": "entity embedding e_i",
+      "type": "Variable",
+      "description": "Embedding vector for node i.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "entity_embedding_e_j",
+      "node_name": "entity embedding e_j",
+      "type": "Variable",
+      "description": "Embedding vector for node j.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "embedding_similarity",
+      "node_name": "embedding similarity",
+      "type": "Variable",
+      "description": "Cosine-similarity-based semantic similarity between node embeddings.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "equation_node_q",
+      "node_name": "equation node q",
+      "type": "Variable",
+      "description": "Equation node used as the center of an equation-aware local cluster.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "adjacent_variable_assumption_set",
+      "node_name": "adjacent variable-assumption set N(q)",
+      "type": "Variable",
+      "description": "Set of variable and assumption nodes adjacent to equation q through ontology relations.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "adjacent_modeling_cluster_c_q",
+      "node_name": "equation-centered cluster C_q",
+      "type": "Variable",
+      "description": "Local equation-centered cluster containing equation q and its adjacent modeling components.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "minimum_cluster_size_three",
+      "node_name": "minimum cluster size three",
+      "type": "BoundaryCondition",
+      "description": "Equation-centered clusters are created only when their size is at least three.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "cluster_centroid_c_k",
+      "node_name": "cluster centroid c_k",
+      "type": "Variable",
+      "description": "Centroid embedding computed for cluster C_k.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "cluster_summary_s_k",
+      "node_name": "cluster summary s_k",
+      "type": "Variable",
+      "description": "One-sentence semantic summary generated for cluster k.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "cluster_embedding_e_k_next",
+      "node_name": "next-layer cluster embedding",
+      "type": "Variable",
+      "description": "Hybrid embedding used for the next hierarchy layer after summary generation.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "name": "input_variable_x_i",
+      "node_name": "input variable x_i",
+      "type": "Variable",
+      "description": "Generic input variable used in retrieval queries and fitted equations.",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": "paper_01_section_08"
+    },
+    {
+      "name": "input_variable_set_x",
+      "node_name": "input variable set X",
+      "type": "Variable",
+      "description": "Set of user-specified input variables used to condition retrieval and modeling.",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": "paper_01_section_08"
+    },
+    {
+      "name": "target_variable_y",
+      "node_name": "target variable y",
+      "type": "Variable",
+      "description": "Target variable predicted by the fitted symbolic equation.",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_09"
+    },
+    {
+      "name": "parameter_set_theta",
+      "node_name": "parameter set theta",
+      "type": "Variable",
+      "description": "Unknown free parameters estimated during nonlinear least-squares fitting.",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_09"
+    },
+    {
+      "name": "training_range_min_x_min",
+      "node_name": "training lower bound x_min",
+      "type": "BoundaryCondition",
+      "description": "Minimum value of the training domain for a variable.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "training_range_max_x_max",
+      "node_name": "training upper bound x_max",
+      "type": "BoundaryCondition",
+      "description": "Maximum value of the training domain for a variable.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "extrapolation",
+      "node_name": "extrapolation",
+      "type": "Phenomenon",
+      "description": "Prediction behavior outside the data-supported training domain.",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "extrapolation_distance_d_x",
+      "node_name": "extrapolation distance d(x)",
+      "type": "PerformanceMetric",
+      "description": "Distance measure quantifying how far a point lies outside the training domain.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "normalized_extrapolation_distance_d_norm",
+      "node_name": "normalized extrapolation distance d_norm",
+      "type": "PerformanceMetric",
+      "description": "Multivariate extrapolation distance normalized by variable-specific training ranges.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "alpha_distance_decay",
+      "node_name": "alpha_d distance-decay parameter",
+      "type": "Variable",
+      "description": "Decay-rate parameter controlling how quickly confidence decreases with extrapolation distance.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "distance_confidence_s_dist",
+      "node_name": "distance-based confidence S_dist",
+      "type": "PerformanceMetric",
+      "description": "Confidence component computed from normalized extrapolation distance.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "fit_quality_r_squared",
+      "node_name": "fit quality R^2",
+      "type": "PerformanceMetric",
+      "description": "Coefficient of determination used to quantify model fit quality on training data.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "fit_confidence_s_fit",
+      "node_name": "fit confidence S_fit",
+      "type": "PerformanceMetric",
+      "description": "Confidence score obtained by clipping R^2 to the range [0,1].",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "prediction_interval_width",
+      "node_name": "prediction interval width",
+      "type": "PerformanceMetric",
+      "description": "Width of the 95 percent prediction confidence interval from bootstrap refits.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "target_std_sigma_y",
+      "node_name": "target standard deviation sigma_y",
+      "type": "Variable",
+      "description": "Standard deviation of the target variable in the training dataset.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "uncertainty_score_s_uncertainty",
+      "node_name": "uncertainty score S_uncertainty",
+      "type": "PerformanceMetric",
+      "description": "Confidence component that penalizes wide predictive intervals relative to target scale.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "statistical_confidence_s_stat",
+      "node_name": "statistical confidence S_stat",
+      "type": "PerformanceMetric",
+      "description": "Arithmetic mean of fit confidence and uncertainty score.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "assumption_count_n_assumptions",
+      "node_name": "assumption count N_assumptions",
+      "type": "Variable",
+      "description": "Count of modeling assumptions associated with governing equations in the retrieved subgraph.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "assumption_score_s_assumption",
+      "node_name": "assumption score S_assumption",
+      "type": "PerformanceMetric",
+      "description": "Confidence component penalized by the number of assumptions involved.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "mismatch_count_n_mismatch",
+      "node_name": "sign mismatch count N_mismatch",
+      "type": "Variable",
+      "description": "Count of disagreements between fitted parameter signs and knowledge-graph influence signs.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "matched_count_n_matched",
+      "node_name": "matched sign count N_matched",
+      "type": "Variable",
+      "description": "Count of sign comparisons used for knowledge-graph consistency checking.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "sign_consistency_score_s_sign",
+      "node_name": "sign consistency score S_sign",
+      "type": "PerformanceMetric",
+      "description": "Consistency score comparing fitted parameter signs with knowledge-graph influence signs.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "regime_score_s_regime",
+      "node_name": "regime score S_regime",
+      "type": "PerformanceMetric",
+      "description": "Regime validity score used in the physics-based confidence term.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "process_regime_validation_not_yet_incorporated",
+      "node_name": "process regime validation not yet incorporated",
+      "type": "Assumption",
+      "description": "Current implementation assumes S_regime = 1.0 because explicit process regime validation has not yet been incorporated.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "physics_kg_confidence_s_phys",
+      "node_name": "physics and KG confidence S_phys",
+      "type": "PerformanceMetric",
+      "description": "Confidence component combining regime validity, assumption penalty, and sign consistency.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "alpha_confidence_weight",
+      "node_name": "alpha confidence weight",
+      "type": "Variable",
+      "description": "Weight assigned to the distance-based confidence component in the final score.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "beta_confidence_weight",
+      "node_name": "beta confidence weight",
+      "type": "Variable",
+      "description": "Weight assigned to the statistical confidence component in the final score.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "gamma_confidence_weight",
+      "node_name": "gamma confidence weight",
+      "type": "Variable",
+      "description": "Weight assigned to the physics-based confidence component in the final score.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "delta_confidence_weight",
+      "node_name": "delta confidence weight",
+      "type": "Variable",
+      "description": "Weight assigned to the uncertainty component in the final score.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "total_confidence_c_total",
+      "node_name": "total confidence C_total",
+      "type": "PerformanceMetric",
+      "description": "Final weighted extrapolation confidence score ranging from 0 to 1.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "name": "radiant_exposure",
+      "node_name": "radiant exposure",
+      "type": "ProcessParameter",
+      "description": "Governing independent process parameter used to model cure depth in vat photopolymerization.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "name": "cure_depth",
+      "node_name": "cure depth",
+      "type": "PerformanceMetric",
+      "description": "Depth of cured resin predicted as a function of radiant exposure.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "name": "k_1",
+      "node_name": "K_1",
+      "type": "Variable",
+      "description": "Fitted coefficient controlling cure-depth scaling in the generated equations.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "name": "k_2",
+      "node_name": "K_2",
+      "type": "Variable",
+      "description": "Fitted coefficient used in exposure normalization or exponential decay terms.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "name": "vat_photopolymerization",
+      "node_name": "vat photopolymerization",
+      "type": "Phenomenon",
+      "description": "Additive manufacturing process domain used for the cure-depth extrapolation case study.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "name": "monotonic_saturation_behavior",
+      "node_name": "monotonic saturation behavior",
+      "type": "Phenomenon",
+      "description": "Physically plausible saturating cure-depth trend with increasing radiant exposure.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "name": "radiant_exposure_training_regime_le_250_mj_cm2",
+      "node_name": "radiant exposure training regime <= 250 mJ/cm^2",
+      "type": "BoundaryCondition",
+      "description": "Training-domain regime reported for the generated cure-depth equations.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    }
   ],
   "triples": [
-    {"source": "Distance-based confidence", "source_type": "Equation", "relation": "has_input", "target": "normalized extrapolation distance", "target_type": "Variable", "evidence": "Sdist = exp(-alpha_d dnorm).", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"source": "Distance-based confidence", "source_type": "Equation", "relation": "has_input", "target": "distance decay rate", "target_type": "Variable", "evidence": "alpha_d controls the rate at which confidence decreases.", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"source": "Distance-based confidence", "source_type": "Equation", "relation": "has_output", "target": "distance confidence score", "target_type": "PerformanceMetric", "evidence": "The normalized extrapolation distance was mapped to a confidence score.", "paper_id": "paper_01", "page": 20, "section_id": "paper_01_section_confidence"},
-    {"source": "Jacobs working curve", "source_type": "Model", "relation": "has_input", "target": "radiant exposure", "target_type": "ProcessParameter", "evidence": "E represents radiant exposure.", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"},
-    {"source": "Jacobs working curve", "source_type": "Model", "relation": "has_output", "target": "cure depth", "target_type": "PerformanceMetric", "evidence": "Cd denotes cure depth.", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"},
-    {"source": "Jacobs working curve", "source_type": "Model", "relation": "related_to", "target": "photopolymerization curing", "target_type": "Phenomenon", "evidence": "The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.", "paper_id": "paper_01", "page": 28, "section_id": "paper_01_section_case"}
+    {
+      "source": "paper_01_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "relation_count_n_ij",
+      "target_type": "Variable",
+      "evidence": "The edge weight uses n_ij when relation edges are present.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "alpha_relation_weight",
+      "target_type": "Variable",
+      "evidence": "The edge weight includes alpha in both the relation-based and similarity-based cases.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "embedding_similarity",
+      "target_type": "Variable",
+      "evidence": "The similarity-based case uses sim(e_i, e_j).",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "hybrid_edge_weight_omega_ij",
+      "target_type": "Variable",
+      "evidence": "For a node pair (i, j), the edge weight is defined as omega_ij.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "entity_embedding_e_i",
+      "target_type": "Variable",
+      "evidence": "Cosine similarity is computed from e_i and e_j.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "entity_embedding_e_j",
+      "target_type": "Variable",
+      "evidence": "Cosine similarity is computed from e_i and e_j.",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "embedding_similarity",
+      "target_type": "Variable",
+      "evidence": "sim(e_i, e_j) = 1 - d_cos(e_i, e_j).",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "equation_node_q",
+      "target_type": "Variable",
+      "evidence": "For each equation, the adjacent variables and assumptions are identified as N(q).",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "adjacent_variable_assumption_set",
+      "target_type": "Variable",
+      "evidence": "N(q) denotes the adjacent variables and assumptions.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "equation_node_q",
+      "target_type": "Variable",
+      "evidence": "The equation-centered cluster includes q itself.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "adjacent_variable_assumption_set",
+      "target_type": "Variable",
+      "evidence": "The equation-centered cluster includes N(q).",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_004",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "adjacent_modeling_cluster_c_q",
+      "target_type": "Variable",
+      "evidence": "An equation-centered cluster is defined as C_q = {q} union N(q).",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_004",
+      "source_type": "Equation",
+      "relation": "has_boundary_condition",
+      "target": "minimum_cluster_size_three",
+      "target_type": "BoundaryCondition",
+      "evidence": "The cluster is created whenever |C_q| >= 3.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "entity_embedding_e_i",
+      "target_type": "Variable",
+      "evidence": "The centroid embedding averages e_i over i in C_k.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_005",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "cluster_centroid_c_k",
+      "target_type": "Variable",
+      "evidence": "For each cluster C_k, we computed the centroid embedding as c_k.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "cluster_summary_s_k",
+      "target_type": "Variable",
+      "evidence": "The new embedding for the next layer is constructed from TextEmbed(s_k).",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_006",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "cluster_embedding_e_k_next",
+      "target_type": "Variable",
+      "evidence": "e_k^(l+1) is the new embedding for the next layer.",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_07"
+    },
+    {
+      "source": "paper_01_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "input_variable_x_i",
+      "target_type": "Variable",
+      "evidence": "X is defined as the set {x1, ..., xm}.",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": "paper_01_section_08"
+    },
+    {
+      "source": "paper_01_eq_007",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "input_variable_set_x",
+      "target_type": "Variable",
+      "evidence": "The retrieval process was conditioned on a set of user-specified input variables X.",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": "paper_01_section_08"
+    },
+    {
+      "source": "paper_01_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "input_variable_x_i",
+      "target_type": "Variable",
+      "evidence": "The callable function uses x1 through xm as independent variables.",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_09"
+    },
+    {
+      "source": "paper_01_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "parameter_set_theta",
+      "target_type": "Variable",
+      "evidence": "Theta denotes the set of unknown parameters.",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_09"
+    },
+    {
+      "source": "paper_01_eq_008",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "target_variable_y",
+      "target_type": "Variable",
+      "evidence": "The function wrapper is constructed in the form y = f(x1, ..., xm; theta).",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_09"
+    },
+    {
+      "source": "paper_01_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "training_range_min_x_min",
+      "target_type": "BoundaryCondition",
+      "evidence": "For variable x with training [x_min, x_max], the extrapolation distance is defined as follows.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "training_range_max_x_max",
+      "target_type": "BoundaryCondition",
+      "evidence": "For variable x with training [x_min, x_max], the extrapolation distance is defined as follows.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_009",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "extrapolation_distance_d_x",
+      "target_type": "PerformanceMetric",
+      "evidence": "The extrapolation distance is defined as d(x).",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "extrapolation_distance_d_x",
+      "target_type": "PerformanceMetric",
+      "evidence": "Individual extrapolation distances are normalized and combined using a Euclidean formulation.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_010",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "normalized_extrapolation_distance_d_norm",
+      "target_type": "PerformanceMetric",
+      "evidence": "The formulation obtains a single normalized extrapolation distance.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "alpha_distance_decay",
+      "target_type": "Variable",
+      "evidence": "Alpha_d controls the rate at which confidence decreases as extrapolation distance increases.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "normalized_extrapolation_distance_d_norm",
+      "target_type": "PerformanceMetric",
+      "evidence": "The normalized extrapolation distance is mapped to a confidence score.",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_011",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "distance_confidence_s_dist",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_dist = exp(-alpha_d * d_norm).",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "fit_quality_r_squared",
+      "target_type": "PerformanceMetric",
+      "evidence": "The model fit quality was quantified using R^2 and clipped to [0,1].",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_012",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "fit_confidence_s_fit",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_fit = clip(R^2, 0, 1).",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "prediction_interval_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The uncertainty score uses CI width from a 95 percent prediction confidence interval.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "target_std_sigma_y",
+      "target_type": "Variable",
+      "evidence": "The uncertainty score is normalized by sigma_y.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_013",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "uncertainty_score_s_uncertainty",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_uncertainty = 1 - min(1, CI width / sigma_y).",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "fit_confidence_s_fit",
+      "target_type": "PerformanceMetric",
+      "evidence": "The statistical confidence component uses the fit quality score.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "uncertainty_score_s_uncertainty",
+      "target_type": "PerformanceMetric",
+      "evidence": "The statistical confidence component uses the uncertainty score.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_014",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "statistical_confidence_s_stat",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_stat = (S_fit + S_uncertainty) / 2.",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "assumption_count_n_assumptions",
+      "target_type": "Variable",
+      "evidence": "A confidence penalty is applied based on the number of assumptions involved.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_015",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "assumption_score_s_assumption",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_assumption = 1 - min(0.3, 0.05 x N_assumptions).",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "mismatch_count_n_mismatch",
+      "target_type": "Variable",
+      "evidence": "The signs of fitted model parameters were compared with influence signs specified in the knowledge graph.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "matched_count_n_matched",
+      "target_type": "Variable",
+      "evidence": "The sign score divides mismatches by matched sign comparisons.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_016",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "sign_consistency_score_s_sign",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_sign = 1 - N_mismatch / N_matched.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "regime_score_s_regime",
+      "target_type": "PerformanceMetric",
+      "evidence": "The physics-based score multiplies regime, assumption, and sign components.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "assumption_score_s_assumption",
+      "target_type": "PerformanceMetric",
+      "evidence": "The physics-based score multiplies regime, assumption, and sign components.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "sign_consistency_score_s_sign",
+      "target_type": "PerformanceMetric",
+      "evidence": "The physics-based score multiplies regime, assumption, and sign components.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_017",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "physics_kg_confidence_s_phys",
+      "target_type": "PerformanceMetric",
+      "evidence": "S_phys = S_regime x S_assumption x S_sign.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_017",
+      "source_type": "Equation",
+      "relation": "requires_assumption",
+      "target": "process_regime_validation_not_yet_incorporated",
+      "target_type": "Assumption",
+      "evidence": "S_regime = 1.0 in the current implementation, as explicit process regime validation has not yet been incorporated.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "distance_confidence_s_dist",
+      "target_type": "PerformanceMetric",
+      "evidence": "The final score combines the distance-based component.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "statistical_confidence_s_stat",
+      "target_type": "PerformanceMetric",
+      "evidence": "The final score combines the statistical component.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "physics_kg_confidence_s_phys",
+      "target_type": "PerformanceMetric",
+      "evidence": "The final score combines the physics-based component.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "uncertainty_score_s_uncertainty",
+      "target_type": "PerformanceMetric",
+      "evidence": "The final score combines the uncertainty component.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_018",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "total_confidence_c_total",
+      "target_type": "PerformanceMetric",
+      "evidence": "C_total = alpha S_dist + beta S_stat + gamma S_phys + delta S_uncertainty.",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_10"
+    },
+    {
+      "source": "paper_01_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "radiant_exposure",
+      "target_type": "ProcessParameter",
+      "evidence": "E represents the radiant exposure.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_019",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "cure_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "C_d denotes the cure depth.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_019",
+      "source_type": "Equation",
+      "relation": "valid_in_regime",
+      "target": "radiant_exposure_training_regime_le_250_mj_cm2",
+      "target_type": "BoundaryCondition",
+      "evidence": "All generated equations achieve comparable fitting performance within the training range (radiant exposure <= 250 mJ/cm^2).",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_019",
+      "source_type": "Equation",
+      "relation": "related_to",
+      "target": "vat_photopolymerization",
+      "target_type": "Phenomenon",
+      "evidence": "The query subgraph explicitly includes the Jacobian working curve as a canonical physical model for vat photopolymerization.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_019",
+      "source_type": "Equation",
+      "relation": "related_to",
+      "target": "monotonic_saturation_behavior",
+      "target_type": "Phenomenon",
+      "evidence": "The equations consistently preserved the monotonic saturation behavior with increasing exposure.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "radiant_exposure",
+      "target_type": "ProcessParameter",
+      "evidence": "The ration form uses radiant exposure E.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_020",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "cure_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The ration form predicts cure depth C_d.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_020",
+      "source_type": "Equation",
+      "relation": "valid_in_regime",
+      "target": "radiant_exposure_training_regime_le_250_mj_cm2",
+      "target_type": "BoundaryCondition",
+      "evidence": "All generated equations achieve comparable fitting performance within the training range (radiant exposure <= 250 mJ/cm^2).",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_020",
+      "source_type": "Equation",
+      "relation": "similar_to",
+      "target": "paper_01_eq_019",
+      "target_type": "Equation",
+      "evidence": "The LLM generates alternative equations that exhibit equivalent physical behavior.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "radiant_exposure",
+      "target_type": "ProcessParameter",
+      "evidence": "The exponential form uses radiant exposure E.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_021",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "cure_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The exponential form predicts cure depth C_d.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_021",
+      "source_type": "Equation",
+      "relation": "valid_in_regime",
+      "target": "radiant_exposure_training_regime_le_250_mj_cm2",
+      "target_type": "BoundaryCondition",
+      "evidence": "All generated equations achieve comparable fitting performance within the training range (radiant exposure <= 250 mJ/cm^2).",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "paper_01_eq_021",
+      "source_type": "Equation",
+      "relation": "similar_to",
+      "target": "paper_01_eq_019",
+      "target_type": "Equation",
+      "evidence": "The LLM generates alternative equations that exhibit equivalent physical behavior.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    },
+    {
+      "source": "radiant_exposure",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "cure_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The equations consistently preserved the monotonic saturation behavior with increasing exposure.",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_12"
+    }
   ]
 }

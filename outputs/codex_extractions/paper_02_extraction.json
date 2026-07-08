@@ -1,36 +1,913 @@
 {
   "paper_id": "paper_02",
-  "markdown": "Analytical LPBF model coupling process-dependent absorptivity with a closed-form moving heat source to predict Ti6Al4V melt-pool geometry.",
-  "sections": [{"id": "paper_02_section_model", "name": "2. Analytical Modeling", "pages": [3, 4]}, {"id": "paper_02_section_validation", "name": "3. Experimental Validation and Discussion", "pages": [4, 5]}],
+  "markdown": "# paper_02\n\nAnalytical prediction of molten pool dimensions in laser powder bed fusion with process-conditions-dependent laser absorptivity.\n\n## Sections\n- Introduction\n- Analytical Modeling\n- Experimental Validation and Discussion\n- Conclusions\n\n## Main Equations\n- Equation (1): effective absorptivity model\n- Equation (2): point moving heat source temperature model\n- Normalized enthalpy definition\n- Keyhole mode threshold criterion",
+  "sections": [
+    {
+      "id": "paper_02_section_01",
+      "name": "Introduction",
+      "pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "paper_02_section_02",
+      "name": "Analytical Modeling",
+      "pages": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "paper_02_section_03",
+      "name": "Experimental Validation and Discussion",
+      "pages": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "paper_02_section_04",
+      "name": "Conclusions",
+      "pages": [
+        8
+      ]
+    }
+  ],
   "equations": [
-    {"id": "paper_02_eq_001", "page": 3, "section_id": "paper_02_section_model", "latex": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})", "name": "Effective absorptivity model", "kind": "Model", "computes": "Process-dependent effective laser absorptivity", "variables": [{"symbol": "A_e", "meaning": "effective absorptivity", "type": "Variable"}, {"symbol": "P", "meaning": "laser power", "type": "Variable"}, {"symbol": "u", "meaning": "scanning speed", "type": "Variable"}], "inputs": ["laser power", "scanning speed", "minimum absorptivity", "thermal properties"], "outputs": ["effective laser absorptivity"], "assumptions": ["empirical transition/keyhole scaling law"], "phenomena": ["laser absorption"], "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."},
-    {"id": "paper_02_eq_002", "page": 4, "section_id": "paper_02_section_model", "latex": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]", "name": "Point moving heat source model", "kind": "Model", "computes": "Dimensionless temperature field", "variables": [{"symbol": "theta", "meaning": "dimensionless temperature", "type": "Variable"}, {"symbol": "R", "meaning": "distance from heat source", "type": "Variable"}], "inputs": ["laser power", "scanning speed", "effective laser absorptivity", "thermal properties", "initial temperature"], "outputs": ["temperature field", "melt pool dimensions"], "assumptions": ["semi-infinite medium", "temperature-independent material properties", "boundary heat loss neglected"], "phenomena": ["thermal conduction", "melt pool formation"], "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."}
+    {
+      "id": "paper_02_eq_001",
+      "page": 3,
+      "section_id": "paper_02_section_02",
+      "latex": "A_e = 0.70\\left(1 - e^{-0.66\\beta_{A_m}L_{th}^{*}}\\right)",
+      "equation_name": "Equation (1)",
+      "kind": "Equation",
+      "computes": "effective_absorptivity",
+      "variables": [
+        {
+          "symbol": "A_e",
+          "meaning": "effective absorptivity used as input absorptivity for the thermal model",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "\\beta_{A_m}",
+          "meaning": "normalized enthalpy evaluated at the minimum absorptivity in the transition regime",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "L_{th}^{*}",
+          "meaning": "normalized thermal diffusion length",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "minimum_absorptivity_transition_regime",
+        "laser_power",
+        "scanning_speed",
+        "laser_beam_radius",
+        "density",
+        "specific_heat_capacity",
+        "melting_temperature",
+        "thermal_diffusivity",
+        "normalized_enthalpy_beta_am",
+        "normalized_thermal_diffusion_length"
+      ],
+      "outputs": [
+        "effective_absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "transition_mode",
+        "keyhole_melting_mode"
+      ],
+      "evidence": "A_e = 0.70(1 - e^{-0.66\\beta_{A_m}L_{th}^{*}})."
+    },
+    {
+      "id": "paper_02_eq_002",
+      "page": 4,
+      "section_id": "paper_02_section_02",
+      "latex": "\\theta_{laser}(x,y,z) = \\frac{PA}{2\\pi kR(T_m-T_0)}\\exp\\left(\\frac{-u(R+x)}{2k}\\right)",
+      "equation_name": "Equation (2)",
+      "kind": "Equation",
+      "computes": "dimensionless_temperature",
+      "variables": [
+        {
+          "symbol": "\\theta_{laser}(x,y,z)",
+          "meaning": "dimensionless temperature field",
+          "type": "Variable"
+        },
+        {
+          "symbol": "P",
+          "meaning": "laser power",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "A",
+          "meaning": "laser absorptivity of the material",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "k",
+          "meaning": "thermal diffusivity computed from thermal conductivity, density, and heat capacity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "R",
+          "meaning": "distance from the heat source",
+          "type": "Variable"
+        },
+        {
+          "symbol": "T_m",
+          "meaning": "melting temperature",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T_0",
+          "meaning": "initial temperature",
+          "type": "BoundaryCondition"
+        },
+        {
+          "symbol": "u",
+          "meaning": "moving speed",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "laser_power",
+        "effective_absorptivity",
+        "thermal_diffusivity",
+        "distance_from_heat_source",
+        "melting_temperature",
+        "initial_temperature",
+        "scanning_speed"
+      ],
+      "outputs": [
+        "dimensionless_temperature"
+      ],
+      "assumptions": [
+        "semi_infinite_medium",
+        "temperature_independent_material_properties",
+        "negligible_boundary_heat_loss"
+      ],
+      "phenomena": [
+        "thermal_conduction"
+      ],
+      "evidence": "\\theta_{laser}(x,y,z) = PA/[2\\pi kR(T_m-T_0)] \\exp[-u(R+x)/(2k)]."
+    },
+    {
+      "id": "paper_02_eq_003",
+      "page": 5,
+      "section_id": "paper_02_section_03",
+      "latex": "\\beta = \\frac{AP}{\\pi \\rho c T_m \\sqrt{Dua^3}}",
+      "equation_name": "Normalized enthalpy definition",
+      "kind": "Equation",
+      "computes": "normalized_enthalpy_beta",
+      "variables": [
+        {
+          "symbol": "\\beta",
+          "meaning": "normalized enthalpy under the process conditions",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "A",
+          "meaning": "laser absorptivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "P",
+          "meaning": "laser power",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "density",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "c",
+          "meaning": "specific heat capacity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T_m",
+          "meaning": "melting temperature",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "D",
+          "meaning": "thermal diffusivity",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "u",
+          "meaning": "scanning speed",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "a",
+          "meaning": "laser beam radius",
+          "type": "ProcessParameter"
+        }
+      ],
+      "inputs": [
+        "effective_absorptivity",
+        "laser_power",
+        "density",
+        "specific_heat_capacity",
+        "melting_temperature",
+        "thermal_diffusivity",
+        "scanning_speed",
+        "laser_beam_radius"
+      ],
+      "outputs": [
+        "normalized_enthalpy_beta"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "The normalized enthalpy \\beta = AP/(\\pi\\rho cT_m\\sqrt{Dua^3})."
+    },
+    {
+      "id": "paper_02_eq_004",
+      "page": 5,
+      "section_id": "paper_02_section_03",
+      "latex": "\\beta > \\pi\\frac{T_b}{T_m}",
+      "equation_name": "Keyhole mode threshold criterion",
+      "kind": "Equation",
+      "computes": "keyhole_melting_mode",
+      "variables": [
+        {
+          "symbol": "\\beta",
+          "meaning": "normalized enthalpy",
+          "type": "ProcessParameter"
+        },
+        {
+          "symbol": "T_b",
+          "meaning": "boiling temperature",
+          "type": "MaterialProperty"
+        },
+        {
+          "symbol": "T_m",
+          "meaning": "melting temperature",
+          "type": "MaterialProperty"
+        }
+      ],
+      "inputs": [
+        "normalized_enthalpy_beta",
+        "boiling_temperature",
+        "melting_temperature"
+      ],
+      "outputs": [
+        "keyhole_melting_mode"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "keyhole_melting_mode"
+      ],
+      "evidence": "The threshold for keyhole melting mode can be expressed as \\beta > \\pi T_b/T_m."
+    }
   ],
   "entities": [
-    {"name": "Effective absorptivity model", "type": "Model", "description": "Scaling-law absorptivity model", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"name": "Point moving heat source model", "type": "Model", "description": "Closed-form LPBF thermal model", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "laser power", "type": "ProcessParameter", "description": "Laser power P", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"name": "scanning speed", "type": "ProcessParameter", "description": "Heat-source speed u", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"name": "effective laser absorptivity", "type": "MaterialProperty", "description": "Process-dependent absorbed fraction", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"name": "thermal properties", "type": "MaterialProperty", "description": "Conductivity, density and heat capacity", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "initial temperature", "type": "BoundaryCondition", "description": "Room or preheating temperature", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "temperature field", "type": "PerformanceMetric", "description": "Predicted temperature distribution", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "melt pool dimensions", "type": "PerformanceMetric", "description": "Width, depth and length", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_validation"},
-    {"name": "semi-infinite medium", "type": "Assumption", "description": "Geometric thermal-domain assumption", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "temperature-independent material properties", "type": "Assumption", "description": "Properties fixed at melting-temperature values", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "boundary heat loss neglected", "type": "Assumption", "description": "No part-boundary loss", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"name": "thermal conduction", "type": "Phenomenon", "description": "Conductive heat transfer", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"}
+    {
+      "name": "analytical_molten_pool_prediction_method",
+      "node_name": "Analytical molten pool prediction method",
+      "type": "Model",
+      "description": "Overall analytical strategy combining an absorptivity model and a point moving heat source model to estimate molten pool dimensions in LPBF.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "empirical_absorptivity_model",
+      "node_name": "Empirical absorptivity model",
+      "type": "Model",
+      "description": "Scaling-law-based empirical model used to calculate effective laser absorptivity under different process conditions.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "point_moving_heat_source_model",
+      "node_name": "Point moving heat source model",
+      "type": "Model",
+      "description": "Closed-form analytical thermal model used to compute the temperature distribution in single tracks.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "effective_absorptivity",
+      "node_name": "Effective absorptivity",
+      "type": "MaterialProperty",
+      "description": "Effective laser absorptivity used as the thermal-model absorptivity input.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "minimum_absorptivity_transition_regime",
+      "node_name": "Minimum transition-regime absorptivity",
+      "type": "MaterialProperty",
+      "description": "Minimum absorptivity A_m measured in the transition regime; for Ti6Al4V the paper uses 0.45.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "normalized_enthalpy_beta_am",
+      "node_name": "Normalized enthalpy at A_m",
+      "type": "ProcessParameter",
+      "description": "Normalized enthalpy defined using the minimum absorptivity A_m in the absorptivity model.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "normalized_thermal_diffusion_length",
+      "node_name": "Normalized thermal diffusion length",
+      "type": "ProcessParameter",
+      "description": "Normalized thermal diffusion length L_th* used in the absorptivity model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "Laser power",
+      "type": "ProcessParameter",
+      "description": "Laser power input P used in the absorptivity and temperature equations.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "scanning_speed",
+      "node_name": "Scanning speed",
+      "type": "ProcessParameter",
+      "description": "Laser scanning speed u used in the absorptivity and temperature equations.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "laser_beam_radius",
+      "node_name": "Laser beam radius",
+      "type": "ProcessParameter",
+      "description": "Laser beam radius a used in the absorptivity and normalized enthalpy expressions.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "density",
+      "node_name": "Density",
+      "type": "MaterialProperty",
+      "description": "Material density \\rho of Ti6Al4V.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "specific_heat_capacity",
+      "node_name": "Specific heat capacity",
+      "type": "MaterialProperty",
+      "description": "Specific heat capacity c of Ti6Al4V.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "melting_temperature",
+      "node_name": "Melting temperature",
+      "type": "MaterialProperty",
+      "description": "Melting temperature T_m of Ti6Al4V.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "boiling_temperature",
+      "node_name": "Boiling temperature",
+      "type": "MaterialProperty",
+      "description": "Boiling temperature T_b of Ti6Al4V used in the keyhole threshold criterion.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "initial_temperature",
+      "node_name": "Initial temperature",
+      "type": "BoundaryCondition",
+      "description": "Initial temperature T_0, described as room temperature or preheating temperature.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "thermal_diffusivity",
+      "node_name": "Thermal diffusivity",
+      "type": "MaterialProperty",
+      "description": "Thermal diffusivity derived from thermal conductivity, density, and heat capacity for the thermal model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "dimensionless_temperature",
+      "node_name": "Dimensionless temperature",
+      "type": "Variable",
+      "description": "Dimensionless temperature field predicted by the point moving heat source model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "distance_from_heat_source",
+      "node_name": "Distance from heat source",
+      "type": "Variable",
+      "description": "Radial distance R from a calculated point to the moving heat source.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "normalized_enthalpy_beta",
+      "node_name": "Normalized enthalpy",
+      "type": "ProcessParameter",
+      "description": "Normalized enthalpy \\beta used to analyze molten pool size sensitivity and the keyhole threshold.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "molten_pool_width",
+      "node_name": "Molten pool width",
+      "type": "PerformanceMetric",
+      "description": "Predicted and measured molten pool width used to validate the analytical method.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "molten_pool_depth",
+      "node_name": "Molten pool depth",
+      "type": "PerformanceMetric",
+      "description": "Predicted and measured molten pool depth used to validate the analytical method.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "molten_pool_length",
+      "node_name": "Molten pool length",
+      "type": "PerformanceMetric",
+      "description": "Predicted molten pool length reported in the model results.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "thermal_conduction",
+      "node_name": "Thermal conduction",
+      "type": "Phenomenon",
+      "description": "Heat transfer mechanism explicitly considered by the point moving heat source model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "thermal_convection",
+      "node_name": "Thermal convection",
+      "type": "Phenomenon",
+      "description": "Heat transfer effect identified as important in the keyhole regime but not included in the point moving heat source model.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "transition_mode",
+      "node_name": "Transition mode",
+      "type": "Phenomenon",
+      "description": "Intermediate melting regime where absorptivity changes with process conditions.",
+      "paper_id": "paper_02",
+      "page": 2,
+      "section_id": "paper_02_section_01"
+    },
+    {
+      "name": "keyhole_melting_mode",
+      "node_name": "Keyhole melting mode",
+      "type": "Phenomenon",
+      "description": "High-energy-density melting regime associated with high absorptivity and a threshold in normalized enthalpy.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "semi_infinite_medium",
+      "node_name": "Semi-infinite medium",
+      "type": "Assumption",
+      "description": "Assumption used in deriving the point moving heat source model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "temperature_independent_material_properties",
+      "node_name": "Temperature-independent material properties",
+      "type": "Assumption",
+      "description": "Assumption that thermal properties are temperature independent in the analytical thermal model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "negligible_boundary_heat_loss",
+      "node_name": "Negligible boundary heat loss",
+      "type": "BoundaryCondition",
+      "description": "Boundary heat loss through conduction, convection, and radiation is not considered in the thermal model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "lpbf_single_track_process",
+      "node_name": "LPBF single-track process",
+      "type": "Application",
+      "description": "Single-track laser powder bed fusion process used for analytical prediction and validation.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "name": "experimental_molten_pool_measurements_table_1",
+      "node_name": "Experimental molten pool measurements (Table 1)",
+      "type": "Evidence",
+      "description": "Reported single-track Ti6Al4V experimental measurements used to validate molten pool dimensions.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "width_prediction_agreement",
+      "node_name": "Width prediction agreement",
+      "type": "Evidence",
+      "description": "Evidence statement that predicted molten pool widths are very close to experimental data.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "depth_prediction_agreement",
+      "node_name": "Depth prediction agreement",
+      "type": "Evidence",
+      "description": "Evidence statement that predicted molten pool depths have acceptable agreement with experiments.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "name": "computational_efficiency_less_than_200s",
+      "node_name": "Computational efficiency under 200 s",
+      "type": "Evidence",
+      "description": "Evidence statement that the analytical method runs in less than 200 seconds.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    }
   ],
   "triples": [
-    {"source": "Effective absorptivity model", "source_type": "Model", "relation": "has_input", "target": "laser power", "target_type": "ProcessParameter", "evidence": "P is the laser power.", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"source": "Effective absorptivity model", "source_type": "Model", "relation": "has_input", "target": "scanning speed", "target_type": "ProcessParameter", "evidence": "u is the scanning speed.", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"source": "Effective absorptivity model", "source_type": "Model", "relation": "has_output", "target": "effective laser absorptivity", "target_type": "MaterialProperty", "evidence": "Ae represents effective absorptivity used by the thermal model.", "paper_id": "paper_02", "page": 3, "section_id": "paper_02_section_model"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "has_input", "target": "effective laser absorptivity", "target_type": "MaterialProperty", "evidence": "Absorptivity is an input for the analytical thermal model.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "has_output", "target": "temperature field", "target_type": "PerformanceMetric", "evidence": "The point moving heat source computes the temperature distribution.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "predicts", "target": "melt pool dimensions", "target_type": "PerformanceMetric", "evidence": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_validation"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "requires_assumption", "target": "semi-infinite medium", "target_type": "Assumption", "evidence": "Derived based on the assumption of a semi-infinite medium.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "requires_assumption", "target": "temperature-independent material properties", "target_type": "Assumption", "evidence": "Material properties are assumed temperature-independent.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "requires_assumption", "target": "boundary heat loss neglected", "target_type": "Assumption", "evidence": "Boundary heat loss is not considered.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"},
-    {"source": "Point moving heat source model", "source_type": "Model", "relation": "related_to", "target": "thermal conduction", "target_type": "Phenomenon", "evidence": "The point heat-source model considers thermal conduction.", "paper_id": "paper_02", "page": 4, "section_id": "paper_02_section_model"}
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "uses_model",
+      "target": "empirical_absorptivity_model",
+      "target_type": "Model",
+      "evidence": "An empirical model was employed to correlate the process conditions with the laser absorptivity.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "uses_model",
+      "target": "point_moving_heat_source_model",
+      "target_type": "Model",
+      "evidence": "A point moving heat source model with a closed-form solution was used to compute the temperature profiles.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "predicts",
+      "target": "molten_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool width, length, and depth were determined by comparing the predicted temperature profile with the melting temperature.",
+      "paper_id": "paper_02",
+      "page": 1,
+      "section_id": "paper_02_section_01"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "predicts",
+      "target": "molten_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool width, length, and depth were determined by comparing the predicted temperature profile with the melting temperature.",
+      "paper_id": "paper_02",
+      "page": 1,
+      "section_id": "paper_02_section_01"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "predicts",
+      "target": "molten_pool_length",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool width, length, and depth were determined by comparing the predicted temperature profile with the melting temperature.",
+      "paper_id": "paper_02",
+      "page": 1,
+      "section_id": "paper_02_section_01"
+    },
+    {
+      "source": "empirical_absorptivity_model",
+      "source_type": "Model",
+      "relation": "predicts",
+      "target": "effective_absorptivity",
+      "target_type": "MaterialProperty",
+      "evidence": "The empirical model for the calculation of absorptivity ... can be expressed as: A_e = 0.70(1 - e^{-0.66\\beta_{A_m}L_{th}^{*}}).",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "empirical_absorptivity_model",
+      "source_type": "Model",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\\beta_{A_m} = A_mP/(\\pi\\rho cT_m\\sqrt{Dua^3}).",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "empirical_absorptivity_model",
+      "source_type": "Model",
+      "relation": "has_input",
+      "target": "scanning_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\\beta_{A_m} = A_mP/(\\pi\\rho cT_m\\sqrt{Dua^3}).",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "empirical_absorptivity_model",
+      "source_type": "Model",
+      "relation": "has_output",
+      "target": "effective_absorptivity",
+      "target_type": "MaterialProperty",
+      "evidence": "A_e represents the effective absorptivity, which will be used as the input absorptivity for the thermal model.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "empirical_absorptivity_model",
+      "source_type": "Model",
+      "relation": "valid_in_regime",
+      "target": "transition_mode",
+      "target_type": "Phenomenon",
+      "evidence": "This model captures the change of laser absorptivity in the transition-mode regime.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "empirical_absorptivity_model",
+      "source_type": "Model",
+      "relation": "valid_in_regime",
+      "target": "keyhole_melting_mode",
+      "target_type": "Phenomenon",
+      "evidence": "This model captures the change of laser absorptivity in the ... keyhole melting regime.",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "point_moving_heat_source_model",
+      "source_type": "Model",
+      "relation": "predicts",
+      "target": "dimensionless_temperature",
+      "target_type": "Variable",
+      "evidence": "The analytical thermal model to calculate the temperature distribution is a point moving heat source model.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "point_moving_heat_source_model",
+      "source_type": "Model",
+      "relation": "requires_assumption",
+      "target": "semi_infinite_medium",
+      "target_type": "Assumption",
+      "evidence": "derived ... based on the assumptions of semi-infinite medium",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "point_moving_heat_source_model",
+      "source_type": "Model",
+      "relation": "requires_assumption",
+      "target": "temperature_independent_material_properties",
+      "target_type": "Assumption",
+      "evidence": "derived ... based on the assumptions of ... temperature-independent material properties",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "point_moving_heat_source_model",
+      "source_type": "Model",
+      "relation": "has_boundary_condition",
+      "target": "negligible_boundary_heat_loss",
+      "target_type": "BoundaryCondition",
+      "evidence": "In this thermal model, the boundary heat loss is not considered.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_02"
+    },
+    {
+      "source": "point_moving_heat_source_model",
+      "source_type": "Model",
+      "relation": "related_to",
+      "target": "thermal_conduction",
+      "target_type": "Phenomenon",
+      "evidence": "The point moving heat source model only considers the thermal conduction.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "effective_absorptivity",
+      "source_type": "MaterialProperty",
+      "relation": "influences_positive",
+      "target": "normalized_enthalpy_beta",
+      "target_type": "ProcessParameter",
+      "evidence": "\\beta = AP/(\\pi\\rho cT_m\\sqrt{Dua^3}).",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "laser_power",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "molten_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool dimensions increase with the laser power.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "laser_power",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "molten_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool dimensions increase with the laser power.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "scanning_speed",
+      "source_type": "ProcessParameter",
+      "relation": "influences_negative",
+      "target": "molten_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool dimensions ... decrease with the scanning speed.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "scanning_speed",
+      "source_type": "ProcessParameter",
+      "relation": "influences_negative",
+      "target": "molten_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "The molten pool dimensions ... decrease with the scanning speed.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "normalized_enthalpy_beta",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "molten_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "both the experimental and analytical results have a nearly linear relationship with the normalized enthalpy",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "normalized_enthalpy_beta",
+      "source_type": "ProcessParameter",
+      "relation": "influences_positive",
+      "target": "molten_pool_depth",
+      "target_type": "PerformanceMetric",
+      "evidence": "both the experimental and analytical results have a nearly linear relationship with the normalized enthalpy",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "normalized_enthalpy_beta",
+      "source_type": "ProcessParameter",
+      "relation": "related_to",
+      "target": "keyhole_melting_mode",
+      "target_type": "Phenomenon",
+      "evidence": "When the normalized enthalpy is over 5.4, the melting mode of Ti6Al4V will become keyhole mode.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "keyhole_melting_mode",
+      "source_type": "Phenomenon",
+      "relation": "related_to",
+      "target": "thermal_convection",
+      "target_type": "Phenomenon",
+      "evidence": "in the keyhole melting regime, the thermal convection plays an important role",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "supported_by",
+      "target": "experimental_molten_pool_measurements_table_1",
+      "target_type": "Evidence",
+      "evidence": "The process conditions and experimental data of molten pool size are shown in Table 1.",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "molten_pool_width",
+      "source_type": "PerformanceMetric",
+      "relation": "supported_by",
+      "target": "width_prediction_agreement",
+      "target_type": "Evidence",
+      "evidence": "The predictions of molten pool width are very close to experimental data.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "molten_pool_depth",
+      "source_type": "PerformanceMetric",
+      "relation": "supported_by",
+      "target": "depth_prediction_agreement",
+      "target_type": "Evidence",
+      "evidence": "the predictions for depth have an acceptable agreement with the experimental results",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "supported_by",
+      "target": "computational_efficiency_less_than_200s",
+      "target_type": "Evidence",
+      "evidence": "The computational time for the presented method is less than 200 s.",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_03"
+    },
+    {
+      "source": "analytical_molten_pool_prediction_method",
+      "source_type": "Model",
+      "relation": "related_to",
+      "target": "lpbf_single_track_process",
+      "target_type": "Application",
+      "evidence": "temperature profiles in single tracks were calculated by a point moving heat source model",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_02"
+    }
   ]
 }

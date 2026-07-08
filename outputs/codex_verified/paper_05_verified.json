@@ -27,7 +27,6 @@
         "page": 3,
         "section_id": "paper_05_section_optimization",
         "latex": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
-        "name": "Porosity response surface",
         "kind": "Model",
         "computes": "Predicted LPBF porosity",
         "variables": [
@@ -62,17 +61,19 @@
         "phenomena": [
           "LPBF densification"
         ],
-        "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+        "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+        "equation_name": "Porosity response surface"
       }
     ],
     "entities": [
       {
-        "name": "Porosity response surface",
+        "name": "paper_05_eq_001",
         "type": "Model",
         "description": "Quadratic Doehlert response surface",
         "paper_id": "paper_05",
         "page": 3,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "Porosity response surface"
       },
       {
         "name": "scanning speed",
@@ -80,7 +81,8 @@
         "description": "Coded variable X1",
         "paper_id": "paper_05",
         "page": 3,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "scanning speed"
       },
       {
         "name": "laser power",
@@ -88,7 +90,8 @@
         "description": "Coded variable X2",
         "paper_id": "paper_05",
         "page": 3,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "laser power"
       },
       {
         "name": "hatch distance",
@@ -96,7 +99,8 @@
         "description": "Coded variable X3",
         "paper_id": "paper_05",
         "page": 3,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "hatch distance"
       },
       {
         "name": "porosity",
@@ -104,7 +108,8 @@
         "description": "Predicted pore fraction",
         "paper_id": "paper_05",
         "page": 3,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "porosity"
       },
       {
         "name": "second-order polynomial response surface",
@@ -112,7 +117,8 @@
         "description": "Quadratic functional form",
         "paper_id": "paper_05",
         "page": 3,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "second-order polynomial response surface"
       },
       {
         "name": "ordinary least-squares fit",
@@ -120,7 +126,8 @@
         "description": "Regression coefficient estimation",
         "paper_id": "paper_05",
         "page": 4,
-        "section_id": "paper_05_section_optimization"
+        "section_id": "paper_05_section_optimization",
+        "node_name": "ordinary least-squares fit"
       },
       {
         "name": "LPBF densification",
@@ -128,12 +135,13 @@
         "description": "Process-dependent density formation",
         "paper_id": "paper_05",
         "page": 6,
-        "section_id": "paper_05_section_results"
+        "section_id": "paper_05_section_results",
+        "node_name": "LPBF densification"
       }
     ],
     "triples": [
       {
-        "source": "Porosity response surface",
+        "source": "paper_05_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "scanning speed",
@@ -144,7 +152,7 @@
         "section_id": "paper_05_section_optimization"
       },
       {
-        "source": "Porosity response surface",
+        "source": "paper_05_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "laser power",
@@ -155,7 +163,7 @@
         "section_id": "paper_05_section_optimization"
       },
       {
-        "source": "Porosity response surface",
+        "source": "paper_05_eq_001",
         "source_type": "Model",
         "relation": "has_input",
         "target": "hatch distance",
@@ -166,7 +174,7 @@
         "section_id": "paper_05_section_optimization"
       },
       {
-        "source": "Porosity response surface",
+        "source": "paper_05_eq_001",
         "source_type": "Model",
         "relation": "has_output",
         "target": "porosity",
@@ -177,7 +185,7 @@
         "section_id": "paper_05_section_optimization"
       },
       {
-        "source": "Porosity response surface",
+        "source": "paper_05_eq_001",
         "source_type": "Model",
         "relation": "requires_assumption",
         "target": "second-order polynomial response surface",

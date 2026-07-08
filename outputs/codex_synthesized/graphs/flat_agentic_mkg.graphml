@@ -1,685 +1,840 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d7" for="edge" attr.name="pages" attr.type="string" />
-  <key id="d6" for="edge" attr.name="paper_ids" attr.type="string" />
-  <key id="d5" for="edge" attr.name="evidence" attr.type="string" />
-  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
-  <key id="d3" for="node" attr.name="pages" attr.type="string" />
-  <key id="d2" for="node" attr.name="papers" attr.type="string" />
-  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d9" for="edge" attr.name="pages" attr.type="string" />
+  <key id="d8" for="edge" attr.name="paper_ids" attr.type="string" />
+  <key id="d7" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d6" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d5" for="node" attr.name="pages" attr.type="string" />
+  <key id="d4" for="node" attr.name="papers" attr.type="string" />
+  <key id="d3" for="node" attr.name="description" attr.type="string" />
+  <key id="d2" for="node" attr.name="node_name" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
   <key id="d0" for="node" attr.name="type" attr.type="string" />
   <graph edgedefault="directed">
-    <node id="Equation-centered cluster">
+    <node id="paper_01_eq_001">
       <data key="d0">Model</data>
-      <data key="d1">Equation plus adjacent modeling components</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">14</data>
+      <data key="d1">Equation-centered cluster</data>
+      <data key="d2">Equation-centered cluster</data>
+      <data key="d3">Equation plus adjacent modeling components</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">14</data>
     </node>
-    <node id="Distance-based confidence">
+    <node id="paper_01_eq_002">
       <data key="d0">Equation</data>
-      <data key="d1">Exponential distance penalty</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">20</data>
+      <data key="d1">Distance-based confidence</data>
+      <data key="d2">Distance-based confidence</data>
+      <data key="d3">Exponential distance penalty</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">20</data>
     </node>
-    <node id="Total extrapolation confidence">
+    <node id="paper_01_eq_003">
       <data key="d0">Model</data>
-      <data key="d1">Weighted confidence aggregation</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">Total extrapolation confidence</data>
+      <data key="d2">Total extrapolation confidence</data>
+      <data key="d3">Weighted confidence aggregation</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
-    <node id="Jacobs working curve">
+    <node id="paper_01_eq_004">
       <data key="d0">Model</data>
-      <data key="d1">Cure-depth working curve</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">28</data>
+      <data key="d1">Jacobs working curve</data>
+      <data key="d2">Jacobs working curve</data>
+      <data key="d3">Cure-depth working curve</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">28</data>
     </node>
     <node id="normalized extrapolation distance">
       <data key="d0">Variable</data>
-      <data key="d1">Distance outside normalized training bounds</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">20</data>
+      <data key="d1">normalized extrapolation distance</data>
+      <data key="d2">normalized extrapolation distance</data>
+      <data key="d3">Distance outside normalized training bounds</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">20</data>
     </node>
     <node id="distance decay rate">
       <data key="d0">Variable</data>
-      <data key="d1">Controls confidence decay</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">20</data>
+      <data key="d1">distance decay rate</data>
+      <data key="d2">distance decay rate</data>
+      <data key="d3">Controls confidence decay</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">20</data>
     </node>
     <node id="distance confidence score">
       <data key="d0">PerformanceMetric</data>
-      <data key="d1">Distance component of confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">20;22</data>
+      <data key="d1">distance confidence score</data>
+      <data key="d2">distance confidence score</data>
+      <data key="d3">Distance component of confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">20;22</data>
     </node>
     <node id="radiant exposure">
       <data key="d0">ProcessParameter</data>
-      <data key="d1">Incident exposure E</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">28</data>
+      <data key="d1">radiant exposure</data>
+      <data key="d2">radiant exposure</data>
+      <data key="d3">Incident exposure E</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">28</data>
     </node>
     <node id="cure depth">
       <data key="d0">PerformanceMetric</data>
-      <data key="d1">Photopolymerized resin depth</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">28</data>
+      <data key="d1">cure depth</data>
+      <data key="d2">cure depth</data>
+      <data key="d3">Photopolymerized resin depth</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">28</data>
     </node>
     <node id="photopolymerization curing">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Exposure-driven resin curing</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">28</data>
+      <data key="d1">photopolymerization curing</data>
+      <data key="d2">photopolymerization curing</data>
+      <data key="d3">Exposure-driven resin curing</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">28</data>
     </node>
     <node id="equation node">
       <data key="d0">Variable</data>
-      <data key="d1">Input to Equation-centered cluster</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">14</data>
+      <data key="d1">equation node</data>
+      <data key="d2">equation node</data>
+      <data key="d3">Input to Equation-centered cluster</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">14</data>
     </node>
     <node id="adjacent variables and assumptions">
       <data key="d0">Variable</data>
-      <data key="d1">Input to Equation-centered cluster</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">14</data>
+      <data key="d1">adjacent variables and assumptions</data>
+      <data key="d2">adjacent variables and assumptions</data>
+      <data key="d3">Input to Equation-centered cluster</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">14</data>
     </node>
     <node id="cluster has at least three members">
       <data key="d0">Assumption</data>
-      <data key="d1">Assumption for Equation-centered cluster</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">14</data>
+      <data key="d1">cluster has at least three members</data>
+      <data key="d2">cluster has at least three members</data>
+      <data key="d3">Assumption for Equation-centered cluster</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">14</data>
     </node>
     <node id="training bounds define extrapolation distance">
       <data key="d0">Assumption</data>
-      <data key="d1">Assumption for Distance-based confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">20</data>
+      <data key="d1">training bounds define extrapolation distance</data>
+      <data key="d2">training bounds define extrapolation distance</data>
+      <data key="d3">Assumption for Distance-based confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">20</data>
     </node>
     <node id="extrapolation confidence decay">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Phenomenon represented by Distance-based confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">20</data>
+      <data key="d1">extrapolation confidence decay</data>
+      <data key="d2">extrapolation confidence decay</data>
+      <data key="d3">Phenomenon represented by Distance-based confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">20</data>
     </node>
     <node id="statistical confidence score">
       <data key="d0">Variable</data>
-      <data key="d1">Input to Total extrapolation confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">statistical confidence score</data>
+      <data key="d2">statistical confidence score</data>
+      <data key="d3">Input to Total extrapolation confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
     <node id="physics confidence score">
       <data key="d0">Variable</data>
-      <data key="d1">Input to Total extrapolation confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">physics confidence score</data>
+      <data key="d2">physics confidence score</data>
+      <data key="d3">Input to Total extrapolation confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
     <node id="uncertainty confidence score">
       <data key="d0">Variable</data>
-      <data key="d1">Input to Total extrapolation confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">uncertainty confidence score</data>
+      <data key="d2">uncertainty confidence score</data>
+      <data key="d3">Input to Total extrapolation confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
     <node id="total confidence score">
       <data key="d0">PerformanceMetric</data>
-      <data key="d1">Output of Total extrapolation confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">total confidence score</data>
+      <data key="d2">total confidence score</data>
+      <data key="d3">Output of Total extrapolation confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
     <node id="confidence weights are user-defined">
       <data key="d0">Assumption</data>
-      <data key="d1">Assumption for Total extrapolation confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">confidence weights are user-defined</data>
+      <data key="d2">confidence weights are user-defined</data>
+      <data key="d3">Assumption for Total extrapolation confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
     <node id="extrapolation reliability">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Phenomenon represented by Total extrapolation confidence</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">22</data>
+      <data key="d1">extrapolation reliability</data>
+      <data key="d2">extrapolation reliability</data>
+      <data key="d3">Phenomenon represented by Total extrapolation confidence</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">22</data>
     </node>
     <node id="vat photopolymerization working-curve regime">
       <data key="d0">Assumption</data>
-      <data key="d1">Assumption for Jacobs working curve</data>
-      <data key="d2">paper_01</data>
-      <data key="d3">28</data>
+      <data key="d1">vat photopolymerization working-curve regime</data>
+      <data key="d2">vat photopolymerization working-curve regime</data>
+      <data key="d3">Assumption for Jacobs working curve</data>
+      <data key="d4">paper_01</data>
+      <data key="d5">28</data>
     </node>
-    <node id="Effective absorptivity model">
+    <node id="paper_02_eq_001">
       <data key="d0">Model</data>
-      <data key="d1">Scaling-law absorptivity model</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">3</data>
+      <data key="d1">Effective absorptivity model</data>
+      <data key="d2">Effective absorptivity model</data>
+      <data key="d3">Scaling-law absorptivity model</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">3</data>
     </node>
-    <node id="Point moving heat source model">
+    <node id="paper_02_eq_002">
       <data key="d0">Model</data>
-      <data key="d1">Closed-form LPBF thermal model</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">Point moving heat source model</data>
+      <data key="d2">Point moving heat source model</data>
+      <data key="d3">Closed-form LPBF thermal model</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="laser power">
       <data key="d0">ProcessParameter</data>
-      <data key="d1">Laser power P</data>
-      <data key="d2">paper_02;paper_04;paper_05</data>
-      <data key="d3">3;4;45</data>
+      <data key="d1">laser power</data>
+      <data key="d2">laser power</data>
+      <data key="d3">Laser power P</data>
+      <data key="d4">paper_02;paper_04;paper_05</data>
+      <data key="d5">3;4;45</data>
     </node>
     <node id="scanning speed">
       <data key="d0">ProcessParameter</data>
-      <data key="d1">Heat-source speed u</data>
-      <data key="d2">paper_02;paper_05</data>
-      <data key="d3">3;4</data>
+      <data key="d1">scanning speed</data>
+      <data key="d2">scanning speed</data>
+      <data key="d3">Heat-source speed u</data>
+      <data key="d4">paper_02;paper_05</data>
+      <data key="d5">3;4</data>
     </node>
     <node id="effective laser absorptivity">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Process-dependent absorbed fraction</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">3;4</data>
+      <data key="d1">effective laser absorptivity</data>
+      <data key="d2">effective laser absorptivity</data>
+      <data key="d3">Process-dependent absorbed fraction</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">3;4</data>
     </node>
     <node id="thermal properties">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Conductivity, density and heat capacity</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">3;4</data>
+      <data key="d1">thermal properties</data>
+      <data key="d2">thermal properties</data>
+      <data key="d3">Conductivity, density and heat capacity</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">3;4</data>
     </node>
     <node id="initial temperature">
       <data key="d0">BoundaryCondition</data>
-      <data key="d1">Room or preheating temperature</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">initial temperature</data>
+      <data key="d2">initial temperature</data>
+      <data key="d3">Room or preheating temperature</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="temperature field">
       <data key="d0">PerformanceMetric</data>
-      <data key="d1">Predicted temperature distribution</data>
-      <data key="d2">paper_02;paper_04</data>
-      <data key="d3">4;44;45</data>
+      <data key="d1">temperature field</data>
+      <data key="d2">temperature field</data>
+      <data key="d3">Predicted temperature distribution</data>
+      <data key="d4">paper_02;paper_04</data>
+      <data key="d5">4;44;45</data>
     </node>
     <node id="melt pool dimensions">
       <data key="d0">PerformanceMetric</data>
-      <data key="d1">Width, depth and length</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">melt pool dimensions</data>
+      <data key="d2">melt pool dimensions</data>
+      <data key="d3">Width, depth and length</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="semi-infinite medium">
       <data key="d0">Assumption</data>
-      <data key="d1">Geometric thermal-domain assumption</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">semi-infinite medium</data>
+      <data key="d2">semi-infinite medium</data>
+      <data key="d3">Geometric thermal-domain assumption</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="temperature-independent material properties">
       <data key="d0">Assumption</data>
-      <data key="d1">Properties fixed at melting-temperature values</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">temperature-independent material properties</data>
+      <data key="d2">temperature-independent material properties</data>
+      <data key="d3">Properties fixed at melting-temperature values</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="boundary heat loss neglected">
       <data key="d0">Assumption</data>
-      <data key="d1">No part-boundary loss</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">boundary heat loss neglected</data>
+      <data key="d2">boundary heat loss neglected</data>
+      <data key="d3">No part-boundary loss</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="thermal conduction">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Conductive heat transfer</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">thermal conduction</data>
+      <data key="d2">thermal conduction</data>
+      <data key="d3">Conductive heat transfer</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
     <node id="minimum absorptivity">
       <data key="d0">Variable</data>
-      <data key="d1">Input to Effective absorptivity model</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">3</data>
+      <data key="d1">minimum absorptivity</data>
+      <data key="d2">minimum absorptivity</data>
+      <data key="d3">Input to Effective absorptivity model</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">3</data>
     </node>
     <node id="empirical transition/keyhole scaling law">
       <data key="d0">Assumption</data>
-      <data key="d1">Assumption for Effective absorptivity model</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">3</data>
+      <data key="d1">empirical transition/keyhole scaling law</data>
+      <data key="d2">empirical transition/keyhole scaling law</data>
+      <data key="d3">Assumption for Effective absorptivity model</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">3</data>
     </node>
     <node id="laser absorption">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Phenomenon represented by Effective absorptivity model</data>
-      <data key="d2">paper_02;paper_04</data>
-      <data key="d3">3;45</data>
+      <data key="d1">laser absorption</data>
+      <data key="d2">laser absorption</data>
+      <data key="d3">Phenomenon represented by Effective absorptivity model</data>
+      <data key="d4">paper_02;paper_04</data>
+      <data key="d5">3;45</data>
     </node>
     <node id="melt pool formation">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Phenomenon represented by Point moving heat source model</data>
-      <data key="d2">paper_02</data>
-      <data key="d3">4</data>
+      <data key="d1">melt pool formation</data>
+      <data key="d2">melt pool formation</data>
+      <data key="d3">Phenomenon represented by Point moving heat source model</data>
+      <data key="d4">paper_02</data>
+      <data key="d5">4</data>
     </node>
-    <node id="Evaporation recoil force">
-      <data key="d0">PerformanceMetric</data>
-      <data key="d1">SPH surface-force contribution</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+    <node id="paper_03_eq_001">
+      <data key="d0">Model</data>
+      <data key="d1">Evaporation recoil force</data>
+      <data key="d2">Evaporation recoil force</data>
+      <data key="d3">SPH surface-force contribution</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
-    <node id="Temperature-dependent recoil pressure">
+    <node id="paper_03_eq_002">
       <data key="d0">Equation</data>
-      <data key="d1">Evaporation pressure relation</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">Temperature-dependent recoil pressure</data>
+      <data key="d2">Temperature-dependent recoil pressure</data>
+      <data key="d3">Evaporation pressure relation</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="surface temperature">
       <data key="d0">Variable</data>
-      <data key="d1">Temperature T at a free-surface particle</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">surface temperature</data>
+      <data key="d2">surface temperature</data>
+      <data key="d3">Temperature T at a free-surface particle</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="particle surface area">
       <data key="d0">Variable</data>
-      <data key="d1">SPH particle surface area</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">particle surface area</data>
+      <data key="d2">particle surface area</data>
+      <data key="d3">SPH particle surface area</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="surface normal">
       <data key="d0">Variable</data>
-      <data key="d1">Particle outward normal</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">surface normal</data>
+      <data key="d2">surface normal</data>
+      <data key="d3">Particle outward normal</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="boiling temperature">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Material boiling temperature</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">boiling temperature</data>
+      <data key="d2">boiling temperature</data>
+      <data key="d3">Material boiling temperature</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="enthalpy of evaporation">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Evaporation enthalpy</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">enthalpy of evaporation</data>
+      <data key="d2">enthalpy of evaporation</data>
+      <data key="d3">Evaporation enthalpy</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="ambient pressure">
       <data key="d0">BoundaryCondition</data>
-      <data key="d1">Surrounding pressure</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">ambient pressure</data>
+      <data key="d2">ambient pressure</data>
+      <data key="d3">Surrounding pressure</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="recoil pressure">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Vapor-induced pressure on melt surface</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">recoil pressure</data>
+      <data key="d2">recoil pressure</data>
+      <data key="d3">Vapor-induced pressure on melt surface</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="keyhole formation">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Deep vapor depression generation</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">keyhole formation</data>
+      <data key="d2">keyhole formation</data>
+      <data key="d3">Deep vapor depression generation</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="metal evaporation">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Surface vaporization</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">metal evaporation</data>
+      <data key="d2">metal evaporation</data>
+      <data key="d3">Surface vaporization</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
     <node id="surface particle exposed to evaporation">
       <data key="d0">Assumption</data>
-      <data key="d1">Assumption for Evaporation recoil force</data>
-      <data key="d2">paper_03</data>
-      <data key="d3">3</data>
+      <data key="d1">surface particle exposed to evaporation</data>
+      <data key="d2">surface particle exposed to evaporation</data>
+      <data key="d3">Assumption for Evaporation recoil force</data>
+      <data key="d4">paper_03</data>
+      <data key="d5">3</data>
     </node>
-    <node id="Three-dimensional heat conduction equation">
+    <node id="paper_04_eq_001">
       <data key="d0">Equation</data>
-      <data key="d1">Transient thermal balance</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">44</data>
+      <data key="d1">Three-dimensional heat conduction equation</data>
+      <data key="d2">Three-dimensional heat conduction equation</data>
+      <data key="d3">Transient thermal balance</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">44</data>
     </node>
-    <node id="Thermofluid energy transport">
+    <node id="paper_04_eq_002">
       <data key="d0">Equation</data>
-      <data key="d1">Powder/liquid energy conservation</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">Thermofluid energy transport</data>
+      <data key="d2">Thermofluid energy transport</data>
+      <data key="d3">Powder/liquid energy conservation</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
-    <node id="Gaussian laser heat source">
+    <node id="paper_04_eq_003">
       <data key="d0">Model</data>
-      <data key="d1">Radial Gaussian flux</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">Gaussian laser heat source</data>
+      <data key="d2">Gaussian laser heat source</data>
+      <data key="d3">Radial Gaussian flux</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="thermal conductivity">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Conductivity k</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">44;45</data>
+      <data key="d1">thermal conductivity</data>
+      <data key="d2">thermal conductivity</data>
+      <data key="d3">Conductivity k</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">44;45</data>
     </node>
     <node id="material density">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Density rho</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">44;45</data>
+      <data key="d1">material density</data>
+      <data key="d2">material density</data>
+      <data key="d3">Density rho</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">44;45</data>
     </node>
     <node id="specific heat capacity">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Heat capacity Cp</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">44;45</data>
+      <data key="d1">specific heat capacity</data>
+      <data key="d2">specific heat capacity</data>
+      <data key="d3">Heat capacity Cp</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">44;45</data>
     </node>
     <node id="heat source velocity">
       <data key="d0">ProcessParameter</data>
-      <data key="d1">Velocity V</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">44</data>
+      <data key="d1">heat source velocity</data>
+      <data key="d2">heat source velocity</data>
+      <data key="d3">Velocity V</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">44</data>
     </node>
     <node id="molten metal velocity">
       <data key="d0">Variable</data>
-      <data key="d1">Flow velocity u</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">molten metal velocity</data>
+      <data key="d2">molten metal velocity</data>
+      <data key="d3">Flow velocity u</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="laser absorptance">
       <data key="d0">MaterialProperty</data>
-      <data key="d1">Absorptance A</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">laser absorptance</data>
+      <data key="d2">laser absorptance</data>
+      <data key="d3">Absorptance A</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="beam radius">
       <data key="d0">ProcessParameter</data>
-      <data key="d1">Effective radius R</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">beam radius</data>
+      <data key="d2">beam radius</data>
+      <data key="d3">Effective radius R</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="radial distance">
       <data key="d0">Variable</data>
-      <data key="d1">Distance r from spot center</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">radial distance</data>
+      <data key="d2">radial distance</data>
+      <data key="d3">Distance r from spot center</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="laser heat source">
       <data key="d0">Variable</data>
-      <data key="d1">Heat input q</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">laser heat source</data>
+      <data key="d2">laser heat source</data>
+      <data key="d3">Heat input q</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="phase-averaged thermophysical properties">
       <data key="d0">Assumption</data>
-      <data key="d1">Mixture properties averaged by liquid fraction</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">phase-averaged thermophysical properties</data>
+      <data key="d2">phase-averaged thermophysical properties</data>
+      <data key="d3">Mixture properties averaged by liquid fraction</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="Gaussian beam profile">
       <data key="d0">Assumption</data>
-      <data key="d1">Laser intensity follows Gaussian distribution</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">Gaussian beam profile</data>
+      <data key="d2">Gaussian beam profile</data>
+      <data key="d3">Laser intensity follows Gaussian distribution</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="heat conduction">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Conductive heat flow</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">44</data>
+      <data key="d1">heat conduction</data>
+      <data key="d2">heat conduction</data>
+      <data key="d3">Conductive heat flow</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">44</data>
     </node>
     <node id="energy transport">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Advective and conductive energy transport</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">energy transport</data>
+      <data key="d2">energy transport</data>
+      <data key="d3">Advective and conductive energy transport</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
     <node id="melting and solidification">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Solid-liquid phase change</data>
-      <data key="d2">paper_04</data>
-      <data key="d3">45</data>
+      <data key="d1">melting and solidification</data>
+      <data key="d2">melting and solidification</data>
+      <data key="d3">Solid-liquid phase change</data>
+      <data key="d4">paper_04</data>
+      <data key="d5">45</data>
     </node>
-    <node id="Porosity response surface">
+    <node id="paper_05_eq_001">
       <data key="d0">Model</data>
-      <data key="d1">Quadratic Doehlert response surface</data>
-      <data key="d2">paper_05</data>
-      <data key="d3">3</data>
+      <data key="d1">Porosity response surface</data>
+      <data key="d2">Porosity response surface</data>
+      <data key="d3">Quadratic Doehlert response surface</data>
+      <data key="d4">paper_05</data>
+      <data key="d5">3</data>
     </node>
     <node id="hatch distance">
       <data key="d0">ProcessParameter</data>
-      <data key="d1">Coded variable X3</data>
-      <data key="d2">paper_05</data>
-      <data key="d3">3</data>
+      <data key="d1">hatch distance</data>
+      <data key="d2">hatch distance</data>
+      <data key="d3">Coded variable X3</data>
+      <data key="d4">paper_05</data>
+      <data key="d5">3</data>
     </node>
     <node id="porosity">
       <data key="d0">PerformanceMetric</data>
-      <data key="d1">Predicted pore fraction</data>
-      <data key="d2">paper_05</data>
-      <data key="d3">3</data>
+      <data key="d1">porosity</data>
+      <data key="d2">porosity</data>
+      <data key="d3">Predicted pore fraction</data>
+      <data key="d4">paper_05</data>
+      <data key="d5">3</data>
     </node>
     <node id="second-order polynomial response surface">
       <data key="d0">Assumption</data>
-      <data key="d1">Quadratic functional form</data>
-      <data key="d2">paper_05</data>
-      <data key="d3">3</data>
+      <data key="d1">second-order polynomial response surface</data>
+      <data key="d2">second-order polynomial response surface</data>
+      <data key="d3">Quadratic functional form</data>
+      <data key="d4">paper_05</data>
+      <data key="d5">3</data>
     </node>
     <node id="ordinary least-squares fit">
       <data key="d0">Assumption</data>
-      <data key="d1">Regression coefficient estimation</data>
-      <data key="d2">paper_05</data>
-      <data key="d3">3;4</data>
+      <data key="d1">ordinary least-squares fit</data>
+      <data key="d2">ordinary least-squares fit</data>
+      <data key="d3">Regression coefficient estimation</data>
+      <data key="d4">paper_05</data>
+      <data key="d5">3;4</data>
     </node>
     <node id="LPBF densification">
       <data key="d0">Phenomenon</data>
-      <data key="d1">Process-dependent density formation</data>
-      <data key="d2">paper_05</data>
-      <data key="d3">3;6</data>
+      <data key="d1">LPBF densification</data>
+      <data key="d2">LPBF densification</data>
+      <data key="d3">Process-dependent density formation</data>
+      <data key="d4">paper_05</data>
+      <data key="d5">3;6</data>
     </node>
-    <edge source="Distance-based confidence" target="normalized extrapolation distance" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">Sdist = exp(-alpha_d dnorm).</data>
-      <data key="d6">paper_01</data>
-      <data key="d7">20</data>
+    <node id="Evaporation recoil force">
+      <data key="d0">PerformanceMetric</data>
+      <data key="d1">Evaporation recoil force</data>
+      <data key="d2">Evaporation recoil force</data>
+    </node>
+    <edge source="paper_01_eq_002" target="normalized extrapolation distance" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">Sdist = exp(-alpha_d dnorm).</data>
+      <data key="d8">paper_01</data>
+      <data key="d9">20</data>
     </edge>
-    <edge source="Distance-based confidence" target="distance decay rate" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">alpha_d controls the rate at which confidence decreases.</data>
-      <data key="d6">paper_01</data>
-      <data key="d7">20</data>
+    <edge source="paper_01_eq_002" target="distance decay rate" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">alpha_d controls the rate at which confidence decreases.</data>
+      <data key="d8">paper_01</data>
+      <data key="d9">20</data>
     </edge>
-    <edge source="Distance-based confidence" target="distance confidence score" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">The normalized extrapolation distance was mapped to a confidence score.</data>
-      <data key="d6">paper_01</data>
-      <data key="d7">20</data>
+    <edge source="paper_01_eq_002" target="distance confidence score" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">The normalized extrapolation distance was mapped to a confidence score.</data>
+      <data key="d8">paper_01</data>
+      <data key="d9">20</data>
     </edge>
-    <edge source="Jacobs working curve" target="radiant exposure" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">E represents radiant exposure.</data>
-      <data key="d6">paper_01</data>
-      <data key="d7">28</data>
+    <edge source="paper_01_eq_004" target="radiant exposure" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">E represents radiant exposure.</data>
+      <data key="d8">paper_01</data>
+      <data key="d9">28</data>
     </edge>
-    <edge source="Jacobs working curve" target="cure depth" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">Cd denotes cure depth.</data>
-      <data key="d6">paper_01</data>
-      <data key="d7">28</data>
+    <edge source="paper_01_eq_004" target="cure depth" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">Cd denotes cure depth.</data>
+      <data key="d8">paper_01</data>
+      <data key="d9">28</data>
     </edge>
-    <edge source="Jacobs working curve" target="photopolymerization curing" id="0">
-      <data key="d4">related_to</data>
-      <data key="d5">The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.</data>
-      <data key="d6">paper_01</data>
-      <data key="d7">28</data>
+    <edge source="paper_01_eq_004" target="photopolymerization curing" id="0">
+      <data key="d6">related_to</data>
+      <data key="d7">The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.</data>
+      <data key="d8">paper_01</data>
+      <data key="d9">28</data>
     </edge>
-    <edge source="Effective absorptivity model" target="laser power" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">P is the laser power.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">3</data>
+    <edge source="paper_02_eq_001" target="laser power" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">P is the laser power.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Effective absorptivity model" target="scanning speed" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">u is the scanning speed.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">3</data>
+    <edge source="paper_02_eq_001" target="scanning speed" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">u is the scanning speed.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Effective absorptivity model" target="effective laser absorptivity" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">Ae represents effective absorptivity used by the thermal model.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">3</data>
+    <edge source="paper_02_eq_001" target="effective laser absorptivity" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">Ae represents effective absorptivity used by the thermal model.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Point moving heat source model" target="effective laser absorptivity" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">Absorptivity is an input for the analytical thermal model.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="effective laser absorptivity" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">Absorptivity is an input for the analytical thermal model.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Point moving heat source model" target="temperature field" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">The point moving heat source computes the temperature distribution.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="temperature field" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">The point moving heat source computes the temperature distribution.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Point moving heat source model" target="melt pool dimensions" id="0">
-      <data key="d4">predicts</data>
-      <data key="d5">Melt pool shapes are determined by comparing the calculated temperature with melting temperature.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="melt pool dimensions" id="0">
+      <data key="d6">predicts</data>
+      <data key="d7">Melt pool shapes are determined by comparing the calculated temperature with melting temperature.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Point moving heat source model" target="semi-infinite medium" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">Derived based on the assumption of a semi-infinite medium.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="semi-infinite medium" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">Derived based on the assumption of a semi-infinite medium.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Point moving heat source model" target="temperature-independent material properties" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">Material properties are assumed temperature-independent.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="temperature-independent material properties" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">Material properties are assumed temperature-independent.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Point moving heat source model" target="boundary heat loss neglected" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">Boundary heat loss is not considered.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="boundary heat loss neglected" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">Boundary heat loss is not considered.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Point moving heat source model" target="thermal conduction" id="0">
-      <data key="d4">related_to</data>
-      <data key="d5">The point heat-source model considers thermal conduction.</data>
-      <data key="d6">paper_02</data>
-      <data key="d7">4</data>
+    <edge source="paper_02_eq_002" target="thermal conduction" id="0">
+      <data key="d6">related_to</data>
+      <data key="d7">The point heat-source model considers thermal conduction.</data>
+      <data key="d8">paper_02</data>
+      <data key="d9">4</data>
     </edge>
-    <edge source="Evaporation recoil force" target="particle surface area" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">Ai is the surface area of particle i.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+    <edge source="paper_03_eq_001" target="particle surface area" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">Ai is the surface area of particle i.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Evaporation recoil force" target="surface normal" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">ni is the surface normal.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+    <edge source="paper_03_eq_001" target="surface normal" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">ni is the surface normal.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Evaporation recoil force" target="Evaporation recoil force" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">The force is included in the momentum equation of particle i.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+    <edge source="paper_03_eq_001" target="Evaporation recoil force" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">The force is included in the momentum equation of particle i.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Temperature-dependent recoil pressure" target="surface temperature" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">The recoil pressure is calculated as a function of T.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+    <edge source="paper_03_eq_002" target="surface temperature" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">The recoil pressure is calculated as a function of T.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Temperature-dependent recoil pressure" target="boiling temperature" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">Tv is the boiling temperature.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+    <edge source="paper_03_eq_002" target="boiling temperature" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">Tv is the boiling temperature.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Temperature-dependent recoil pressure" target="recoil pressure" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">The equation calculates the temperature-dependent recoil pressure term.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+    <edge source="paper_03_eq_002" target="recoil pressure" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">The equation calculates the temperature-dependent recoil pressure term.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
     <edge source="recoil pressure" target="keyhole formation" id="0">
-      <data key="d4">influences_positive</data>
-      <data key="d5">Recoil pressure induced by evaporation is the main mechanism of keyhole generation.</data>
-      <data key="d6">paper_03</data>
-      <data key="d7">3</data>
+      <data key="d6">influences_positive</data>
+      <data key="d7">Recoil pressure induced by evaporation is the main mechanism of keyhole generation.</data>
+      <data key="d8">paper_03</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Three-dimensional heat conduction equation" target="thermal conductivity" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">km represents thermal conductivity.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">44</data>
+    <edge source="paper_04_eq_001" target="thermal conductivity" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">km represents thermal conductivity.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">44</data>
     </edge>
-    <edge source="Three-dimensional heat conduction equation" target="heat source velocity" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">V is the velocity vector.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">44</data>
+    <edge source="paper_04_eq_001" target="heat source velocity" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">V is the velocity vector.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">44</data>
     </edge>
-    <edge source="Three-dimensional heat conduction equation" target="temperature field" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">Transient analysis determines temperature history at each point.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">44</data>
+    <edge source="paper_04_eq_001" target="temperature field" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">Transient analysis determines temperature history at each point.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">44</data>
     </edge>
-    <edge source="Thermofluid energy transport" target="molten metal velocity" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">u represents the molten metal flow velocity vector.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">45</data>
+    <edge source="paper_04_eq_002" target="molten metal velocity" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">u represents the molten metal flow velocity vector.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">45</data>
     </edge>
-    <edge source="Thermofluid energy transport" target="phase-averaged thermophysical properties" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">rho, Cp, and k are determined by averaging liquid and powder phase values.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">45</data>
+    <edge source="paper_04_eq_002" target="phase-averaged thermophysical properties" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">rho, Cp, and k are determined by averaging liquid and powder phase values.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">45</data>
     </edge>
-    <edge source="Gaussian laser heat source" target="laser power" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">P is laser power.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">45</data>
+    <edge source="paper_04_eq_003" target="laser power" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">P is laser power.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">45</data>
     </edge>
-    <edge source="Gaussian laser heat source" target="laser absorptance" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">A is laser energy absorptance.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">45</data>
+    <edge source="paper_04_eq_003" target="laser absorptance" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">A is laser energy absorptance.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">45</data>
     </edge>
-    <edge source="Gaussian laser heat source" target="laser heat source" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">q is the Gaussian laser heat input.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">45</data>
+    <edge source="paper_04_eq_003" target="laser heat source" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">q is the Gaussian laser heat input.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">45</data>
     </edge>
-    <edge source="Gaussian laser heat source" target="Gaussian beam profile" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">Laser energy is modeled according to Gaussian distribution.</data>
-      <data key="d6">paper_04</data>
-      <data key="d7">45</data>
+    <edge source="paper_04_eq_003" target="Gaussian beam profile" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">Laser energy is modeled according to Gaussian distribution.</data>
+      <data key="d8">paper_04</data>
+      <data key="d9">45</data>
     </edge>
-    <edge source="Porosity response surface" target="scanning speed" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">X1 is coded scanning speed.</data>
-      <data key="d6">paper_05</data>
-      <data key="d7">3</data>
+    <edge source="paper_05_eq_001" target="scanning speed" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">X1 is coded scanning speed.</data>
+      <data key="d8">paper_05</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Porosity response surface" target="laser power" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">X2 is coded laser power.</data>
-      <data key="d6">paper_05</data>
-      <data key="d7">3</data>
+    <edge source="paper_05_eq_001" target="laser power" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">X2 is coded laser power.</data>
+      <data key="d8">paper_05</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Porosity response surface" target="hatch distance" id="0">
-      <data key="d4">has_input</data>
-      <data key="d5">X3 is coded hatch distance.</data>
-      <data key="d6">paper_05</data>
-      <data key="d7">3</data>
+    <edge source="paper_05_eq_001" target="hatch distance" id="0">
+      <data key="d6">has_input</data>
+      <data key="d7">X3 is coded hatch distance.</data>
+      <data key="d8">paper_05</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Porosity response surface" target="porosity" id="0">
-      <data key="d4">has_output</data>
-      <data key="d5">The polynomial describes the process-parameter influence on porosity P.</data>
-      <data key="d6">paper_05</data>
-      <data key="d7">3</data>
+    <edge source="paper_05_eq_001" target="porosity" id="0">
+      <data key="d6">has_output</data>
+      <data key="d7">The polynomial describes the process-parameter influence on porosity P.</data>
+      <data key="d8">paper_05</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Porosity response surface" target="second-order polynomial response surface" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">A second-order polynomial function was used.</data>
-      <data key="d6">paper_05</data>
-      <data key="d7">3</data>
+    <edge source="paper_05_eq_001" target="second-order polynomial response surface" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">A second-order polynomial function was used.</data>
+      <data key="d8">paper_05</data>
+      <data key="d9">3</data>
     </edge>
-    <edge source="Porosity response surface" target="ordinary least-squares fit" id="0">
-      <data key="d4">requires_assumption</data>
-      <data key="d5">Coefficients were determined by multiple linear regression using ordinary least squares.</data>
-      <data key="d6">paper_05</data>
-      <data key="d7">4</data>
+    <edge source="paper_05_eq_001" target="ordinary least-squares fit" id="0">
+      <data key="d6">requires_assumption</data>
+      <data key="d7">Coefficients were determined by multiple linear regression using ordinary least squares.</data>
+      <data key="d8">paper_05</data>
+      <data key="d9">4</data>
     </edge>
   </graph>
 </graphml>

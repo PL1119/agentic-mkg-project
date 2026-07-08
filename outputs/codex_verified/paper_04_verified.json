@@ -32,7 +32,6 @@
         "page": 44,
         "section_id": "paper_04_section_thermal",
         "latex": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
-        "name": "Three-dimensional heat conduction equation",
         "kind": "Equation",
         "computes": "Transient temperature history",
         "variables": [
@@ -60,14 +59,14 @@
         "phenomena": [
           "heat conduction"
         ],
-        "evidence": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+        "evidence": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed.",
+        "equation_name": "Three-dimensional heat conduction equation"
       },
       {
         "id": "paper_04_eq_002",
         "page": 45,
         "section_id": "paper_04_section_fluid",
         "latex": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
-        "name": "Thermofluid energy transport",
         "kind": "Equation",
         "computes": "Energy transport in powder and molten metal",
         "variables": [
@@ -99,14 +98,14 @@
           "energy transport",
           "melting and solidification"
         ],
-        "evidence": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+        "evidence": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases.",
+        "equation_name": "Thermofluid energy transport"
       },
       {
         "id": "paper_04_eq_003",
         "page": 45,
         "section_id": "paper_04_section_laser",
         "latex": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
-        "name": "Gaussian laser heat source",
         "kind": "Model",
         "computes": "Radial laser heat flux",
         "variables": [
@@ -136,33 +135,37 @@
         "phenomena": [
           "laser absorption"
         ],
-        "evidence": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+        "evidence": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.",
+        "equation_name": "Gaussian laser heat source"
       }
     ],
     "entities": [
       {
-        "name": "Three-dimensional heat conduction equation",
+        "name": "paper_04_eq_001",
         "type": "Equation",
         "description": "Transient thermal balance",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "Three-dimensional heat conduction equation"
       },
       {
-        "name": "Thermofluid energy transport",
+        "name": "paper_04_eq_002",
         "type": "Equation",
         "description": "Powder/liquid energy conservation",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_fluid"
+        "section_id": "paper_04_section_fluid",
+        "node_name": "Thermofluid energy transport"
       },
       {
-        "name": "Gaussian laser heat source",
+        "name": "paper_04_eq_003",
         "type": "Model",
         "description": "Radial Gaussian flux",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "Gaussian laser heat source"
       },
       {
         "name": "thermal conductivity",
@@ -170,7 +173,8 @@
         "description": "Conductivity k",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "thermal conductivity"
       },
       {
         "name": "material density",
@@ -178,7 +182,8 @@
         "description": "Density rho",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "material density"
       },
       {
         "name": "specific heat capacity",
@@ -186,7 +191,8 @@
         "description": "Heat capacity Cp",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "specific heat capacity"
       },
       {
         "name": "heat source velocity",
@@ -194,7 +200,8 @@
         "description": "Velocity V",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "heat source velocity"
       },
       {
         "name": "molten metal velocity",
@@ -202,7 +209,8 @@
         "description": "Flow velocity u",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_fluid"
+        "section_id": "paper_04_section_fluid",
+        "node_name": "molten metal velocity"
       },
       {
         "name": "laser power",
@@ -210,7 +218,8 @@
         "description": "Power P",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "laser power"
       },
       {
         "name": "laser absorptance",
@@ -218,7 +227,8 @@
         "description": "Absorptance A",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "laser absorptance"
       },
       {
         "name": "beam radius",
@@ -226,7 +236,8 @@
         "description": "Effective radius R",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "beam radius"
       },
       {
         "name": "radial distance",
@@ -234,7 +245,8 @@
         "description": "Distance r from spot center",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "radial distance"
       },
       {
         "name": "laser heat source",
@@ -242,7 +254,8 @@
         "description": "Heat input q",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "laser heat source"
       },
       {
         "name": "temperature field",
@@ -250,7 +263,8 @@
         "description": "Temperature history",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "temperature field"
       },
       {
         "name": "phase-averaged thermophysical properties",
@@ -258,7 +272,8 @@
         "description": "Mixture properties averaged by liquid fraction",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_fluid"
+        "section_id": "paper_04_section_fluid",
+        "node_name": "phase-averaged thermophysical properties"
       },
       {
         "name": "Gaussian beam profile",
@@ -266,7 +281,8 @@
         "description": "Laser intensity follows Gaussian distribution",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "Gaussian beam profile"
       },
       {
         "name": "heat conduction",
@@ -274,7 +290,8 @@
         "description": "Conductive heat flow",
         "paper_id": "paper_04",
         "page": 44,
-        "section_id": "paper_04_section_thermal"
+        "section_id": "paper_04_section_thermal",
+        "node_name": "heat conduction"
       },
       {
         "name": "energy transport",
@@ -282,7 +299,8 @@
         "description": "Advective and conductive energy transport",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_fluid"
+        "section_id": "paper_04_section_fluid",
+        "node_name": "energy transport"
       },
       {
         "name": "melting and solidification",
@@ -290,7 +308,8 @@
         "description": "Solid-liquid phase change",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_fluid"
+        "section_id": "paper_04_section_fluid",
+        "node_name": "melting and solidification"
       },
       {
         "name": "laser absorption",
@@ -298,12 +317,13 @@
         "description": "Absorbed Gaussian laser energy",
         "paper_id": "paper_04",
         "page": 45,
-        "section_id": "paper_04_section_laser"
+        "section_id": "paper_04_section_laser",
+        "node_name": "laser absorption"
       }
     ],
     "triples": [
       {
-        "source": "Three-dimensional heat conduction equation",
+        "source": "paper_04_eq_001",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "thermal conductivity",
@@ -314,7 +334,7 @@
         "section_id": "paper_04_section_thermal"
       },
       {
-        "source": "Three-dimensional heat conduction equation",
+        "source": "paper_04_eq_001",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "heat source velocity",
@@ -325,7 +345,7 @@
         "section_id": "paper_04_section_thermal"
       },
       {
-        "source": "Three-dimensional heat conduction equation",
+        "source": "paper_04_eq_001",
         "source_type": "Equation",
         "relation": "has_output",
         "target": "temperature field",
@@ -336,7 +356,7 @@
         "section_id": "paper_04_section_thermal"
       },
       {
-        "source": "Thermofluid energy transport",
+        "source": "paper_04_eq_002",
         "source_type": "Equation",
         "relation": "has_input",
         "target": "molten metal velocity",
@@ -347,7 +367,7 @@
         "section_id": "paper_04_section_fluid"
       },
       {
-        "source": "Thermofluid energy transport",
+        "source": "paper_04_eq_002",
         "source_type": "Equation",
         "relation": "requires_assumption",
         "target": "phase-averaged thermophysical properties",
@@ -358,7 +378,7 @@
         "section_id": "paper_04_section_fluid"
       },
       {
-        "source": "Gaussian laser heat source",
+        "source": "paper_04_eq_003",
         "source_type": "Model",
         "relation": "has_input",
         "target": "laser power",
@@ -369,7 +389,7 @@
         "section_id": "paper_04_section_laser"
       },
       {
-        "source": "Gaussian laser heat source",
+        "source": "paper_04_eq_003",
         "source_type": "Model",
         "relation": "has_input",
         "target": "laser absorptance",
@@ -380,7 +400,7 @@
         "section_id": "paper_04_section_laser"
       },
       {
-        "source": "Gaussian laser heat source",
+        "source": "paper_04_eq_003",
         "source_type": "Model",
         "relation": "has_output",
         "target": "laser heat source",
@@ -391,7 +411,7 @@
         "section_id": "paper_04_section_laser"
       },
       {
-        "source": "Gaussian laser heat source",
+        "source": "paper_04_eq_003",
         "source_type": "Model",
         "relation": "requires_assumption",
         "target": "Gaussian beam profile",

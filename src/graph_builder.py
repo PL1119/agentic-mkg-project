@@ -12,17 +12,23 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
     G = nx.MultiDiGraph()
 
     for entity in synthesized.get("entities", []):
+        node_id = entity["name"]
+        label = entity.get("node_name", node_id)
         G.add_node(
-            entity["name"],
+            node_id,
             type=entity["type"],
+            label=label,
+            node_name=label,
             description=entity.get("description", ""),
             papers=";".join(map(str, entity.get("papers", []))),
             pages=";".join(map(str, entity.get("pages", []))),
         )
 
     for triple in synthesized.get("triples", []):
-        G.add_node(triple["source"], type=triple["source_type"])
-        G.add_node(triple["target"], type=triple["target_type"])
+        if triple["source"] not in G:
+            G.add_node(triple["source"], type=triple["source_type"], label=triple["source"], node_name=triple["source"])
+        if triple["target"] not in G:
+            G.add_node(triple["target"], type=triple["target_type"], label=triple["target"], node_name=triple["target"])
 
         G.add_edge(
             triple["source"],

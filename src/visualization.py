@@ -87,9 +87,11 @@ def draw_static(G, name: str, tree: bool = False, output_dir=None):
 
     colors = [TYPE_COLORS.get(G.nodes[n].get("type", ""), "#cccccc") for n in G.nodes]
 
+    labels = {node: data.get("label", str(node)) for node, data in G.nodes(data=True)}
+
     nx.draw_networkx_nodes(G, pos, node_size=700, node_color=colors)
     nx.draw_networkx_edges(G, pos, arrows=True, alpha=0.45)
-    nx.draw_networkx_labels(G, pos, font_size=6)
+    nx.draw_networkx_labels(G, pos, labels=labels, font_size=6)
 
     edge_labels = nx.get_edge_attributes(G, "relation")
     nx.draw_networkx_edge_labels(G, pos, edge_labels=edge_labels, font_size=5)

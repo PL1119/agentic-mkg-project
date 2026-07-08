@@ -114,9 +114,11 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                     G.add_edge(section_node, page_node, relation="contains_page")
                     page_nodes[page] = page_node
 
-                equation_node = f"{page_node}::equation::{equation_index + 1}"
+                equation_id = equation.get("id") or f"equation_{equation_index + 1}"
+                equation_label = equation.get("equation_name") or equation.get("name") or equation_id
+                equation_node = f"{page_node}::equation::{equation_id}"
                 equation_type = equation.get("type", "Equation")
-                G.add_node(equation_node, type=equation_type, layer=3, label=equation["name"])
+                G.add_node(equation_node, type=equation_type, layer=3, label=equation_label)
                 G.add_edge(page_node, equation_node, relation="contains_equation")
 
                 for group_name in group_names:
