@@ -41,6 +41,130 @@ TYPE_SIZES = {
 }
 
 
+DETAIL_PANEL_CSS = """
+<style>
+.graph-page { position: relative; }
+.graph-detail-panel {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: min(420px, 34vw);
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid #d7d2c8;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  border-radius: 14px;
+  padding: 18px 18px 14px 18px;
+  z-index: 9999;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.graph-detail-panel.hidden { display: none; }
+.graph-detail-panel h2 { margin: 0 0 10px 0; font-size: 1.2rem; line-height: 1.3; }
+.graph-detail-close {
+  float: right;
+  border: none;
+  background: #efe8db;
+  color: #433e36;
+  border-radius: 999px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+.detail-card { font-size: 0.95rem; line-height: 1.45; }
+.detail-section { margin-top: 10px; }
+.detail-section h4 {
+  margin: 0 0 4px 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6d655a;
+}
+.detail-section ul { margin: 0; padding-left: 18px; }
+.equation-block {
+  background: #f8f5ef;
+  border: 1px solid #e6ded0;
+  border-radius: 10px;
+  padding: 10px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+}
+.detail-empty { color: #6d655a; font-style: italic; }
+</style>
+"""
+
+
+DETAIL_PANEL_HTML = """
+<div id="graph-detail-panel" class="graph-detail-panel hidden">
+  <button id="graph-detail-close" class="graph-detail-close" type="button">Close</button>
+  <div id="graph-detail-content">
+    <h2>Node Details</h2>
+    <div class="detail-empty">Click an equation or model node to inspect its details.</div>
+  </div>
+</div>
+"""
+
+
+DETAIL_PANEL_SCRIPT = """
+<script>
+(function () {
+  function renderMath(panel) {
+    if (window.MathJax && window.MathJax.typesetPromise) {
+      window.MathJax.typesetPromise([panel]).catch(function () {});
+    }
+  }
+  function showNodeDetails(nodeData) {
+    var panel = document.getElementById("graph-detail-panel");
+    var content = document.getElementById("graph-detail-content");
+    if (!panel || !content || !nodeData) {
+      return;
+    }
+    var detailHtml = nodeData.detail_panel_html;
+    if (!detailHtml) {
+      detailHtml = "<div class='detail-card'><h2>" + (nodeData.label || nodeData.id || "Node Details") + "</h2></div>";
+    }
+    content.innerHTML = detailHtml;
+    panel.classList.remove("hidden");
+    renderMath(content);
+  }
+  function hideNodeDetails() {
+    var panel = document.getElementById("graph-detail-panel");
+    if (panel) {
+      panel.classList.add("hidden");
+    }
+  }
+  window.addEventListener("load", function () {
+    var closeButton = document.getElementById("graph-detail-close");
+    if (closeButton) {
+      closeButton.addEventListener("click", hideNodeDetails);
+    }
+    if (typeof network === "undefined" || typeof nodes === "undefined") {
+      return;
+    }
+    network.on("click", function (params) {
+      if (!params.nodes || params.nodes.length === 0) {
+        return;
+      }
+      showNodeDetails(nodes.get(params.nodes[0]));
+    });
+    network.on("deselectNode", hideNodeDetails);
+  });
+})();
+</script>
+"""
+
+
+MATHJAX_SNIPPET = """
+<script>
+window.MathJax = {
+  tex: {inlineMath: [['\\\\(', '\\\\)'], ['$', '$']]},
+  svg: {fontCache: 'global'}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+"""
+
+
 def wrapped_label(label: str, width: int = 18) -> str:
     text = str(label)
     if len(text) <= width:
@@ -143,6 +267,16 @@ def draw_static(G, name: str, tree: bool = False, output_dir=None):
     print(f"Saved static visualization: {out_path}")
 
 
+def enhance_interactive_html(html: str) -> str:
+    if "</head>" in html:
+        html = html.replace("</head>", f"{MATHJAX_SNIPPET}{DETAIL_PANEL_CSS}</head>", 1)
+    if "<body>" in html:
+        html = html.replace("<body>", "<body><div class='graph-page'>", 1)
+    if "</body>" in html:
+        html = html.replace("</body>", f"{DETAIL_PANEL_HTML}{DETAIL_PANEL_SCRIPT}</div></body>", 1)
+    return html
+
+
 def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
     net = Network(height="850px", width="100%", directed=True, cdn_resources="in_line")
 
@@ -154,6 +288,13 @@ def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
             "color": TYPE_COLORS.get(node_type, "#cccccc"),
             "shape": "box" if tree and node_type in {"Paper", "Section", "Page", "Equation", "Model", "TreeGroup"} else "dot",
             "font": {"size": TYPE_SIZES.get(node_type, 16)},
+            "detail_panel_html": data.get("detail_panel_html", ""),
+            "internal_id": data.get("internal_id", node),
+            "paper_id": data.get("paper_id", ""),
+            "page": data.get("page", ""),
+            "section_id": data.get("section_id", ""),
+            "section_name": data.get("section_name", ""),
+            "latex": data.get("latex", ""),
         }
         if tree:
             # Preserve the explicit Paper -> Section -> Page -> Equation -> Group -> Leaf order.
@@ -183,6 +324,7 @@ def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
     output_dir.mkdir(parents=True, exist_ok=True)
     out_path = output_dir / f"{name}.html"
     html = net.generate_html()
+    html = enhance_interactive_html(html)
     out_path.write_text(html, encoding="utf-8", errors="ignore")
 
     print(f"Saved interactive visualization: {out_path}")

@@ -4,9 +4,11 @@ import pandas as pd
 try:
     from .config import GRAPH_DIR
     from .ontology import TREE_GROUPS
+    from .graph_builder import build_equation_detail_html, build_generic_detail_html
 except ImportError:
     from config import GRAPH_DIR
     from ontology import TREE_GROUPS
+    from graph_builder import build_equation_detail_html, build_generic_detail_html
 
 
 def build_tree_node_title(node_id: str, data: dict) -> str:
@@ -172,6 +174,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
             internal_id=paper_id,
             paper_id=paper_id,
             title=build_tree_node_title(paper_node, {"label": paper_label, "internal_id": paper_id, "type": "Paper", "layer": 0, "paper_id": paper_id}),
+            detail_panel_html=build_generic_detail_html(paper_id, {"label": paper_label, "internal_id": paper_id, "type": "Paper", "papers": paper_id}),
         )
 
         for section_index, section in enumerate(paper.get("sections", [])):
@@ -187,6 +190,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                 internal_id=section_id,
                 paper_id=paper_id,
                 title=build_tree_node_title(section_node, {"label": section_label, "internal_id": section_id, "type": "Section", "layer": 1, "paper_id": paper_id}),
+                detail_panel_html=build_generic_detail_html(section_id, {"label": section_label, "internal_id": section_id, "type": "Section", "papers": paper_id}),
             )
             G.add_edge(paper_node, section_node, relation="contains_section")
 
@@ -205,6 +209,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                     paper_id=paper_id,
                     page=page,
                     title=build_tree_node_title(page_node, {"label": page_label, "internal_id": page_node, "type": "Page", "layer": 2, "paper_id": paper_id, "page": page}),
+                    detail_panel_html=build_generic_detail_html(page_node, {"label": page_label, "internal_id": page_node, "type": "Page", "papers": paper_id, "pages": str(page)}),
                 )
                 G.add_edge(section_node, page_node, relation="contains_page")
 
@@ -224,6 +229,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                         paper_id=paper_id,
                         page=page,
                         title=build_tree_node_title(page_node, {"label": page_label, "internal_id": page_node, "type": "Page", "layer": 2, "paper_id": paper_id, "page": page}),
+                        detail_panel_html=build_generic_detail_html(page_node, {"label": page_label, "internal_id": page_node, "type": "Page", "papers": paper_id, "pages": str(page)}),
                     )
                     G.add_edge(section_node, page_node, relation="contains_page")
                     page_nodes[page] = page_node
@@ -242,6 +248,29 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                     paper_id=paper_id,
                     page=page,
                     title=build_tree_node_title(equation_node, {"label": equation_label, "internal_id": equation_id, "type": equation_type, "layer": 3, "paper_id": paper_id, "page": page}),
+                    latex=equation.get("latex", ""),
+                    section_id=section_id,
+                    section_name=section_label,
+                    detail_panel_html=build_equation_detail_html(
+                        equation_id,
+                        {"label": equation_label, "type": equation_type},
+                        {
+                            "internal_id": equation_id,
+                            "equation_name": equation_label,
+                            "type": equation_type,
+                            "latex": equation.get("latex", ""),
+                            "equation_text": equation.get("equation_text", ""),
+                            "paper_id": paper_id,
+                            "page": page,
+                            "section_id": section_id,
+                            "section_name": section_label,
+                            "inputs": equation.get("inputs", []),
+                            "outputs": equation.get("outputs", []),
+                            "assumptions": equation.get("assumptions", []),
+                            "phenomena": equation.get("phenomena", []),
+                            "evidence": equation.get("evidence", []),
+                        },
+                    ),
                 )
                 G.add_edge(page_node, equation_node, relation="contains_equation")
 
@@ -261,6 +290,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                         paper_id=paper_id,
                         page=page,
                         title=build_tree_node_title(group_node, {"label": group_label, "internal_id": group_node, "type": "TreeGroup", "layer": 4, "paper_id": paper_id, "page": page}),
+                        detail_panel_html=build_generic_detail_html(group_node, {"label": group_label, "internal_id": group_node, "type": "TreeGroup", "papers": paper_id, "pages": str(page)}),
                     )
                     G.add_edge(equation_node, group_node, relation=f"has_{group_name}")
                     for value_index, value in enumerate(values):
@@ -276,6 +306,7 @@ def build_explicit_tree_graph(hierarchy: list) -> nx.DiGraph:
                             paper_id=paper_id,
                             page=page,
                             title=build_tree_node_title(leaf_node, {"label": leaf_label, "internal_id": leaf_node, "type": leaf_types[group_name], "layer": 5, "paper_id": paper_id, "page": page}),
+                            detail_panel_html=build_generic_detail_html(leaf_node, {"label": leaf_label, "internal_id": leaf_node, "type": leaf_types[group_name], "papers": paper_id, "pages": str(page)}),
                         )
                         G.add_edge(group_node, leaf_node, relation=f"contains_{group_name.rstrip('s')}")
 

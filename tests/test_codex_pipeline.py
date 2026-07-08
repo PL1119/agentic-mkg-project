@@ -6,6 +6,7 @@ import pandas as pd
 
 from src.graph_builder import build_flat_graph, save_graph
 from src.tree_graph_builder import build_tree_graph, save_tree_graph
+from src.visualization import draw_interactive
 from src.validate_codex_outputs import validate_document
 
 
@@ -89,6 +90,21 @@ class CodexPipelineTests(unittest.TestCase):
             self.assertTrue({"id", "node", "label", "display_label", "layer"}.issubset(tree_nodes.columns))
             self.assertIn("paper_01_eq_001", set(flat_nodes["id"]))
             self.assertIn("Heat Equation", set(flat_nodes["display_label"]))
+
+    def test_interactive_html_contains_detail_panel_and_equation_metadata(self):
+        tree_graph = build_tree_graph(self.synthesized)
+
+        with TemporaryDirectory() as tmpdir:
+            from pathlib import Path
+
+            output_dir = Path(tmpdir)
+            draw_interactive(tree_graph, "tree_agentic_mkg", tree=True, output_dir=output_dir)
+            html = (output_dir / "tree_agentic_mkg.html").read_text(encoding="utf-8")
+
+            self.assertIn("graph-detail-panel", html)
+            self.assertIn("MathJax", html)
+            self.assertIn("Heat Equation", html)
+            self.assertIn("paper_01_eq_001", html)
 
 
 if __name__ == "__main__":

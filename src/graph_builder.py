@@ -1,4 +1,5 @@
 import json
+from html import escape
 import pandas as pd
 import networkx as nx
 
@@ -23,8 +24,91 @@ def build_node_title(node_id: str, node_type: str, data: dict) -> str:
     return "<br>".join(parts)
 
 
+def _detail_block(title: str, value) -> str:
+    if value in (None, "", []):
+        return ""
+    if isinstance(value, list):
+        items = "".join(f"<li>{escape(str(item))}</li>" for item in value)
+        return f"<div class='detail-section'><h4>{escape(title)}</h4><ul>{items}</ul></div>"
+    return f"<div class='detail-section'><h4>{escape(title)}</h4><div>{escape(str(value))}</div></div>"
+
+
+def build_generic_detail_html(node_id: str, data: dict) -> str:
+    return "".join(
+        [
+            "<div class='detail-card'>",
+            f"<h2>{escape(str(data.get('label', node_id)))}</h2>",
+            _detail_block("Internal ID", data.get("internal_id", node_id)),
+            _detail_block("Type", data.get("type", "")),
+            _detail_block("Description", data.get("description", "")),
+            _detail_block("Papers", data.get("papers", "")),
+            _detail_block("Pages", data.get("pages", "")),
+            "</div>",
+        ]
+    )
+
+
+def build_equation_detail_html(node_id: str, data: dict, detail: dict) -> str:
+    latex = detail.get("latex") or detail.get("equation_text") or ""
+    equation_block = ""
+    if latex:
+        equation_block = (
+            "<div class='detail-section'><h4>Equation</h4>"
+            f"<pre class='equation-block'>{escape(str(latex))}</pre></div>"
+        )
+    return "".join(
+        [
+            "<div class='detail-card equation-detail'>",
+            f"<h2>{escape(str(detail.get('equation_name') or data.get('label', node_id)))}</h2>",
+            _detail_block("Internal ID", detail.get("internal_id", node_id)),
+            _detail_block("Type", detail.get("type", data.get("type", ""))),
+            equation_block,
+            _detail_block("Paper ID", detail.get("paper_id", "")),
+            _detail_block("Page", detail.get("page", "")),
+            _detail_block("Section", detail.get("section_name") or detail.get("section_id") or ""),
+            _detail_block("Inputs", detail.get("inputs", [])),
+            _detail_block("Outputs", detail.get("outputs", [])),
+            _detail_block("Assumptions", detail.get("assumptions", [])),
+            _detail_block("Phenomena", detail.get("phenomena", [])),
+            _detail_block("Evidence", detail.get("evidence", [])),
+            "</div>",
+        ]
+    )
+
+
+def build_equation_detail_map(synthesized: dict) -> dict[str, dict]:
+    details = {}
+    for paper in synthesized.get("hierarchy", []):
+        paper_id = paper.get("paper_id", "")
+        for section in paper.get("sections", []):
+            section_id = section.get("id", "")
+            section_name = section.get("name", "")
+            for equation in section.get("equations", []):
+                equation_id = equation.get("id")
+                if not equation_id:
+                    continue
+                details[equation_id] = {
+                    "internal_id": equation_id,
+                    "equation_name": equation.get("equation_name") or equation_id,
+                    "type": equation.get("type", "Equation"),
+                    "latex": equation.get("latex", ""),
+                    "equation_text": equation.get("equation_text", ""),
+                    "paper_id": paper_id,
+                    "page": equation.get("page", ""),
+                    "section_id": section_id,
+                    "section_name": section_name,
+                    "inputs": equation.get("inputs", []),
+                    "outputs": equation.get("outputs", []),
+                    "assumptions": equation.get("assumptions", []),
+                    "phenomena": equation.get("phenomena", []),
+                    "evidence": equation.get("evidence", []),
+                }
+    return details
+
+
 def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
     G = nx.MultiDiGraph()
+    equation_details = build_equation_detail_map(synthesized)
 
     for entity in synthesized.get("entities", []):
         node_id = entity["name"]
@@ -41,6 +125,15 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
             "papers": papers,
             "pages": pages,
         }
+        if entity["type"] in {"Equation", "Model"} and node_id in equation_details:
+            node_data["detail_panel_html"] = build_equation_detail_html(node_id, node_data, equation_details[node_id])
+            node_data["paper_id"] = equation_details[node_id].get("paper_id", "")
+            node_data["page"] = equation_details[node_id].get("page", "")
+            node_data["section_id"] = equation_details[node_id].get("section_id", "")
+            node_data["section_name"] = equation_details[node_id].get("section_name", "")
+            node_data["latex"] = equation_details[node_id].get("latex", "")
+        else:
+            node_data["detail_panel_html"] = build_generic_detail_html(node_id, node_data)
         G.add_node(
             node_id,
             **node_data,
@@ -59,6 +152,7 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
                 "papers": ";".join(map(str, triple.get("paper_ids", []))),
                 "pages": ";".join(map(str, triple.get("pages", []))),
             }
+            node_data["detail_panel_html"] = build_generic_detail_html(triple["source"], node_data)
             G.add_node(
                 triple["source"],
                 **node_data,
@@ -75,6 +169,7 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
                 "papers": ";".join(map(str, triple.get("paper_ids", []))),
                 "pages": ";".join(map(str, triple.get("pages", []))),
             }
+            node_data["detail_panel_html"] = build_generic_detail_html(triple["target"], node_data)
             G.add_node(
                 triple["target"],
                 **node_data,

@@ -1,10 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d12" for="edge" attr.name="pages" attr.type="string" />
-  <key id="d11" for="edge" attr.name="paper_ids" attr.type="string" />
-  <key id="d10" for="edge" attr.name="evidence" attr.type="string" />
-  <key id="d9" for="edge" attr.name="relation" attr.type="string" />
-  <key id="d8" for="node" attr.name="title" attr.type="string" />
+  <key id="d18" for="edge" attr.name="pages" attr.type="string" />
+  <key id="d17" for="edge" attr.name="paper_ids" attr.type="string" />
+  <key id="d16" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d15" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d14" for="node" attr.name="title" attr.type="string" />
+  <key id="d13" for="node" attr.name="latex" attr.type="string" />
+  <key id="d12" for="node" attr.name="section_name" attr.type="string" />
+  <key id="d11" for="node" attr.name="section_id" attr.type="string" />
+  <key id="d10" for="node" attr.name="page" attr.type="long" />
+  <key id="d9" for="node" attr.name="paper_id" attr.type="string" />
+  <key id="d8" for="node" attr.name="detail_panel_html" attr.type="string" />
   <key id="d7" for="node" attr.name="pages" attr.type="string" />
   <key id="d6" for="node" attr.name="papers" attr.type="string" />
   <key id="d5" for="node" attr.name="description" attr.type="string" />
@@ -23,7 +29,13 @@
       <data key="d5">Equation plus adjacent modeling components</data>
       <data key="d6">paper_01</data>
       <data key="d7">14</data>
-      <data key="d8">Display Label: Equation-centered cluster&lt;br&gt;Internal ID: paper_01_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: Equation plus adjacent modeling components&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Equation-centered cluster&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_01_eq_001&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;C_q = {q} \cup N(q)&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;14&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2.4 Hierarchical MKG construction&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;equation node&lt;/li&gt;&lt;li&gt;adjacent variables and assumptions&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Equation-centered cluster&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;cluster has at least three members&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| &amp;gt;= 3.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_01</data>
+      <data key="d10">14</data>
+      <data key="d11">paper_01_section_clustering</data>
+      <data key="d12">2.4 Hierarchical MKG construction</data>
+      <data key="d13">C_q = {q} \cup N(q)</data>
+      <data key="d14">Display Label: Equation-centered cluster&lt;br&gt;Internal ID: paper_01_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: Equation plus adjacent modeling components&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
     </node>
     <node id="paper_01_eq_002">
       <data key="d0">Equation</data>
@@ -34,7 +46,13 @@
       <data key="d5">Exponential distance penalty</data>
       <data key="d6">paper_01</data>
       <data key="d7">20</data>
-      <data key="d8">Display Label: Distance-based confidence&lt;br&gt;Internal ID: paper_01_eq_002&lt;br&gt;Type: Equation&lt;br&gt;Description: Exponential distance penalty&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Distance-based confidence&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_01_eq_002&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Equation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;S_{dist}=\exp(-\alpha_d d_{norm})&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;20&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2.7 Confidence scoring framework&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;normalized extrapolation distance&lt;/li&gt;&lt;li&gt;distance decay rate&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;distance confidence score&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;training bounds define extrapolation distance&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;extrapolation confidence decay&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_01</data>
+      <data key="d10">20</data>
+      <data key="d11">paper_01_section_confidence</data>
+      <data key="d12">2.7 Confidence scoring framework</data>
+      <data key="d13">S_{dist}=\exp(-\alpha_d d_{norm})</data>
+      <data key="d14">Display Label: Distance-based confidence&lt;br&gt;Internal ID: paper_01_eq_002&lt;br&gt;Type: Equation&lt;br&gt;Description: Exponential distance penalty&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
     </node>
     <node id="paper_01_eq_003">
       <data key="d0">Model</data>
@@ -45,7 +63,13 @@
       <data key="d5">Weighted confidence aggregation</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: Total extrapolation confidence&lt;br&gt;Internal ID: paper_01_eq_003&lt;br&gt;Type: Model&lt;br&gt;Description: Weighted confidence aggregation&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Total extrapolation confidence&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_01_eq_003&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;C_{total}=\alpha S_{dist}+\beta S_{stat}+\gamma S_{phys}+\delta S_{uncertainty}&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2.7 Confidence scoring framework&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;distance confidence score&lt;/li&gt;&lt;li&gt;statistical confidence score&lt;/li&gt;&lt;li&gt;physics confidence score&lt;/li&gt;&lt;li&gt;uncertainty confidence score&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;total confidence score&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;confidence weights are user-defined&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;extrapolation reliability&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_01</data>
+      <data key="d10">22</data>
+      <data key="d11">paper_01_section_confidence</data>
+      <data key="d12">2.7 Confidence scoring framework</data>
+      <data key="d13">C_{total}=\alpha S_{dist}+\beta S_{stat}+\gamma S_{phys}+\delta S_{uncertainty}</data>
+      <data key="d14">Display Label: Total extrapolation confidence&lt;br&gt;Internal ID: paper_01_eq_003&lt;br&gt;Type: Model&lt;br&gt;Description: Weighted confidence aggregation&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="paper_01_eq_004">
       <data key="d0">Model</data>
@@ -56,7 +80,13 @@
       <data key="d5">Cure-depth working curve</data>
       <data key="d6">paper_01</data>
       <data key="d7">28</data>
-      <data key="d8">Display Label: Jacobs working curve&lt;br&gt;Internal ID: paper_01_eq_004&lt;br&gt;Type: Model&lt;br&gt;Description: Cure-depth working curve&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Jacobs working curve&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_01_eq_004&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;C_d=K_1\ln(E/K_2)&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;28&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;3.3 Equation-based extrapolation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;radiant exposure&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;cure depth&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;vat photopolymerization working-curve regime&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;photopolymerization curing&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_01</data>
+      <data key="d10">28</data>
+      <data key="d11">paper_01_section_case</data>
+      <data key="d12">3.3 Equation-based extrapolation</data>
+      <data key="d13">C_d=K_1\ln(E/K_2)</data>
+      <data key="d14">Display Label: Jacobs working curve&lt;br&gt;Internal ID: paper_01_eq_004&lt;br&gt;Type: Model&lt;br&gt;Description: Cure-depth working curve&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
     </node>
     <node id="normalized extrapolation distance">
       <data key="d0">Variable</data>
@@ -67,7 +97,8 @@
       <data key="d5">Distance outside normalized training bounds</data>
       <data key="d6">paper_01</data>
       <data key="d7">20</data>
-      <data key="d8">Display Label: normalized extrapolation distance&lt;br&gt;Internal ID: normalized extrapolation distance&lt;br&gt;Type: Variable&lt;br&gt;Description: Distance outside normalized training bounds&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;normalized extrapolation distance&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;normalized extrapolation distance&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Distance outside normalized training bounds&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;20&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: normalized extrapolation distance&lt;br&gt;Internal ID: normalized extrapolation distance&lt;br&gt;Type: Variable&lt;br&gt;Description: Distance outside normalized training bounds&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
     </node>
     <node id="distance decay rate">
       <data key="d0">Variable</data>
@@ -78,7 +109,8 @@
       <data key="d5">Controls confidence decay</data>
       <data key="d6">paper_01</data>
       <data key="d7">20</data>
-      <data key="d8">Display Label: distance decay rate&lt;br&gt;Internal ID: distance decay rate&lt;br&gt;Type: Variable&lt;br&gt;Description: Controls confidence decay&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;distance decay rate&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;distance decay rate&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Controls confidence decay&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;20&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: distance decay rate&lt;br&gt;Internal ID: distance decay rate&lt;br&gt;Type: Variable&lt;br&gt;Description: Controls confidence decay&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
     </node>
     <node id="distance confidence score">
       <data key="d0">PerformanceMetric</data>
@@ -89,7 +121,8 @@
       <data key="d5">Distance component of confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">20;22</data>
-      <data key="d8">Display Label: distance confidence score&lt;br&gt;Internal ID: distance confidence score&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Distance component of confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20;22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;distance confidence score&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;distance confidence score&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Distance component of confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;20;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: distance confidence score&lt;br&gt;Internal ID: distance confidence score&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Distance component of confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20;22</data>
     </node>
     <node id="radiant exposure">
       <data key="d0">ProcessParameter</data>
@@ -100,7 +133,8 @@
       <data key="d5">Incident exposure E</data>
       <data key="d6">paper_01</data>
       <data key="d7">28</data>
-      <data key="d8">Display Label: radiant exposure&lt;br&gt;Internal ID: radiant exposure&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Incident exposure E&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;radiant exposure&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;radiant exposure&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;ProcessParameter&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Incident exposure E&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;28&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: radiant exposure&lt;br&gt;Internal ID: radiant exposure&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Incident exposure E&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
     </node>
     <node id="cure depth">
       <data key="d0">PerformanceMetric</data>
@@ -111,7 +145,8 @@
       <data key="d5">Photopolymerized resin depth</data>
       <data key="d6">paper_01</data>
       <data key="d7">28</data>
-      <data key="d8">Display Label: cure depth&lt;br&gt;Internal ID: cure depth&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Photopolymerized resin depth&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;cure depth&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;cure depth&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Photopolymerized resin depth&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;28&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: cure depth&lt;br&gt;Internal ID: cure depth&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Photopolymerized resin depth&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
     </node>
     <node id="photopolymerization curing">
       <data key="d0">Phenomenon</data>
@@ -122,7 +157,8 @@
       <data key="d5">Exposure-driven resin curing</data>
       <data key="d6">paper_01</data>
       <data key="d7">28</data>
-      <data key="d8">Display Label: photopolymerization curing&lt;br&gt;Internal ID: photopolymerization curing&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Exposure-driven resin curing&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;photopolymerization curing&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;photopolymerization curing&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Exposure-driven resin curing&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;28&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: photopolymerization curing&lt;br&gt;Internal ID: photopolymerization curing&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Exposure-driven resin curing&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
     </node>
     <node id="equation node">
       <data key="d0">Variable</data>
@@ -133,7 +169,8 @@
       <data key="d5">Input to Equation-centered cluster</data>
       <data key="d6">paper_01</data>
       <data key="d7">14</data>
-      <data key="d8">Display Label: equation node&lt;br&gt;Internal ID: equation node&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Equation-centered cluster&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;equation node&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;equation node&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Input to Equation-centered cluster&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;14&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: equation node&lt;br&gt;Internal ID: equation node&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Equation-centered cluster&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
     </node>
     <node id="adjacent variables and assumptions">
       <data key="d0">Variable</data>
@@ -144,7 +181,8 @@
       <data key="d5">Input to Equation-centered cluster</data>
       <data key="d6">paper_01</data>
       <data key="d7">14</data>
-      <data key="d8">Display Label: adjacent variables and assumptions&lt;br&gt;Internal ID: adjacent variables and assumptions&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Equation-centered cluster&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;adjacent variables and assumptions&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;adjacent variables and assumptions&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Input to Equation-centered cluster&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;14&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: adjacent variables and assumptions&lt;br&gt;Internal ID: adjacent variables and assumptions&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Equation-centered cluster&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
     </node>
     <node id="cluster has at least three members">
       <data key="d0">Assumption</data>
@@ -155,7 +193,8 @@
       <data key="d5">Assumption for Equation-centered cluster</data>
       <data key="d6">paper_01</data>
       <data key="d7">14</data>
-      <data key="d8">Display Label: cluster has at least three members&lt;br&gt;Internal ID: cluster has at least three members&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Equation-centered cluster&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;cluster has at least three members&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;cluster has at least three members&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Assumption for Equation-centered cluster&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;14&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: cluster has at least three members&lt;br&gt;Internal ID: cluster has at least three members&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Equation-centered cluster&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 14</data>
     </node>
     <node id="training bounds define extrapolation distance">
       <data key="d0">Assumption</data>
@@ -166,7 +205,8 @@
       <data key="d5">Assumption for Distance-based confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">20</data>
-      <data key="d8">Display Label: training bounds define extrapolation distance&lt;br&gt;Internal ID: training bounds define extrapolation distance&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Distance-based confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;training bounds define extrapolation distance&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;training bounds define extrapolation distance&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Assumption for Distance-based confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;20&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: training bounds define extrapolation distance&lt;br&gt;Internal ID: training bounds define extrapolation distance&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Distance-based confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
     </node>
     <node id="extrapolation confidence decay">
       <data key="d0">Phenomenon</data>
@@ -177,7 +217,8 @@
       <data key="d5">Phenomenon represented by Distance-based confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">20</data>
-      <data key="d8">Display Label: extrapolation confidence decay&lt;br&gt;Internal ID: extrapolation confidence decay&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Distance-based confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;extrapolation confidence decay&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;extrapolation confidence decay&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Phenomenon represented by Distance-based confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;20&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: extrapolation confidence decay&lt;br&gt;Internal ID: extrapolation confidence decay&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Distance-based confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 20</data>
     </node>
     <node id="statistical confidence score">
       <data key="d0">Variable</data>
@@ -188,7 +229,8 @@
       <data key="d5">Input to Total extrapolation confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: statistical confidence score&lt;br&gt;Internal ID: statistical confidence score&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;statistical confidence score&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;statistical confidence score&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Input to Total extrapolation confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: statistical confidence score&lt;br&gt;Internal ID: statistical confidence score&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="physics confidence score">
       <data key="d0">Variable</data>
@@ -199,7 +241,8 @@
       <data key="d5">Input to Total extrapolation confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: physics confidence score&lt;br&gt;Internal ID: physics confidence score&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;physics confidence score&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;physics confidence score&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Input to Total extrapolation confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: physics confidence score&lt;br&gt;Internal ID: physics confidence score&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="uncertainty confidence score">
       <data key="d0">Variable</data>
@@ -210,7 +253,8 @@
       <data key="d5">Input to Total extrapolation confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: uncertainty confidence score&lt;br&gt;Internal ID: uncertainty confidence score&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;uncertainty confidence score&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;uncertainty confidence score&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Input to Total extrapolation confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: uncertainty confidence score&lt;br&gt;Internal ID: uncertainty confidence score&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="total confidence score">
       <data key="d0">PerformanceMetric</data>
@@ -221,7 +265,8 @@
       <data key="d5">Output of Total extrapolation confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: total confidence score&lt;br&gt;Internal ID: total confidence score&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Output of Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;total confidence score&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;total confidence score&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Output of Total extrapolation confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: total confidence score&lt;br&gt;Internal ID: total confidence score&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Output of Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="confidence weights are user-defined">
       <data key="d0">Assumption</data>
@@ -232,7 +277,8 @@
       <data key="d5">Assumption for Total extrapolation confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: confidence weights are user-defined&lt;br&gt;Internal ID: confidence weights are user-defined&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;confidence weights are user-defined&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;confidence weights are user-defined&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Assumption for Total extrapolation confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: confidence weights are user-defined&lt;br&gt;Internal ID: confidence weights are user-defined&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="extrapolation reliability">
       <data key="d0">Phenomenon</data>
@@ -243,7 +289,8 @@
       <data key="d5">Phenomenon represented by Total extrapolation confidence</data>
       <data key="d6">paper_01</data>
       <data key="d7">22</data>
-      <data key="d8">Display Label: extrapolation reliability&lt;br&gt;Internal ID: extrapolation reliability&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;extrapolation reliability&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;extrapolation reliability&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Phenomenon represented by Total extrapolation confidence&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;22&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: extrapolation reliability&lt;br&gt;Internal ID: extrapolation reliability&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Total extrapolation confidence&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 22</data>
     </node>
     <node id="vat photopolymerization working-curve regime">
       <data key="d0">Assumption</data>
@@ -254,7 +301,8 @@
       <data key="d5">Assumption for Jacobs working curve</data>
       <data key="d6">paper_01</data>
       <data key="d7">28</data>
-      <data key="d8">Display Label: vat photopolymerization working-curve regime&lt;br&gt;Internal ID: vat photopolymerization working-curve regime&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Jacobs working curve&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;vat photopolymerization working-curve regime&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;vat photopolymerization working-curve regime&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Assumption for Jacobs working curve&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_01&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;28&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: vat photopolymerization working-curve regime&lt;br&gt;Internal ID: vat photopolymerization working-curve regime&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Jacobs working curve&lt;br&gt;Papers: paper_01&lt;br&gt;Pages: 28</data>
     </node>
     <node id="paper_02_eq_001">
       <data key="d0">Model</data>
@@ -265,7 +313,13 @@
       <data key="d5">Scaling-law absorptivity model</data>
       <data key="d6">paper_02</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: Effective absorptivity model&lt;br&gt;Internal ID: paper_02_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: Scaling-law absorptivity model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Effective absorptivity model&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_02_eq_001&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;A_e=0.70(1-e^{-0.66\tilde{h}_{A_m}L^*_{th}})&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2. Analytical Modeling&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;laser power&lt;/li&gt;&lt;li&gt;scanning speed&lt;/li&gt;&lt;li&gt;minimum absorptivity&lt;/li&gt;&lt;li&gt;thermal properties&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;effective laser absorptivity&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;empirical transition/keyhole scaling law&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;laser absorption&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_02</data>
+      <data key="d10">3</data>
+      <data key="d11">paper_02_section_model</data>
+      <data key="d12">2. Analytical Modeling</data>
+      <data key="d13">A_e=0.70(1-e^{-0.66\tilde{h}_{A_m}L^*_{th}})</data>
+      <data key="d14">Display Label: Effective absorptivity model&lt;br&gt;Internal ID: paper_02_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: Scaling-law absorptivity model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3</data>
     </node>
     <node id="paper_02_eq_002">
       <data key="d0">Model</data>
@@ -276,7 +330,13 @@
       <data key="d5">Closed-form LPBF thermal model</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: Point moving heat source model&lt;br&gt;Internal ID: paper_02_eq_002&lt;br&gt;Type: Model&lt;br&gt;Description: Closed-form LPBF thermal model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Point moving heat source model&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_02_eq_002&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;\theta(x,y,z)=\frac{PA_e}{2\pi kR(T_m-T_0)}\exp[-u(R+x)/(2\alpha)]&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2. Analytical Modeling&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;laser power&lt;/li&gt;&lt;li&gt;scanning speed&lt;/li&gt;&lt;li&gt;effective laser absorptivity&lt;/li&gt;&lt;li&gt;thermal properties&lt;/li&gt;&lt;li&gt;initial temperature&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;temperature field&lt;/li&gt;&lt;li&gt;melt pool dimensions&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;semi-infinite medium&lt;/li&gt;&lt;li&gt;temperature-independent material properties&lt;/li&gt;&lt;li&gt;boundary heat loss neglected&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;thermal conduction&lt;/li&gt;&lt;li&gt;melt pool formation&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_02</data>
+      <data key="d10">4</data>
+      <data key="d11">paper_02_section_model</data>
+      <data key="d12">2. Analytical Modeling</data>
+      <data key="d13">\theta(x,y,z)=\frac{PA_e}{2\pi kR(T_m-T_0)}\exp[-u(R+x)/(2\alpha)]</data>
+      <data key="d14">Display Label: Point moving heat source model&lt;br&gt;Internal ID: paper_02_eq_002&lt;br&gt;Type: Model&lt;br&gt;Description: Closed-form LPBF thermal model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="laser power">
       <data key="d0">ProcessParameter</data>
@@ -287,7 +347,8 @@
       <data key="d5">Laser power P</data>
       <data key="d6">paper_02;paper_04;paper_05</data>
       <data key="d7">3;4;45</data>
-      <data key="d8">Display Label: laser power&lt;br&gt;Internal ID: laser power&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Laser power P&lt;br&gt;Papers: paper_02;paper_04;paper_05&lt;br&gt;Pages: 3;4;45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;laser power&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;laser power&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;ProcessParameter&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Laser power P&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02;paper_04;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;4;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: laser power&lt;br&gt;Internal ID: laser power&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Laser power P&lt;br&gt;Papers: paper_02;paper_04;paper_05&lt;br&gt;Pages: 3;4;45</data>
     </node>
     <node id="scanning speed">
       <data key="d0">ProcessParameter</data>
@@ -298,7 +359,8 @@
       <data key="d5">Heat-source speed u</data>
       <data key="d6">paper_02;paper_05</data>
       <data key="d7">3;4</data>
-      <data key="d8">Display Label: scanning speed&lt;br&gt;Internal ID: scanning speed&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Heat-source speed u&lt;br&gt;Papers: paper_02;paper_05&lt;br&gt;Pages: 3;4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;scanning speed&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;scanning speed&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;ProcessParameter&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Heat-source speed u&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: scanning speed&lt;br&gt;Internal ID: scanning speed&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Heat-source speed u&lt;br&gt;Papers: paper_02;paper_05&lt;br&gt;Pages: 3;4</data>
     </node>
     <node id="effective laser absorptivity">
       <data key="d0">MaterialProperty</data>
@@ -309,7 +371,8 @@
       <data key="d5">Process-dependent absorbed fraction</data>
       <data key="d6">paper_02</data>
       <data key="d7">3;4</data>
-      <data key="d8">Display Label: effective laser absorptivity&lt;br&gt;Internal ID: effective laser absorptivity&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Process-dependent absorbed fraction&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3;4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;effective laser absorptivity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;effective laser absorptivity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Process-dependent absorbed fraction&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: effective laser absorptivity&lt;br&gt;Internal ID: effective laser absorptivity&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Process-dependent absorbed fraction&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3;4</data>
     </node>
     <node id="thermal properties">
       <data key="d0">MaterialProperty</data>
@@ -320,7 +383,8 @@
       <data key="d5">Conductivity, density and heat capacity</data>
       <data key="d6">paper_02</data>
       <data key="d7">3;4</data>
-      <data key="d8">Display Label: thermal properties&lt;br&gt;Internal ID: thermal properties&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Conductivity, density and heat capacity&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3;4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;thermal properties&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;thermal properties&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Conductivity, density and heat capacity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: thermal properties&lt;br&gt;Internal ID: thermal properties&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Conductivity, density and heat capacity&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3;4</data>
     </node>
     <node id="initial temperature">
       <data key="d0">BoundaryCondition</data>
@@ -331,7 +395,8 @@
       <data key="d5">Room or preheating temperature</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: initial temperature&lt;br&gt;Internal ID: initial temperature&lt;br&gt;Type: BoundaryCondition&lt;br&gt;Description: Room or preheating temperature&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;initial temperature&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;initial temperature&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;BoundaryCondition&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Room or preheating temperature&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: initial temperature&lt;br&gt;Internal ID: initial temperature&lt;br&gt;Type: BoundaryCondition&lt;br&gt;Description: Room or preheating temperature&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="temperature field">
       <data key="d0">PerformanceMetric</data>
@@ -342,7 +407,8 @@
       <data key="d5">Predicted temperature distribution</data>
       <data key="d6">paper_02;paper_04</data>
       <data key="d7">4;44;45</data>
-      <data key="d8">Display Label: temperature field&lt;br&gt;Internal ID: temperature field&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Predicted temperature distribution&lt;br&gt;Papers: paper_02;paper_04&lt;br&gt;Pages: 4;44;45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;temperature field&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;temperature field&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Predicted temperature distribution&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4;44;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: temperature field&lt;br&gt;Internal ID: temperature field&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Predicted temperature distribution&lt;br&gt;Papers: paper_02;paper_04&lt;br&gt;Pages: 4;44;45</data>
     </node>
     <node id="melt pool dimensions">
       <data key="d0">PerformanceMetric</data>
@@ -353,7 +419,8 @@
       <data key="d5">Width, depth and length</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: melt pool dimensions&lt;br&gt;Internal ID: melt pool dimensions&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Width, depth and length&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;melt pool dimensions&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;melt pool dimensions&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Width, depth and length&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: melt pool dimensions&lt;br&gt;Internal ID: melt pool dimensions&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Width, depth and length&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="semi-infinite medium">
       <data key="d0">Assumption</data>
@@ -364,7 +431,8 @@
       <data key="d5">Geometric thermal-domain assumption</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: semi-infinite medium&lt;br&gt;Internal ID: semi-infinite medium&lt;br&gt;Type: Assumption&lt;br&gt;Description: Geometric thermal-domain assumption&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;semi-infinite medium&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;semi-infinite medium&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Geometric thermal-domain assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: semi-infinite medium&lt;br&gt;Internal ID: semi-infinite medium&lt;br&gt;Type: Assumption&lt;br&gt;Description: Geometric thermal-domain assumption&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="temperature-independent material properties">
       <data key="d0">Assumption</data>
@@ -375,7 +443,8 @@
       <data key="d5">Properties fixed at melting-temperature values</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: temperature-independent material properties&lt;br&gt;Internal ID: temperature-independent material properties&lt;br&gt;Type: Assumption&lt;br&gt;Description: Properties fixed at melting-temperature values&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;temperature-independent material properties&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;temperature-independent material properties&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Properties fixed at melting-temperature values&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: temperature-independent material properties&lt;br&gt;Internal ID: temperature-independent material properties&lt;br&gt;Type: Assumption&lt;br&gt;Description: Properties fixed at melting-temperature values&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="boundary heat loss neglected">
       <data key="d0">Assumption</data>
@@ -386,7 +455,8 @@
       <data key="d5">No part-boundary loss</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: boundary heat loss neglected&lt;br&gt;Internal ID: boundary heat loss neglected&lt;br&gt;Type: Assumption&lt;br&gt;Description: No part-boundary loss&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;boundary heat loss neglected&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;boundary heat loss neglected&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;No part-boundary loss&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: boundary heat loss neglected&lt;br&gt;Internal ID: boundary heat loss neglected&lt;br&gt;Type: Assumption&lt;br&gt;Description: No part-boundary loss&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="thermal conduction">
       <data key="d0">Phenomenon</data>
@@ -397,7 +467,8 @@
       <data key="d5">Conductive heat transfer</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: thermal conduction&lt;br&gt;Internal ID: thermal conduction&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Conductive heat transfer&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;thermal conduction&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;thermal conduction&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Conductive heat transfer&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: thermal conduction&lt;br&gt;Internal ID: thermal conduction&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Conductive heat transfer&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="minimum absorptivity">
       <data key="d0">Variable</data>
@@ -408,7 +479,8 @@
       <data key="d5">Input to Effective absorptivity model</data>
       <data key="d6">paper_02</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: minimum absorptivity&lt;br&gt;Internal ID: minimum absorptivity&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Effective absorptivity model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;minimum absorptivity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;minimum absorptivity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Input to Effective absorptivity model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: minimum absorptivity&lt;br&gt;Internal ID: minimum absorptivity&lt;br&gt;Type: Variable&lt;br&gt;Description: Input to Effective absorptivity model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3</data>
     </node>
     <node id="empirical transition/keyhole scaling law">
       <data key="d0">Assumption</data>
@@ -419,7 +491,8 @@
       <data key="d5">Assumption for Effective absorptivity model</data>
       <data key="d6">paper_02</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: empirical transition/keyhole scaling law&lt;br&gt;Internal ID: empirical transition/keyhole scaling law&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Effective absorptivity model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;empirical transition/keyhole scaling law&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;empirical transition/keyhole scaling law&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Assumption for Effective absorptivity model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: empirical transition/keyhole scaling law&lt;br&gt;Internal ID: empirical transition/keyhole scaling law&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Effective absorptivity model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 3</data>
     </node>
     <node id="laser absorption">
       <data key="d0">Phenomenon</data>
@@ -430,7 +503,8 @@
       <data key="d5">Phenomenon represented by Effective absorptivity model</data>
       <data key="d6">paper_02;paper_04</data>
       <data key="d7">3;45</data>
-      <data key="d8">Display Label: laser absorption&lt;br&gt;Internal ID: laser absorption&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Effective absorptivity model&lt;br&gt;Papers: paper_02;paper_04&lt;br&gt;Pages: 3;45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;laser absorption&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;laser absorption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Phenomenon represented by Effective absorptivity model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: laser absorption&lt;br&gt;Internal ID: laser absorption&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Effective absorptivity model&lt;br&gt;Papers: paper_02;paper_04&lt;br&gt;Pages: 3;45</data>
     </node>
     <node id="melt pool formation">
       <data key="d0">Phenomenon</data>
@@ -441,7 +515,8 @@
       <data key="d5">Phenomenon represented by Point moving heat source model</data>
       <data key="d6">paper_02</data>
       <data key="d7">4</data>
-      <data key="d8">Display Label: melt pool formation&lt;br&gt;Internal ID: melt pool formation&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Point moving heat source model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;melt pool formation&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;melt pool formation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Phenomenon represented by Point moving heat source model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_02&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: melt pool formation&lt;br&gt;Internal ID: melt pool formation&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Phenomenon represented by Point moving heat source model&lt;br&gt;Papers: paper_02&lt;br&gt;Pages: 4</data>
     </node>
     <node id="paper_03_eq_001">
       <data key="d0">Model</data>
@@ -452,7 +527,13 @@
       <data key="d5">SPH surface-force contribution</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: Evaporation recoil force&lt;br&gt;Internal ID: paper_03_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: SPH surface-force contribution&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Evaporation recoil force&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_03_eq_001&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;F_i^{evap}=-(1/m_i)\hat{p}_i(T)A_i n_i&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2. Numerical method&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;surface temperature&lt;/li&gt;&lt;li&gt;particle surface area&lt;/li&gt;&lt;li&gt;surface normal&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Evaporation recoil force&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;surface particle exposed to evaporation&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;recoil pressure&lt;/li&gt;&lt;li&gt;keyhole formation&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;An additional force per unit mass associated with recoil pressure is included in the momentum equation.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_03</data>
+      <data key="d10">3</data>
+      <data key="d11">paper_03_section_model</data>
+      <data key="d12">2. Numerical method</data>
+      <data key="d13">F_i^{evap}=-(1/m_i)\hat{p}_i(T)A_i n_i</data>
+      <data key="d14">Display Label: Evaporation recoil force&lt;br&gt;Internal ID: paper_03_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: SPH surface-force contribution&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="paper_03_eq_002">
       <data key="d0">Equation</data>
@@ -463,7 +544,13 @@
       <data key="d5">Evaporation pressure relation</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: Temperature-dependent recoil pressure&lt;br&gt;Internal ID: paper_03_eq_002&lt;br&gt;Type: Equation&lt;br&gt;Description: Evaporation pressure relation&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Temperature-dependent recoil pressure&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_03_eq_002&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Equation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;\hat{p}(T)=0.54P_a\exp[-H_vM_m/R(1/T-1/T_v)]&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2. Numerical method&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;surface temperature&lt;/li&gt;&lt;li&gt;boiling temperature&lt;/li&gt;&lt;li&gt;enthalpy of evaporation&lt;/li&gt;&lt;li&gt;ambient pressure&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;recoil pressure&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;metal evaporation&lt;/li&gt;&lt;li&gt;recoil pressure&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_03</data>
+      <data key="d10">3</data>
+      <data key="d11">paper_03_section_model</data>
+      <data key="d12">2. Numerical method</data>
+      <data key="d13">\hat{p}(T)=0.54P_a\exp[-H_vM_m/R(1/T-1/T_v)]</data>
+      <data key="d14">Display Label: Temperature-dependent recoil pressure&lt;br&gt;Internal ID: paper_03_eq_002&lt;br&gt;Type: Equation&lt;br&gt;Description: Evaporation pressure relation&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="surface temperature">
       <data key="d0">Variable</data>
@@ -474,7 +561,8 @@
       <data key="d5">Temperature T at a free-surface particle</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: surface temperature&lt;br&gt;Internal ID: surface temperature&lt;br&gt;Type: Variable&lt;br&gt;Description: Temperature T at a free-surface particle&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;surface temperature&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;surface temperature&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Temperature T at a free-surface particle&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: surface temperature&lt;br&gt;Internal ID: surface temperature&lt;br&gt;Type: Variable&lt;br&gt;Description: Temperature T at a free-surface particle&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="particle surface area">
       <data key="d0">Variable</data>
@@ -485,7 +573,8 @@
       <data key="d5">SPH particle surface area</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: particle surface area&lt;br&gt;Internal ID: particle surface area&lt;br&gt;Type: Variable&lt;br&gt;Description: SPH particle surface area&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;particle surface area&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;particle surface area&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;SPH particle surface area&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: particle surface area&lt;br&gt;Internal ID: particle surface area&lt;br&gt;Type: Variable&lt;br&gt;Description: SPH particle surface area&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="surface normal">
       <data key="d0">Variable</data>
@@ -496,7 +585,8 @@
       <data key="d5">Particle outward normal</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: surface normal&lt;br&gt;Internal ID: surface normal&lt;br&gt;Type: Variable&lt;br&gt;Description: Particle outward normal&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;surface normal&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;surface normal&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Particle outward normal&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: surface normal&lt;br&gt;Internal ID: surface normal&lt;br&gt;Type: Variable&lt;br&gt;Description: Particle outward normal&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="boiling temperature">
       <data key="d0">MaterialProperty</data>
@@ -507,7 +597,8 @@
       <data key="d5">Material boiling temperature</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: boiling temperature&lt;br&gt;Internal ID: boiling temperature&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Material boiling temperature&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;boiling temperature&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;boiling temperature&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Material boiling temperature&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: boiling temperature&lt;br&gt;Internal ID: boiling temperature&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Material boiling temperature&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="enthalpy of evaporation">
       <data key="d0">MaterialProperty</data>
@@ -518,7 +609,8 @@
       <data key="d5">Evaporation enthalpy</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: enthalpy of evaporation&lt;br&gt;Internal ID: enthalpy of evaporation&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Evaporation enthalpy&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;enthalpy of evaporation&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;enthalpy of evaporation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Evaporation enthalpy&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: enthalpy of evaporation&lt;br&gt;Internal ID: enthalpy of evaporation&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Evaporation enthalpy&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="ambient pressure">
       <data key="d0">BoundaryCondition</data>
@@ -529,7 +621,8 @@
       <data key="d5">Surrounding pressure</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: ambient pressure&lt;br&gt;Internal ID: ambient pressure&lt;br&gt;Type: BoundaryCondition&lt;br&gt;Description: Surrounding pressure&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;ambient pressure&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;ambient pressure&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;BoundaryCondition&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Surrounding pressure&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: ambient pressure&lt;br&gt;Internal ID: ambient pressure&lt;br&gt;Type: BoundaryCondition&lt;br&gt;Description: Surrounding pressure&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="recoil pressure">
       <data key="d0">Phenomenon</data>
@@ -540,7 +633,8 @@
       <data key="d5">Vapor-induced pressure on melt surface</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: recoil pressure&lt;br&gt;Internal ID: recoil pressure&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Vapor-induced pressure on melt surface&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;recoil pressure&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;recoil pressure&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Vapor-induced pressure on melt surface&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: recoil pressure&lt;br&gt;Internal ID: recoil pressure&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Vapor-induced pressure on melt surface&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="keyhole formation">
       <data key="d0">Phenomenon</data>
@@ -551,7 +645,8 @@
       <data key="d5">Deep vapor depression generation</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: keyhole formation&lt;br&gt;Internal ID: keyhole formation&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Deep vapor depression generation&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;keyhole formation&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;keyhole formation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Deep vapor depression generation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: keyhole formation&lt;br&gt;Internal ID: keyhole formation&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Deep vapor depression generation&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="metal evaporation">
       <data key="d0">Phenomenon</data>
@@ -562,7 +657,8 @@
       <data key="d5">Surface vaporization</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: metal evaporation&lt;br&gt;Internal ID: metal evaporation&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Surface vaporization&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;metal evaporation&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;metal evaporation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Surface vaporization&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: metal evaporation&lt;br&gt;Internal ID: metal evaporation&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Surface vaporization&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="surface particle exposed to evaporation">
       <data key="d0">Assumption</data>
@@ -573,7 +669,8 @@
       <data key="d5">Assumption for Evaporation recoil force</data>
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: surface particle exposed to evaporation&lt;br&gt;Internal ID: surface particle exposed to evaporation&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Evaporation recoil force&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;surface particle exposed to evaporation&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;surface particle exposed to evaporation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Assumption for Evaporation recoil force&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: surface particle exposed to evaporation&lt;br&gt;Internal ID: surface particle exposed to evaporation&lt;br&gt;Type: Assumption&lt;br&gt;Description: Assumption for Evaporation recoil force&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <node id="paper_04_eq_001">
       <data key="d0">Equation</data>
@@ -584,7 +681,13 @@
       <data key="d5">Transient thermal balance</data>
       <data key="d6">paper_04</data>
       <data key="d7">44</data>
-      <data key="d8">Display Label: Three-dimensional heat conduction equation&lt;br&gt;Internal ID: paper_04_eq_001&lt;br&gt;Type: Equation&lt;br&gt;Description: Transient thermal balance&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Three-dimensional heat conduction equation&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_04_eq_001&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Equation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;k_m\nabla^2T=\rho C_p(\partial T/\partial t-V\partial T/\partial y)&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;44&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;7.1 Governing equation for heat transfer analysis&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;thermal conductivity&lt;/li&gt;&lt;li&gt;material density&lt;/li&gt;&lt;li&gt;specific heat capacity&lt;/li&gt;&lt;li&gt;heat source velocity&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;temperature field&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;heat conduction&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_04</data>
+      <data key="d10">44</data>
+      <data key="d11">paper_04_section_thermal</data>
+      <data key="d12">7.1 Governing equation for heat transfer analysis</data>
+      <data key="d13">k_m\nabla^2T=\rho C_p(\partial T/\partial t-V\partial T/\partial y)</data>
+      <data key="d14">Display Label: Three-dimensional heat conduction equation&lt;br&gt;Internal ID: paper_04_eq_001&lt;br&gt;Type: Equation&lt;br&gt;Description: Transient thermal balance&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44</data>
     </node>
     <node id="paper_04_eq_002">
       <data key="d0">Equation</data>
@@ -595,7 +698,13 @@
       <data key="d5">Powder/liquid energy conservation</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: Thermofluid energy transport&lt;br&gt;Internal ID: paper_04_eq_002&lt;br&gt;Type: Equation&lt;br&gt;Description: Powder/liquid energy conservation&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Thermofluid energy transport&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_04_eq_002&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Equation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;\partial(\rho C_pT)/\partial t+u\cdot\nabla(\rho C_pT)=\nabla\cdot(k\nabla T)+q&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;7.3 Governing equation for thermo fluid analysis&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;molten metal velocity&lt;/li&gt;&lt;li&gt;thermal conductivity&lt;/li&gt;&lt;li&gt;material density&lt;/li&gt;&lt;li&gt;specific heat capacity&lt;/li&gt;&lt;li&gt;laser heat source&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;temperature field&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;phase-averaged thermophysical properties&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;energy transport&lt;/li&gt;&lt;li&gt;melting and solidification&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_04</data>
+      <data key="d10">45</data>
+      <data key="d11">paper_04_section_fluid</data>
+      <data key="d12">7.3 Governing equation for thermo fluid analysis</data>
+      <data key="d13">\partial(\rho C_pT)/\partial t+u\cdot\nabla(\rho C_pT)=\nabla\cdot(k\nabla T)+q</data>
+      <data key="d14">Display Label: Thermofluid energy transport&lt;br&gt;Internal ID: paper_04_eq_002&lt;br&gt;Type: Equation&lt;br&gt;Description: Powder/liquid energy conservation&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="paper_04_eq_003">
       <data key="d0">Model</data>
@@ -606,7 +715,13 @@
       <data key="d5">Radial Gaussian flux</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: Gaussian laser heat source&lt;br&gt;Internal ID: paper_04_eq_003&lt;br&gt;Type: Model&lt;br&gt;Description: Radial Gaussian flux&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Gaussian laser heat source&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_04_eq_003&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;q=2AP/(\pi R^2)\exp(-2r^2/R^2)&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;7.4 Modelling of laser energy&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;laser power&lt;/li&gt;&lt;li&gt;laser absorptance&lt;/li&gt;&lt;li&gt;beam radius&lt;/li&gt;&lt;li&gt;radial distance&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;laser heat source&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Gaussian beam profile&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;laser absorption&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_04</data>
+      <data key="d10">45</data>
+      <data key="d11">paper_04_section_laser</data>
+      <data key="d12">7.4 Modelling of laser energy</data>
+      <data key="d13">q=2AP/(\pi R^2)\exp(-2r^2/R^2)</data>
+      <data key="d14">Display Label: Gaussian laser heat source&lt;br&gt;Internal ID: paper_04_eq_003&lt;br&gt;Type: Model&lt;br&gt;Description: Radial Gaussian flux&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="thermal conductivity">
       <data key="d0">MaterialProperty</data>
@@ -617,7 +732,8 @@
       <data key="d5">Conductivity k</data>
       <data key="d6">paper_04</data>
       <data key="d7">44;45</data>
-      <data key="d8">Display Label: thermal conductivity&lt;br&gt;Internal ID: thermal conductivity&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Conductivity k&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44;45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;thermal conductivity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;thermal conductivity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Conductivity k&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;44;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: thermal conductivity&lt;br&gt;Internal ID: thermal conductivity&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Conductivity k&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44;45</data>
     </node>
     <node id="material density">
       <data key="d0">MaterialProperty</data>
@@ -628,7 +744,8 @@
       <data key="d5">Density rho</data>
       <data key="d6">paper_04</data>
       <data key="d7">44;45</data>
-      <data key="d8">Display Label: material density&lt;br&gt;Internal ID: material density&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Density rho&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44;45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;material density&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;material density&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Density rho&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;44;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: material density&lt;br&gt;Internal ID: material density&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Density rho&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44;45</data>
     </node>
     <node id="specific heat capacity">
       <data key="d0">MaterialProperty</data>
@@ -639,7 +756,8 @@
       <data key="d5">Heat capacity Cp</data>
       <data key="d6">paper_04</data>
       <data key="d7">44;45</data>
-      <data key="d8">Display Label: specific heat capacity&lt;br&gt;Internal ID: specific heat capacity&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Heat capacity Cp&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44;45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;specific heat capacity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;specific heat capacity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Heat capacity Cp&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;44;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: specific heat capacity&lt;br&gt;Internal ID: specific heat capacity&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Heat capacity Cp&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44;45</data>
     </node>
     <node id="heat source velocity">
       <data key="d0">ProcessParameter</data>
@@ -650,7 +768,8 @@
       <data key="d5">Velocity V</data>
       <data key="d6">paper_04</data>
       <data key="d7">44</data>
-      <data key="d8">Display Label: heat source velocity&lt;br&gt;Internal ID: heat source velocity&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Velocity V&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;heat source velocity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;heat source velocity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;ProcessParameter&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Velocity V&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;44&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: heat source velocity&lt;br&gt;Internal ID: heat source velocity&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Velocity V&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44</data>
     </node>
     <node id="molten metal velocity">
       <data key="d0">Variable</data>
@@ -661,7 +780,8 @@
       <data key="d5">Flow velocity u</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: molten metal velocity&lt;br&gt;Internal ID: molten metal velocity&lt;br&gt;Type: Variable&lt;br&gt;Description: Flow velocity u&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;molten metal velocity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;molten metal velocity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Flow velocity u&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: molten metal velocity&lt;br&gt;Internal ID: molten metal velocity&lt;br&gt;Type: Variable&lt;br&gt;Description: Flow velocity u&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="laser absorptance">
       <data key="d0">MaterialProperty</data>
@@ -672,7 +792,8 @@
       <data key="d5">Absorptance A</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: laser absorptance&lt;br&gt;Internal ID: laser absorptance&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Absorptance A&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;laser absorptance&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;laser absorptance&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;MaterialProperty&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Absorptance A&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: laser absorptance&lt;br&gt;Internal ID: laser absorptance&lt;br&gt;Type: MaterialProperty&lt;br&gt;Description: Absorptance A&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="beam radius">
       <data key="d0">ProcessParameter</data>
@@ -683,7 +804,8 @@
       <data key="d5">Effective radius R</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: beam radius&lt;br&gt;Internal ID: beam radius&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Effective radius R&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;beam radius&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;beam radius&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;ProcessParameter&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Effective radius R&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: beam radius&lt;br&gt;Internal ID: beam radius&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Effective radius R&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="radial distance">
       <data key="d0">Variable</data>
@@ -694,7 +816,8 @@
       <data key="d5">Distance r from spot center</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: radial distance&lt;br&gt;Internal ID: radial distance&lt;br&gt;Type: Variable&lt;br&gt;Description: Distance r from spot center&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;radial distance&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;radial distance&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Distance r from spot center&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: radial distance&lt;br&gt;Internal ID: radial distance&lt;br&gt;Type: Variable&lt;br&gt;Description: Distance r from spot center&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="laser heat source">
       <data key="d0">Variable</data>
@@ -705,7 +828,8 @@
       <data key="d5">Heat input q</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: laser heat source&lt;br&gt;Internal ID: laser heat source&lt;br&gt;Type: Variable&lt;br&gt;Description: Heat input q&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;laser heat source&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;laser heat source&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Variable&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Heat input q&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: laser heat source&lt;br&gt;Internal ID: laser heat source&lt;br&gt;Type: Variable&lt;br&gt;Description: Heat input q&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="phase-averaged thermophysical properties">
       <data key="d0">Assumption</data>
@@ -716,7 +840,8 @@
       <data key="d5">Mixture properties averaged by liquid fraction</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: phase-averaged thermophysical properties&lt;br&gt;Internal ID: phase-averaged thermophysical properties&lt;br&gt;Type: Assumption&lt;br&gt;Description: Mixture properties averaged by liquid fraction&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;phase-averaged thermophysical properties&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;phase-averaged thermophysical properties&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Mixture properties averaged by liquid fraction&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: phase-averaged thermophysical properties&lt;br&gt;Internal ID: phase-averaged thermophysical properties&lt;br&gt;Type: Assumption&lt;br&gt;Description: Mixture properties averaged by liquid fraction&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="Gaussian beam profile">
       <data key="d0">Assumption</data>
@@ -727,7 +852,8 @@
       <data key="d5">Laser intensity follows Gaussian distribution</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: Gaussian beam profile&lt;br&gt;Internal ID: Gaussian beam profile&lt;br&gt;Type: Assumption&lt;br&gt;Description: Laser intensity follows Gaussian distribution&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;Gaussian beam profile&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;Gaussian beam profile&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Laser intensity follows Gaussian distribution&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: Gaussian beam profile&lt;br&gt;Internal ID: Gaussian beam profile&lt;br&gt;Type: Assumption&lt;br&gt;Description: Laser intensity follows Gaussian distribution&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="heat conduction">
       <data key="d0">Phenomenon</data>
@@ -738,7 +864,8 @@
       <data key="d5">Conductive heat flow</data>
       <data key="d6">paper_04</data>
       <data key="d7">44</data>
-      <data key="d8">Display Label: heat conduction&lt;br&gt;Internal ID: heat conduction&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Conductive heat flow&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;heat conduction&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;heat conduction&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Conductive heat flow&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;44&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: heat conduction&lt;br&gt;Internal ID: heat conduction&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Conductive heat flow&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 44</data>
     </node>
     <node id="energy transport">
       <data key="d0">Phenomenon</data>
@@ -749,7 +876,8 @@
       <data key="d5">Advective and conductive energy transport</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: energy transport&lt;br&gt;Internal ID: energy transport&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Advective and conductive energy transport&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;energy transport&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;energy transport&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Advective and conductive energy transport&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: energy transport&lt;br&gt;Internal ID: energy transport&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Advective and conductive energy transport&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="melting and solidification">
       <data key="d0">Phenomenon</data>
@@ -760,7 +888,8 @@
       <data key="d5">Solid-liquid phase change</data>
       <data key="d6">paper_04</data>
       <data key="d7">45</data>
-      <data key="d8">Display Label: melting and solidification&lt;br&gt;Internal ID: melting and solidification&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Solid-liquid phase change&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;melting and solidification&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;melting and solidification&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Solid-liquid phase change&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_04&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;45&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: melting and solidification&lt;br&gt;Internal ID: melting and solidification&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Solid-liquid phase change&lt;br&gt;Papers: paper_04&lt;br&gt;Pages: 45</data>
     </node>
     <node id="paper_05_eq_001">
       <data key="d0">Model</data>
@@ -771,7 +900,13 @@
       <data key="d5">Quadratic Doehlert response surface</data>
       <data key="d6">paper_05</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: Porosity response surface&lt;br&gt;Internal ID: paper_05_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: Quadratic Doehlert response surface&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card equation-detail'&gt;&lt;h2&gt;Porosity response surface&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;paper_05_eq_001&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Model&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Equation&lt;/h4&gt;&lt;pre class='equation-block'&gt;P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j&lt;/pre&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Paper ID&lt;/h4&gt;&lt;div&gt;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Page&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Section&lt;/h4&gt;&lt;div&gt;2.1 Process parameter optimization&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Inputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;scanning speed&lt;/li&gt;&lt;li&gt;laser power&lt;/li&gt;&lt;li&gt;hatch distance&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Outputs&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;porosity&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Assumptions&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;second-order polynomial response surface&lt;/li&gt;&lt;li&gt;ordinary least-squares fit&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Phenomena&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;LPBF densification&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Evidence&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;A second-order polynomial function was used to describe the influence of three process parameters on porosity.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d9">paper_05</data>
+      <data key="d10">3</data>
+      <data key="d11">paper_05_section_optimization</data>
+      <data key="d12">2.1 Process parameter optimization</data>
+      <data key="d13">P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j</data>
+      <data key="d14">Display Label: Porosity response surface&lt;br&gt;Internal ID: paper_05_eq_001&lt;br&gt;Type: Model&lt;br&gt;Description: Quadratic Doehlert response surface&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
     </node>
     <node id="hatch distance">
       <data key="d0">ProcessParameter</data>
@@ -782,7 +917,8 @@
       <data key="d5">Coded variable X3</data>
       <data key="d6">paper_05</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: hatch distance&lt;br&gt;Internal ID: hatch distance&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Coded variable X3&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;hatch distance&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;hatch distance&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;ProcessParameter&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Coded variable X3&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: hatch distance&lt;br&gt;Internal ID: hatch distance&lt;br&gt;Type: ProcessParameter&lt;br&gt;Description: Coded variable X3&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
     </node>
     <node id="porosity">
       <data key="d0">PerformanceMetric</data>
@@ -793,7 +929,8 @@
       <data key="d5">Predicted pore fraction</data>
       <data key="d6">paper_05</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: porosity&lt;br&gt;Internal ID: porosity&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Predicted pore fraction&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;porosity&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;porosity&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Predicted pore fraction&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: porosity&lt;br&gt;Internal ID: porosity&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Description: Predicted pore fraction&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
     </node>
     <node id="second-order polynomial response surface">
       <data key="d0">Assumption</data>
@@ -804,7 +941,8 @@
       <data key="d5">Quadratic functional form</data>
       <data key="d6">paper_05</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: second-order polynomial response surface&lt;br&gt;Internal ID: second-order polynomial response surface&lt;br&gt;Type: Assumption&lt;br&gt;Description: Quadratic functional form&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;second-order polynomial response surface&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;second-order polynomial response surface&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Quadratic functional form&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: second-order polynomial response surface&lt;br&gt;Internal ID: second-order polynomial response surface&lt;br&gt;Type: Assumption&lt;br&gt;Description: Quadratic functional form&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3</data>
     </node>
     <node id="ordinary least-squares fit">
       <data key="d0">Assumption</data>
@@ -815,7 +953,8 @@
       <data key="d5">Regression coefficient estimation</data>
       <data key="d6">paper_05</data>
       <data key="d7">3;4</data>
-      <data key="d8">Display Label: ordinary least-squares fit&lt;br&gt;Internal ID: ordinary least-squares fit&lt;br&gt;Type: Assumption&lt;br&gt;Description: Regression coefficient estimation&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3;4</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;ordinary least-squares fit&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;ordinary least-squares fit&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Assumption&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Regression coefficient estimation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;4&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: ordinary least-squares fit&lt;br&gt;Internal ID: ordinary least-squares fit&lt;br&gt;Type: Assumption&lt;br&gt;Description: Regression coefficient estimation&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3;4</data>
     </node>
     <node id="LPBF densification">
       <data key="d0">Phenomenon</data>
@@ -826,7 +965,8 @@
       <data key="d5">Process-dependent density formation</data>
       <data key="d6">paper_05</data>
       <data key="d7">3;6</data>
-      <data key="d8">Display Label: LPBF densification&lt;br&gt;Internal ID: LPBF densification&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Process-dependent density formation&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3;6</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;LPBF densification&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;LPBF densification&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;Phenomenon&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Description&lt;/h4&gt;&lt;div&gt;Process-dependent density formation&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_05&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3;6&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: LPBF densification&lt;br&gt;Internal ID: LPBF densification&lt;br&gt;Type: Phenomenon&lt;br&gt;Description: Process-dependent density formation&lt;br&gt;Papers: paper_05&lt;br&gt;Pages: 3;6</data>
     </node>
     <node id="Evaporation recoil force">
       <data key="d0">PerformanceMetric</data>
@@ -837,235 +977,236 @@
       <data key="d5" />
       <data key="d6">paper_03</data>
       <data key="d7">3</data>
-      <data key="d8">Display Label: Evaporation recoil force&lt;br&gt;Internal ID: Evaporation recoil force&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
+      <data key="d8">&lt;div class='detail-card'&gt;&lt;h2&gt;Evaporation recoil force&lt;/h2&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Internal ID&lt;/h4&gt;&lt;div&gt;Evaporation recoil force&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Type&lt;/h4&gt;&lt;div&gt;PerformanceMetric&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Papers&lt;/h4&gt;&lt;div&gt;paper_03&lt;/div&gt;&lt;/div&gt;&lt;div class='detail-section'&gt;&lt;h4&gt;Pages&lt;/h4&gt;&lt;div&gt;3&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</data>
+      <data key="d14">Display Label: Evaporation recoil force&lt;br&gt;Internal ID: Evaporation recoil force&lt;br&gt;Type: PerformanceMetric&lt;br&gt;Papers: paper_03&lt;br&gt;Pages: 3</data>
     </node>
     <edge source="paper_01_eq_002" target="normalized extrapolation distance" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">Sdist = exp(-alpha_d dnorm).</data>
-      <data key="d11">paper_01</data>
-      <data key="d12">20</data>
+      <data key="d15">has_input</data>
+      <data key="d16">Sdist = exp(-alpha_d dnorm).</data>
+      <data key="d17">paper_01</data>
+      <data key="d18">20</data>
     </edge>
     <edge source="paper_01_eq_002" target="distance decay rate" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">alpha_d controls the rate at which confidence decreases.</data>
-      <data key="d11">paper_01</data>
-      <data key="d12">20</data>
+      <data key="d15">has_input</data>
+      <data key="d16">alpha_d controls the rate at which confidence decreases.</data>
+      <data key="d17">paper_01</data>
+      <data key="d18">20</data>
     </edge>
     <edge source="paper_01_eq_002" target="distance confidence score" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">The normalized extrapolation distance was mapped to a confidence score.</data>
-      <data key="d11">paper_01</data>
-      <data key="d12">20</data>
+      <data key="d15">has_output</data>
+      <data key="d16">The normalized extrapolation distance was mapped to a confidence score.</data>
+      <data key="d17">paper_01</data>
+      <data key="d18">20</data>
     </edge>
     <edge source="paper_01_eq_004" target="radiant exposure" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">E represents radiant exposure.</data>
-      <data key="d11">paper_01</data>
-      <data key="d12">28</data>
+      <data key="d15">has_input</data>
+      <data key="d16">E represents radiant exposure.</data>
+      <data key="d17">paper_01</data>
+      <data key="d18">28</data>
     </edge>
     <edge source="paper_01_eq_004" target="cure depth" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">Cd denotes cure depth.</data>
-      <data key="d11">paper_01</data>
-      <data key="d12">28</data>
+      <data key="d15">has_output</data>
+      <data key="d16">Cd denotes cure depth.</data>
+      <data key="d17">paper_01</data>
+      <data key="d18">28</data>
     </edge>
     <edge source="paper_01_eq_004" target="photopolymerization curing" id="0">
-      <data key="d9">related_to</data>
-      <data key="d10">The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.</data>
-      <data key="d11">paper_01</data>
-      <data key="d12">28</data>
+      <data key="d15">related_to</data>
+      <data key="d16">The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.</data>
+      <data key="d17">paper_01</data>
+      <data key="d18">28</data>
     </edge>
     <edge source="paper_02_eq_001" target="laser power" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">P is the laser power.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">P is the laser power.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_02_eq_001" target="scanning speed" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">u is the scanning speed.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">u is the scanning speed.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_02_eq_001" target="effective laser absorptivity" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">Ae represents effective absorptivity used by the thermal model.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">3</data>
+      <data key="d15">has_output</data>
+      <data key="d16">Ae represents effective absorptivity used by the thermal model.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_02_eq_002" target="effective laser absorptivity" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">Absorptivity is an input for the analytical thermal model.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">has_input</data>
+      <data key="d16">Absorptivity is an input for the analytical thermal model.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_02_eq_002" target="temperature field" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">The point moving heat source computes the temperature distribution.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">has_output</data>
+      <data key="d16">The point moving heat source computes the temperature distribution.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_02_eq_002" target="melt pool dimensions" id="0">
-      <data key="d9">predicts</data>
-      <data key="d10">Melt pool shapes are determined by comparing the calculated temperature with melting temperature.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">predicts</data>
+      <data key="d16">Melt pool shapes are determined by comparing the calculated temperature with melting temperature.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_02_eq_002" target="semi-infinite medium" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">Derived based on the assumption of a semi-infinite medium.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">Derived based on the assumption of a semi-infinite medium.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_02_eq_002" target="temperature-independent material properties" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">Material properties are assumed temperature-independent.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">Material properties are assumed temperature-independent.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_02_eq_002" target="boundary heat loss neglected" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">Boundary heat loss is not considered.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">Boundary heat loss is not considered.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_02_eq_002" target="thermal conduction" id="0">
-      <data key="d9">related_to</data>
-      <data key="d10">The point heat-source model considers thermal conduction.</data>
-      <data key="d11">paper_02</data>
-      <data key="d12">4</data>
+      <data key="d15">related_to</data>
+      <data key="d16">The point heat-source model considers thermal conduction.</data>
+      <data key="d17">paper_02</data>
+      <data key="d18">4</data>
     </edge>
     <edge source="paper_03_eq_001" target="particle surface area" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">Ai is the surface area of particle i.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">Ai is the surface area of particle i.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_03_eq_001" target="surface normal" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">ni is the surface normal.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">ni is the surface normal.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_03_eq_001" target="Evaporation recoil force" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">The force is included in the momentum equation of particle i.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">has_output</data>
+      <data key="d16">The force is included in the momentum equation of particle i.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_03_eq_002" target="surface temperature" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">The recoil pressure is calculated as a function of T.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">The recoil pressure is calculated as a function of T.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_03_eq_002" target="boiling temperature" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">Tv is the boiling temperature.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">Tv is the boiling temperature.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_03_eq_002" target="recoil pressure" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">The equation calculates the temperature-dependent recoil pressure term.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">has_output</data>
+      <data key="d16">The equation calculates the temperature-dependent recoil pressure term.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="recoil pressure" target="keyhole formation" id="0">
-      <data key="d9">influences_positive</data>
-      <data key="d10">Recoil pressure induced by evaporation is the main mechanism of keyhole generation.</data>
-      <data key="d11">paper_03</data>
-      <data key="d12">3</data>
+      <data key="d15">influences_positive</data>
+      <data key="d16">Recoil pressure induced by evaporation is the main mechanism of keyhole generation.</data>
+      <data key="d17">paper_03</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_04_eq_001" target="thermal conductivity" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">km represents thermal conductivity.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">44</data>
+      <data key="d15">has_input</data>
+      <data key="d16">km represents thermal conductivity.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">44</data>
     </edge>
     <edge source="paper_04_eq_001" target="heat source velocity" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">V is the velocity vector.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">44</data>
+      <data key="d15">has_input</data>
+      <data key="d16">V is the velocity vector.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">44</data>
     </edge>
     <edge source="paper_04_eq_001" target="temperature field" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">Transient analysis determines temperature history at each point.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">44</data>
+      <data key="d15">has_output</data>
+      <data key="d16">Transient analysis determines temperature history at each point.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">44</data>
     </edge>
     <edge source="paper_04_eq_002" target="molten metal velocity" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">u represents the molten metal flow velocity vector.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">45</data>
+      <data key="d15">has_input</data>
+      <data key="d16">u represents the molten metal flow velocity vector.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">45</data>
     </edge>
     <edge source="paper_04_eq_002" target="phase-averaged thermophysical properties" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">rho, Cp, and k are determined by averaging liquid and powder phase values.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">45</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">rho, Cp, and k are determined by averaging liquid and powder phase values.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">45</data>
     </edge>
     <edge source="paper_04_eq_003" target="laser power" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">P is laser power.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">45</data>
+      <data key="d15">has_input</data>
+      <data key="d16">P is laser power.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">45</data>
     </edge>
     <edge source="paper_04_eq_003" target="laser absorptance" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">A is laser energy absorptance.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">45</data>
+      <data key="d15">has_input</data>
+      <data key="d16">A is laser energy absorptance.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">45</data>
     </edge>
     <edge source="paper_04_eq_003" target="laser heat source" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">q is the Gaussian laser heat input.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">45</data>
+      <data key="d15">has_output</data>
+      <data key="d16">q is the Gaussian laser heat input.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">45</data>
     </edge>
     <edge source="paper_04_eq_003" target="Gaussian beam profile" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">Laser energy is modeled according to Gaussian distribution.</data>
-      <data key="d11">paper_04</data>
-      <data key="d12">45</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">Laser energy is modeled according to Gaussian distribution.</data>
+      <data key="d17">paper_04</data>
+      <data key="d18">45</data>
     </edge>
     <edge source="paper_05_eq_001" target="scanning speed" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">X1 is coded scanning speed.</data>
-      <data key="d11">paper_05</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">X1 is coded scanning speed.</data>
+      <data key="d17">paper_05</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_05_eq_001" target="laser power" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">X2 is coded laser power.</data>
-      <data key="d11">paper_05</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">X2 is coded laser power.</data>
+      <data key="d17">paper_05</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_05_eq_001" target="hatch distance" id="0">
-      <data key="d9">has_input</data>
-      <data key="d10">X3 is coded hatch distance.</data>
-      <data key="d11">paper_05</data>
-      <data key="d12">3</data>
+      <data key="d15">has_input</data>
+      <data key="d16">X3 is coded hatch distance.</data>
+      <data key="d17">paper_05</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_05_eq_001" target="porosity" id="0">
-      <data key="d9">has_output</data>
-      <data key="d10">The polynomial describes the process-parameter influence on porosity P.</data>
-      <data key="d11">paper_05</data>
-      <data key="d12">3</data>
+      <data key="d15">has_output</data>
+      <data key="d16">The polynomial describes the process-parameter influence on porosity P.</data>
+      <data key="d17">paper_05</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_05_eq_001" target="second-order polynomial response surface" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">A second-order polynomial function was used.</data>
-      <data key="d11">paper_05</data>
-      <data key="d12">3</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">A second-order polynomial function was used.</data>
+      <data key="d17">paper_05</data>
+      <data key="d18">3</data>
     </edge>
     <edge source="paper_05_eq_001" target="ordinary least-squares fit" id="0">
-      <data key="d9">requires_assumption</data>
-      <data key="d10">Coefficients were determined by multiple linear regression using ordinary least squares.</data>
-      <data key="d11">paper_05</data>
-      <data key="d12">4</data>
+      <data key="d15">requires_assumption</data>
+      <data key="d16">Coefficients were determined by multiple linear regression using ordinary least squares.</data>
+      <data key="d17">paper_05</data>
+      <data key="d18">4</data>
     </edge>
   </graph>
 </graphml>
