@@ -1,9 +1,11 @@
 import unittest
+from tempfile import TemporaryDirectory
 
 import networkx as nx
+import pandas as pd
 
-from src.graph_builder import build_flat_graph
-from src.tree_graph_builder import build_tree_graph
+from src.graph_builder import build_flat_graph, save_graph
+from src.tree_graph_builder import build_tree_graph, save_tree_graph
 from src.validate_codex_outputs import validate_document
 
 
@@ -59,6 +61,34 @@ class CodexPipelineTests(unittest.TestCase):
         graph = build_flat_graph(self.synthesized)
         self.assertIn("paper_01_eq_001", graph.nodes)
         self.assertEqual("Heat Equation", graph.nodes["paper_01_eq_001"]["label"])
+        self.assertEqual("paper_01_eq_001", graph.nodes["paper_01_eq_001"]["internal_id"])
+
+    def test_tree_graph_uses_levels_and_display_labels(self):
+        graph = build_tree_graph(self.synthesized)
+        equation_node = "paper::paper_01::section::methods::page::2::equation::paper_01_eq_001"
+        self.assertIn(equation_node, graph.nodes)
+        self.assertEqual("Heat Equation", graph.nodes[equation_node]["label"])
+        self.assertEqual("paper_01_eq_001", graph.nodes[equation_node]["internal_id"])
+        self.assertEqual(3, graph.nodes[equation_node]["layer"])
+
+    def test_saved_node_csvs_include_ids_and_display_columns(self):
+        flat_graph = build_flat_graph(self.synthesized)
+        tree_graph = build_tree_graph(self.synthesized)
+
+        with TemporaryDirectory() as tmpdir:
+            from pathlib import Path
+
+            output_dir = Path(tmpdir)
+            save_graph(flat_graph, "flat_agentic_mkg", output_dir=output_dir)
+            save_tree_graph(tree_graph, output_dir=output_dir)
+
+            flat_nodes = pd.read_csv(output_dir / "flat_agentic_mkg_nodes.csv")
+            tree_nodes = pd.read_csv(output_dir / "tree_agentic_mkg_nodes.csv")
+
+            self.assertTrue({"id", "node", "label", "display_label"}.issubset(flat_nodes.columns))
+            self.assertTrue({"id", "node", "label", "display_label", "layer"}.issubset(tree_nodes.columns))
+            self.assertIn("paper_01_eq_001", set(flat_nodes["id"]))
+            self.assertIn("Heat Equation", set(flat_nodes["display_label"]))
 
 
 if __name__ == "__main__":
