@@ -3,13 +3,15 @@
 import json
 
 try:
-    from .config import CODEX_SYNTHESIZED_DIR, CODEX_VERIFIED_DIR
+    from .config import CODEX_ANALYSIS_DIR, CODEX_SYNTHESIZED_DIR, CODEX_VERIFIED_DIR
+    from .connection_analysis import merge_connections_into_synthesized
     from .graph_builder import build_and_save_flat_graph
     from .tree_graph_builder import build_and_save_tree_graph
     from .validate_codex_outputs import validate_stage
     from .visualization import visualize_graphs
 except ImportError:
-    from config import CODEX_SYNTHESIZED_DIR, CODEX_VERIFIED_DIR
+    from config import CODEX_ANALYSIS_DIR, CODEX_SYNTHESIZED_DIR, CODEX_VERIFIED_DIR
+    from connection_analysis import merge_connections_into_synthesized
     from graph_builder import build_and_save_flat_graph
     from tree_graph_builder import build_and_save_tree_graph
     from validate_codex_outputs import validate_stage
@@ -53,6 +55,10 @@ def main() -> None:
 
     source = CODEX_SYNTHESIZED_DIR / "synthesized_mkg.json"
     synthesized = json.loads(source.read_text(encoding="utf-8"))
+    analysis_path = CODEX_ANALYSIS_DIR / "connection_analysis.json"
+    if analysis_path.exists():
+        analysis = json.loads(analysis_path.read_text(encoding="utf-8"))
+        synthesized = merge_connections_into_synthesized(synthesized, analysis)
     synthesized = enrich_synthesized_equations(synthesized)
     graph_dir = CODEX_SYNTHESIZED_DIR / "graphs"
 

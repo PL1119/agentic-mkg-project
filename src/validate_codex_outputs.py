@@ -7,6 +7,7 @@ from pathlib import Path
 
 try:
     from .config import (
+        CODEX_ANALYSIS_DIR,
         CODEX_EXTRACTION_DIR,
         CODEX_SYNTHESIZED_DIR,
         CODEX_VERIFIED_DIR,
@@ -14,13 +15,14 @@ try:
     )
     from .ontology import valid_entity_type, valid_relation_type
 except ImportError:
-    from config import CODEX_EXTRACTION_DIR, CODEX_SYNTHESIZED_DIR, CODEX_VERIFIED_DIR, PROJECT_ROOT
+    from config import CODEX_ANALYSIS_DIR, CODEX_EXTRACTION_DIR, CODEX_SYNTHESIZED_DIR, CODEX_VERIFIED_DIR, PROJECT_ROOT
     from ontology import valid_entity_type, valid_relation_type
 
 
 STAGES = {
     "extraction": (CODEX_EXTRACTION_DIR, "*_extraction.json", "extraction.schema.json"),
     "verification": (CODEX_VERIFIED_DIR, "*_verified.json", "verification.schema.json"),
+    "analysis": (CODEX_ANALYSIS_DIR, "connection_analysis.json", "connection_analysis.schema.json"),
     "synthesis": (CODEX_SYNTHESIZED_DIR, "synthesized_mkg.json", "synthesized_mkg.schema.json"),
 }
 
@@ -72,6 +74,17 @@ def validate_document(document: dict, schema_name: str, label: str) -> list[str]
         errors.extend(validate_document(document["verified_extraction"], "extraction.schema.json", f"{label}.verified_extraction"))
 
     graph_doc = document.get("verified_extraction", document)
+    if schema_name == "connection_analysis.schema.json":
+        for index, connection in enumerate(document.get("cross_paper_connections", [])):
+            if not valid_relation_type(connection.get("relation_type", "")):
+                errors.append(
+                    f"{label} $.cross_paper_connections[{index}].relation_type: "
+                    f"unknown ontology relation {connection.get('relation_type')!r}"
+                )
+            if connection.get("source_equation_id") == connection.get("target_equation_id"):
+                errors.append(
+                    f"{label} $.cross_paper_connections[{index}]: source and target equation IDs must differ"
+                )
     for index, entity in enumerate(graph_doc.get("entities", [])):
         if not valid_entity_type(entity.get("type", "")):
             errors.append(f"{label} $.entities[{index}].type: unknown ontology type {entity.get('type')!r}")

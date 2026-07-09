@@ -1,0 +1,31 @@
+{
+  "cross_paper_connections": [
+    {
+      "source_equation_id": "paper_02_eq_001",
+      "target_equation_id": "paper_04_eq_003",
+      "relation_type": "models_same_phenomenon",
+      "confidence": "high",
+      "evidence": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.",
+      "source_paper_id": "paper_02",
+      "target_paper_id": "paper_04"
+    },
+    {
+      "source_equation_id": "paper_02_eq_002",
+      "target_equation_id": "paper_04_eq_001",
+      "relation_type": "shares_output",
+      "confidence": "high",
+      "evidence": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.",
+      "source_paper_id": "paper_02",
+      "target_paper_id": "paper_04"
+    },
+    {
+      "source_equation_id": "paper_02_eq_002",
+      "target_equation_id": "paper_04_eq_002",
+      "relation_type": "shares_output",
+      "confidence": "high",
+      "evidence": "Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.",
+      "source_paper_id": "paper_02",
+      "target_paper_id": "paper_04"
+    }
+  ]
+}

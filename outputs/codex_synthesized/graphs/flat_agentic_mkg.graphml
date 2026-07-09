@@ -1,7 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d18" for="edge" attr.name="pages" attr.type="string" />
-  <key id="d17" for="edge" attr.name="paper_ids" attr.type="string" />
+  <key id="d20" for="edge" attr.name="title" attr.type="string" />
+  <key id="d19" for="edge" attr.name="pages" attr.type="string" />
+  <key id="d18" for="edge" attr.name="paper_ids" attr.type="string" />
+  <key id="d17" for="edge" attr.name="confidence" attr.type="string" />
   <key id="d16" for="edge" attr.name="evidence" attr.type="string" />
   <key id="d15" for="edge" attr.name="relation" attr.type="string" />
   <key id="d14" for="node" attr.name="title" attr.type="string" />
@@ -983,230 +985,330 @@
     <edge source="paper_01_eq_002" target="normalized extrapolation distance" id="0">
       <data key="d15">has_input</data>
       <data key="d16">Sdist = exp(-alpha_d dnorm).</data>
-      <data key="d17">paper_01</data>
-      <data key="d18">20</data>
+      <data key="d17" />
+      <data key="d18">paper_01</data>
+      <data key="d19">20</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: Sdist = exp(-alpha_d dnorm).</data>
     </edge>
     <edge source="paper_01_eq_002" target="distance decay rate" id="0">
       <data key="d15">has_input</data>
       <data key="d16">alpha_d controls the rate at which confidence decreases.</data>
-      <data key="d17">paper_01</data>
-      <data key="d18">20</data>
+      <data key="d17" />
+      <data key="d18">paper_01</data>
+      <data key="d19">20</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: alpha_d controls the rate at which confidence decreases.</data>
     </edge>
     <edge source="paper_01_eq_002" target="distance confidence score" id="0">
       <data key="d15">has_output</data>
       <data key="d16">The normalized extrapolation distance was mapped to a confidence score.</data>
-      <data key="d17">paper_01</data>
-      <data key="d18">20</data>
+      <data key="d17" />
+      <data key="d18">paper_01</data>
+      <data key="d19">20</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: The normalized extrapolation distance was mapped to a confidence score.</data>
     </edge>
     <edge source="paper_01_eq_004" target="radiant exposure" id="0">
       <data key="d15">has_input</data>
       <data key="d16">E represents radiant exposure.</data>
-      <data key="d17">paper_01</data>
-      <data key="d18">28</data>
+      <data key="d17" />
+      <data key="d18">paper_01</data>
+      <data key="d19">28</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: E represents radiant exposure.</data>
     </edge>
     <edge source="paper_01_eq_004" target="cure depth" id="0">
       <data key="d15">has_output</data>
       <data key="d16">Cd denotes cure depth.</data>
-      <data key="d17">paper_01</data>
-      <data key="d18">28</data>
+      <data key="d17" />
+      <data key="d18">paper_01</data>
+      <data key="d19">28</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: Cd denotes cure depth.</data>
     </edge>
     <edge source="paper_01_eq_004" target="photopolymerization curing" id="0">
       <data key="d15">related_to</data>
       <data key="d16">The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.</data>
-      <data key="d17">paper_01</data>
-      <data key="d18">28</data>
+      <data key="d17" />
+      <data key="d18">paper_01</data>
+      <data key="d19">28</data>
+      <data key="d20">Relation: related_to&lt;br&gt;Evidence: The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.</data>
     </edge>
     <edge source="paper_02_eq_001" target="laser power" id="0">
       <data key="d15">has_input</data>
       <data key="d16">P is the laser power.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: P is the laser power.</data>
     </edge>
     <edge source="paper_02_eq_001" target="scanning speed" id="0">
       <data key="d15">has_input</data>
       <data key="d16">u is the scanning speed.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: u is the scanning speed.</data>
     </edge>
     <edge source="paper_02_eq_001" target="effective laser absorptivity" id="0">
       <data key="d15">has_output</data>
       <data key="d16">Ae represents effective absorptivity used by the thermal model.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: Ae represents effective absorptivity used by the thermal model.</data>
+    </edge>
+    <edge source="paper_02_eq_001" target="paper_04_eq_003" id="0">
+      <data key="d15">models_same_phenomenon</data>
+      <data key="d16">Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.</data>
+      <data key="d17">high</data>
+      <data key="d18">paper_02;paper_04</data>
+      <data key="d19" />
+      <data key="d20">Relation: models_same_phenomenon&lt;br&gt;Confidence: high&lt;br&gt;Evidence: Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.</data>
     </edge>
     <edge source="paper_02_eq_002" target="effective laser absorptivity" id="0">
       <data key="d15">has_input</data>
       <data key="d16">Absorptivity is an input for the analytical thermal model.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: Absorptivity is an input for the analytical thermal model.</data>
     </edge>
     <edge source="paper_02_eq_002" target="temperature field" id="0">
       <data key="d15">has_output</data>
       <data key="d16">The point moving heat source computes the temperature distribution.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: The point moving heat source computes the temperature distribution.</data>
     </edge>
     <edge source="paper_02_eq_002" target="melt pool dimensions" id="0">
       <data key="d15">predicts</data>
       <data key="d16">Melt pool shapes are determined by comparing the calculated temperature with melting temperature.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: predicts&lt;br&gt;Evidence: Melt pool shapes are determined by comparing the calculated temperature with melting temperature.</data>
     </edge>
     <edge source="paper_02_eq_002" target="semi-infinite medium" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">Derived based on the assumption of a semi-infinite medium.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: Derived based on the assumption of a semi-infinite medium.</data>
     </edge>
     <edge source="paper_02_eq_002" target="temperature-independent material properties" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">Material properties are assumed temperature-independent.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: Material properties are assumed temperature-independent.</data>
     </edge>
     <edge source="paper_02_eq_002" target="boundary heat loss neglected" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">Boundary heat loss is not considered.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: Boundary heat loss is not considered.</data>
     </edge>
     <edge source="paper_02_eq_002" target="thermal conduction" id="0">
       <data key="d15">related_to</data>
       <data key="d16">The point heat-source model considers thermal conduction.</data>
-      <data key="d17">paper_02</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_02</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: related_to&lt;br&gt;Evidence: The point heat-source model considers thermal conduction.</data>
+    </edge>
+    <edge source="paper_02_eq_002" target="paper_04_eq_001" id="0">
+      <data key="d15">shares_output</data>
+      <data key="d16">Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.</data>
+      <data key="d17">high</data>
+      <data key="d18">paper_02;paper_04</data>
+      <data key="d19" />
+      <data key="d20">Relation: shares_output&lt;br&gt;Confidence: high&lt;br&gt;Evidence: Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.</data>
+    </edge>
+    <edge source="paper_02_eq_002" target="paper_04_eq_002" id="0">
+      <data key="d15">shares_output</data>
+      <data key="d16">Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.</data>
+      <data key="d17">high</data>
+      <data key="d18">paper_02;paper_04</data>
+      <data key="d19" />
+      <data key="d20">Relation: shares_output&lt;br&gt;Confidence: high&lt;br&gt;Evidence: Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.</data>
     </edge>
     <edge source="paper_03_eq_001" target="particle surface area" id="0">
       <data key="d15">has_input</data>
       <data key="d16">Ai is the surface area of particle i.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: Ai is the surface area of particle i.</data>
     </edge>
     <edge source="paper_03_eq_001" target="surface normal" id="0">
       <data key="d15">has_input</data>
       <data key="d16">ni is the surface normal.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: ni is the surface normal.</data>
     </edge>
     <edge source="paper_03_eq_001" target="Evaporation recoil force" id="0">
       <data key="d15">has_output</data>
       <data key="d16">The force is included in the momentum equation of particle i.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: The force is included in the momentum equation of particle i.</data>
     </edge>
     <edge source="paper_03_eq_002" target="surface temperature" id="0">
       <data key="d15">has_input</data>
       <data key="d16">The recoil pressure is calculated as a function of T.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: The recoil pressure is calculated as a function of T.</data>
     </edge>
     <edge source="paper_03_eq_002" target="boiling temperature" id="0">
       <data key="d15">has_input</data>
       <data key="d16">Tv is the boiling temperature.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: Tv is the boiling temperature.</data>
     </edge>
     <edge source="paper_03_eq_002" target="recoil pressure" id="0">
       <data key="d15">has_output</data>
       <data key="d16">The equation calculates the temperature-dependent recoil pressure term.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: The equation calculates the temperature-dependent recoil pressure term.</data>
     </edge>
     <edge source="recoil pressure" target="keyhole formation" id="0">
       <data key="d15">influences_positive</data>
       <data key="d16">Recoil pressure induced by evaporation is the main mechanism of keyhole generation.</data>
-      <data key="d17">paper_03</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_03</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: influences_positive&lt;br&gt;Evidence: Recoil pressure induced by evaporation is the main mechanism of keyhole generation.</data>
     </edge>
     <edge source="paper_04_eq_001" target="thermal conductivity" id="0">
       <data key="d15">has_input</data>
       <data key="d16">km represents thermal conductivity.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">44</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">44</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: km represents thermal conductivity.</data>
     </edge>
     <edge source="paper_04_eq_001" target="heat source velocity" id="0">
       <data key="d15">has_input</data>
       <data key="d16">V is the velocity vector.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">44</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">44</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: V is the velocity vector.</data>
     </edge>
     <edge source="paper_04_eq_001" target="temperature field" id="0">
       <data key="d15">has_output</data>
       <data key="d16">Transient analysis determines temperature history at each point.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">44</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">44</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: Transient analysis determines temperature history at each point.</data>
     </edge>
     <edge source="paper_04_eq_002" target="molten metal velocity" id="0">
       <data key="d15">has_input</data>
       <data key="d16">u represents the molten metal flow velocity vector.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">45</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">45</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: u represents the molten metal flow velocity vector.</data>
     </edge>
     <edge source="paper_04_eq_002" target="phase-averaged thermophysical properties" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">rho, Cp, and k are determined by averaging liquid and powder phase values.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">45</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">45</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: rho, Cp, and k are determined by averaging liquid and powder phase values.</data>
     </edge>
     <edge source="paper_04_eq_003" target="laser power" id="0">
       <data key="d15">has_input</data>
       <data key="d16">P is laser power.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">45</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">45</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: P is laser power.</data>
     </edge>
     <edge source="paper_04_eq_003" target="laser absorptance" id="0">
       <data key="d15">has_input</data>
       <data key="d16">A is laser energy absorptance.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">45</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">45</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: A is laser energy absorptance.</data>
     </edge>
     <edge source="paper_04_eq_003" target="laser heat source" id="0">
       <data key="d15">has_output</data>
       <data key="d16">q is the Gaussian laser heat input.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">45</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">45</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: q is the Gaussian laser heat input.</data>
     </edge>
     <edge source="paper_04_eq_003" target="Gaussian beam profile" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">Laser energy is modeled according to Gaussian distribution.</data>
-      <data key="d17">paper_04</data>
-      <data key="d18">45</data>
+      <data key="d17" />
+      <data key="d18">paper_04</data>
+      <data key="d19">45</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: Laser energy is modeled according to Gaussian distribution.</data>
     </edge>
     <edge source="paper_05_eq_001" target="scanning speed" id="0">
       <data key="d15">has_input</data>
       <data key="d16">X1 is coded scanning speed.</data>
-      <data key="d17">paper_05</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_05</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: X1 is coded scanning speed.</data>
     </edge>
     <edge source="paper_05_eq_001" target="laser power" id="0">
       <data key="d15">has_input</data>
       <data key="d16">X2 is coded laser power.</data>
-      <data key="d17">paper_05</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_05</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: X2 is coded laser power.</data>
     </edge>
     <edge source="paper_05_eq_001" target="hatch distance" id="0">
       <data key="d15">has_input</data>
       <data key="d16">X3 is coded hatch distance.</data>
-      <data key="d17">paper_05</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_05</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_input&lt;br&gt;Evidence: X3 is coded hatch distance.</data>
     </edge>
     <edge source="paper_05_eq_001" target="porosity" id="0">
       <data key="d15">has_output</data>
       <data key="d16">The polynomial describes the process-parameter influence on porosity P.</data>
-      <data key="d17">paper_05</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_05</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: has_output&lt;br&gt;Evidence: The polynomial describes the process-parameter influence on porosity P.</data>
     </edge>
     <edge source="paper_05_eq_001" target="second-order polynomial response surface" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">A second-order polynomial function was used.</data>
-      <data key="d17">paper_05</data>
-      <data key="d18">3</data>
+      <data key="d17" />
+      <data key="d18">paper_05</data>
+      <data key="d19">3</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: A second-order polynomial function was used.</data>
     </edge>
     <edge source="paper_05_eq_001" target="ordinary least-squares fit" id="0">
       <data key="d15">requires_assumption</data>
       <data key="d16">Coefficients were determined by multiple linear regression using ordinary least squares.</data>
-      <data key="d17">paper_05</data>
-      <data key="d18">4</data>
+      <data key="d17" />
+      <data key="d18">paper_05</data>
+      <data key="d19">4</data>
+      <data key="d20">Relation: requires_assumption&lt;br&gt;Evidence: Coefficients were determined by multiple linear regression using ordinary least squares.</data>
     </edge>
   </graph>
 </graphml>

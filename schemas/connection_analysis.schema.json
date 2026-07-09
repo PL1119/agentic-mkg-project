@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "connection_analysis.schema.json",
+  "title": "Cross-paper connection analysis",
+  "type": "object",
+  "required": ["cross_paper_connections"],
+  "properties": {
+    "cross_paper_connections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_equation_id",
+          "target_equation_id",
+          "relation_type",
+          "confidence",
+          "evidence"
+        ],
+        "properties": {
+          "source_equation_id": {"type": "string", "minLength": 1},
+          "target_equation_id": {"type": "string", "minLength": 1},
+          "relation_type": {"type": "string", "minLength": 1},
+          "confidence": {"type": "string", "minLength": 1},
+          "evidence": {"type": "string", "minLength": 1},
+          "source_paper_id": {"type": "string"},
+          "target_paper_id": {"type": "string"}
+        }
+      }
+    }
+  }
+}

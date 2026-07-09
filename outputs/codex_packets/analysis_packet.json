@@ -1,0 +1,1690 @@
+{
+  "packet_version": "1.0",
+  "agent": "analysis",
+  "prompt_file": "prompts/connection_analysis_agent.md",
+  "schema_file": "schemas/connection_analysis.schema.json",
+  "output_file": "outputs/codex_analysis/connection_analysis.json",
+  "instructions": "Compare verified equations/models across different papers only and emit only strong, meaningful cross-paper connections.",
+  "verified_papers": [
+    {
+      "paper_id": "paper_01",
+      "verified_extraction": {
+        "paper_id": "paper_01",
+        "markdown": "Equation-centric AM-MKG framework with equation clustering, extrapolation confidence scoring, and vat-photopolymerization model examples.",
+        "sections": [
+          {
+            "id": "paper_01_section_clustering",
+            "name": "2.4 Hierarchical MKG construction",
+            "pages": [
+              14
+            ]
+          },
+          {
+            "id": "paper_01_section_confidence",
+            "name": "2.7 Confidence scoring framework",
+            "pages": [
+              19,
+              20,
+              21,
+              22
+            ]
+          },
+          {
+            "id": "paper_01_section_case",
+            "name": "3.3 Equation-based extrapolation",
+            "pages": [
+              28
+            ]
+          }
+        ],
+        "equations": [
+          {
+            "id": "paper_01_eq_001",
+            "page": 14,
+            "section_id": "paper_01_section_clustering",
+            "latex": "C_q = {q} \\cup N(q)",
+            "kind": "Model",
+            "computes": "Local equation-centric cluster",
+            "variables": [
+              {
+                "symbol": "q",
+                "meaning": "equation node",
+                "type": "Variable"
+              },
+              {
+                "symbol": "N(q)",
+                "meaning": "adjacent variables and assumptions",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "equation node",
+              "adjacent variables and assumptions"
+            ],
+            "outputs": [
+              "equation-centered cluster"
+            ],
+            "assumptions": [
+              "cluster has at least three members"
+            ],
+            "phenomena": [],
+            "evidence": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+            "equation_name": "Equation-centered cluster"
+          },
+          {
+            "id": "paper_01_eq_002",
+            "page": 20,
+            "section_id": "paper_01_section_confidence",
+            "latex": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+            "kind": "Equation",
+            "computes": "Confidence penalty from normalized extrapolation distance",
+            "variables": [
+              {
+                "symbol": "d_norm",
+                "meaning": "normalized extrapolation distance",
+                "type": "Variable"
+              },
+              {
+                "symbol": "alpha_d",
+                "meaning": "confidence decay-rate parameter",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "normalized extrapolation distance",
+              "distance decay rate"
+            ],
+            "outputs": [
+              "distance confidence score"
+            ],
+            "assumptions": [
+              "training bounds define extrapolation distance"
+            ],
+            "phenomena": [
+              "extrapolation confidence decay"
+            ],
+            "evidence": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).",
+            "equation_name": "Distance-based confidence"
+          },
+          {
+            "id": "paper_01_eq_003",
+            "page": 22,
+            "section_id": "paper_01_section_confidence",
+            "latex": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
+            "kind": "Model",
+            "computes": "Relative extrapolation reliability",
+            "variables": [
+              {
+                "symbol": "alpha,beta,gamma,delta",
+                "meaning": "user-defined component weights",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "distance confidence score",
+              "statistical confidence score",
+              "physics confidence score",
+              "uncertainty confidence score"
+            ],
+            "outputs": [
+              "total confidence score"
+            ],
+            "assumptions": [
+              "confidence weights are user-defined"
+            ],
+            "phenomena": [
+              "extrapolation reliability"
+            ],
+            "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.",
+            "equation_name": "Total extrapolation confidence"
+          },
+          {
+            "id": "paper_01_eq_004",
+            "page": 28,
+            "section_id": "paper_01_section_case",
+            "latex": "C_d=K_1\\ln(E/K_2)",
+            "kind": "Model",
+            "computes": "Resin cure depth",
+            "variables": [
+              {
+                "symbol": "C_d",
+                "meaning": "cure depth",
+                "type": "Variable"
+              },
+              {
+                "symbol": "E",
+                "meaning": "radiant exposure",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "radiant exposure"
+            ],
+            "outputs": [
+              "cure depth"
+            ],
+            "assumptions": [
+              "vat photopolymerization working-curve regime"
+            ],
+            "phenomena": [
+              "photopolymerization curing"
+            ],
+            "evidence": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure.",
+            "equation_name": "Jacobs working curve"
+          }
+        ],
+        "entities": [
+          {
+            "name": "paper_01_eq_001",
+            "type": "Model",
+            "description": "Equation plus adjacent modeling components",
+            "paper_id": "paper_01",
+            "page": 14,
+            "section_id": "paper_01_section_clustering",
+            "node_name": "Equation-centered cluster"
+          },
+          {
+            "name": "paper_01_eq_002",
+            "type": "Equation",
+            "description": "Exponential distance penalty",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence",
+            "node_name": "Distance-based confidence"
+          },
+          {
+            "name": "paper_01_eq_003",
+            "type": "Model",
+            "description": "Weighted confidence aggregation",
+            "paper_id": "paper_01",
+            "page": 22,
+            "section_id": "paper_01_section_confidence",
+            "node_name": "Total extrapolation confidence"
+          },
+          {
+            "name": "paper_01_eq_004",
+            "type": "Model",
+            "description": "Cure-depth working curve",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case",
+            "node_name": "Jacobs working curve"
+          },
+          {
+            "name": "normalized extrapolation distance",
+            "type": "Variable",
+            "description": "Distance outside normalized training bounds",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence",
+            "node_name": "normalized extrapolation distance"
+          },
+          {
+            "name": "distance decay rate",
+            "type": "Variable",
+            "description": "Controls confidence decay",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence",
+            "node_name": "distance decay rate"
+          },
+          {
+            "name": "distance confidence score",
+            "type": "PerformanceMetric",
+            "description": "Distance component of confidence",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence",
+            "node_name": "distance confidence score"
+          },
+          {
+            "name": "radiant exposure",
+            "type": "ProcessParameter",
+            "description": "Incident exposure E",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case",
+            "node_name": "radiant exposure"
+          },
+          {
+            "name": "cure depth",
+            "type": "PerformanceMetric",
+            "description": "Photopolymerized resin depth",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case",
+            "node_name": "cure depth"
+          },
+          {
+            "name": "photopolymerization curing",
+            "type": "Phenomenon",
+            "description": "Exposure-driven resin curing",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case",
+            "node_name": "photopolymerization curing"
+          }
+        ],
+        "triples": [
+          {
+            "source": "paper_01_eq_002",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "normalized extrapolation distance",
+            "target_type": "Variable",
+            "evidence": "Sdist = exp(-alpha_d dnorm).",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence"
+          },
+          {
+            "source": "paper_01_eq_002",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "distance decay rate",
+            "target_type": "Variable",
+            "evidence": "alpha_d controls the rate at which confidence decreases.",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence"
+          },
+          {
+            "source": "paper_01_eq_002",
+            "source_type": "Equation",
+            "relation": "has_output",
+            "target": "distance confidence score",
+            "target_type": "PerformanceMetric",
+            "evidence": "The normalized extrapolation distance was mapped to a confidence score.",
+            "paper_id": "paper_01",
+            "page": 20,
+            "section_id": "paper_01_section_confidence"
+          },
+          {
+            "source": "paper_01_eq_004",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "radiant exposure",
+            "target_type": "ProcessParameter",
+            "evidence": "E represents radiant exposure.",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case"
+          },
+          {
+            "source": "paper_01_eq_004",
+            "source_type": "Model",
+            "relation": "has_output",
+            "target": "cure depth",
+            "target_type": "PerformanceMetric",
+            "evidence": "Cd denotes cure depth.",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case"
+          },
+          {
+            "source": "paper_01_eq_004",
+            "source_type": "Model",
+            "relation": "related_to",
+            "target": "photopolymerization curing",
+            "target_type": "Phenomenon",
+            "evidence": "The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.",
+            "paper_id": "paper_01",
+            "page": 28,
+            "section_id": "paper_01_section_case"
+          }
+        ]
+      },
+      "issues": [
+        {
+          "item_id": "paper_01_eq_001",
+          "status": "confirmed",
+          "message": "Cluster definition and minimum-size condition match page 14.",
+          "evidence": "Cq={q} union N(q), created whenever |Cq| >= 3."
+        },
+        {
+          "item_id": "paper_01_eq_004",
+          "status": "corrected",
+          "message": "Canonicalized the source's inconsistent 'Jacobian working curve' wording to the established name 'Jacobs working curve'; equation and provenance unchanged.",
+          "evidence": "Page 28 gives Cd=K1 ln(E/K2) for cure depth versus radiant exposure."
+        }
+      ],
+      "report": "Independent source-text verification completed for paper_01. Supported items were retained; uncertainties and scope limits are recorded above."
+    },
+    {
+      "paper_id": "paper_02",
+      "verified_extraction": {
+        "paper_id": "paper_02",
+        "markdown": "Analytical LPBF model coupling process-dependent absorptivity with a closed-form moving heat source to predict Ti6Al4V melt-pool geometry.",
+        "sections": [
+          {
+            "id": "paper_02_section_model",
+            "name": "2. Analytical Modeling",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "id": "paper_02_section_validation",
+            "name": "3. Experimental Validation and Discussion",
+            "pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "equations": [
+          {
+            "id": "paper_02_eq_001",
+            "page": 3,
+            "section_id": "paper_02_section_model",
+            "latex": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+            "kind": "Model",
+            "computes": "Process-dependent effective laser absorptivity",
+            "variables": [
+              {
+                "symbol": "A_e",
+                "meaning": "effective absorptivity",
+                "type": "Variable"
+              },
+              {
+                "symbol": "P",
+                "meaning": "laser power",
+                "type": "Variable"
+              },
+              {
+                "symbol": "u",
+                "meaning": "scanning speed",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "laser power",
+              "scanning speed",
+              "minimum absorptivity",
+              "thermal properties"
+            ],
+            "outputs": [
+              "effective laser absorptivity"
+            ],
+            "assumptions": [
+              "empirical transition/keyhole scaling law"
+            ],
+            "phenomena": [
+              "laser absorption"
+            ],
+            "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.",
+            "equation_name": "Effective absorptivity model"
+          },
+          {
+            "id": "paper_02_eq_002",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "latex": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+            "kind": "Model",
+            "computes": "Dimensionless temperature field",
+            "variables": [
+              {
+                "symbol": "theta",
+                "meaning": "dimensionless temperature",
+                "type": "Variable"
+              },
+              {
+                "symbol": "R",
+                "meaning": "distance from heat source",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "laser power",
+              "scanning speed",
+              "effective laser absorptivity",
+              "thermal properties",
+              "initial temperature"
+            ],
+            "outputs": [
+              "temperature field",
+              "melt pool dimensions"
+            ],
+            "assumptions": [
+              "semi-infinite medium",
+              "temperature-independent material properties",
+              "boundary heat loss neglected"
+            ],
+            "phenomena": [
+              "thermal conduction",
+              "melt pool formation"
+            ],
+            "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered.",
+            "equation_name": "Point moving heat source model"
+          }
+        ],
+        "entities": [
+          {
+            "name": "paper_02_eq_001",
+            "type": "Model",
+            "description": "Scaling-law absorptivity model",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model",
+            "node_name": "Effective absorptivity model"
+          },
+          {
+            "name": "paper_02_eq_002",
+            "type": "Model",
+            "description": "Closed-form LPBF thermal model",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "Point moving heat source model"
+          },
+          {
+            "name": "laser power",
+            "type": "ProcessParameter",
+            "description": "Laser power P",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model",
+            "node_name": "laser power"
+          },
+          {
+            "name": "scanning speed",
+            "type": "ProcessParameter",
+            "description": "Heat-source speed u",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model",
+            "node_name": "scanning speed"
+          },
+          {
+            "name": "effective laser absorptivity",
+            "type": "MaterialProperty",
+            "description": "Process-dependent absorbed fraction",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model",
+            "node_name": "effective laser absorptivity"
+          },
+          {
+            "name": "thermal properties",
+            "type": "MaterialProperty",
+            "description": "Conductivity, density and heat capacity",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "thermal properties"
+          },
+          {
+            "name": "initial temperature",
+            "type": "BoundaryCondition",
+            "description": "Room or preheating temperature",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "initial temperature"
+          },
+          {
+            "name": "temperature field",
+            "type": "PerformanceMetric",
+            "description": "Predicted temperature distribution",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "temperature field"
+          },
+          {
+            "name": "melt pool dimensions",
+            "type": "PerformanceMetric",
+            "description": "Width, depth and length",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_validation",
+            "node_name": "melt pool dimensions"
+          },
+          {
+            "name": "semi-infinite medium",
+            "type": "Assumption",
+            "description": "Geometric thermal-domain assumption",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "semi-infinite medium"
+          },
+          {
+            "name": "temperature-independent material properties",
+            "type": "Assumption",
+            "description": "Properties fixed at melting-temperature values",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "temperature-independent material properties"
+          },
+          {
+            "name": "boundary heat loss neglected",
+            "type": "Assumption",
+            "description": "No part-boundary loss",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "boundary heat loss neglected"
+          },
+          {
+            "name": "thermal conduction",
+            "type": "Phenomenon",
+            "description": "Conductive heat transfer",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model",
+            "node_name": "thermal conduction"
+          }
+        ],
+        "triples": [
+          {
+            "source": "paper_02_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "laser power",
+            "target_type": "ProcessParameter",
+            "evidence": "P is the laser power.",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "scanning speed",
+            "target_type": "ProcessParameter",
+            "evidence": "u is the scanning speed.",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_001",
+            "source_type": "Model",
+            "relation": "has_output",
+            "target": "effective laser absorptivity",
+            "target_type": "MaterialProperty",
+            "evidence": "Ae represents effective absorptivity used by the thermal model.",
+            "paper_id": "paper_02",
+            "page": 3,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "effective laser absorptivity",
+            "target_type": "MaterialProperty",
+            "evidence": "Absorptivity is an input for the analytical thermal model.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "has_output",
+            "target": "temperature field",
+            "target_type": "PerformanceMetric",
+            "evidence": "The point moving heat source computes the temperature distribution.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "predicts",
+            "target": "melt pool dimensions",
+            "target_type": "PerformanceMetric",
+            "evidence": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_validation"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "requires_assumption",
+            "target": "semi-infinite medium",
+            "target_type": "Assumption",
+            "evidence": "Derived based on the assumption of a semi-infinite medium.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "requires_assumption",
+            "target": "temperature-independent material properties",
+            "target_type": "Assumption",
+            "evidence": "Material properties are assumed temperature-independent.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "requires_assumption",
+            "target": "boundary heat loss neglected",
+            "target_type": "Assumption",
+            "evidence": "Boundary heat loss is not considered.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model"
+          },
+          {
+            "source": "paper_02_eq_002",
+            "source_type": "Model",
+            "relation": "related_to",
+            "target": "thermal conduction",
+            "target_type": "Phenomenon",
+            "evidence": "The point heat-source model considers thermal conduction.",
+            "paper_id": "paper_02",
+            "page": 4,
+            "section_id": "paper_02_section_model"
+          }
+        ]
+      },
+      "issues": [
+        {
+          "item_id": "paper_02_eq_001",
+          "status": "confirmed",
+          "message": "Absorptivity relation, inputs, and page provenance match the analytical-model section.",
+          "evidence": "Page 3 defines Ae and identifies P, u, beam radius, and material properties."
+        },
+        {
+          "item_id": "paper_02_eq_002",
+          "status": "uncertain",
+          "message": "The point-source equation is semantically confirmed, but OCR overloads conductivity and diffusivity symbols; normalized notation is retained.",
+          "evidence": "Page 4 defines dimensionless temperature, R, P, u, absorptivity, conductivity, density, and heat capacity."
+        }
+      ],
+      "report": "Independent source-text verification completed for paper_02. Supported items were retained; uncertainties and scope limits are recorded above."
+    },
+    {
+      "paper_id": "paper_03",
+      "verified_extraction": {
+        "paper_id": "paper_03",
+        "markdown": "SPH simulation of LPBF melt-pool geometry, emphasizing recoil pressure, thermocapillary flow, and linear energy density.",
+        "sections": [
+          {
+            "id": "paper_03_section_model",
+            "name": "2. Numerical method",
+            "pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "id": "paper_03_section_results",
+            "name": "3. Results and discussion",
+            "pages": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "equations": [
+          {
+            "id": "paper_03_eq_001",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "latex": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+            "kind": "Model",
+            "computes": "Recoil force per unit particle mass",
+            "variables": [
+              {
+                "symbol": "p_hat(T)",
+                "meaning": "temperature-dependent recoil pressure",
+                "type": "Variable"
+              },
+              {
+                "symbol": "A_i",
+                "meaning": "particle surface area",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "surface temperature",
+              "particle surface area",
+              "surface normal"
+            ],
+            "outputs": [
+              "evaporation recoil force"
+            ],
+            "assumptions": [
+              "surface particle exposed to evaporation"
+            ],
+            "phenomena": [
+              "recoil pressure",
+              "keyhole formation"
+            ],
+            "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation.",
+            "equation_name": "Evaporation recoil force"
+          },
+          {
+            "id": "paper_03_eq_002",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "latex": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+            "kind": "Equation",
+            "computes": "Surface recoil pressure",
+            "variables": [
+              {
+                "symbol": "T",
+                "meaning": "surface temperature",
+                "type": "Variable"
+              },
+              {
+                "symbol": "T_v",
+                "meaning": "boiling temperature",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "surface temperature",
+              "boiling temperature",
+              "enthalpy of evaporation",
+              "ambient pressure"
+            ],
+            "outputs": [
+              "recoil pressure"
+            ],
+            "assumptions": [],
+            "phenomena": [
+              "metal evaporation",
+              "recoil pressure"
+            ],
+            "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.",
+            "equation_name": "Temperature-dependent recoil pressure"
+          }
+        ],
+        "entities": [
+          {
+            "name": "paper_03_eq_001",
+            "type": "Model",
+            "description": "SPH surface-force contribution",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "Evaporation recoil force"
+          },
+          {
+            "name": "paper_03_eq_002",
+            "type": "Equation",
+            "description": "Evaporation pressure relation",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "Temperature-dependent recoil pressure"
+          },
+          {
+            "name": "surface temperature",
+            "type": "Variable",
+            "description": "Temperature T at a free-surface particle",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "surface temperature"
+          },
+          {
+            "name": "particle surface area",
+            "type": "Variable",
+            "description": "SPH particle surface area",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "particle surface area"
+          },
+          {
+            "name": "surface normal",
+            "type": "Variable",
+            "description": "Particle outward normal",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "surface normal"
+          },
+          {
+            "name": "boiling temperature",
+            "type": "MaterialProperty",
+            "description": "Material boiling temperature",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "boiling temperature"
+          },
+          {
+            "name": "enthalpy of evaporation",
+            "type": "MaterialProperty",
+            "description": "Evaporation enthalpy",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "enthalpy of evaporation"
+          },
+          {
+            "name": "ambient pressure",
+            "type": "BoundaryCondition",
+            "description": "Surrounding pressure",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "ambient pressure"
+          },
+          {
+            "name": "evaporation recoil force",
+            "type": "PerformanceMetric",
+            "description": "Force imposed on surface particle",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "evaporation recoil force"
+          },
+          {
+            "name": "recoil pressure",
+            "type": "Phenomenon",
+            "description": "Vapor-induced pressure on melt surface",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_results",
+            "node_name": "recoil pressure"
+          },
+          {
+            "name": "keyhole formation",
+            "type": "Phenomenon",
+            "description": "Deep vapor depression generation",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_results",
+            "node_name": "keyhole formation"
+          },
+          {
+            "name": "metal evaporation",
+            "type": "Phenomenon",
+            "description": "Surface vaporization",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model",
+            "node_name": "metal evaporation"
+          }
+        ],
+        "triples": [
+          {
+            "source": "paper_03_eq_002",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "surface temperature",
+            "target_type": "Variable",
+            "evidence": "The recoil pressure is calculated as a function of T.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model"
+          },
+          {
+            "source": "paper_03_eq_002",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "boiling temperature",
+            "target_type": "MaterialProperty",
+            "evidence": "Tv is the boiling temperature.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model"
+          },
+          {
+            "source": "paper_03_eq_002",
+            "source_type": "Equation",
+            "relation": "has_output",
+            "target": "recoil pressure",
+            "target_type": "Phenomenon",
+            "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model"
+          },
+          {
+            "source": "paper_03_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "particle surface area",
+            "target_type": "Variable",
+            "evidence": "Ai is the surface area of particle i.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model"
+          },
+          {
+            "source": "paper_03_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "surface normal",
+            "target_type": "Variable",
+            "evidence": "ni is the surface normal.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model"
+          },
+          {
+            "source": "paper_03_eq_001",
+            "source_type": "Model",
+            "relation": "has_output",
+            "target": "evaporation recoil force",
+            "target_type": "PerformanceMetric",
+            "evidence": "The force is included in the momentum equation of particle i.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_model"
+          },
+          {
+            "source": "recoil pressure",
+            "source_type": "Phenomenon",
+            "relation": "influences_positive",
+            "target": "keyhole formation",
+            "target_type": "Phenomenon",
+            "evidence": "Recoil pressure induced by evaporation is the main mechanism of keyhole generation.",
+            "paper_id": "paper_03",
+            "page": 3,
+            "section_id": "paper_03_section_results"
+          }
+        ]
+      },
+      "issues": [
+        {
+          "item_id": "paper_03_eq_001",
+          "status": "confirmed",
+          "message": "Recoil-force equation and surface-particle quantities match page 3.",
+          "evidence": "Page 3 defines Fevap_i=-(1/mi) p_hat_i(T) Ai ni."
+        },
+        {
+          "item_id": "paper_03_eq_002",
+          "status": "confirmed",
+          "message": "Temperature-dependent recoil pressure and physical interpretation match page 3.",
+          "evidence": "The paper identifies recoil pressure from evaporation as the main keyhole-generation mechanism."
+        }
+      ],
+      "report": "Independent source-text verification completed for paper_03. Supported items were retained; uncertainties and scope limits are recorded above."
+    },
+    {
+      "paper_id": "paper_04",
+      "verified_extraction": {
+        "paper_id": "paper_04",
+        "markdown": "LPBF review covering process-property relationships and governing thermal, thermofluid, mechanical, and laser-source equations.",
+        "sections": [
+          {
+            "id": "paper_04_section_thermal",
+            "name": "7.1 Governing equation for heat transfer analysis",
+            "pages": [
+              44
+            ]
+          },
+          {
+            "id": "paper_04_section_fluid",
+            "name": "7.3 Governing equation for thermo fluid analysis",
+            "pages": [
+              45
+            ]
+          },
+          {
+            "id": "paper_04_section_laser",
+            "name": "7.4 Modelling of laser energy",
+            "pages": [
+              45
+            ]
+          }
+        ],
+        "equations": [
+          {
+            "id": "paper_04_eq_001",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "latex": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+            "kind": "Equation",
+            "computes": "Transient temperature history",
+            "variables": [
+              {
+                "symbol": "T",
+                "meaning": "temperature",
+                "type": "Variable"
+              },
+              {
+                "symbol": "k_m",
+                "meaning": "thermal conductivity",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "thermal conductivity",
+              "material density",
+              "specific heat capacity",
+              "heat source velocity"
+            ],
+            "outputs": [
+              "temperature field"
+            ],
+            "assumptions": [],
+            "phenomena": [
+              "heat conduction"
+            ],
+            "evidence": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed.",
+            "equation_name": "Three-dimensional heat conduction equation"
+          },
+          {
+            "id": "paper_04_eq_002",
+            "page": 45,
+            "section_id": "paper_04_section_fluid",
+            "latex": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+            "kind": "Equation",
+            "computes": "Energy transport in powder and molten metal",
+            "variables": [
+              {
+                "symbol": "u",
+                "meaning": "molten metal velocity",
+                "type": "Variable"
+              },
+              {
+                "symbol": "q",
+                "meaning": "heat source",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "molten metal velocity",
+              "thermal conductivity",
+              "material density",
+              "specific heat capacity",
+              "laser heat source"
+            ],
+            "outputs": [
+              "temperature field"
+            ],
+            "assumptions": [
+              "phase-averaged thermophysical properties"
+            ],
+            "phenomena": [
+              "energy transport",
+              "melting and solidification"
+            ],
+            "evidence": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases.",
+            "equation_name": "Thermofluid energy transport"
+          },
+          {
+            "id": "paper_04_eq_003",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "latex": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+            "kind": "Model",
+            "computes": "Radial laser heat flux",
+            "variables": [
+              {
+                "symbol": "P",
+                "meaning": "laser power",
+                "type": "Variable"
+              },
+              {
+                "symbol": "R",
+                "meaning": "effective beam radius",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "laser power",
+              "laser absorptance",
+              "beam radius",
+              "radial distance"
+            ],
+            "outputs": [
+              "laser heat source"
+            ],
+            "assumptions": [
+              "Gaussian beam profile"
+            ],
+            "phenomena": [
+              "laser absorption"
+            ],
+            "evidence": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.",
+            "equation_name": "Gaussian laser heat source"
+          }
+        ],
+        "entities": [
+          {
+            "name": "paper_04_eq_001",
+            "type": "Equation",
+            "description": "Transient thermal balance",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "Three-dimensional heat conduction equation"
+          },
+          {
+            "name": "paper_04_eq_002",
+            "type": "Equation",
+            "description": "Powder/liquid energy conservation",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid",
+            "node_name": "Thermofluid energy transport"
+          },
+          {
+            "name": "paper_04_eq_003",
+            "type": "Model",
+            "description": "Radial Gaussian flux",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "Gaussian laser heat source"
+          },
+          {
+            "name": "thermal conductivity",
+            "type": "MaterialProperty",
+            "description": "Conductivity k",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "thermal conductivity"
+          },
+          {
+            "name": "material density",
+            "type": "MaterialProperty",
+            "description": "Density rho",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "material density"
+          },
+          {
+            "name": "specific heat capacity",
+            "type": "MaterialProperty",
+            "description": "Heat capacity Cp",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "specific heat capacity"
+          },
+          {
+            "name": "heat source velocity",
+            "type": "ProcessParameter",
+            "description": "Velocity V",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "heat source velocity"
+          },
+          {
+            "name": "molten metal velocity",
+            "type": "Variable",
+            "description": "Flow velocity u",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid",
+            "node_name": "molten metal velocity"
+          },
+          {
+            "name": "laser power",
+            "type": "ProcessParameter",
+            "description": "Power P",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser power"
+          },
+          {
+            "name": "laser absorptance",
+            "type": "MaterialProperty",
+            "description": "Absorptance A",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser absorptance"
+          },
+          {
+            "name": "beam radius",
+            "type": "ProcessParameter",
+            "description": "Effective radius R",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "beam radius"
+          },
+          {
+            "name": "radial distance",
+            "type": "Variable",
+            "description": "Distance r from spot center",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "radial distance"
+          },
+          {
+            "name": "laser heat source",
+            "type": "Variable",
+            "description": "Heat input q",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser heat source"
+          },
+          {
+            "name": "temperature field",
+            "type": "PerformanceMetric",
+            "description": "Temperature history",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "temperature field"
+          },
+          {
+            "name": "phase-averaged thermophysical properties",
+            "type": "Assumption",
+            "description": "Mixture properties averaged by liquid fraction",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid",
+            "node_name": "phase-averaged thermophysical properties"
+          },
+          {
+            "name": "Gaussian beam profile",
+            "type": "Assumption",
+            "description": "Laser intensity follows Gaussian distribution",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "Gaussian beam profile"
+          },
+          {
+            "name": "heat conduction",
+            "type": "Phenomenon",
+            "description": "Conductive heat flow",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal",
+            "node_name": "heat conduction"
+          },
+          {
+            "name": "energy transport",
+            "type": "Phenomenon",
+            "description": "Advective and conductive energy transport",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid",
+            "node_name": "energy transport"
+          },
+          {
+            "name": "melting and solidification",
+            "type": "Phenomenon",
+            "description": "Solid-liquid phase change",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid",
+            "node_name": "melting and solidification"
+          },
+          {
+            "name": "laser absorption",
+            "type": "Phenomenon",
+            "description": "Absorbed Gaussian laser energy",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser absorption"
+          }
+        ],
+        "triples": [
+          {
+            "source": "paper_04_eq_001",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "thermal conductivity",
+            "target_type": "MaterialProperty",
+            "evidence": "km represents thermal conductivity.",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal"
+          },
+          {
+            "source": "paper_04_eq_001",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "heat source velocity",
+            "target_type": "ProcessParameter",
+            "evidence": "V is the velocity vector.",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal"
+          },
+          {
+            "source": "paper_04_eq_001",
+            "source_type": "Equation",
+            "relation": "has_output",
+            "target": "temperature field",
+            "target_type": "PerformanceMetric",
+            "evidence": "Transient analysis determines temperature history at each point.",
+            "paper_id": "paper_04",
+            "page": 44,
+            "section_id": "paper_04_section_thermal"
+          },
+          {
+            "source": "paper_04_eq_002",
+            "source_type": "Equation",
+            "relation": "has_input",
+            "target": "molten metal velocity",
+            "target_type": "Variable",
+            "evidence": "u represents the molten metal flow velocity vector.",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid"
+          },
+          {
+            "source": "paper_04_eq_002",
+            "source_type": "Equation",
+            "relation": "requires_assumption",
+            "target": "phase-averaged thermophysical properties",
+            "target_type": "Assumption",
+            "evidence": "rho, Cp, and k are determined by averaging liquid and powder phase values.",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_fluid"
+          },
+          {
+            "source": "paper_04_eq_003",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "laser power",
+            "target_type": "ProcessParameter",
+            "evidence": "P is laser power.",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser"
+          },
+          {
+            "source": "paper_04_eq_003",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "laser absorptance",
+            "target_type": "MaterialProperty",
+            "evidence": "A is laser energy absorptance.",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser"
+          },
+          {
+            "source": "paper_04_eq_003",
+            "source_type": "Model",
+            "relation": "has_output",
+            "target": "laser heat source",
+            "target_type": "Variable",
+            "evidence": "q is the Gaussian laser heat input.",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser"
+          },
+          {
+            "source": "paper_04_eq_003",
+            "source_type": "Model",
+            "relation": "requires_assumption",
+            "target": "Gaussian beam profile",
+            "target_type": "Assumption",
+            "evidence": "Laser energy is modeled according to Gaussian distribution.",
+            "paper_id": "paper_04",
+            "page": 45,
+            "section_id": "paper_04_section_laser"
+          }
+        ]
+      },
+      "issues": [
+        {
+          "item_id": "paper_04_eq_001",
+          "status": "confirmed",
+          "message": "Heat-conduction balance and variables match section 7.1.",
+          "evidence": "Page 44 defines V, density, Cp, T, and km immediately below Eq. 2."
+        },
+        {
+          "item_id": "paper_04_eq_002",
+          "status": "confirmed",
+          "message": "Thermofluid energy equation and phase-averaged-property assumption match section 7.3.",
+          "evidence": "Page 45 states rho, Cp, and k depend on powder and liquid properties."
+        },
+        {
+          "item_id": "paper_04_eq_003",
+          "status": "confirmed",
+          "message": "Gaussian heat-source equation and laser parameters match section 7.4.",
+          "evidence": "Page 45 defines P, r, R, and absorptance A."
+        }
+      ],
+      "report": "Independent source-text verification completed for paper_04. Supported items were retained; uncertainties and scope limits are recorded above."
+    },
+    {
+      "paper_id": "paper_05",
+      "verified_extraction": {
+        "paper_id": "paper_05",
+        "markdown": "Doehlert response-surface optimization of LPBF parameters for low-porosity commercially pure titanium.",
+        "sections": [
+          {
+            "id": "paper_05_section_optimization",
+            "name": "2.1 Process parameter optimization",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "id": "paper_05_section_results",
+            "name": "3.1.1 Process parameter optimization",
+            "pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "equations": [
+          {
+            "id": "paper_05_eq_001",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "latex": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+            "kind": "Model",
+            "computes": "Predicted LPBF porosity",
+            "variables": [
+              {
+                "symbol": "X1",
+                "meaning": "coded scanning speed",
+                "type": "Variable"
+              },
+              {
+                "symbol": "X2",
+                "meaning": "coded laser power",
+                "type": "Variable"
+              },
+              {
+                "symbol": "X3",
+                "meaning": "coded hatch distance",
+                "type": "Variable"
+              }
+            ],
+            "inputs": [
+              "scanning speed",
+              "laser power",
+              "hatch distance"
+            ],
+            "outputs": [
+              "porosity"
+            ],
+            "assumptions": [
+              "second-order polynomial response surface",
+              "ordinary least-squares fit"
+            ],
+            "phenomena": [
+              "LPBF densification"
+            ],
+            "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+            "equation_name": "Porosity response surface"
+          }
+        ],
+        "entities": [
+          {
+            "name": "paper_05_eq_001",
+            "type": "Model",
+            "description": "Quadratic Doehlert response surface",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "Porosity response surface"
+          },
+          {
+            "name": "scanning speed",
+            "type": "ProcessParameter",
+            "description": "Coded variable X1",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "scanning speed"
+          },
+          {
+            "name": "laser power",
+            "type": "ProcessParameter",
+            "description": "Coded variable X2",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "laser power"
+          },
+          {
+            "name": "hatch distance",
+            "type": "ProcessParameter",
+            "description": "Coded variable X3",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "hatch distance"
+          },
+          {
+            "name": "porosity",
+            "type": "PerformanceMetric",
+            "description": "Predicted pore fraction",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "porosity"
+          },
+          {
+            "name": "second-order polynomial response surface",
+            "type": "Assumption",
+            "description": "Quadratic functional form",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "second-order polynomial response surface"
+          },
+          {
+            "name": "ordinary least-squares fit",
+            "type": "Assumption",
+            "description": "Regression coefficient estimation",
+            "paper_id": "paper_05",
+            "page": 4,
+            "section_id": "paper_05_section_optimization",
+            "node_name": "ordinary least-squares fit"
+          },
+          {
+            "name": "LPBF densification",
+            "type": "Phenomenon",
+            "description": "Process-dependent density formation",
+            "paper_id": "paper_05",
+            "page": 6,
+            "section_id": "paper_05_section_results",
+            "node_name": "LPBF densification"
+          }
+        ],
+        "triples": [
+          {
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "scanning speed",
+            "target_type": "ProcessParameter",
+            "evidence": "X1 is coded scanning speed.",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization"
+          },
+          {
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "laser power",
+            "target_type": "ProcessParameter",
+            "evidence": "X2 is coded laser power.",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization"
+          },
+          {
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "relation": "has_input",
+            "target": "hatch distance",
+            "target_type": "ProcessParameter",
+            "evidence": "X3 is coded hatch distance.",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization"
+          },
+          {
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "relation": "has_output",
+            "target": "porosity",
+            "target_type": "PerformanceMetric",
+            "evidence": "The polynomial describes the process-parameter influence on porosity P.",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization"
+          },
+          {
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "relation": "requires_assumption",
+            "target": "second-order polynomial response surface",
+            "target_type": "Assumption",
+            "evidence": "A second-order polynomial function was used.",
+            "paper_id": "paper_05",
+            "page": 3,
+            "section_id": "paper_05_section_optimization"
+          },
+          {
+            "source": "Porosity response surface",
+            "source_type": "Model",
+            "relation": "requires_assumption",
+            "target": "ordinary least-squares fit",
+            "target_type": "Assumption",
+            "evidence": "Coefficients were determined by multiple linear regression using ordinary least squares.",
+            "paper_id": "paper_05",
+            "page": 4,
+            "section_id": "paper_05_section_optimization"
+          }
+        ]
+      },
+      "issues": [
+        {
+          "item_id": "paper_05_eq_001",
+          "status": "confirmed",
+          "message": "Quadratic response surface, coded-variable assignments, and OLS fitting are supported by pages 3-4.",
+          "evidence": "X1, X2, and X3 are scanning speed, laser power, and hatch distance; coefficients are fitted by ordinary least squares."
+        },
+        {
+          "item_id": "paper_05_scope",
+          "status": "uncertain",
+          "message": "The paper reports that the response surface does not completely describe very high porosity and is validated mainly for small specimens.",
+          "evidence": "Pages 6-7 report an omitted 47% porosity point and restrict successful optimization to small cubical samples."
+        }
+      ],
+      "report": "Independent source-text verification completed for paper_05. Supported items were retained; uncertainties and scope limits are recorded above."
+    }
+  ]
+}

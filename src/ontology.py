@@ -33,6 +33,10 @@ RELATION_TYPES = [
     "valid_in_regime",
     "supported_by",
     "similar_to",
+    "shares_variable",
+    "shares_output",
+    "models_same_phenomenon",
+    "similar_assumption",
     "related_to",
 ]
 

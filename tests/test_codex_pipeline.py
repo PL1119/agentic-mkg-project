@@ -4,6 +4,7 @@ from tempfile import TemporaryDirectory
 import networkx as nx
 import pandas as pd
 
+from src.connection_analysis import merge_connections_into_synthesized
 from src.graph_builder import build_flat_graph, save_graph
 from src.tree_graph_builder import build_tree_graph, save_tree_graph
 from src.visualization import draw_interactive
@@ -105,6 +106,52 @@ class CodexPipelineTests(unittest.TestCase):
             self.assertIn("MathJax", html)
             self.assertIn("Heat Equation", html)
             self.assertIn("paper_01_eq_001", html)
+
+    def test_cross_paper_connections_merge_and_export_confidence_metadata(self):
+        synthesized = {
+            "entities": [
+                {
+                    "name": "paper_01_eq_001",
+                    "node_name": "Heat Equation",
+                    "type": "Equation",
+                    "description": "",
+                    "papers": ["paper_01"],
+                    "pages": [2],
+                },
+                {
+                    "name": "paper_02_eq_001",
+                    "node_name": "Thermal Model",
+                    "type": "Model",
+                    "description": "",
+                    "papers": ["paper_02"],
+                    "pages": [4],
+                },
+            ],
+            "triples": [],
+            "hierarchy": [],
+        }
+        analysis = {
+            "cross_paper_connections": [
+                {
+                    "source_equation_id": "paper_01_eq_001",
+                    "target_equation_id": "paper_02_eq_001",
+                    "relation_type": "shares_output",
+                    "confidence": "high",
+                    "evidence": "Both equations predict the same temperature field.",
+                    "source_paper_id": "paper_01",
+                    "target_paper_id": "paper_02",
+                }
+            ]
+        }
+
+        merged = merge_connections_into_synthesized(synthesized, analysis)
+        self.assertEqual("high", merged["triples"][0]["confidence"])
+
+        graph = build_flat_graph(merged)
+        edge_data = next(iter(graph.edges(data=True)))[2]
+        self.assertEqual("shares_output", edge_data["relation"])
+        self.assertEqual("high", edge_data["confidence"])
+        self.assertIn("Confidence: high", edge_data["title"])
 
 
 if __name__ == "__main__":

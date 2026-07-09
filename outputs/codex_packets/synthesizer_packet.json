@@ -4,7 +4,7 @@
   "prompt_file": "prompts/synthesizer_agent.md",
   "schema_file": "schemas/synthesized_mkg.schema.json",
   "output_file": "outputs/codex_synthesized/synthesized_mkg.json",
-  "instructions": "Merge only verified knowledge. Preserve provenance and build the explicit paper/section/equation hierarchy required by the schema.",
+  "instructions": "Merge only verified knowledge. Preserve provenance and build the explicit paper/section/equation hierarchy required by the schema. Use approved cross-paper connections from the analysis artifact only for flat triples.",
   "verified_papers": [
     {
       "paper_id": "paper_01",
@@ -43,7 +43,6 @@
             "page": 14,
             "section_id": "paper_01_section_clustering",
             "latex": "C_q = {q} \\cup N(q)",
-            "name": "Equation-centered cluster",
             "kind": "Model",
             "computes": "Local equation-centric cluster",
             "variables": [
@@ -69,14 +68,14 @@
               "cluster has at least three members"
             ],
             "phenomena": [],
-            "evidence": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3."
+            "evidence": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+            "equation_name": "Equation-centered cluster"
           },
           {
             "id": "paper_01_eq_002",
             "page": 20,
             "section_id": "paper_01_section_confidence",
             "latex": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
-            "name": "Distance-based confidence",
             "kind": "Equation",
             "computes": "Confidence penalty from normalized extrapolation distance",
             "variables": [
@@ -104,14 +103,14 @@
             "phenomena": [
               "extrapolation confidence decay"
             ],
-            "evidence": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm)."
+            "evidence": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).",
+            "equation_name": "Distance-based confidence"
           },
           {
             "id": "paper_01_eq_003",
             "page": 22,
             "section_id": "paper_01_section_confidence",
             "latex": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
-            "name": "Total extrapolation confidence",
             "kind": "Model",
             "computes": "Relative extrapolation reliability",
             "variables": [
@@ -136,14 +135,14 @@
             "phenomena": [
               "extrapolation reliability"
             ],
-            "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components."
+            "evidence": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.",
+            "equation_name": "Total extrapolation confidence"
           },
           {
             "id": "paper_01_eq_004",
             "page": 28,
             "section_id": "paper_01_section_case",
             "latex": "C_d=K_1\\ln(E/K_2)",
-            "name": "Jacobs working curve",
             "kind": "Model",
             "computes": "Resin cure depth",
             "variables": [
@@ -170,41 +169,46 @@
             "phenomena": [
               "photopolymerization curing"
             ],
-            "evidence": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure."
+            "evidence": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure.",
+            "equation_name": "Jacobs working curve"
           }
         ],
         "entities": [
           {
-            "name": "Equation-centered cluster",
+            "name": "paper_01_eq_001",
             "type": "Model",
             "description": "Equation plus adjacent modeling components",
             "paper_id": "paper_01",
             "page": 14,
-            "section_id": "paper_01_section_clustering"
+            "section_id": "paper_01_section_clustering",
+            "node_name": "Equation-centered cluster"
           },
           {
-            "name": "Distance-based confidence",
+            "name": "paper_01_eq_002",
             "type": "Equation",
             "description": "Exponential distance penalty",
             "paper_id": "paper_01",
             "page": 20,
-            "section_id": "paper_01_section_confidence"
+            "section_id": "paper_01_section_confidence",
+            "node_name": "Distance-based confidence"
           },
           {
-            "name": "Total extrapolation confidence",
+            "name": "paper_01_eq_003",
             "type": "Model",
             "description": "Weighted confidence aggregation",
             "paper_id": "paper_01",
             "page": 22,
-            "section_id": "paper_01_section_confidence"
+            "section_id": "paper_01_section_confidence",
+            "node_name": "Total extrapolation confidence"
           },
           {
-            "name": "Jacobs working curve",
+            "name": "paper_01_eq_004",
             "type": "Model",
             "description": "Cure-depth working curve",
             "paper_id": "paper_01",
             "page": 28,
-            "section_id": "paper_01_section_case"
+            "section_id": "paper_01_section_case",
+            "node_name": "Jacobs working curve"
           },
           {
             "name": "normalized extrapolation distance",
@@ -212,7 +216,8 @@
             "description": "Distance outside normalized training bounds",
             "paper_id": "paper_01",
             "page": 20,
-            "section_id": "paper_01_section_confidence"
+            "section_id": "paper_01_section_confidence",
+            "node_name": "normalized extrapolation distance"
           },
           {
             "name": "distance decay rate",
@@ -220,7 +225,8 @@
             "description": "Controls confidence decay",
             "paper_id": "paper_01",
             "page": 20,
-            "section_id": "paper_01_section_confidence"
+            "section_id": "paper_01_section_confidence",
+            "node_name": "distance decay rate"
           },
           {
             "name": "distance confidence score",
@@ -228,7 +234,8 @@
             "description": "Distance component of confidence",
             "paper_id": "paper_01",
             "page": 20,
-            "section_id": "paper_01_section_confidence"
+            "section_id": "paper_01_section_confidence",
+            "node_name": "distance confidence score"
           },
           {
             "name": "radiant exposure",
@@ -236,7 +243,8 @@
             "description": "Incident exposure E",
             "paper_id": "paper_01",
             "page": 28,
-            "section_id": "paper_01_section_case"
+            "section_id": "paper_01_section_case",
+            "node_name": "radiant exposure"
           },
           {
             "name": "cure depth",
@@ -244,7 +252,8 @@
             "description": "Photopolymerized resin depth",
             "paper_id": "paper_01",
             "page": 28,
-            "section_id": "paper_01_section_case"
+            "section_id": "paper_01_section_case",
+            "node_name": "cure depth"
           },
           {
             "name": "photopolymerization curing",
@@ -252,12 +261,13 @@
             "description": "Exposure-driven resin curing",
             "paper_id": "paper_01",
             "page": 28,
-            "section_id": "paper_01_section_case"
+            "section_id": "paper_01_section_case",
+            "node_name": "photopolymerization curing"
           }
         ],
         "triples": [
           {
-            "source": "Distance-based confidence",
+            "source": "paper_01_eq_002",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "normalized extrapolation distance",
@@ -268,7 +278,7 @@
             "section_id": "paper_01_section_confidence"
           },
           {
-            "source": "Distance-based confidence",
+            "source": "paper_01_eq_002",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "distance decay rate",
@@ -279,7 +289,7 @@
             "section_id": "paper_01_section_confidence"
           },
           {
-            "source": "Distance-based confidence",
+            "source": "paper_01_eq_002",
             "source_type": "Equation",
             "relation": "has_output",
             "target": "distance confidence score",
@@ -290,7 +300,7 @@
             "section_id": "paper_01_section_confidence"
           },
           {
-            "source": "Jacobs working curve",
+            "source": "paper_01_eq_004",
             "source_type": "Model",
             "relation": "has_input",
             "target": "radiant exposure",
@@ -301,7 +311,7 @@
             "section_id": "paper_01_section_case"
           },
           {
-            "source": "Jacobs working curve",
+            "source": "paper_01_eq_004",
             "source_type": "Model",
             "relation": "has_output",
             "target": "cure depth",
@@ -312,7 +322,7 @@
             "section_id": "paper_01_section_case"
           },
           {
-            "source": "Jacobs working curve",
+            "source": "paper_01_eq_004",
             "source_type": "Model",
             "relation": "related_to",
             "target": "photopolymerization curing",
@@ -369,7 +379,6 @@
             "page": 3,
             "section_id": "paper_02_section_model",
             "latex": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
-            "name": "Effective absorptivity model",
             "kind": "Model",
             "computes": "Process-dependent effective laser absorptivity",
             "variables": [
@@ -404,14 +413,14 @@
             "phenomena": [
               "laser absorption"
             ],
-            "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+            "evidence": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.",
+            "equation_name": "Effective absorptivity model"
           },
           {
             "id": "paper_02_eq_002",
             "page": 4,
             "section_id": "paper_02_section_model",
             "latex": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
-            "name": "Point moving heat source model",
             "kind": "Model",
             "computes": "Dimensionless temperature field",
             "variables": [
@@ -446,25 +455,28 @@
               "thermal conduction",
               "melt pool formation"
             ],
-            "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+            "evidence": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered.",
+            "equation_name": "Point moving heat source model"
           }
         ],
         "entities": [
           {
-            "name": "Effective absorptivity model",
+            "name": "paper_02_eq_001",
             "type": "Model",
             "description": "Scaling-law absorptivity model",
             "paper_id": "paper_02",
             "page": 3,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "Effective absorptivity model"
           },
           {
-            "name": "Point moving heat source model",
+            "name": "paper_02_eq_002",
             "type": "Model",
             "description": "Closed-form LPBF thermal model",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "Point moving heat source model"
           },
           {
             "name": "laser power",
@@ -472,7 +484,8 @@
             "description": "Laser power P",
             "paper_id": "paper_02",
             "page": 3,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "laser power"
           },
           {
             "name": "scanning speed",
@@ -480,7 +493,8 @@
             "description": "Heat-source speed u",
             "paper_id": "paper_02",
             "page": 3,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "scanning speed"
           },
           {
             "name": "effective laser absorptivity",
@@ -488,7 +502,8 @@
             "description": "Process-dependent absorbed fraction",
             "paper_id": "paper_02",
             "page": 3,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "effective laser absorptivity"
           },
           {
             "name": "thermal properties",
@@ -496,7 +511,8 @@
             "description": "Conductivity, density and heat capacity",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "thermal properties"
           },
           {
             "name": "initial temperature",
@@ -504,7 +520,8 @@
             "description": "Room or preheating temperature",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "initial temperature"
           },
           {
             "name": "temperature field",
@@ -512,7 +529,8 @@
             "description": "Predicted temperature distribution",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "temperature field"
           },
           {
             "name": "melt pool dimensions",
@@ -520,7 +538,8 @@
             "description": "Width, depth and length",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_validation"
+            "section_id": "paper_02_section_validation",
+            "node_name": "melt pool dimensions"
           },
           {
             "name": "semi-infinite medium",
@@ -528,7 +547,8 @@
             "description": "Geometric thermal-domain assumption",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "semi-infinite medium"
           },
           {
             "name": "temperature-independent material properties",
@@ -536,7 +556,8 @@
             "description": "Properties fixed at melting-temperature values",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "temperature-independent material properties"
           },
           {
             "name": "boundary heat loss neglected",
@@ -544,7 +565,8 @@
             "description": "No part-boundary loss",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "boundary heat loss neglected"
           },
           {
             "name": "thermal conduction",
@@ -552,12 +574,13 @@
             "description": "Conductive heat transfer",
             "paper_id": "paper_02",
             "page": 4,
-            "section_id": "paper_02_section_model"
+            "section_id": "paper_02_section_model",
+            "node_name": "thermal conduction"
           }
         ],
         "triples": [
           {
-            "source": "Effective absorptivity model",
+            "source": "paper_02_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "laser power",
@@ -568,7 +591,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Effective absorptivity model",
+            "source": "paper_02_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "scanning speed",
@@ -579,7 +602,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Effective absorptivity model",
+            "source": "paper_02_eq_001",
             "source_type": "Model",
             "relation": "has_output",
             "target": "effective laser absorptivity",
@@ -590,7 +613,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "has_input",
             "target": "effective laser absorptivity",
@@ -601,7 +624,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "has_output",
             "target": "temperature field",
@@ -612,7 +635,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "predicts",
             "target": "melt pool dimensions",
@@ -623,7 +646,7 @@
             "section_id": "paper_02_section_validation"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "requires_assumption",
             "target": "semi-infinite medium",
@@ -634,7 +657,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "requires_assumption",
             "target": "temperature-independent material properties",
@@ -645,7 +668,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "requires_assumption",
             "target": "boundary heat loss neglected",
@@ -656,7 +679,7 @@
             "section_id": "paper_02_section_model"
           },
           {
-            "source": "Point moving heat source model",
+            "source": "paper_02_eq_002",
             "source_type": "Model",
             "relation": "related_to",
             "target": "thermal conduction",
@@ -715,7 +738,6 @@
             "page": 3,
             "section_id": "paper_03_section_model",
             "latex": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
-            "name": "Evaporation recoil force",
             "kind": "Model",
             "computes": "Recoil force per unit particle mass",
             "variables": [
@@ -745,14 +767,14 @@
               "recoil pressure",
               "keyhole formation"
             ],
-            "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation."
+            "evidence": "An additional force per unit mass associated with recoil pressure is included in the momentum equation.",
+            "equation_name": "Evaporation recoil force"
           },
           {
             "id": "paper_03_eq_002",
             "page": 3,
             "section_id": "paper_03_section_model",
             "latex": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
-            "name": "Temperature-dependent recoil pressure",
             "kind": "Equation",
             "computes": "Surface recoil pressure",
             "variables": [
@@ -781,25 +803,28 @@
               "metal evaporation",
               "recoil pressure"
             ],
-            "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+            "evidence": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.",
+            "equation_name": "Temperature-dependent recoil pressure"
           }
         ],
         "entities": [
           {
-            "name": "Evaporation recoil force",
+            "name": "paper_03_eq_001",
             "type": "Model",
             "description": "SPH surface-force contribution",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "Evaporation recoil force"
           },
           {
-            "name": "Temperature-dependent recoil pressure",
+            "name": "paper_03_eq_002",
             "type": "Equation",
             "description": "Evaporation pressure relation",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "Temperature-dependent recoil pressure"
           },
           {
             "name": "surface temperature",
@@ -807,7 +832,8 @@
             "description": "Temperature T at a free-surface particle",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "surface temperature"
           },
           {
             "name": "particle surface area",
@@ -815,7 +841,8 @@
             "description": "SPH particle surface area",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "particle surface area"
           },
           {
             "name": "surface normal",
@@ -823,7 +850,8 @@
             "description": "Particle outward normal",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "surface normal"
           },
           {
             "name": "boiling temperature",
@@ -831,7 +859,8 @@
             "description": "Material boiling temperature",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "boiling temperature"
           },
           {
             "name": "enthalpy of evaporation",
@@ -839,7 +868,8 @@
             "description": "Evaporation enthalpy",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "enthalpy of evaporation"
           },
           {
             "name": "ambient pressure",
@@ -847,7 +877,8 @@
             "description": "Surrounding pressure",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "ambient pressure"
           },
           {
             "name": "evaporation recoil force",
@@ -855,7 +886,8 @@
             "description": "Force imposed on surface particle",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "evaporation recoil force"
           },
           {
             "name": "recoil pressure",
@@ -863,7 +895,8 @@
             "description": "Vapor-induced pressure on melt surface",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_results"
+            "section_id": "paper_03_section_results",
+            "node_name": "recoil pressure"
           },
           {
             "name": "keyhole formation",
@@ -871,7 +904,8 @@
             "description": "Deep vapor depression generation",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_results"
+            "section_id": "paper_03_section_results",
+            "node_name": "keyhole formation"
           },
           {
             "name": "metal evaporation",
@@ -879,12 +913,13 @@
             "description": "Surface vaporization",
             "paper_id": "paper_03",
             "page": 3,
-            "section_id": "paper_03_section_model"
+            "section_id": "paper_03_section_model",
+            "node_name": "metal evaporation"
           }
         ],
         "triples": [
           {
-            "source": "Temperature-dependent recoil pressure",
+            "source": "paper_03_eq_002",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "surface temperature",
@@ -895,7 +930,7 @@
             "section_id": "paper_03_section_model"
           },
           {
-            "source": "Temperature-dependent recoil pressure",
+            "source": "paper_03_eq_002",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "boiling temperature",
@@ -906,7 +941,7 @@
             "section_id": "paper_03_section_model"
           },
           {
-            "source": "Temperature-dependent recoil pressure",
+            "source": "paper_03_eq_002",
             "source_type": "Equation",
             "relation": "has_output",
             "target": "recoil pressure",
@@ -917,7 +952,7 @@
             "section_id": "paper_03_section_model"
           },
           {
-            "source": "Evaporation recoil force",
+            "source": "paper_03_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "particle surface area",
@@ -928,7 +963,7 @@
             "section_id": "paper_03_section_model"
           },
           {
-            "source": "Evaporation recoil force",
+            "source": "paper_03_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "surface normal",
@@ -939,7 +974,7 @@
             "section_id": "paper_03_section_model"
           },
           {
-            "source": "Evaporation recoil force",
+            "source": "paper_03_eq_001",
             "source_type": "Model",
             "relation": "has_output",
             "target": "evaporation recoil force",
@@ -1012,7 +1047,6 @@
             "page": 44,
             "section_id": "paper_04_section_thermal",
             "latex": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
-            "name": "Three-dimensional heat conduction equation",
             "kind": "Equation",
             "computes": "Transient temperature history",
             "variables": [
@@ -1040,14 +1074,14 @@
             "phenomena": [
               "heat conduction"
             ],
-            "evidence": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+            "evidence": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed.",
+            "equation_name": "Three-dimensional heat conduction equation"
           },
           {
             "id": "paper_04_eq_002",
             "page": 45,
             "section_id": "paper_04_section_fluid",
             "latex": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
-            "name": "Thermofluid energy transport",
             "kind": "Equation",
             "computes": "Energy transport in powder and molten metal",
             "variables": [
@@ -1079,14 +1113,14 @@
               "energy transport",
               "melting and solidification"
             ],
-            "evidence": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+            "evidence": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases.",
+            "equation_name": "Thermofluid energy transport"
           },
           {
             "id": "paper_04_eq_003",
             "page": 45,
             "section_id": "paper_04_section_laser",
             "latex": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
-            "name": "Gaussian laser heat source",
             "kind": "Model",
             "computes": "Radial laser heat flux",
             "variables": [
@@ -1116,33 +1150,37 @@
             "phenomena": [
               "laser absorption"
             ],
-            "evidence": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+            "evidence": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.",
+            "equation_name": "Gaussian laser heat source"
           }
         ],
         "entities": [
           {
-            "name": "Three-dimensional heat conduction equation",
+            "name": "paper_04_eq_001",
             "type": "Equation",
             "description": "Transient thermal balance",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "Three-dimensional heat conduction equation"
           },
           {
-            "name": "Thermofluid energy transport",
+            "name": "paper_04_eq_002",
             "type": "Equation",
             "description": "Powder/liquid energy conservation",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_fluid"
+            "section_id": "paper_04_section_fluid",
+            "node_name": "Thermofluid energy transport"
           },
           {
-            "name": "Gaussian laser heat source",
+            "name": "paper_04_eq_003",
             "type": "Model",
             "description": "Radial Gaussian flux",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "Gaussian laser heat source"
           },
           {
             "name": "thermal conductivity",
@@ -1150,7 +1188,8 @@
             "description": "Conductivity k",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "thermal conductivity"
           },
           {
             "name": "material density",
@@ -1158,7 +1197,8 @@
             "description": "Density rho",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "material density"
           },
           {
             "name": "specific heat capacity",
@@ -1166,7 +1206,8 @@
             "description": "Heat capacity Cp",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "specific heat capacity"
           },
           {
             "name": "heat source velocity",
@@ -1174,7 +1215,8 @@
             "description": "Velocity V",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "heat source velocity"
           },
           {
             "name": "molten metal velocity",
@@ -1182,7 +1224,8 @@
             "description": "Flow velocity u",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_fluid"
+            "section_id": "paper_04_section_fluid",
+            "node_name": "molten metal velocity"
           },
           {
             "name": "laser power",
@@ -1190,7 +1233,8 @@
             "description": "Power P",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser power"
           },
           {
             "name": "laser absorptance",
@@ -1198,7 +1242,8 @@
             "description": "Absorptance A",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser absorptance"
           },
           {
             "name": "beam radius",
@@ -1206,7 +1251,8 @@
             "description": "Effective radius R",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "beam radius"
           },
           {
             "name": "radial distance",
@@ -1214,7 +1260,8 @@
             "description": "Distance r from spot center",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "radial distance"
           },
           {
             "name": "laser heat source",
@@ -1222,7 +1269,8 @@
             "description": "Heat input q",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser heat source"
           },
           {
             "name": "temperature field",
@@ -1230,7 +1278,8 @@
             "description": "Temperature history",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "temperature field"
           },
           {
             "name": "phase-averaged thermophysical properties",
@@ -1238,7 +1287,8 @@
             "description": "Mixture properties averaged by liquid fraction",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_fluid"
+            "section_id": "paper_04_section_fluid",
+            "node_name": "phase-averaged thermophysical properties"
           },
           {
             "name": "Gaussian beam profile",
@@ -1246,7 +1296,8 @@
             "description": "Laser intensity follows Gaussian distribution",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "Gaussian beam profile"
           },
           {
             "name": "heat conduction",
@@ -1254,7 +1305,8 @@
             "description": "Conductive heat flow",
             "paper_id": "paper_04",
             "page": 44,
-            "section_id": "paper_04_section_thermal"
+            "section_id": "paper_04_section_thermal",
+            "node_name": "heat conduction"
           },
           {
             "name": "energy transport",
@@ -1262,7 +1314,8 @@
             "description": "Advective and conductive energy transport",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_fluid"
+            "section_id": "paper_04_section_fluid",
+            "node_name": "energy transport"
           },
           {
             "name": "melting and solidification",
@@ -1270,7 +1323,8 @@
             "description": "Solid-liquid phase change",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_fluid"
+            "section_id": "paper_04_section_fluid",
+            "node_name": "melting and solidification"
           },
           {
             "name": "laser absorption",
@@ -1278,12 +1332,13 @@
             "description": "Absorbed Gaussian laser energy",
             "paper_id": "paper_04",
             "page": 45,
-            "section_id": "paper_04_section_laser"
+            "section_id": "paper_04_section_laser",
+            "node_name": "laser absorption"
           }
         ],
         "triples": [
           {
-            "source": "Three-dimensional heat conduction equation",
+            "source": "paper_04_eq_001",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "thermal conductivity",
@@ -1294,7 +1349,7 @@
             "section_id": "paper_04_section_thermal"
           },
           {
-            "source": "Three-dimensional heat conduction equation",
+            "source": "paper_04_eq_001",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "heat source velocity",
@@ -1305,7 +1360,7 @@
             "section_id": "paper_04_section_thermal"
           },
           {
-            "source": "Three-dimensional heat conduction equation",
+            "source": "paper_04_eq_001",
             "source_type": "Equation",
             "relation": "has_output",
             "target": "temperature field",
@@ -1316,7 +1371,7 @@
             "section_id": "paper_04_section_thermal"
           },
           {
-            "source": "Thermofluid energy transport",
+            "source": "paper_04_eq_002",
             "source_type": "Equation",
             "relation": "has_input",
             "target": "molten metal velocity",
@@ -1327,7 +1382,7 @@
             "section_id": "paper_04_section_fluid"
           },
           {
-            "source": "Thermofluid energy transport",
+            "source": "paper_04_eq_002",
             "source_type": "Equation",
             "relation": "requires_assumption",
             "target": "phase-averaged thermophysical properties",
@@ -1338,7 +1393,7 @@
             "section_id": "paper_04_section_fluid"
           },
           {
-            "source": "Gaussian laser heat source",
+            "source": "paper_04_eq_003",
             "source_type": "Model",
             "relation": "has_input",
             "target": "laser power",
@@ -1349,7 +1404,7 @@
             "section_id": "paper_04_section_laser"
           },
           {
-            "source": "Gaussian laser heat source",
+            "source": "paper_04_eq_003",
             "source_type": "Model",
             "relation": "has_input",
             "target": "laser absorptance",
@@ -1360,7 +1415,7 @@
             "section_id": "paper_04_section_laser"
           },
           {
-            "source": "Gaussian laser heat source",
+            "source": "paper_04_eq_003",
             "source_type": "Model",
             "relation": "has_output",
             "target": "laser heat source",
@@ -1371,7 +1426,7 @@
             "section_id": "paper_04_section_laser"
           },
           {
-            "source": "Gaussian laser heat source",
+            "source": "paper_04_eq_003",
             "source_type": "Model",
             "relation": "requires_assumption",
             "target": "Gaussian beam profile",
@@ -1434,7 +1489,6 @@
             "page": 3,
             "section_id": "paper_05_section_optimization",
             "latex": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
-            "name": "Porosity response surface",
             "kind": "Model",
             "computes": "Predicted LPBF porosity",
             "variables": [
@@ -1469,17 +1523,19 @@
             "phenomena": [
               "LPBF densification"
             ],
-            "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+            "evidence": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+            "equation_name": "Porosity response surface"
           }
         ],
         "entities": [
           {
-            "name": "Porosity response surface",
+            "name": "paper_05_eq_001",
             "type": "Model",
             "description": "Quadratic Doehlert response surface",
             "paper_id": "paper_05",
             "page": 3,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "Porosity response surface"
           },
           {
             "name": "scanning speed",
@@ -1487,7 +1543,8 @@
             "description": "Coded variable X1",
             "paper_id": "paper_05",
             "page": 3,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "scanning speed"
           },
           {
             "name": "laser power",
@@ -1495,7 +1552,8 @@
             "description": "Coded variable X2",
             "paper_id": "paper_05",
             "page": 3,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "laser power"
           },
           {
             "name": "hatch distance",
@@ -1503,7 +1561,8 @@
             "description": "Coded variable X3",
             "paper_id": "paper_05",
             "page": 3,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "hatch distance"
           },
           {
             "name": "porosity",
@@ -1511,7 +1570,8 @@
             "description": "Predicted pore fraction",
             "paper_id": "paper_05",
             "page": 3,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "porosity"
           },
           {
             "name": "second-order polynomial response surface",
@@ -1519,7 +1579,8 @@
             "description": "Quadratic functional form",
             "paper_id": "paper_05",
             "page": 3,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "second-order polynomial response surface"
           },
           {
             "name": "ordinary least-squares fit",
@@ -1527,7 +1588,8 @@
             "description": "Regression coefficient estimation",
             "paper_id": "paper_05",
             "page": 4,
-            "section_id": "paper_05_section_optimization"
+            "section_id": "paper_05_section_optimization",
+            "node_name": "ordinary least-squares fit"
           },
           {
             "name": "LPBF densification",
@@ -1535,12 +1597,13 @@
             "description": "Process-dependent density formation",
             "paper_id": "paper_05",
             "page": 6,
-            "section_id": "paper_05_section_results"
+            "section_id": "paper_05_section_results",
+            "node_name": "LPBF densification"
           }
         ],
         "triples": [
           {
-            "source": "Porosity response surface",
+            "source": "paper_05_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "scanning speed",
@@ -1551,7 +1614,7 @@
             "section_id": "paper_05_section_optimization"
           },
           {
-            "source": "Porosity response surface",
+            "source": "paper_05_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "laser power",
@@ -1562,7 +1625,7 @@
             "section_id": "paper_05_section_optimization"
           },
           {
-            "source": "Porosity response surface",
+            "source": "paper_05_eq_001",
             "source_type": "Model",
             "relation": "has_input",
             "target": "hatch distance",
@@ -1573,7 +1636,7 @@
             "section_id": "paper_05_section_optimization"
           },
           {
-            "source": "Porosity response surface",
+            "source": "paper_05_eq_001",
             "source_type": "Model",
             "relation": "has_output",
             "target": "porosity",
@@ -1584,7 +1647,7 @@
             "section_id": "paper_05_section_optimization"
           },
           {
-            "source": "Porosity response surface",
+            "source": "paper_05_eq_001",
             "source_type": "Model",
             "relation": "requires_assumption",
             "target": "second-order polynomial response surface",
@@ -1623,5 +1686,36 @@
       ],
       "report": "Independent source-text verification completed for paper_05. Supported items were retained; uncertainties and scope limits are recorded above."
     }
-  ]
+  ],
+  "connection_analysis": {
+    "cross_paper_connections": [
+      {
+        "source_equation_id": "paper_02_eq_001",
+        "target_equation_id": "paper_04_eq_003",
+        "relation_type": "models_same_phenomenon",
+        "confidence": "high",
+        "evidence": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.",
+        "source_paper_id": "paper_02",
+        "target_paper_id": "paper_04"
+      },
+      {
+        "source_equation_id": "paper_02_eq_002",
+        "target_equation_id": "paper_04_eq_001",
+        "relation_type": "shares_output",
+        "confidence": "high",
+        "evidence": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.",
+        "source_paper_id": "paper_02",
+        "target_paper_id": "paper_04"
+      },
+      {
+        "source_equation_id": "paper_02_eq_002",
+        "target_equation_id": "paper_04_eq_002",
+        "relation_type": "shares_output",
+        "confidence": "high",
+        "evidence": "Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.",
+        "source_paper_id": "paper_02",
+        "target_paper_id": "paper_04"
+      }
+    ]
+  }
 }

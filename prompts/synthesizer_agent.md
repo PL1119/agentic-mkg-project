@@ -10,12 +10,23 @@ Produce the existing flat `entities` and `triples` contract used by `graph_build
 
 Every hierarchy equation/model must belong to its source section and page. In the flat graph artifact, keep `entities[].name` and `triples[].source` / `triples[].target` as stable internal node IDs, and add `entities[].node_name` as the human-readable graph label. In the hierarchy, keep each equation's stable `id` and add `equation_name` as the human-readable label. Group arrays contain canonical entity names. Evidence arrays contain concise evidence strings. Do not put unrelated paper concepts beneath an equation.
 
+The synthesizer packet may also include `connection_analysis.cross_paper_connections`. Add only those approved cross-paper links into flat `triples`. Do not use them to restructure the hierarchy. Do not invent new cross-paper links yourself at this stage.
+
+For each accepted cross-paper link:
+
+- `source` and `target` must be internal equation/model IDs
+- `relation` must match the analysis relation type
+- `evidence` must carry the analysis explanation
+- add `confidence`
+- include both paper IDs in `paper_ids`
+- keep `pages` empty if the analysis artifact does not supply reliable page-level provenance
+
 Return JSON only. It must validate against `schemas/synthesized_mkg.schema.json`:
 
 ```json
 {
   "entities": [{"name": "", "node_name": "", "type": "", "description": "", "papers": [], "pages": []}],
-  "triples": [{"source": "", "source_type": "", "relation": "", "target": "", "target_type": "", "evidence": "", "paper_ids": [], "pages": []}],
+  "triples": [{"source": "", "source_type": "", "relation": "", "target": "", "target_type": "", "evidence": "", "paper_ids": [], "pages": [], "confidence": ""}],
   "hierarchy": [{
     "paper_id": "", "title": "",
     "sections": [{

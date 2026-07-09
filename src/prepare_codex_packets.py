@@ -6,16 +6,15 @@ from pathlib import Path
 
 try:
     from .config import (
+        CODEX_ANALYSIS_DIR,
         CODEX_EXTRACTION_DIR,
         CODEX_PACKET_DIR,
         PROJECT_ROOT,
         TEXT_DIR,
         CODEX_VERIFIED_DIR,
     )
-    from .pdf_processing import process_all_papers
 except ImportError:  # Supports ``python src/prepare_codex_packets.py``.
-    from config import CODEX_EXTRACTION_DIR, CODEX_PACKET_DIR, CODEX_VERIFIED_DIR, PROJECT_ROOT, TEXT_DIR
-    from pdf_processing import process_all_papers
+    from config import CODEX_ANALYSIS_DIR, CODEX_EXTRACTION_DIR, CODEX_PACKET_DIR, CODEX_VERIFIED_DIR, PROJECT_ROOT, TEXT_DIR
 
 
 SOURCE_CACHE = TEXT_DIR / "papers_text_and_images.json"
@@ -30,6 +29,10 @@ def portable_path(value: str) -> str:
 
 
 def load_papers(refresh: bool = False) -> list[dict]:
+    try:
+        from .pdf_processing import process_all_papers
+    except ImportError:
+        from pdf_processing import process_all_papers
     if refresh or not SOURCE_CACHE.exists():
         return process_all_papers()
     return json.loads(SOURCE_CACHE.read_text(encoding="utf-8"))
@@ -114,6 +117,10 @@ def prepare_synthesizer_packet() -> Path:
     verified_paths = sorted(CODEX_VERIFIED_DIR.glob("*_verified.json"))
     if not verified_paths:
         raise FileNotFoundError(f"No verified artifacts found in {CODEX_VERIFIED_DIR}")
+    analysis_path = CODEX_ANALYSIS_DIR / "connection_analysis.json"
+    analysis = {}
+    if analysis_path.exists():
+        analysis = json.loads(analysis_path.read_text(encoding="utf-8"))
     packet = {
         "packet_version": "1.0",
         "agent": "synthesizer",
@@ -122,18 +129,41 @@ def prepare_synthesizer_packet() -> Path:
         "output_file": "outputs/codex_synthesized/synthesized_mkg.json",
         "instructions": (
             "Merge only verified knowledge. Preserve provenance and build the explicit paper/section/"
-            "equation hierarchy required by the schema."
+            "equation hierarchy required by the schema. Use approved cross-paper connections from "
+            "the analysis artifact only for flat triples."
         ),
         "verified_papers": [json.loads(path.read_text(encoding="utf-8")) for path in verified_paths],
+        "connection_analysis": analysis,
     }
     path = CODEX_PACKET_DIR / "synthesizer_packet.json"
     path.write_text(json.dumps(packet, indent=2, ensure_ascii=False), encoding="utf-8")
     return path
 
 
+def prepare_analysis_packet() -> Path:
+    verified_paths = sorted(CODEX_VERIFIED_DIR.glob("*_verified.json"))
+    if not verified_paths:
+        raise FileNotFoundError(f"No verified artifacts found in {CODEX_VERIFIED_DIR}")
+    packet = {
+        "packet_version": "1.0",
+        "agent": "analysis",
+        "prompt_file": "prompts/connection_analysis_agent.md",
+        "schema_file": "schemas/connection_analysis.schema.json",
+        "output_file": "outputs/codex_analysis/connection_analysis.json",
+        "instructions": (
+            "Compare verified equations/models across different papers only and emit only strong, "
+            "meaningful cross-paper connections."
+        ),
+        "verified_papers": [json.loads(path.read_text(encoding="utf-8")) for path in verified_paths],
+    }
+    path = CODEX_PACKET_DIR / "analysis_packet.json"
+    path.write_text(json.dumps(packet, indent=2, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=["extractor", "verifier", "synthesizer"], nargs="?", default="extractor")
+    parser.add_argument("stage", choices=["extractor", "verifier", "analysis", "synthesizer"], nargs="?", default="extractor")
     parser.add_argument("--refresh", action="store_true", help="Re-extract PDFs and page images")
     args = parser.parse_args()
     if args.stage == "extractor":
@@ -142,6 +172,9 @@ def main() -> None:
     elif args.stage == "verifier":
         packets = prepare_verifier_packets()
         print(f"Prepared {len(packets)} Codex verifier packets in {CODEX_PACKET_DIR}")
+    elif args.stage == "analysis":
+        path = prepare_analysis_packet()
+        print(f"Prepared Codex analysis packet: {path}")
     else:
         path = prepare_synthesizer_packet()
         print(f"Prepared Codex synthesizer packet: {path}")

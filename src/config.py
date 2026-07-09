@@ -1,6 +1,11 @@
 from pathlib import Path
-from dotenv import load_dotenv
 import os
+
+try:
+    from dotenv import load_dotenv
+except ImportError:
+    def load_dotenv():
+        return False
 
 load_dotenv()
 
@@ -18,6 +23,7 @@ EMBEDDING_DIR = OUTPUTS_DIR / "embeddings"
 CODEX_PACKET_DIR = OUTPUTS_DIR / "codex_packets"
 CODEX_EXTRACTION_DIR = OUTPUTS_DIR / "codex_extractions"
 CODEX_VERIFIED_DIR = OUTPUTS_DIR / "codex_verified"
+CODEX_ANALYSIS_DIR = OUTPUTS_DIR / "codex_analysis"
 CODEX_SYNTHESIZED_DIR = OUTPUTS_DIR / "codex_synthesized"
 CODEX_GRAPH_DIR = CODEX_SYNTHESIZED_DIR / "graphs"
 GRAPH_DIR = CODEX_GRAPH_DIR
@@ -34,6 +40,7 @@ for folder in [
     CODEX_PACKET_DIR,
     CODEX_EXTRACTION_DIR,
     CODEX_VERIFIED_DIR,
+    CODEX_ANALYSIS_DIR,
     CODEX_SYNTHESIZED_DIR,
     CODEX_GRAPH_DIR,
 ]:

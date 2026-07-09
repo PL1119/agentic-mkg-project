@@ -5,10 +5,10 @@ You are the main orchestrator for a Codex subagent workflow. The primary user pa
 ## Non-negotiable rules
 
 1. Start with a repository review subagent before running commands.
-2. Use separate subagents for repository review, packet preparation, extraction, verification, synthesis, validation, and graph generation.
+2. Use separate subagents for repository review, packet preparation, extraction, verification, analysis, synthesis, validation, and graph generation.
 3. Give each subagent only the files it needs for its task. Do not load unrelated repository files into that subagent's context.
 4. Read `src/ontology.py` and the prompt file for the current stage before producing agent output.
-5. Treat Extractor, Verifier, and Synthesizer as separate roles. Do not let the Verifier silently reuse the Extractor's conclusions.
+5. Treat Extractor, Verifier, Analysis Agent, and Synthesizer as separate roles. Do not let later stages silently reuse earlier-stage conclusions without checking their own inputs.
 6. Process every manifest paper and every supplied page. Use the referenced page PNG when equation text or symbols are ambiguous.
 7. Preserve paper, section, page, equation/model, and evidence provenance.
 8. Keep stable internal IDs for provenance. Use `equation_name` for equation/model display labels and `node_name` for graph-entity display labels wherever the schemas require them.
@@ -116,7 +116,43 @@ python -m src.validate_codex_outputs verification
 
 If validation fails, return to the verification subagent with only the failing packet and the minimum necessary evidence.
 
-## Stage 2 - Synthesis
+## Stage 2 - Cross-paper connection analysis
+
+### Packet preparation subagent
+
+Run:
+
+```powershell
+python -m src.prepare_codex_packets analysis
+```
+
+### Analysis subagent
+
+Use only:
+
+- `src/ontology.py`
+- `prompts/connection_analysis_agent.md`
+- `outputs/codex_packets/analysis_packet.json`
+
+Identify only meaningful cross-paper equation/model links. Do not create same-paper links. Do not change the Paper/Section/Page hierarchy. Write the result to `outputs/codex_analysis/connection_analysis.json`.
+
+### Validation subagent
+
+Use only:
+
+- `prompts/validation_agent.md`
+- `outputs/codex_analysis/connection_analysis.json`
+- `schemas/connection_analysis.schema.json` only if needed for debugging
+
+Validate:
+
+```powershell
+python -m src.validate_codex_outputs analysis
+```
+
+If validation fails, return to the analysis subagent with only the analysis packet, the failing artifact, and the minimum necessary validator feedback.
+
+## Stage 3 - Synthesis
 
 ### Packet preparation subagent
 
@@ -134,7 +170,7 @@ Use only:
 - `prompts/synthesizer_agent.md`
 - `outputs/codex_packets/synthesizer_packet.json`
 
-Apply `prompts/synthesizer_agent.md` to `outputs/codex_packets/synthesizer_packet.json`. Write the result to `outputs/codex_synthesized/synthesized_mkg.json`. Preserve the flat entities/triples contract and construct the explicit hierarchy:
+Apply `prompts/synthesizer_agent.md` to `outputs/codex_packets/synthesizer_packet.json`. Write the result to `outputs/codex_synthesized/synthesized_mkg.json`. Preserve the flat entities/triples contract, merge only approved cross-paper links from the analysis artifact into flat triples, and construct the explicit hierarchy:
 
 ```text
 Paper
@@ -164,7 +200,7 @@ python -m src.validate_codex_outputs synthesis
 
 If validation fails, return to the synthesis subagent with only the synthesized packet, the failing artifact, and the minimum necessary validator feedback.
 
-## Stage 3 - Deterministic graph generation
+## Stage 4 - Deterministic graph generation
 
 ### Graph generation subagent
 

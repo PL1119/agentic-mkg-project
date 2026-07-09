@@ -24,6 +24,15 @@ def build_node_title(node_id: str, node_type: str, data: dict) -> str:
     return "<br>".join(parts)
 
 
+def build_edge_title(data: dict) -> str:
+    parts = [f"Relation: {data.get('relation', '')}"]
+    if data.get("confidence"):
+        parts.append(f"Confidence: {data['confidence']}")
+    if data.get("evidence"):
+        parts.append(f"Evidence: {data['evidence']}")
+    return "<br>".join(parts)
+
+
 def _detail_block(title: str, value) -> str:
     if value in (None, "", []):
         return ""
@@ -181,8 +190,10 @@ def build_flat_graph(synthesized: dict) -> nx.MultiDiGraph:
             triple["target"],
             relation=triple["relation"],
             evidence=triple.get("evidence", ""),
+            confidence=triple.get("confidence", ""),
             paper_ids=";".join(map(str, triple.get("paper_ids", []))),
             pages=";".join(map(str, triple.get("pages", []))),
+            title=build_edge_title(triple),
         )
 
     return G

@@ -307,7 +307,7 @@ def draw_interactive(G, name: str, tree: bool = False, output_dir=None):
             u,
             v,
             label=data.get("relation", ""),
-            title=data.get("evidence", ""),
+            title=data.get("title") or data.get("evidence", ""),
         )
 
     if tree:
