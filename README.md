@@ -1,5 +1,7 @@
 # Agentic Mathematical Knowledge Graph Pipeline
 
+Author: Paige Lim
+
 This project builds flat and hierarchical Mathematical Knowledge Graphs from scientific PDFs. Its primary workflow uses Codex in VS Code as the orchestrator for a multi-subagent pipeline and requires no OpenAI API key. The original Python mock/API pipeline remains available unchanged as a baseline.
 
 ## Architecture
