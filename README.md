@@ -60,6 +60,20 @@ python -m src.validate_codex_outputs synthesis
 python -m src.generate_codex_graphs
 ```
 
+## Retrieval Layer
+
+The repository now includes a first-pass graph retrieval layer that searches the synthesized flat MKG with deterministic TF-IDF cosine similarity and expands each hit by one graph hop.
+
+Run a query like this:
+
+```powershell
+python -m src.graph_retrieval --query "How is recoil pressure modeled?" --top-k 5 --html
+```
+
+Retrieval reads the existing flat graph artifacts in `outputs/codex_synthesized/graphs/`, enriches equation/model nodes from `outputs/codex_synthesized/synthesized_mkg.json`, and writes JSON plus an optional interactive HTML subgraph under `outputs/retrieval/`.
+
+This is intentionally a retrieval-only stage. LLM answer generation, agent-based query analysis, equation-centered chunking, uploaded-paper ingestion from the interface, and any production web server are still future work.
+
 If older Codex artifacts were generated before the `equation_name` / `node_name`
 schema update, migrate them in place before validating or regenerating graphs:
 

@@ -226,3 +226,15 @@ python -m src.validate_codex_outputs all
 ```
 
 Report the artifact counts, validation result, and graph paths. Do not claim completion if any paper is missing or any validation command fails.
+
+## Additive retrieval layer
+
+After the graph-generation stage, the repository also supports a separate deterministic retrieval layer that does not change the existing MKG pipeline:
+
+```powershell
+python -m src.graph_retrieval --query "How is recoil pressure modeled?" --top-k 5 --html
+```
+
+That command searches the synthesized flat MKG, enriches equation/model nodes from `outputs/codex_synthesized/synthesized_mkg.json`, expands the top matches by one hop, and writes retrieval artifacts under `outputs/retrieval/`.
+
+This retrieval step is additive only. It does not replace extraction, verification, synthesis, or graph generation, and it is not the future answer-generation layer yet.
