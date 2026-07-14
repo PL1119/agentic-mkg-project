@@ -74,6 +74,16 @@ Retrieval reads the existing flat graph artifacts in `outputs/codex_synthesized/
 
 This is intentionally a retrieval-only stage. LLM answer generation, agent-based query analysis, equation-centered chunking, uploaded-paper ingestion from the interface, and any production web server are still future work.
 
+## Local UI
+
+After installing dependencies, launch the local retrieval interface with:
+
+```powershell
+.\.venv\Scripts\streamlit.exe run app\streamlit_app.py
+```
+
+This Streamlit app is a local graph-retrieval interface over the existing synthesized MKG. It is not yet full Graph RAG because it does not add answer generation or new agent reasoning.
+
 If older Codex artifacts were generated before the `equation_name` / `node_name`
 schema update, migrate them in place before validating or regenerating graphs:
 
