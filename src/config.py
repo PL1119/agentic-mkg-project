@@ -20,6 +20,7 @@ IMAGE_DIR = OUTPUTS_DIR / "page_images"
 EXTRACTION_DIR = OUTPUTS_DIR / "extractions"
 VERIFIED_DIR = OUTPUTS_DIR / "verified"
 EMBEDDING_DIR = OUTPUTS_DIR / "embeddings"
+ANSWER_DIR = OUTPUTS_DIR / "answers"
 CODEX_PACKET_DIR = OUTPUTS_DIR / "codex_packets"
 CODEX_EXTRACTION_DIR = OUTPUTS_DIR / "codex_extractions"
 CODEX_VERIFIED_DIR = OUTPUTS_DIR / "codex_verified"
@@ -37,6 +38,7 @@ for folder in [
     EXTRACTION_DIR,
     VERIFIED_DIR,
     EMBEDDING_DIR,
+    ANSWER_DIR,
     CODEX_PACKET_DIR,
     CODEX_EXTRACTION_DIR,
     CODEX_VERIFIED_DIR,

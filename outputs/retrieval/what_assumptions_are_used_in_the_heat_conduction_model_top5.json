@@ -1,0 +1,1397 @@
+{
+  "query": "What assumptions are used in the heat conduction model?",
+  "top_k": 5,
+  "retrieval_method": "tfidf_cosine",
+  "matches": [
+    {
+      "node_id": "paper_04_eq_001",
+      "internal_id": "paper_04_eq_001",
+      "display_label": "Three-dimensional heat conduction equation",
+      "node_type": "Equation",
+      "node_name": "Three-dimensional heat conduction equation",
+      "description": "Transient thermal balance",
+      "paper_id": "paper_04",
+      "paper_ids": [
+        "paper_04"
+      ],
+      "page": 44,
+      "pages": [
+        44
+      ],
+      "section_id": "paper_04_section_thermal",
+      "section_name": "7.1 Governing equation for heat transfer analysis",
+      "equation": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+      "inputs": [
+        "thermal conductivity",
+        "material density",
+        "specific heat capacity",
+        "heat source velocity"
+      ],
+      "outputs": [
+        "temperature field"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "heat conduction"
+      ],
+      "evidence": [
+        "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+      ],
+      "score": 0.517835909276063,
+      "rank": 1,
+      "neighbors": [
+        {
+          "node_id": "heat source velocity",
+          "internal_id": "heat source velocity",
+          "display_label": "heat source velocity",
+          "node_type": "ProcessParameter",
+          "node_name": "heat source velocity",
+          "description": "Velocity V",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 44,
+          "pages": [
+            44
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "paper_02_eq_002",
+          "internal_id": "paper_02_eq_002",
+          "display_label": "Point moving heat source model",
+          "node_type": "Model",
+          "node_name": "Point moving heat source model",
+          "description": "Closed-form LPBF thermal model",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "paper_02_section_model",
+          "section_name": "2. Analytical Modeling",
+          "equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+          "inputs": [
+            "laser power",
+            "scanning speed",
+            "effective laser absorptivity",
+            "thermal properties",
+            "initial temperature"
+          ],
+          "outputs": [
+            "temperature field",
+            "melt pool dimensions"
+          ],
+          "assumptions": [
+            "semi-infinite medium",
+            "temperature-independent material properties",
+            "boundary heat loss neglected"
+          ],
+          "phenomena": [
+            "thermal conduction",
+            "melt pool formation"
+          ],
+          "evidence": [
+            "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+          ]
+        },
+        {
+          "node_id": "temperature field",
+          "internal_id": "temperature field",
+          "display_label": "temperature field",
+          "node_type": "PerformanceMetric",
+          "node_name": "temperature field",
+          "description": "Predicted temperature distribution",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02",
+            "paper_04"
+          ],
+          "page": 4,
+          "pages": [
+            4,
+            44,
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "thermal conductivity",
+          "internal_id": "thermal conductivity",
+          "display_label": "thermal conductivity",
+          "node_type": "MaterialProperty",
+          "node_name": "thermal conductivity",
+          "description": "Conductivity k",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 44,
+          "pages": [
+            44,
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_001",
+          "relation": "shares_output",
+          "evidence": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.",
+          "confidence": "high",
+          "paper_ids": [
+            "paper_02",
+            "paper_04"
+          ],
+          "pages": []
+        },
+        {
+          "source": "paper_04_eq_001",
+          "target": "thermal conductivity",
+          "relation": "has_input",
+          "evidence": "km represents thermal conductivity.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            44
+          ]
+        },
+        {
+          "source": "paper_04_eq_001",
+          "target": "heat source velocity",
+          "relation": "has_input",
+          "evidence": "V is the velocity vector.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            44
+          ]
+        },
+        {
+          "source": "paper_04_eq_001",
+          "target": "temperature field",
+          "relation": "has_output",
+          "evidence": "Transient analysis determines temperature history at each point.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            44
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "heat conduction",
+      "internal_id": "heat conduction",
+      "display_label": "heat conduction",
+      "node_type": "Phenomenon",
+      "node_name": "heat conduction",
+      "description": "Conductive heat flow",
+      "paper_id": "paper_04",
+      "paper_ids": [
+        "paper_04"
+      ],
+      "page": 44,
+      "pages": [
+        44
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.4325585313663491,
+      "rank": 2,
+      "neighbors": [],
+      "edges": []
+    },
+    {
+      "node_id": "paper_02_eq_002",
+      "internal_id": "paper_02_eq_002",
+      "display_label": "Point moving heat source model",
+      "node_type": "Model",
+      "node_name": "Point moving heat source model",
+      "description": "Closed-form LPBF thermal model",
+      "paper_id": "paper_02",
+      "paper_ids": [
+        "paper_02"
+      ],
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+      "inputs": [
+        "laser power",
+        "scanning speed",
+        "effective laser absorptivity",
+        "thermal properties",
+        "initial temperature"
+      ],
+      "outputs": [
+        "temperature field",
+        "melt pool dimensions"
+      ],
+      "assumptions": [
+        "semi-infinite medium",
+        "temperature-independent material properties",
+        "boundary heat loss neglected"
+      ],
+      "phenomena": [
+        "thermal conduction",
+        "melt pool formation"
+      ],
+      "evidence": [
+        "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+      ],
+      "score": 0.25441187930141634,
+      "rank": 3,
+      "neighbors": [
+        {
+          "node_id": "boundary heat loss neglected",
+          "internal_id": "boundary heat loss neglected",
+          "display_label": "boundary heat loss neglected",
+          "node_type": "Assumption",
+          "node_name": "boundary heat loss neglected",
+          "description": "No part-boundary loss",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "effective laser absorptivity",
+          "internal_id": "effective laser absorptivity",
+          "display_label": "effective laser absorptivity",
+          "node_type": "MaterialProperty",
+          "node_name": "effective laser absorptivity",
+          "description": "Process-dependent absorbed fraction",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 3,
+          "pages": [
+            3,
+            4
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "melt pool dimensions",
+          "internal_id": "melt pool dimensions",
+          "display_label": "melt pool dimensions",
+          "node_type": "PerformanceMetric",
+          "node_name": "melt pool dimensions",
+          "description": "Width, depth and length",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "paper_04_eq_001",
+          "internal_id": "paper_04_eq_001",
+          "display_label": "Three-dimensional heat conduction equation",
+          "node_type": "Equation",
+          "node_name": "Three-dimensional heat conduction equation",
+          "description": "Transient thermal balance",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 44,
+          "pages": [
+            44
+          ],
+          "section_id": "paper_04_section_thermal",
+          "section_name": "7.1 Governing equation for heat transfer analysis",
+          "equation": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+          "inputs": [
+            "thermal conductivity",
+            "material density",
+            "specific heat capacity",
+            "heat source velocity"
+          ],
+          "outputs": [
+            "temperature field"
+          ],
+          "assumptions": [],
+          "phenomena": [
+            "heat conduction"
+          ],
+          "evidence": [
+            "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+          ]
+        },
+        {
+          "node_id": "paper_04_eq_002",
+          "internal_id": "paper_04_eq_002",
+          "display_label": "Thermofluid energy transport",
+          "node_type": "Equation",
+          "node_name": "Thermofluid energy transport",
+          "description": "Powder/liquid energy conservation",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 45,
+          "pages": [
+            45
+          ],
+          "section_id": "paper_04_section_fluid",
+          "section_name": "7.3 Governing equation for thermo fluid analysis",
+          "equation": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+          "inputs": [
+            "molten metal velocity",
+            "thermal conductivity",
+            "material density",
+            "specific heat capacity",
+            "laser heat source"
+          ],
+          "outputs": [
+            "temperature field"
+          ],
+          "assumptions": [
+            "phase-averaged thermophysical properties"
+          ],
+          "phenomena": [
+            "energy transport",
+            "melting and solidification"
+          ],
+          "evidence": [
+            "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+          ]
+        },
+        {
+          "node_id": "semi-infinite medium",
+          "internal_id": "semi-infinite medium",
+          "display_label": "semi-infinite medium",
+          "node_type": "Assumption",
+          "node_name": "semi-infinite medium",
+          "description": "Geometric thermal-domain assumption",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "temperature field",
+          "internal_id": "temperature field",
+          "display_label": "temperature field",
+          "node_type": "PerformanceMetric",
+          "node_name": "temperature field",
+          "description": "Predicted temperature distribution",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02",
+            "paper_04"
+          ],
+          "page": 4,
+          "pages": [
+            4,
+            44,
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "temperature-independent material properties",
+          "internal_id": "temperature-independent material properties",
+          "display_label": "temperature-independent material properties",
+          "node_type": "Assumption",
+          "node_name": "temperature-independent material properties",
+          "description": "Properties fixed at melting-temperature values",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "thermal conduction",
+          "internal_id": "thermal conduction",
+          "display_label": "thermal conduction",
+          "node_type": "Phenomenon",
+          "node_name": "thermal conduction",
+          "description": "Conductive heat transfer",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_02_eq_002",
+          "target": "effective laser absorptivity",
+          "relation": "has_input",
+          "evidence": "Absorptivity is an input for the analytical thermal model.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "temperature field",
+          "relation": "has_output",
+          "evidence": "The point moving heat source computes the temperature distribution.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "melt pool dimensions",
+          "relation": "predicts",
+          "evidence": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "semi-infinite medium",
+          "relation": "requires_assumption",
+          "evidence": "Derived based on the assumption of a semi-infinite medium.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "temperature-independent material properties",
+          "relation": "requires_assumption",
+          "evidence": "Material properties are assumed temperature-independent.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "boundary heat loss neglected",
+          "relation": "requires_assumption",
+          "evidence": "Boundary heat loss is not considered.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "thermal conduction",
+          "relation": "related_to",
+          "evidence": "The point heat-source model considers thermal conduction.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_001",
+          "relation": "shares_output",
+          "evidence": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.",
+          "confidence": "high",
+          "paper_ids": [
+            "paper_02",
+            "paper_04"
+          ],
+          "pages": []
+        },
+        {
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_002",
+          "relation": "shares_output",
+          "evidence": "Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.",
+          "confidence": "high",
+          "paper_ids": [
+            "paper_02",
+            "paper_04"
+          ],
+          "pages": []
+        }
+      ]
+    },
+    {
+      "node_id": "thermal conduction",
+      "internal_id": "thermal conduction",
+      "display_label": "thermal conduction",
+      "node_type": "Phenomenon",
+      "node_name": "thermal conduction",
+      "description": "Conductive heat transfer",
+      "paper_id": "paper_02",
+      "paper_ids": [
+        "paper_02"
+      ],
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.190734940680885,
+      "rank": 4,
+      "neighbors": [
+        {
+          "node_id": "paper_02_eq_002",
+          "internal_id": "paper_02_eq_002",
+          "display_label": "Point moving heat source model",
+          "node_type": "Model",
+          "node_name": "Point moving heat source model",
+          "description": "Closed-form LPBF thermal model",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 4,
+          "pages": [
+            4
+          ],
+          "section_id": "paper_02_section_model",
+          "section_name": "2. Analytical Modeling",
+          "equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+          "inputs": [
+            "laser power",
+            "scanning speed",
+            "effective laser absorptivity",
+            "thermal properties",
+            "initial temperature"
+          ],
+          "outputs": [
+            "temperature field",
+            "melt pool dimensions"
+          ],
+          "assumptions": [
+            "semi-infinite medium",
+            "temperature-independent material properties",
+            "boundary heat loss neglected"
+          ],
+          "phenomena": [
+            "thermal conduction",
+            "melt pool formation"
+          ],
+          "evidence": [
+            "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_02_eq_002",
+          "target": "thermal conduction",
+          "relation": "related_to",
+          "evidence": "The point heat-source model considers thermal conduction.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "adjacent variables and assumptions",
+      "internal_id": "adjacent variables and assumptions",
+      "display_label": "adjacent variables and assumptions",
+      "node_type": "Variable",
+      "node_name": "adjacent variables and assumptions",
+      "description": "Input to Equation-centered cluster",
+      "paper_id": "paper_01",
+      "paper_ids": [
+        "paper_01"
+      ],
+      "page": 14,
+      "pages": [
+        14
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.1483387415580566,
+      "rank": 5,
+      "neighbors": [],
+      "edges": []
+    }
+  ],
+  "subgraph": {
+    "nodes": [
+      {
+        "node_id": "adjacent variables and assumptions",
+        "internal_id": "adjacent variables and assumptions",
+        "display_label": "adjacent variables and assumptions",
+        "node_type": "Variable",
+        "node_name": "adjacent variables and assumptions",
+        "description": "Input to Equation-centered cluster",
+        "paper_id": "paper_01",
+        "paper_ids": [
+          "paper_01"
+        ],
+        "page": 14,
+        "pages": [
+          14
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "boundary heat loss neglected",
+        "internal_id": "boundary heat loss neglected",
+        "display_label": "boundary heat loss neglected",
+        "node_type": "Assumption",
+        "node_name": "boundary heat loss neglected",
+        "description": "No part-boundary loss",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "effective laser absorptivity",
+        "internal_id": "effective laser absorptivity",
+        "display_label": "effective laser absorptivity",
+        "node_type": "MaterialProperty",
+        "node_name": "effective laser absorptivity",
+        "description": "Process-dependent absorbed fraction",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 3,
+        "pages": [
+          3,
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "heat conduction",
+        "internal_id": "heat conduction",
+        "display_label": "heat conduction",
+        "node_type": "Phenomenon",
+        "node_name": "heat conduction",
+        "description": "Conductive heat flow",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 44,
+        "pages": [
+          44
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "heat source velocity",
+        "internal_id": "heat source velocity",
+        "display_label": "heat source velocity",
+        "node_type": "ProcessParameter",
+        "node_name": "heat source velocity",
+        "description": "Velocity V",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 44,
+        "pages": [
+          44
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "melt pool dimensions",
+        "internal_id": "melt pool dimensions",
+        "display_label": "melt pool dimensions",
+        "node_type": "PerformanceMetric",
+        "node_name": "melt pool dimensions",
+        "description": "Width, depth and length",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "molten metal velocity",
+        "internal_id": "molten metal velocity",
+        "display_label": "molten metal velocity",
+        "node_type": "Variable",
+        "node_name": "molten metal velocity",
+        "description": "Flow velocity u",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "paper_02_eq_001",
+        "internal_id": "paper_02_eq_001",
+        "display_label": "Effective absorptivity model",
+        "node_type": "Model",
+        "node_name": "Effective absorptivity model",
+        "description": "Scaling-law absorptivity model",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "equation": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+        "inputs": [
+          "laser power",
+          "scanning speed",
+          "minimum absorptivity",
+          "thermal properties"
+        ],
+        "outputs": [
+          "effective laser absorptivity"
+        ],
+        "assumptions": [
+          "empirical transition/keyhole scaling law"
+        ],
+        "phenomena": [
+          "laser absorption"
+        ],
+        "evidence": [
+          "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+        ]
+      },
+      {
+        "node_id": "paper_02_eq_002",
+        "internal_id": "paper_02_eq_002",
+        "display_label": "Point moving heat source model",
+        "node_type": "Model",
+        "node_name": "Point moving heat source model",
+        "description": "Closed-form LPBF thermal model",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+        "inputs": [
+          "laser power",
+          "scanning speed",
+          "effective laser absorptivity",
+          "thermal properties",
+          "initial temperature"
+        ],
+        "outputs": [
+          "temperature field",
+          "melt pool dimensions"
+        ],
+        "assumptions": [
+          "semi-infinite medium",
+          "temperature-independent material properties",
+          "boundary heat loss neglected"
+        ],
+        "phenomena": [
+          "thermal conduction",
+          "melt pool formation"
+        ],
+        "evidence": [
+          "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+        ]
+      },
+      {
+        "node_id": "paper_04_eq_001",
+        "internal_id": "paper_04_eq_001",
+        "display_label": "Three-dimensional heat conduction equation",
+        "node_type": "Equation",
+        "node_name": "Three-dimensional heat conduction equation",
+        "description": "Transient thermal balance",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 44,
+        "pages": [
+          44
+        ],
+        "section_id": "paper_04_section_thermal",
+        "section_name": "7.1 Governing equation for heat transfer analysis",
+        "equation": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+        "inputs": [
+          "thermal conductivity",
+          "material density",
+          "specific heat capacity",
+          "heat source velocity"
+        ],
+        "outputs": [
+          "temperature field"
+        ],
+        "assumptions": [],
+        "phenomena": [
+          "heat conduction"
+        ],
+        "evidence": [
+          "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+        ]
+      },
+      {
+        "node_id": "paper_04_eq_002",
+        "internal_id": "paper_04_eq_002",
+        "display_label": "Thermofluid energy transport",
+        "node_type": "Equation",
+        "node_name": "Thermofluid energy transport",
+        "description": "Powder/liquid energy conservation",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "paper_04_section_fluid",
+        "section_name": "7.3 Governing equation for thermo fluid analysis",
+        "equation": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+        "inputs": [
+          "molten metal velocity",
+          "thermal conductivity",
+          "material density",
+          "specific heat capacity",
+          "laser heat source"
+        ],
+        "outputs": [
+          "temperature field"
+        ],
+        "assumptions": [
+          "phase-averaged thermophysical properties"
+        ],
+        "phenomena": [
+          "energy transport",
+          "melting and solidification"
+        ],
+        "evidence": [
+          "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+        ]
+      },
+      {
+        "node_id": "phase-averaged thermophysical properties",
+        "internal_id": "phase-averaged thermophysical properties",
+        "display_label": "phase-averaged thermophysical properties",
+        "node_type": "Assumption",
+        "node_name": "phase-averaged thermophysical properties",
+        "description": "Mixture properties averaged by liquid fraction",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "semi-infinite medium",
+        "internal_id": "semi-infinite medium",
+        "display_label": "semi-infinite medium",
+        "node_type": "Assumption",
+        "node_name": "semi-infinite medium",
+        "description": "Geometric thermal-domain assumption",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "temperature field",
+        "internal_id": "temperature field",
+        "display_label": "temperature field",
+        "node_type": "PerformanceMetric",
+        "node_name": "temperature field",
+        "description": "Predicted temperature distribution",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02",
+          "paper_04"
+        ],
+        "page": 4,
+        "pages": [
+          4,
+          44,
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "temperature-independent material properties",
+        "internal_id": "temperature-independent material properties",
+        "display_label": "temperature-independent material properties",
+        "node_type": "Assumption",
+        "node_name": "temperature-independent material properties",
+        "description": "Properties fixed at melting-temperature values",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "thermal conduction",
+        "internal_id": "thermal conduction",
+        "display_label": "thermal conduction",
+        "node_type": "Phenomenon",
+        "node_name": "thermal conduction",
+        "description": "Conductive heat transfer",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 4,
+        "pages": [
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "thermal conductivity",
+        "internal_id": "thermal conductivity",
+        "display_label": "thermal conductivity",
+        "node_type": "MaterialProperty",
+        "node_name": "thermal conductivity",
+        "description": "Conductivity k",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 44,
+        "pages": [
+          44,
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      }
+    ],
+    "edges": [
+      {
+        "source": "paper_02_eq_002",
+        "target": "paper_04_eq_001",
+        "relation": "shares_output",
+        "evidence": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.",
+        "confidence": "high",
+        "paper_ids": [
+          "paper_02",
+          "paper_04"
+        ],
+        "pages": []
+      },
+      {
+        "source": "paper_04_eq_001",
+        "target": "thermal conductivity",
+        "relation": "has_input",
+        "evidence": "km represents thermal conductivity.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          44
+        ]
+      },
+      {
+        "source": "paper_04_eq_001",
+        "target": "heat source velocity",
+        "relation": "has_input",
+        "evidence": "V is the velocity vector.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          44
+        ]
+      },
+      {
+        "source": "paper_04_eq_001",
+        "target": "temperature field",
+        "relation": "has_output",
+        "evidence": "Transient analysis determines temperature history at each point.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          44
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "effective laser absorptivity",
+        "relation": "has_input",
+        "evidence": "Absorptivity is an input for the analytical thermal model.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "temperature field",
+        "relation": "has_output",
+        "evidence": "The point moving heat source computes the temperature distribution.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "melt pool dimensions",
+        "relation": "predicts",
+        "evidence": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "semi-infinite medium",
+        "relation": "requires_assumption",
+        "evidence": "Derived based on the assumption of a semi-infinite medium.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "temperature-independent material properties",
+        "relation": "requires_assumption",
+        "evidence": "Material properties are assumed temperature-independent.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "boundary heat loss neglected",
+        "relation": "requires_assumption",
+        "evidence": "Boundary heat loss is not considered.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "thermal conduction",
+        "relation": "related_to",
+        "evidence": "The point heat-source model considers thermal conduction.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "pages": [
+          4
+        ]
+      },
+      {
+        "source": "paper_02_eq_002",
+        "target": "paper_04_eq_002",
+        "relation": "shares_output",
+        "evidence": "Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.",
+        "confidence": "high",
+        "paper_ids": [
+          "paper_02",
+          "paper_04"
+        ],
+        "pages": []
+      }
+    ]
+  }
+}

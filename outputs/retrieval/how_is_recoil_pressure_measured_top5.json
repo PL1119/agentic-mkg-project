@@ -1,0 +1,900 @@
+{
+  "query": "How is recoil pressure measured",
+  "top_k": 5,
+  "retrieval_method": "tfidf_cosine",
+  "matches": [
+    {
+      "node_id": "recoil pressure",
+      "internal_id": "recoil pressure",
+      "display_label": "recoil pressure",
+      "node_type": "Phenomenon",
+      "node_name": "recoil pressure",
+      "description": "Vapor-induced pressure on melt surface",
+      "paper_id": "paper_03",
+      "paper_ids": [
+        "paper_03"
+      ],
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.7357484200922052,
+      "rank": 1,
+      "neighbors": [
+        {
+          "node_id": "keyhole formation",
+          "internal_id": "keyhole formation",
+          "display_label": "keyhole formation",
+          "node_type": "Phenomenon",
+          "node_name": "keyhole formation",
+          "description": "Deep vapor depression generation",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "paper_03_eq_002",
+          "internal_id": "paper_03_eq_002",
+          "display_label": "Temperature-dependent recoil pressure",
+          "node_type": "Equation",
+          "node_name": "Temperature-dependent recoil pressure",
+          "description": "Evaporation pressure relation",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+          "inputs": [
+            "surface temperature",
+            "boiling temperature",
+            "enthalpy of evaporation",
+            "ambient pressure"
+          ],
+          "outputs": [
+            "recoil pressure"
+          ],
+          "assumptions": [],
+          "phenomena": [
+            "metal evaporation",
+            "recoil pressure"
+          ],
+          "evidence": [
+            "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_03_eq_002",
+          "target": "recoil pressure",
+          "relation": "has_output",
+          "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        },
+        {
+          "source": "recoil pressure",
+          "target": "keyhole formation",
+          "relation": "influences_positive",
+          "evidence": "Recoil pressure induced by evaporation is the main mechanism of keyhole generation.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "paper_03_eq_002",
+      "internal_id": "paper_03_eq_002",
+      "display_label": "Temperature-dependent recoil pressure",
+      "node_type": "Equation",
+      "node_name": "Temperature-dependent recoil pressure",
+      "description": "Evaporation pressure relation",
+      "paper_id": "paper_03",
+      "paper_ids": [
+        "paper_03"
+      ],
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+      "inputs": [
+        "surface temperature",
+        "boiling temperature",
+        "enthalpy of evaporation",
+        "ambient pressure"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "metal evaporation",
+        "recoil pressure"
+      ],
+      "evidence": [
+        "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+      ],
+      "score": 0.6693236812807021,
+      "rank": 2,
+      "neighbors": [
+        {
+          "node_id": "boiling temperature",
+          "internal_id": "boiling temperature",
+          "display_label": "boiling temperature",
+          "node_type": "MaterialProperty",
+          "node_name": "boiling temperature",
+          "description": "Material boiling temperature",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "recoil pressure",
+          "internal_id": "recoil pressure",
+          "display_label": "recoil pressure",
+          "node_type": "Phenomenon",
+          "node_name": "recoil pressure",
+          "description": "Vapor-induced pressure on melt surface",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "surface temperature",
+          "internal_id": "surface temperature",
+          "display_label": "surface temperature",
+          "node_type": "Variable",
+          "node_name": "surface temperature",
+          "description": "Temperature T at a free-surface particle",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_03_eq_002",
+          "target": "surface temperature",
+          "relation": "has_input",
+          "evidence": "The recoil pressure is calculated as a function of T.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        },
+        {
+          "source": "paper_03_eq_002",
+          "target": "boiling temperature",
+          "relation": "has_input",
+          "evidence": "Tv is the boiling temperature.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        },
+        {
+          "source": "paper_03_eq_002",
+          "target": "recoil pressure",
+          "relation": "has_output",
+          "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "paper_03_eq_001",
+      "internal_id": "paper_03_eq_001",
+      "display_label": "Evaporation recoil force",
+      "node_type": "Model",
+      "node_name": "Evaporation recoil force",
+      "description": "SPH surface-force contribution",
+      "paper_id": "paper_03",
+      "paper_ids": [
+        "paper_03"
+      ],
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "equation": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+      "inputs": [
+        "surface temperature",
+        "particle surface area",
+        "surface normal"
+      ],
+      "outputs": [
+        "Evaporation recoil force"
+      ],
+      "assumptions": [
+        "surface particle exposed to evaporation"
+      ],
+      "phenomena": [
+        "recoil pressure",
+        "keyhole formation"
+      ],
+      "evidence": [
+        "An additional force per unit mass associated with recoil pressure is included in the momentum equation."
+      ],
+      "score": 0.307115637172134,
+      "rank": 3,
+      "neighbors": [
+        {
+          "node_id": "Evaporation recoil force",
+          "internal_id": "Evaporation recoil force",
+          "display_label": "Evaporation recoil force",
+          "node_type": "PerformanceMetric",
+          "node_name": "Evaporation recoil force",
+          "description": "",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "particle surface area",
+          "internal_id": "particle surface area",
+          "display_label": "particle surface area",
+          "node_type": "Variable",
+          "node_name": "particle surface area",
+          "description": "SPH particle surface area",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "surface normal",
+          "internal_id": "surface normal",
+          "display_label": "surface normal",
+          "node_type": "Variable",
+          "node_name": "surface normal",
+          "description": "Particle outward normal",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_03_eq_001",
+          "target": "particle surface area",
+          "relation": "has_input",
+          "evidence": "Ai is the surface area of particle i.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        },
+        {
+          "source": "paper_03_eq_001",
+          "target": "surface normal",
+          "relation": "has_input",
+          "evidence": "ni is the surface normal.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        },
+        {
+          "source": "paper_03_eq_001",
+          "target": "Evaporation recoil force",
+          "relation": "has_output",
+          "evidence": "The force is included in the momentum equation of particle i.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "ambient pressure",
+      "internal_id": "ambient pressure",
+      "display_label": "ambient pressure",
+      "node_type": "BoundaryCondition",
+      "node_name": "ambient pressure",
+      "description": "Surrounding pressure",
+      "paper_id": "paper_03",
+      "paper_ids": [
+        "paper_03"
+      ],
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.305458968283755,
+      "rank": 4,
+      "neighbors": [],
+      "edges": []
+    },
+    {
+      "node_id": "Evaporation recoil force",
+      "internal_id": "Evaporation recoil force",
+      "display_label": "Evaporation recoil force",
+      "node_type": "PerformanceMetric",
+      "node_name": "Evaporation recoil force",
+      "description": "",
+      "paper_id": "paper_03",
+      "paper_ids": [
+        "paper_03"
+      ],
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.2068671777650793,
+      "rank": 5,
+      "neighbors": [
+        {
+          "node_id": "paper_03_eq_001",
+          "internal_id": "paper_03_eq_001",
+          "display_label": "Evaporation recoil force",
+          "node_type": "Model",
+          "node_name": "Evaporation recoil force",
+          "description": "SPH surface-force contribution",
+          "paper_id": "paper_03",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "equation": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+          "inputs": [
+            "surface temperature",
+            "particle surface area",
+            "surface normal"
+          ],
+          "outputs": [
+            "Evaporation recoil force"
+          ],
+          "assumptions": [
+            "surface particle exposed to evaporation"
+          ],
+          "phenomena": [
+            "recoil pressure",
+            "keyhole formation"
+          ],
+          "evidence": [
+            "An additional force per unit mass associated with recoil pressure is included in the momentum equation."
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_03_eq_001",
+          "target": "Evaporation recoil force",
+          "relation": "has_output",
+          "evidence": "The force is included in the momentum equation of particle i.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_03"
+          ],
+          "pages": [
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraph": {
+    "nodes": [
+      {
+        "node_id": "Evaporation recoil force",
+        "internal_id": "Evaporation recoil force",
+        "display_label": "Evaporation recoil force",
+        "node_type": "PerformanceMetric",
+        "node_name": "Evaporation recoil force",
+        "description": "",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "ambient pressure",
+        "internal_id": "ambient pressure",
+        "display_label": "ambient pressure",
+        "node_type": "BoundaryCondition",
+        "node_name": "ambient pressure",
+        "description": "Surrounding pressure",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "boiling temperature",
+        "internal_id": "boiling temperature",
+        "display_label": "boiling temperature",
+        "node_type": "MaterialProperty",
+        "node_name": "boiling temperature",
+        "description": "Material boiling temperature",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "keyhole formation",
+        "internal_id": "keyhole formation",
+        "display_label": "keyhole formation",
+        "node_type": "Phenomenon",
+        "node_name": "keyhole formation",
+        "description": "Deep vapor depression generation",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "paper_03_eq_001",
+        "internal_id": "paper_03_eq_001",
+        "display_label": "Evaporation recoil force",
+        "node_type": "Model",
+        "node_name": "Evaporation recoil force",
+        "description": "SPH surface-force contribution",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "equation": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+        "inputs": [
+          "surface temperature",
+          "particle surface area",
+          "surface normal"
+        ],
+        "outputs": [
+          "Evaporation recoil force"
+        ],
+        "assumptions": [
+          "surface particle exposed to evaporation"
+        ],
+        "phenomena": [
+          "recoil pressure",
+          "keyhole formation"
+        ],
+        "evidence": [
+          "An additional force per unit mass associated with recoil pressure is included in the momentum equation."
+        ]
+      },
+      {
+        "node_id": "paper_03_eq_002",
+        "internal_id": "paper_03_eq_002",
+        "display_label": "Temperature-dependent recoil pressure",
+        "node_type": "Equation",
+        "node_name": "Temperature-dependent recoil pressure",
+        "description": "Evaporation pressure relation",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+        "inputs": [
+          "surface temperature",
+          "boiling temperature",
+          "enthalpy of evaporation",
+          "ambient pressure"
+        ],
+        "outputs": [
+          "recoil pressure"
+        ],
+        "assumptions": [],
+        "phenomena": [
+          "metal evaporation",
+          "recoil pressure"
+        ],
+        "evidence": [
+          "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+        ]
+      },
+      {
+        "node_id": "particle surface area",
+        "internal_id": "particle surface area",
+        "display_label": "particle surface area",
+        "node_type": "Variable",
+        "node_name": "particle surface area",
+        "description": "SPH particle surface area",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "recoil pressure",
+        "internal_id": "recoil pressure",
+        "display_label": "recoil pressure",
+        "node_type": "Phenomenon",
+        "node_name": "recoil pressure",
+        "description": "Vapor-induced pressure on melt surface",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "surface normal",
+        "internal_id": "surface normal",
+        "display_label": "surface normal",
+        "node_type": "Variable",
+        "node_name": "surface normal",
+        "description": "Particle outward normal",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "surface temperature",
+        "internal_id": "surface temperature",
+        "display_label": "surface temperature",
+        "node_type": "Variable",
+        "node_name": "surface temperature",
+        "description": "Temperature T at a free-surface particle",
+        "paper_id": "paper_03",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      }
+    ],
+    "edges": [
+      {
+        "source": "paper_03_eq_002",
+        "target": "recoil pressure",
+        "relation": "has_output",
+        "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      },
+      {
+        "source": "recoil pressure",
+        "target": "keyhole formation",
+        "relation": "influences_positive",
+        "evidence": "Recoil pressure induced by evaporation is the main mechanism of keyhole generation.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      },
+      {
+        "source": "paper_03_eq_002",
+        "target": "surface temperature",
+        "relation": "has_input",
+        "evidence": "The recoil pressure is calculated as a function of T.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      },
+      {
+        "source": "paper_03_eq_002",
+        "target": "boiling temperature",
+        "relation": "has_input",
+        "evidence": "Tv is the boiling temperature.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      },
+      {
+        "source": "paper_03_eq_001",
+        "target": "particle surface area",
+        "relation": "has_input",
+        "evidence": "Ai is the surface area of particle i.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      },
+      {
+        "source": "paper_03_eq_001",
+        "target": "surface normal",
+        "relation": "has_input",
+        "evidence": "ni is the surface normal.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      },
+      {
+        "source": "paper_03_eq_001",
+        "target": "Evaporation recoil force",
+        "relation": "has_output",
+        "evidence": "The force is included in the momentum equation of particle i.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_03"
+        ],
+        "pages": [
+          3
+        ]
+      }
+    ]
+  }
+}

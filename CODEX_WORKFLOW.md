@@ -237,4 +237,28 @@ python -m src.graph_retrieval --query "How is recoil pressure modeled?" --top-k 
 
 That command searches the synthesized flat MKG, enriches equation/model nodes from `outputs/codex_synthesized/synthesized_mkg.json`, expands the top matches by one hop, and writes retrieval artifacts under `outputs/retrieval/`.
 
-This retrieval step is additive only. It does not replace extraction, verification, synthesis, or graph generation, and it is not the future answer-generation layer yet.
+This retrieval step is additive only. It does not replace extraction, verification, synthesis, or graph generation.
+
+## Additive grounded-answer layer
+
+After retrieval, the repository also supports a deterministic grounded scientific answer layer:
+
+```powershell
+python -c "from src.graph_retrieval import retrieve_graph_matches; from src.grounded_answer import generate_and_write_grounded_answer; result = retrieve_graph_matches('How is recoil pressure modeled?', top_k=5); answer, path = generate_and_write_grounded_answer(result); print(path)"
+```
+
+This layer:
+
+- consumes the existing retrieval result only
+- uses only retrieved equation/model nodes, retrieved metadata, and retrieved edges
+- requires actual stored equation text or LaTeX for cited equations/models
+- validates node IDs, cited equations, supporting edges, provenance, and confidence
+- writes answer artifacts under `outputs/answers/`
+- returns an explicit insufficient-evidence answer when support is weak or empty
+
+The future no-API Answer Agent should be a post-retrieval consumer that emits the same schema defined by:
+
+- `prompts/answer_agent.md`
+- `schemas/answer.schema.json`
+
+It should not change the existing extraction, verification, analysis, synthesis, graph-generation, or retrieval contracts.

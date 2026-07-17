@@ -72,7 +72,14 @@ python -m src.graph_retrieval --query "How is recoil pressure modeled?" --top-k 
 
 Retrieval reads the existing flat graph artifacts in `outputs/codex_synthesized/graphs/`, enriches equation/model nodes from `outputs/codex_synthesized/synthesized_mkg.json`, and writes JSON plus an optional interactive HTML subgraph under `outputs/retrieval/`.
 
-This is intentionally a retrieval-only stage. LLM answer generation, agent-based query analysis, equation-centered chunking, uploaded-paper ingestion from the interface, and any production web server are still future work.
+This retrieval stage now also has a deterministic grounded-answer layer. Retrieval still does not change ranking, graph generation, extraction, verification, or synthesis. The grounded-answer step works only from the retrieved nodes, retrieved edges, and retrieved metadata already present in the retrieval result, and it writes answer artifacts under `outputs/answers/`.
+
+The deterministic fallback is deliberately compatible with a future no-API Answer Agent contract defined in:
+
+- `prompts/answer_agent.md`
+- `schemas/answer.schema.json`
+
+If retrieval support is weak or empty, the answer layer returns an explicit insufficient-evidence result instead of guessing.
 
 ## Local UI
 
@@ -82,7 +89,16 @@ After installing dependencies, launch the local retrieval interface with:
 .\.venv\Scripts\streamlit.exe run app\streamlit_app.py
 ```
 
-This Streamlit app is a local graph-retrieval interface over the existing synthesized MKG. It is not yet full Graph RAG because it does not add answer generation or new agent reasoning.
+This Streamlit app is a local graph-retrieval interface over the existing synthesized MKG. It now adds a grounded scientific answer section before Ranked Matches, while keeping the existing retrieval ranking, saved outputs, interactive graph, and raw retrieval JSON unchanged.
+
+For every query, the app now:
+
+- writes retrieval artifacts under `outputs/retrieval/`
+- writes grounded-answer artifacts under `outputs/answers/`
+- validates that cited node IDs, equations, edges, provenance, and confidence remain grounded in the retrieval result
+- falls back to an explicit insufficient-evidence answer when retrieved support is too weak
+
+Confidence in the answer layer is retrieval-support confidence only. It is not a claim of scientific truth.
 
 If older Codex artifacts were generated before the `equation_name` / `node_name`
 schema update, migrate them in place before validating or regenerating graphs:
