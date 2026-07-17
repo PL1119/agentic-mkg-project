@@ -1,0 +1,12 @@
+{
+  "workflow_version": "2A",
+  "source_cache": "outputs/texts/papers_text_and_images.json",
+  "diagnostics_file": "outputs/math_chunks/diagnostics.json",
+  "artifacts": [
+    "outputs/math_chunks/paper_01_chunks.json",
+    "outputs/math_chunks/paper_02_chunks.json",
+    "outputs/math_chunks/paper_03_chunks.json",
+    "outputs/math_chunks/paper_04_chunks.json",
+    "outputs/math_chunks/paper_05_chunks.json"
+  ]
+}

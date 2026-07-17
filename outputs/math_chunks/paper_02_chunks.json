@@ -1,0 +1,87 @@
+{
+  "paper_id": "paper_02",
+  "file_name": "paper_02_analytical_molten_pool.pdf",
+  "chunk_count": 5,
+  "chunks": [
+    {
+      "chunk_id": "paper_02_p002_algorithm_update_rule_ed2473118d",
+      "paper_id": "paper_02",
+      "page": 2,
+      "section_id": "",
+      "section_name": "",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "anchor_type": "algorithm_update_rule",
+      "equation_text": "",
+      "context": "used in the simulations. Although iteration-based numerical methods can save the cost of experimental equipment, the computational cost of these methods is still too high to be",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_02/page_002.png"
+      }
+    },
+    {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "Ae = 0.70",
+      "context": "regime and keyhole melting regime [20]. It can be expressed as: Ae = 0.70",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_02/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_02_p006_displayed_equation_48181a6f7e",
+      "paper_id": "paper_02",
+      "page": 6,
+      "section_id": "",
+      "section_name": "",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).",
+      "context": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_02/page_006.png"
+      }
+    },
+    {
+      "chunk_id": "paper_02_p009_displayed_equation_9bd7613655",
+      "paper_id": "paper_02",
+      "page": 9,
+      "section_id": "",
+      "section_name": "",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "keyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 2014, 214, 2915-2925.",
+      "context": "keyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 2014, 214, 2915-2925.",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_02/page_009.png"
+      }
+    },
+    {
+      "chunk_id": "paper_02_p009_displayed_equation_348a1490ac",
+      "paper_id": "paper_02",
+      "page": 9,
+      "section_id": "",
+      "section_name": "",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "Tang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39-48.",
+      "context": "Tang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39-48.",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_02/page_009.png"
+      }
+    }
+  ]
+}

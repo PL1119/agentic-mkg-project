@@ -1,0 +1,438 @@
+{
+  "papers_processed": 5,
+  "pages_processed": 152,
+  "pages_skipped": [
+    {
+      "paper_id": "paper_01",
+      "page": 1
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 2
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 3
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 5
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 6
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 7
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 8
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 9
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 10
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 17
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 18
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 25
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 26
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 27
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 29
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 31
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 32
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 33
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 35
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 36
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 37
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 38
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 39
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 40
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 41
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 42
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 43
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 44
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 48
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 50
+    },
+    {
+      "paper_id": "paper_01",
+      "page": 51
+    },
+    {
+      "paper_id": "paper_02",
+      "page": 1
+    },
+    {
+      "paper_id": "paper_02",
+      "page": 4
+    },
+    {
+      "paper_id": "paper_02",
+      "page": 5
+    },
+    {
+      "paper_id": "paper_02",
+      "page": 7
+    },
+    {
+      "paper_id": "paper_02",
+      "page": 8
+    },
+    {
+      "paper_id": "paper_02",
+      "page": 10
+    },
+    {
+      "paper_id": "paper_03",
+      "page": 1
+    },
+    {
+      "paper_id": "paper_03",
+      "page": 7
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 1
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 2
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 4
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 5
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 6
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 7
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 8
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 10
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 11
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 12
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 13
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 14
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 15
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 16
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 17
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 18
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 19
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 20
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 21
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 22
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 23
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 24
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 25
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 26
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 27
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 28
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 29
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 30
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 31
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 32
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 33
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 34
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 35
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 36
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 38
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 40
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 41
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 43
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 45
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 46
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 47
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 54
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 56
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 57
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 58
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 59
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 60
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 61
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 62
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 63
+    },
+    {
+      "paper_id": "paper_04",
+      "page": 64
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 3
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 4
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 5
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 7
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 9
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 10
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 11
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 12
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 13
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 14
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 15
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 16
+    },
+    {
+      "paper_id": "paper_05",
+      "page": 17
+    }
+  ],
+  "chunk_count": 82,
+  "anchor_type_counts": {
+    "displayed_equation": 66,
+    "algorithm_update_rule": 2,
+    "scientific_relationship": 4,
+    "optimization_objective": 9,
+    "boundary_condition_block": 1
+  },
+  "average_chunk_size": 89.88,
+  "compression_ratio": 0.013,
+  "chunks_with_variable_definitions": 14,
+  "duplicate_chunks": [],
+  "near_duplicate_chunk_pairs": 0,
+  "paper_chunk_distribution": {
+    "paper_01": 25,
+    "paper_02": 5,
+    "paper_03": 22,
+    "paper_04": 17,
+    "paper_05": 13
+  }
+}

@@ -27,6 +27,7 @@ CODEX_VERIFIED_DIR = OUTPUTS_DIR / "codex_verified"
 CODEX_ANALYSIS_DIR = OUTPUTS_DIR / "codex_analysis"
 CODEX_SYNTHESIZED_DIR = OUTPUTS_DIR / "codex_synthesized"
 CODEX_GRAPH_DIR = CODEX_SYNTHESIZED_DIR / "graphs"
+MATH_CHUNK_DIR = OUTPUTS_DIR / "math_chunks"
 GRAPH_DIR = CODEX_GRAPH_DIR
 
 for folder in [
@@ -45,6 +46,7 @@ for folder in [
     CODEX_ANALYSIS_DIR,
     CODEX_SYNTHESIZED_DIR,
     CODEX_GRAPH_DIR,
+    MATH_CHUNK_DIR,
 ]:
     folder.mkdir(parents=True, exist_ok=True)
 

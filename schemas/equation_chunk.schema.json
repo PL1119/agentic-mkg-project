@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "required": ["paper_id", "file_name", "chunk_count", "chunks"],
+  "properties": {
+    "paper_id": { "type": "string", "minLength": 1 },
+    "file_name": { "type": "string", "minLength": 1 },
+    "chunk_count": { "type": "integer", "minimum": 0 },
+    "chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "paper_id",
+          "page",
+          "section_id",
+          "section_name",
+          "source_file",
+          "anchor_type",
+          "equation_text",
+          "context",
+          "variable_definitions",
+          "provenance"
+        ],
+        "properties": {
+          "chunk_id": { "type": "string", "minLength": 1 },
+          "paper_id": { "type": "string", "minLength": 1 },
+          "page": { "type": "integer", "minimum": 1 },
+          "section_id": { "type": "string" },
+          "section_name": { "type": "string" },
+          "source_file": { "type": "string", "minLength": 1 },
+          "anchor_type": {
+            "type": "string",
+            "enum": [
+              "displayed_equation",
+              "inline_equation",
+              "variable_definition_block",
+              "assumption_block",
+              "boundary_condition_block",
+              "optimization_objective",
+              "algorithm_update_rule",
+              "scientific_relationship"
+            ]
+          },
+          "equation_text": { "type": "string" },
+          "context": { "type": "string", "minLength": 1 },
+          "variable_definitions": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "provenance": {
+            "type": "object",
+            "required": ["text_source", "page_image_path"],
+            "properties": {
+              "text_source": { "type": "string", "minLength": 1 },
+              "page_image_path": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

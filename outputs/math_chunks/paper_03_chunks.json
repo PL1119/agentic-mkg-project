@@ -1,0 +1,373 @@
+{
+  "paper_id": "paper_03",
+  "file_name": "paper_03_melt_pool_geometry_sph.pdf",
+  "chunk_count": 22,
+  "chunks": [
+    {
+      "chunk_id": "paper_03_p002_displayed_equation_eb709dd9f0",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "\u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v",
+      "context": "mass, momentum, and energy conservation laws given by: \u02d9\u03c1 = \u2212\u03c1\u2207\u00b7 v",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_002.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p002_displayed_equation_a9b346c088",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b",
+      "context": "\u03c1 \u02d9v = \u2212\u2207pI + \u00b5\u22072v + \u03c1g + b",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_002.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p002_displayed_equation_b2219d9f4c",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql",
+      "context": "\u03c1 cp \u02d9T = \u03c4 : \u2207v + \u2207\u00b7 (k\u2207T) + Ql",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_002.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p002_displayed_equation_7b5071eb33",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "p = c2",
+      "context": "law, similar to [18, 22]. Also, a simpli\ufb01ed equation of state as: p = c2",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_002.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_c018c494d2",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "\u2207Wij V j +",
+      "context": "\u2207Wij V j + (6)",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_b9e5d3ee0b",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "\u03c0ij\u2207Wij Vj + g + 1",
+      "context": "\u03c0ij\u2207Wij Vj + g + 1",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_a2c993937a",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "\u03c0ij vji \u00b7 \u2207Wij +",
+      "context": "\u03c0ij vji \u00b7 \u2207Wij + (7)",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_352d2bdaf6",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD being the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,",
+      "context": "|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD being the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation, \u0393i = ,",
+      "variable_definitions": [
+        "in which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD being the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,"
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing parameter for the \u03b4-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "context": "SPH free surface problems, and \u03b4 = 0.0001 a smoothing parameter for the \u03b4-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "variable_definitions": [
+        "The SPH kernel W is considered to be a Wendland quintic kernel [23] with"
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "context": "with a smoothing length of h = 1.2dx for the SPH kernel in all simulations. Due to numerical stability reasons, h has a larger",
+      "variable_definitions": [
+        "with a smoothing length of h = 1.2dx for the SPH kernel in all"
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_99a36d4e27",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "cases consider a laser power of P = 200 W with a scan speed of v = 1.5 m/s.",
+      "context": "cases consider a laser power of P = 200 W with a scan speed of v = 1.5 m/s.",
+      "variable_definitions": [
+        "cases consider a laser power of P = 200 W with a scan speed"
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_003.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_31fa3f5136",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "Ts < T \u2264Tl",
+      "context": "Ts < T \u2264Tl",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_95c375a2bf",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "400 < T \u22641000",
+      "context": "400 < T \u22641000",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_bcdda289a6",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "1000 < T \u2264Ts",
+      "context": "1000 < T \u2264Ts",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_570eeb1da5",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the in\ufb02uence of laser power P and",
+      "context": "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the in\ufb02uence of laser power P and",
+      "variable_definitions": [
+        "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the in\ufb02uence of laser power P and"
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_cd99f6c45b",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially",
+      "context": "ranging from 50 to 250 W at a \ufb01xed v = 1.5 m/s were initially",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_401371582b",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig.",
+      "context": "from 1 to 3 m/s at a \ufb01xed P = 150 W. Results are given in Fig.",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p004_displayed_equation_5ce1af1c00",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "context": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_004.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p005_displayed_equation_a404712e1f",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "temperature contours at t = 0.13 ms. The distribution of these",
+      "context": "temperature contours at t = 0.13 ms. The distribution of these",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_005.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p005_displayed_equation_c840e68324",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "with their experimental \ufb01ndings. In the case of P = 150 W and v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "context": "with their experimental \ufb01ndings. In the case of P = 150 W and v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "variable_definitions": [
+        "with their experimental \ufb01ndings."
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_005.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p006_displayed_equation_3e6cd73107",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "context": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "variable_definitions": [
+        "5 which corresponds to LED = 50 J/m."
+      ],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_006.png"
+      }
+    },
+    {
+      "chunk_id": "paper_03_p006_displayed_equation_3f2d449343",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_results",
+      "section_name": "3. Results and discussion",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "anchor_type": "displayed_equation",
+      "equation_text": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "context": "wf (\u03b5) = \u2212614.2 \u03b5\u22120.231 + 331.5",
+      "variable_definitions": [],
+      "provenance": {
+        "text_source": "outputs/texts/papers_text_and_images.json",
+        "page_image_path": "outputs/page_images/paper_03/page_006.png"
+      }
+    }
+  ]
+}

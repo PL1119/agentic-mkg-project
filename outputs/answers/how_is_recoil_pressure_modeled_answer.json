@@ -1,5 +1,5 @@
 {
-  "query": "How is recoil pressure modeled?",
+  "query": "how is recoil pressure modeled",
   "answer_status": "grounded",
   "direct_answer": "paper_03_eq_002 (Temperature-dependent recoil pressure) outputs recoil pressure from retrieved inputs surface temperature, boiling temperature, enthalpy of evaporation, ambient pressure, supported by retrieved graph facts paper_03_eq_002 has_input surface temperature; paper_03_eq_002 has_input boiling temperature. paper_03_eq_001 (Evaporation recoil force) outputs Evaporation recoil force from retrieved inputs surface temperature, particle surface area, surface normal, supported by retrieved graph facts paper_03_eq_001 has_input particle surface area; paper_03_eq_001 has_input surface normal, under retrieved assumptions surface particle exposed to evaporation.",
   "relevant_equations": [
