@@ -1,0 +1,641 @@
+{
+  "paper_id": "paper_03",
+  "markdown": "Rule-based fallback extraction for paper_03 in math mode.",
+  "sections": [
+    {
+      "id": "paper_03_section_model",
+      "name": "2. Numerical method",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_03_section_results",
+      "name": "3. Results and discussion",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_03_eq_001",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "latex": "p = c2",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "law, similar to [18, 22]. Also, a simpliﬁed equation of state as: p = c2 [page=2; chunk_id=paper_03_p002_displayed_equation_7b5071eb33; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]"
+    },
+    {
+      "id": "paper_03_eq_002",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "latex": "ρ ˙v = −∇pI + µ∇2v + ρg + b",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2; chunk_id=paper_03_p002_displayed_equation_a9b346c088; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]"
+    },
+    {
+      "id": "paper_03_eq_003",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "latex": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2; chunk_id=paper_03_p002_displayed_equation_b2219d9f4c; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]"
+    },
+    {
+      "id": "paper_03_eq_004",
+      "page": 2,
+      "section_id": "paper_03_section_model",
+      "latex": "˙ρ = −ρ∇· v",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "mass, momentum, and energy conservation laws given by: ˙ρ = −ρ∇· v [page=2; chunk_id=paper_03_p002_displayed_equation_eb709dd9f0; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]"
+    },
+    {
+      "id": "paper_03_eq_005",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all simulations. Due to numerical stability reasons, h has a larger [page=3; chunk_id=paper_03_p003_displayed_equation_035e8afa76; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_006",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "SPH free surface problems, and δ = 0.0001 a smoothing parameter for the δ-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [
+        {
+          "symbol": "W",
+          "meaning": "considered to be a Wendland quintic kernel [23] with",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing parameter for the δ-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with [page=3; chunk_id=paper_03_p003_displayed_equation_2b62e107e5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_007",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "|ri −r j|2 + η2 · ∇Wij in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD being the dimension factor and •ij = •i −• j for abbreviation,",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "|ri −r j|2 + η2 · ∇Wij in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD being the dimension factor and •ij = •i −• j for abbreviation, Γi = , [page=3; chunk_id=paper_03_p003_displayed_equation_352d2bdaf6; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_008",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "cases consider a laser power of P = 200 W with a scan speed of v = 1.5 m/s.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed of v = 1.5 m/s. [page=3; chunk_id=paper_03_p003_displayed_equation_99a36d4e27; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_009",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "πij vji · ∇Wij +",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "πij vji · ∇Wij + (7) [page=3; chunk_id=paper_03_p003_displayed_equation_a2c993937a; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_010",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "πij∇Wij Vj + g + 1",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "πij∇Wij Vj + g + 1 [page=3; chunk_id=paper_03_p003_displayed_equation_b9e5d3ee0b; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_011",
+      "page": 3,
+      "section_id": "paper_03_section_results",
+      "latex": "∇Wij V j +",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "∇Wij V j + (6) [page=3; chunk_id=paper_03_p003_displayed_equation_c018c494d2; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]"
+    },
+    {
+      "id": "paper_03_eq_012",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "Ts < T ≤Tl",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Ts < T ≤Tl [page=4; chunk_id=paper_03_p004_displayed_equation_31fa3f5136; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_013",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4; chunk_id=paper_03_p004_displayed_equation_401371582b; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_014",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the inﬂuence of laser power P and",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [
+        {
+          "symbol": "to",
+          "meaning": "the inﬂuence of laser power P and",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [
+        "laser power",
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the inﬂuence of laser power P and [page=4; chunk_id=paper_03_p004_displayed_equation_570eeb1da5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_015",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4; chunk_id=paper_03_p004_displayed_equation_5ce1af1c00; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_016",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "400 < T ≤1000",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "400 < T ≤1000 [page=4; chunk_id=paper_03_p004_displayed_equation_95c375a2bf; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_017",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "1000 < T ≤Ts",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "1000 < T ≤Ts [page=4; chunk_id=paper_03_p004_displayed_equation_bcdda289a6; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_018",
+      "page": 4,
+      "section_id": "paper_03_section_results",
+      "latex": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4; chunk_id=paper_03_p004_displayed_equation_cd99f6c45b; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]"
+    },
+    {
+      "id": "paper_03_eq_019",
+      "page": 5,
+      "section_id": "paper_03_section_results",
+      "latex": "temperature contours at t = 0.13 ms. The distribution of these",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "temperature"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these [page=5; chunk_id=paper_03_p005_displayed_equation_a404712e1f; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_005.png]"
+    },
+    {
+      "id": "paper_03_eq_020",
+      "page": 5,
+      "section_id": "paper_03_section_results",
+      "latex": "with their experimental ﬁndings. In the case of P = 150 W and v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "melt pool width",
+      "variables": [],
+      "inputs": [],
+      "outputs": [
+        "melt pool width"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "melt pool"
+      ],
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and v = 1 m/s, the melt pool width calculated and measured by [34] [page=5; chunk_id=paper_03_p005_displayed_equation_c840e68324; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_005.png]"
+    },
+    {
+      "id": "paper_03_eq_021",
+      "page": 6,
+      "section_id": "paper_03_section_results",
+      "latex": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6; chunk_id=paper_03_p006_displayed_equation_3e6cd73107; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_006.png]"
+    },
+    {
+      "id": "paper_03_eq_022",
+      "page": 6,
+      "section_id": "paper_03_section_results",
+      "latex": "wf (ε) = −614.2 ε−0.231 + 331.5",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6; chunk_id=paper_03_p006_displayed_equation_3f2d449343; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_006.png]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_03_eq_001",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "p = c2 [page=2; chunk_id=paper_03_p002_displayed_equation_7b5071eb33; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "name": "paper_03_eq_002",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2; chunk_id=paper_03_p002_displayed_equation_a9b346c088; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "name": "paper_03_eq_003",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2; chunk_id=paper_03_p002_displayed_equation_b2219d9f4c; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "name": "paper_03_eq_004",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "˙ρ = −ρ∇· v [page=2; chunk_id=paper_03_p002_displayed_equation_eb709dd9f0; section_id=paper_03_section_model; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_002.png]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "name": "paper_03_eq_005",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3; chunk_id=paper_03_p003_displayed_equation_035e8afa76; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_006",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "SPH free surface problems, and δ = 0.0001 a smoothing parameter for the δ-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] wit [page=3; chunk_id=paper_03_p003_displayed_equation_2b62e107e5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "considered_to_be_a_wendland_quintic_kernel_23_with",
+      "node_name": "considered to be a Wendland quintic kernel [23] with",
+      "type": "Variable",
+      "description": "W: considered to be a Wendland quintic kernel [23] with [page=3; chunk_id=paper_03_p003_displayed_equation_2b62e107e5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_007",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "|ri −r j|2 + η2 · ∇Wij in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD being the dimension factor and •ij = •i −• j for abbreviation, [page=3; chunk_id=paper_03_p003_displayed_equation_352d2bdaf6; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_008",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "cases consider a laser power of P = 200 W with a scan speed of v = 1.5 m/s. [page=3; chunk_id=paper_03_p003_displayed_equation_99a36d4e27; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_009",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "πij vji · ∇Wij + [page=3; chunk_id=paper_03_p003_displayed_equation_a2c993937a; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_010",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "πij∇Wij Vj + g + 1 [page=3; chunk_id=paper_03_p003_displayed_equation_b9e5d3ee0b; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_011",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "∇Wij V j + [page=3; chunk_id=paper_03_p003_displayed_equation_c018c494d2; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_012",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Ts < T ≤Tl [page=4; chunk_id=paper_03_p004_displayed_equation_31fa3f5136; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_013",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4; chunk_id=paper_03_p004_displayed_equation_401371582b; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_014",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the inﬂuence of laser power P and [page=4; chunk_id=paper_03_p004_displayed_equation_570eeb1da5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "the_in_uence_of_laser_power_p_and",
+      "node_name": "the inﬂuence of laser power P and",
+      "type": "Variable",
+      "description": "to: the inﬂuence of laser power P and [page=4; chunk_id=paper_03_p004_displayed_equation_570eeb1da5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_015",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4; chunk_id=paper_03_p004_displayed_equation_5ce1af1c00; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_016",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "400 < T ≤1000 [page=4; chunk_id=paper_03_p004_displayed_equation_95c375a2bf; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_017",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "1000 < T ≤Ts [page=4; chunk_id=paper_03_p004_displayed_equation_bcdda289a6; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_018",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4; chunk_id=paper_03_p004_displayed_equation_cd99f6c45b; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_019",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "temperature contours at t = 0.13 ms. The distribution of these [page=5; chunk_id=paper_03_p005_displayed_equation_a404712e1f; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_005.png]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_020",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "with their experimental ﬁndings. In the case of P = 150 W and v = 1 m/s, the melt pool width calculated and measured by [34] [page=5; chunk_id=paper_03_p005_displayed_equation_c840e68324; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_005.png]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "melt_pool_width",
+      "node_name": "melt pool width",
+      "type": "PerformanceMetric",
+      "description": "Output inferred from unit [page=5; chunk_id=paper_03_p005_displayed_equation_c840e68324; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_005.png]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_021",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6; chunk_id=paper_03_p006_displayed_equation_3e6cd73107; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_006.png]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "name": "paper_03_eq_022",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6; chunk_id=paper_03_p006_displayed_equation_3f2d449343; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_006.png]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_results"
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "considered_to_be_a_wendland_quintic_kernel_23_with",
+      "target_type": "Variable",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing parameter for the δ-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with [page=3; chunk_id=paper_03_p003_displayed_equation_2b62e107e5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_003.png]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "the_in_uence_of_laser_power_p_and",
+      "target_type": "Variable",
+      "evidence": "Linear density energy (LED = P/v) is considered as a synthetic parameter to represent the inﬂuence of laser power P and [page=4; chunk_id=paper_03_p004_displayed_equation_570eeb1da5; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_004.png]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_results"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and v = 1 m/s, the melt pool width calculated and measured by [34] [page=5; chunk_id=paper_03_p005_displayed_equation_c840e68324; section_id=paper_03_section_results; source_file=paper_03_melt_pool_geometry_sph.pdf; image_path=outputs/page_images/paper_03/page_005.png]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_results"
+    }
+  ]
+}

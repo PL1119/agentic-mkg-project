@@ -1,0 +1,731 @@
+{
+  "paper_id": "paper_04",
+  "markdown": "Rule-based fallback extraction for paper_04 in page mode.",
+  "sections": [
+    {
+      "id": "paper_04_section_page_001",
+      "name": "Page 1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_04_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_04_section_page_003",
+      "name": "Page 3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_04_section_page_004",
+      "name": "Page 4",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "paper_04_section_page_005",
+      "name": "Page 5",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "paper_04_section_page_006",
+      "name": "Page 6",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_04_section_page_007",
+      "name": "Page 7",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "paper_04_section_page_008",
+      "name": "Page 8",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "paper_04_section_page_009",
+      "name": "Page 9",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "paper_04_section_page_010",
+      "name": "Page 10",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "paper_04_section_page_011",
+      "name": "Page 11",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "paper_04_section_page_012",
+      "name": "Page 12",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "paper_04_section_page_013",
+      "name": "Page 13",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "paper_04_section_page_014",
+      "name": "Page 14",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "paper_04_section_page_015",
+      "name": "Page 15",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "paper_04_section_page_016",
+      "name": "Page 16",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "id": "paper_04_section_page_017",
+      "name": "Page 17",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "id": "paper_04_section_page_018",
+      "name": "Page 18",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_04_section_page_019",
+      "name": "Page 19",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "id": "paper_04_section_page_020",
+      "name": "Page 20",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "id": "paper_04_section_page_021",
+      "name": "Page 21",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "id": "paper_04_section_page_022",
+      "name": "Page 22",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "id": "paper_04_section_page_023",
+      "name": "Page 23",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "id": "paper_04_section_page_024",
+      "name": "Page 24",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "id": "paper_04_section_page_025",
+      "name": "Page 25",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "id": "paper_04_section_page_026",
+      "name": "Page 26",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "id": "paper_04_section_page_027",
+      "name": "Page 27",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "id": "paper_04_section_page_028",
+      "name": "Page 28",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "paper_04_section_page_029",
+      "name": "Page 29",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "id": "paper_04_section_page_030",
+      "name": "Page 30",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "paper_04_section_page_031",
+      "name": "Page 31",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "paper_04_section_page_032",
+      "name": "Page 32",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "paper_04_section_page_033",
+      "name": "Page 33",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "paper_04_section_page_034",
+      "name": "Page 34",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "paper_04_section_page_035",
+      "name": "Page 35",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "paper_04_section_page_036",
+      "name": "Page 36",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "paper_04_section_page_037",
+      "name": "Page 37",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "paper_04_section_page_038",
+      "name": "Page 38",
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "paper_04_section_page_039",
+      "name": "Page 39",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "paper_04_section_page_040",
+      "name": "Page 40",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "id": "paper_04_section_page_041",
+      "name": "Page 41",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "id": "paper_04_section_page_042",
+      "name": "Page 42",
+      "pages": [
+        42
+      ]
+    },
+    {
+      "id": "paper_04_section_page_043",
+      "name": "Page 43",
+      "pages": [
+        43
+      ]
+    },
+    {
+      "id": "paper_04_section_page_044",
+      "name": "Page 44",
+      "pages": [
+        44
+      ]
+    },
+    {
+      "id": "paper_04_section_page_045",
+      "name": "Page 45",
+      "pages": [
+        45
+      ]
+    },
+    {
+      "id": "paper_04_section_page_046",
+      "name": "Page 46",
+      "pages": [
+        46
+      ]
+    },
+    {
+      "id": "paper_04_section_page_047",
+      "name": "Page 47",
+      "pages": [
+        47
+      ]
+    },
+    {
+      "id": "paper_04_section_page_048",
+      "name": "Page 48",
+      "pages": [
+        48
+      ]
+    },
+    {
+      "id": "paper_04_section_page_049",
+      "name": "Page 49",
+      "pages": [
+        49
+      ]
+    },
+    {
+      "id": "paper_04_section_page_050",
+      "name": "Page 50",
+      "pages": [
+        50
+      ]
+    },
+    {
+      "id": "paper_04_section_page_051",
+      "name": "Page 51",
+      "pages": [
+        51
+      ]
+    },
+    {
+      "id": "paper_04_section_page_052",
+      "name": "Page 52",
+      "pages": [
+        52
+      ]
+    },
+    {
+      "id": "paper_04_section_page_053",
+      "name": "Page 53",
+      "pages": [
+        53
+      ]
+    },
+    {
+      "id": "paper_04_section_page_054",
+      "name": "Page 54",
+      "pages": [
+        54
+      ]
+    },
+    {
+      "id": "paper_04_section_page_055",
+      "name": "Page 55",
+      "pages": [
+        55
+      ]
+    },
+    {
+      "id": "paper_04_section_page_056",
+      "name": "Page 56",
+      "pages": [
+        56
+      ]
+    },
+    {
+      "id": "paper_04_section_page_057",
+      "name": "Page 57",
+      "pages": [
+        57
+      ]
+    },
+    {
+      "id": "paper_04_section_page_058",
+      "name": "Page 58",
+      "pages": [
+        58
+      ]
+    },
+    {
+      "id": "paper_04_section_page_059",
+      "name": "Page 59",
+      "pages": [
+        59
+      ]
+    },
+    {
+      "id": "paper_04_section_page_060",
+      "name": "Page 60",
+      "pages": [
+        60
+      ]
+    },
+    {
+      "id": "paper_04_section_page_061",
+      "name": "Page 61",
+      "pages": [
+        61
+      ]
+    },
+    {
+      "id": "paper_04_section_page_062",
+      "name": "Page 62",
+      "pages": [
+        62
+      ]
+    },
+    {
+      "id": "paper_04_section_page_063",
+      "name": "Page 63",
+      "pages": [
+        63
+      ]
+    },
+    {
+      "id": "paper_04_section_page_064",
+      "name": "Page 64",
+      "pages": [
+        64
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_04_eq_001",
+      "page": 45,
+      "section_id": "paper_04_section_page_045",
+      "latex": "layer considering the solideliquid phase change. In Eq. (15),",
+      "equation_name": "Equation 1",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15), [page=45]"
+    },
+    {
+      "id": "paper_04_eq_002",
+      "page": 45,
+      "section_id": "paper_04_section_page_045",
+      "latex": "In Eq. (17), TS and TL are solidus and liquidus temperatures",
+      "equation_name": "Equation 2",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures [page=45]"
+    },
+    {
+      "id": "paper_04_eq_003",
+      "page": 45,
+      "section_id": "paper_04_section_page_045",
+      "latex": "material, the values of r, cp, and k to be used in Eq. (12) are",
+      "equation_name": "Equation 3",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are [page=45]"
+    },
+    {
+      "id": "paper_04_eq_004",
+      "page": 45,
+      "section_id": "paper_04_section_page_045",
+      "latex": "determined using same Eq. (13)e(15), except for using rS and kS",
+      "equation_name": "Equation 4",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS [page=45]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_04_eq_001",
+      "node_name": "Equation 1",
+      "type": "Equation",
+      "description": "layer considering the solideliquid phase change. In Eq. (15), [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "laser power",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": ""
+    },
+    {
+      "name": "temperature",
+      "node_name": "temperature",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": ""
+    },
+    {
+      "name": "density",
+      "node_name": "density",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_002",
+      "node_name": "Equation 2",
+      "type": "Equation",
+      "description": "In Eq. (17), TS and TL are solidus and liquidus temperatures [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "name": "paper_04_eq_003",
+      "node_name": "Equation 3",
+      "type": "Equation",
+      "description": "material, the values of r, cp, and k to be used in Eq. (12) are [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "name": "paper_04_eq_004",
+      "node_name": "Equation 4",
+      "type": "Equation",
+      "description": "determined using same Eq. (13)e(15), except for using rS and kS [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15), [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15), [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "layer considering the solideliquid phase change. In Eq. (15), [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "In Eq. (17), TS and TL are solidus and liquidus temperatures [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "material, the values of r, cp, and k to be used in Eq. (12) are [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    },
+    {
+      "source": "paper_04_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "determined using same Eq. (13)e(15), except for using rS and kS [page=45]",
+      "paper_id": "paper_04",
+      "page": 45,
+      "section_id": "paper_04_section_page_045"
+    }
+  ]
+}

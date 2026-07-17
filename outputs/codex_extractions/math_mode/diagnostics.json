@@ -1,0 +1,70 @@
+{
+  "mode": "math",
+  "papers_processed": 5,
+  "input_units_processed": 82,
+  "extraction_files_created": 5,
+  "total_extracted_entities": 87,
+  "total_extracted_relations": 8,
+  "total_equations_extracted": 78,
+  "total_variables_extracted": 5,
+  "total_assumptions_extracted": 1,
+  "total_boundary_conditions_extracted": 1,
+  "total_parameter_definitions_extracted": 5,
+  "chunk_ids_preserved": 78,
+  "source_pages_represented": 46,
+  "extraction_failures": [],
+  "invalid_outputs": 0,
+  "duplicate_extraction_indicators": 0,
+  "average_extracted_items_per_input_unit": 2.11,
+  "average_prompt_input_payload_size": 15569.2,
+  "average_output_size": 18519.2,
+  "empty_extraction_units": 36,
+  "low_confidence_or_ocr_limited_units": 0,
+  "per_paper": {
+    "paper_01": {
+      "entities": 23,
+      "relations": 1,
+      "equations": 22,
+      "variables": 1,
+      "assumptions": 0,
+      "prompt_input_size": 23746,
+      "output_size": 24197
+    },
+    "paper_02": {
+      "entities": 6,
+      "relations": 1,
+      "equations": 5,
+      "variables": 0,
+      "assumptions": 0,
+      "prompt_input_size": 5168,
+      "output_size": 7119
+    },
+    "paper_03": {
+      "entities": 25,
+      "relations": 3,
+      "equations": 22,
+      "variables": 2,
+      "assumptions": 0,
+      "prompt_input_size": 21326,
+      "output_size": 26295
+    },
+    "paper_04": {
+      "entities": 20,
+      "relations": 2,
+      "equations": 17,
+      "variables": 2,
+      "assumptions": 1,
+      "prompt_input_size": 15830,
+      "output_size": 21988
+    },
+    "paper_05": {
+      "entities": 13,
+      "relations": 1,
+      "equations": 12,
+      "variables": 0,
+      "assumptions": 0,
+      "prompt_input_size": 11776,
+      "output_size": 12997
+    }
+  }
+}

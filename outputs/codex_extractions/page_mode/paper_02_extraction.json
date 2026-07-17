@@ -1,0 +1,932 @@
+{
+  "paper_id": "paper_02",
+  "markdown": "Rule-based fallback extraction for paper_02 in page mode.",
+  "sections": [
+    {
+      "id": "paper_02_section_page_001",
+      "name": "Page 1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_02_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_02_section_page_003",
+      "name": "Page 3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_02_section_page_004",
+      "name": "Page 4",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "paper_02_section_page_005",
+      "name": "Page 5",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "paper_02_section_page_006",
+      "name": "Page 6",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_02_section_page_007",
+      "name": "Page 7",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "paper_02_section_page_008",
+      "name": "Page 8",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "paper_02_section_page_009",
+      "name": "Page 9",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "paper_02_section_page_010",
+      "name": "Page 10",
+      "pages": [
+        10
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_02_eq_001",
+      "page": 3,
+      "section_id": "paper_02_section_page_003",
+      "latex": "Ae = 0.70",
+      "equation_name": "Equation 1",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "porosity",
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "keyhole"
+      ],
+      "evidence": "Ae = 0.70 [page=3]"
+    },
+    {
+      "id": "paper_02_eq_002",
+      "page": 3,
+      "section_id": "paper_02_section_page_003",
+      "latex": "for the thermal model. bAm =",
+      "equation_name": "Equation 2",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "porosity",
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "keyhole"
+      ],
+      "evidence": "for the thermal model. bAm = [page=3]"
+    },
+    {
+      "id": "paper_02_eq_003",
+      "page": 4,
+      "section_id": "paper_02_section_page_004",
+      "latex": "th =",
+      "equation_name": "Equation 3",
+      "kind": "Equation",
+      "computes": "absorptivity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "conduction",
+        "keyhole"
+      ],
+      "evidence": "th = [page=4]"
+    },
+    {
+      "id": "paper_02_eq_004",
+      "page": 4,
+      "section_id": "paper_02_section_page_004",
+      "latex": "qlaser(x, y, z) =",
+      "equation_name": "Equation 4",
+      "kind": "Equation",
+      "computes": "absorptivity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "conduction",
+        "keyhole"
+      ],
+      "evidence": "qlaser(x, y, z) = [page=4]"
+    },
+    {
+      "id": "paper_02_eq_005",
+      "page": 4,
+      "section_id": "paper_02_section_page_004",
+      "latex": "In this equation, qlaser =",
+      "equation_name": "Equation 5",
+      "kind": "Equation",
+      "computes": "absorptivity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "conduction",
+        "keyhole"
+      ],
+      "evidence": "In this equation, qlaser = [page=4]"
+    },
+    {
+      "id": "paper_02_eq_006",
+      "page": 4,
+      "section_id": "paper_02_section_page_004",
+      "latex": "absorptivity of the material. k = k",
+      "equation_name": "Equation 6",
+      "kind": "Equation",
+      "computes": "absorptivity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "conduction",
+        "keyhole"
+      ],
+      "evidence": "absorptivity of the material. k = k [page=4]"
+    },
+    {
+      "id": "paper_02_eq_007",
+      "page": 4,
+      "section_id": "paper_02_section_page_004",
+      "latex": "tivity k, density r and heat capacity c. R =",
+      "equation_name": "Equation 7",
+      "kind": "Equation",
+      "computes": "absorptivity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "conduction",
+        "keyhole"
+      ],
+      "evidence": "tivity k, density r and heat capacity c. R = [page=4]"
+    },
+    {
+      "id": "paper_02_eq_008",
+      "page": 5,
+      "section_id": "paper_02_section_page_005",
+      "latex": "The normalized enthalpy b =",
+      "equation_name": "Equation 8",
+      "kind": "Equation",
+      "computes": "absorptivity",
+      "variables": [],
+      "inputs": [
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "absorptivity"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "conduction",
+        "keyhole"
+      ],
+      "evidence": "The normalized enthalpy b = [page=5]"
+    },
+    {
+      "id": "paper_02_eq_009",
+      "page": 6,
+      "section_id": "paper_02_section_page_006",
+      "latex": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and",
+      "equation_name": "Equation 9",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "temperature"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and [page=6]"
+    },
+    {
+      "id": "paper_02_eq_010",
+      "page": 6,
+      "section_id": "paper_02_section_page_006",
+      "latex": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).",
+      "equation_name": "Equation 10",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "temperature"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s). [page=6]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_02_eq_001",
+      "node_name": "Equation 1",
+      "type": "Equation",
+      "description": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "laser power",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "temperature",
+      "node_name": "temperature",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "enthalpy",
+      "node_name": "enthalpy",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "density",
+      "node_name": "density",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "porosity",
+      "node_name": "porosity",
+      "type": "PerformanceMetric",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "absorptivity",
+      "node_name": "absorptivity",
+      "type": "PerformanceMetric",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "paper_02_eq_002",
+      "node_name": "Equation 2",
+      "type": "Equation",
+      "description": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "name": "paper_02_eq_003",
+      "node_name": "Equation 3",
+      "type": "Equation",
+      "description": "th = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "name": "paper_02_eq_004",
+      "node_name": "Equation 4",
+      "type": "Equation",
+      "description": "qlaser(x, y, z) = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "name": "paper_02_eq_005",
+      "node_name": "Equation 5",
+      "type": "Equation",
+      "description": "In this equation, qlaser = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "name": "paper_02_eq_006",
+      "node_name": "Equation 6",
+      "type": "Equation",
+      "description": "absorptivity of the material. k = k [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "name": "paper_02_eq_007",
+      "node_name": "Equation 7",
+      "type": "Equation",
+      "description": "tivity k, density r and heat capacity c. R = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "name": "paper_02_eq_008",
+      "node_name": "Equation 8",
+      "type": "Equation",
+      "description": "The normalized enthalpy b = [page=5]",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_page_005"
+    },
+    {
+      "name": "paper_02_eq_009",
+      "node_name": "Equation 9",
+      "type": "Equation",
+      "description": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and [page=6]",
+      "paper_id": "paper_02",
+      "page": 6,
+      "section_id": "paper_02_section_page_006"
+    },
+    {
+      "name": "paper_02_eq_010",
+      "node_name": "Equation 10",
+      "type": "Equation",
+      "description": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s). [page=6]",
+      "paper_id": "paper_02",
+      "page": 6,
+      "section_id": "paper_02_section_page_006"
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "Ae = 0.70 [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "for the thermal model. bAm = [page=3]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_page_003"
+    },
+    {
+      "source": "paper_02_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "th = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "th = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "th = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "th = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "th = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "qlaser(x, y, z) = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "qlaser(x, y, z) = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "qlaser(x, y, z) = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "qlaser(x, y, z) = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "qlaser(x, y, z) = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "In this equation, qlaser = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "In this equation, qlaser = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "In this equation, qlaser = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "In this equation, qlaser = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_005",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "In this equation, qlaser = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "absorptivity of the material. k = k [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "absorptivity of the material. k = k [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "absorptivity of the material. k = k [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "absorptivity of the material. k = k [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_006",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "absorptivity of the material. k = k [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "tivity k, density r and heat capacity c. R = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "tivity k, density r and heat capacity c. R = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "tivity k, density r and heat capacity c. R = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "tivity k, density r and heat capacity c. R = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_007",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "tivity k, density r and heat capacity c. R = [page=4]",
+      "paper_id": "paper_02",
+      "page": 4,
+      "section_id": "paper_02_section_page_004"
+    },
+    {
+      "source": "paper_02_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "The normalized enthalpy b = [page=5]",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_page_005"
+    },
+    {
+      "source": "paper_02_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "The normalized enthalpy b = [page=5]",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_page_005"
+    },
+    {
+      "source": "paper_02_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "The normalized enthalpy b = [page=5]",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_page_005"
+    },
+    {
+      "source": "paper_02_eq_008",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "absorptivity",
+      "target_type": "PerformanceMetric",
+      "evidence": "The normalized enthalpy b = [page=5]",
+      "paper_id": "paper_02",
+      "page": 5,
+      "section_id": "paper_02_section_page_005"
+    },
+    {
+      "source": "paper_02_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and [page=6]",
+      "paper_id": "paper_02",
+      "page": 6,
+      "section_id": "paper_02_section_page_006"
+    },
+    {
+      "source": "paper_02_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s). [page=6]",
+      "paper_id": "paper_02",
+      "page": 6,
+      "section_id": "paper_02_section_page_006"
+    }
+  ]
+}

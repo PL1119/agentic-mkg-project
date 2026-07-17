@@ -1,0 +1,688 @@
+{
+  "paper_id": "paper_01",
+  "markdown": "Rule-based fallback extraction for paper_01 in math mode.",
+  "sections": [
+    {
+      "id": "paper_01_section_page_004",
+      "name": "Page 4",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "paper_01_section_page_011",
+      "name": "Page 11",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "paper_01_section_page_012",
+      "name": "Page 12",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "paper_01_section_page_013",
+      "name": "Page 13",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "paper_01_section_clustering",
+      "name": "2.4 Hierarchical MKG construction",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "paper_01_section_page_015",
+      "name": "Page 15",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "paper_01_section_page_016",
+      "name": "Page 16",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "id": "paper_01_section_confidence",
+      "name": "2.7 Confidence scoring framework",
+      "pages": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "id": "paper_01_section_page_023",
+      "name": "Page 23",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "id": "paper_01_section_page_024",
+      "name": "Page 24",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "id": "paper_01_section_case",
+      "name": "3.3 Equation-based extrapolation",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "paper_01_section_page_030",
+      "name": "Page 30",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "paper_01_section_page_034",
+      "name": "Page 34",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "paper_01_section_page_045",
+      "name": "Page 45",
+      "pages": [
+        45
+      ]
+    },
+    {
+      "id": "paper_01_section_page_046",
+      "name": "Page 46",
+      "pages": [
+        46
+      ]
+    },
+    {
+      "id": "paper_01_section_page_047",
+      "name": "Page 47",
+      "pages": [
+        47
+      ]
+    },
+    {
+      "id": "paper_01_section_page_049",
+      "name": "Page 49",
+      "pages": [
+        49
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_01_eq_001",
+      "page": 4,
+      "section_id": "",
+      "latex": "into multi-level abstraction layers; (4) multi-stage retrieval-augmented generation, which",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "into multi-level abstraction layers; (4) multi-stage retrieval-augmented generation, which [page=4; chunk_id=paper_01_p004_displayed_equation_3f084d5adb; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_004.png]"
+    },
+    {
+      "id": "paper_01_eq_002",
+      "page": 11,
+      "section_id": "",
+      "latex": "formula semantics. The resulting descriptions were embedded using the all-MiniLM-L6-v2",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "formula semantics. The resulting descriptions were embedded using the all-MiniLM-L6-v2 [page=11; chunk_id=paper_01_p011_displayed_equation_9c4fe9a265; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_011.png]"
+    },
+    {
+      "id": "paper_01_eq_003",
+      "page": 12,
+      "section_id": "",
+      "latex": "text-embedding-3-small model, which produces a 1,536-dimensional vector (OpenAI 2024).",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "text-embedding-3-small model, which produces a 1,536-dimensional vector (OpenAI 2024). As with formula embeddings, text embeddings are normalized to unit length to ensure [page=12; chunk_id=paper_01_p012_displayed_equation_ba6fd80f20; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_012.png]"
+    },
+    {
+      "id": "paper_01_eq_004",
+      "page": 13,
+      "section_id": "",
+      "latex": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [
+        {
+          "symbol": "weight",
+          "meaning": "defined as",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from ontology triples, and 𝐸𝑆 denotes similarity-based edges derived from hybrid embeddings. For a node pair (𝑖, 𝑗), the edge weight is defined as [page=13; chunk_id=paper_01_p013_displayed_equation_15b001ab83; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_013.png]"
+    },
+    {
+      "id": "paper_01_eq_005",
+      "page": 14,
+      "section_id": "paper_01_section_clustering",
+      "latex": "(𝑙+1) = [",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "(𝑙+1) = [ [page=14; chunk_id=paper_01_p014_displayed_equation_ab389319d7; section_id=paper_01_section_clustering; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_014.png]"
+    },
+    {
+      "id": "paper_01_eq_006",
+      "page": 14,
+      "section_id": "paper_01_section_clustering",
+      "latex": "𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "are identified as follows: 𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} [page=14; chunk_id=paper_01_p014_displayed_equation_c83ebffa90; section_id=paper_01_section_clustering; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_014.png]"
+    },
+    {
+      "id": "paper_01_eq_007",
+      "page": 15,
+      "section_id": "",
+      "latex": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2 clusters, satisfying the stopping criterion (𝜃𝑠𝑡𝑜𝑝= 20) with a compression ratio of 6.2%. The [page=15; chunk_id=paper_01_p015_displayed_equation_4f6d2f9e1b; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]"
+    },
+    {
+      "id": "paper_01_eq_008",
+      "page": 15,
+      "section_id": "",
+      "latex": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration. [page=15; chunk_id=paper_01_p015_displayed_equation_524d1b9cfd; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]"
+    },
+    {
+      "id": "paper_01_eq_009",
+      "page": 15,
+      "section_id": "",
+      "latex": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211 [page=15; chunk_id=paper_01_p015_displayed_equation_9d9238ef94; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]"
+    },
+    {
+      "id": "paper_01_eq_010",
+      "page": 15,
+      "section_id": "",
+      "latex": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved [page=15; chunk_id=paper_01_p015_displayed_equation_e1c48cc9c1; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]"
+    },
+    {
+      "id": "paper_01_eq_011",
+      "page": 16,
+      "section_id": "",
+      "latex": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "consistent equation-variable, associations, rather than isolated textually similar entities. The top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To [page=16; chunk_id=paper_01_p016_displayed_equation_36e6a188a6; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_016.png]"
+    },
+    {
+      "id": "paper_01_eq_012",
+      "page": 19,
+      "section_id": "paper_01_section_confidence",
+      "latex": "and an increased iteration budget was used to reduce premature convergence failures. The model performance was evaluated using the coefficient of determination (R²) and root mean",
+      "equation_name": "Algorithm Update Rule",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "and an increased iteration budget was used to reduce premature convergence failures. The model performance was evaluated using the coefficient of determination (R²) and root mean [page=19; chunk_id=paper_01_p019_algorithm_update_rule_ca888d5a5c; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_019.png]"
+    },
+    {
+      "id": "paper_01_eq_013",
+      "page": 20,
+      "section_id": "paper_01_section_confidence",
+      "latex": "𝑑𝑛𝑜𝑟𝑚= √∑(",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑑𝑛𝑜𝑟𝑚= √∑( 𝑑(𝑥𝑖) [page=20; chunk_id=paper_01_p020_displayed_equation_a9cd94ff9d; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_020.png]"
+    },
+    {
+      "id": "paper_01_eq_014",
+      "page": 21,
+      "section_id": "paper_01_section_confidence",
+      "latex": "2.7.3 Physics- and knowledge-graph-based confidence",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "2.7.3 Physics- and knowledge-graph-based confidence [page=21; chunk_id=paper_01_p021_displayed_equation_2021c720d7; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_021.png]"
+    },
+    {
+      "id": "paper_01_eq_015",
+      "page": 21,
+      "section_id": "paper_01_section_confidence",
+      "latex": "𝑆𝑠𝑡𝑎𝑟𝑡= 𝑆𝑓𝑖𝑡+ 𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑠𝑡𝑎𝑟𝑡= 𝑆𝑓𝑖𝑡+ 𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦 [page=21; chunk_id=paper_01_p021_displayed_equation_c202da6369; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_021.png]"
+    },
+    {
+      "id": "paper_01_eq_016",
+      "page": 22,
+      "section_id": "paper_01_section_confidence",
+      "latex": "𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. [page=22; chunk_id=paper_01_p022_displayed_equation_5f3ac4fa11; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_022.png]"
+    },
+    {
+      "id": "paper_01_eq_017",
+      "page": 23,
+      "section_id": "",
+      "latex": "In this study, the weights were set to α = 0.4, β = 0.3, γ = 0.2, and δ = 0.1, reflecting the relative",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In this study, the weights were set to α = 0.4, β = 0.3, γ = 0.2, and δ = 0.1, reflecting the relative [page=23; chunk_id=paper_01_p023_displayed_equation_72dc1422c9; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_023.png]"
+    },
+    {
+      "id": "paper_01_eq_018",
+      "page": 28,
+      "section_id": "paper_01_section_case",
+      "latex": "the training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "the training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form [page=28; chunk_id=paper_01_p028_displayed_equation_dfe715e229; section_id=paper_01_section_case; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_028.png]"
+    },
+    {
+      "id": "paper_01_eq_019",
+      "page": 34,
+      "section_id": "",
+      "latex": "TextGraphs-17: Graph-Based Methods for Natural Language Processing, 61-77.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "TextGraphs-17: Graph-Based Methods for Natural Language Processing, 61-77. [page=34; chunk_id=paper_01_p034_displayed_equation_7f748017c7; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_034.png]"
+    },
+    {
+      "id": "paper_01_eq_020",
+      "page": 45,
+      "section_id": "",
+      "latex": "(e.g., laser_power_100_300_W)",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "(e.g., laser_power_100_300_W) [page=45; chunk_id=paper_01_p045_displayed_equation_c61c31f8f6; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_045.png]"
+    },
+    {
+      "id": "paper_01_eq_021",
+      "page": 46,
+      "section_id": "",
+      "latex": "following C_d = D_p ln(E / E_c),",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "following C_d = D_p ln(E / E_c), where D_p and E_c are material-dependent constants. [page=46; chunk_id=paper_01_p046_displayed_equation_4fa12381c1; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_046.png]"
+    },
+    {
+      "id": "paper_01_eq_022",
+      "page": 47,
+      "section_id": "",
+      "latex": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\",",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "\"type\": \"Equation\", \"latex\": \"C_d = D_p \\\\ln(E / E_c)\", [page=47; chunk_id=paper_01_p047_displayed_equation_94609c8bd2; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_047.png]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_01_eq_001",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "into multi-level abstraction layers; (4) multi-stage retrieval-augmented generation, which [page=4; chunk_id=paper_01_p004_displayed_equation_3f084d5adb; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_004.png]",
+      "paper_id": "paper_01",
+      "page": 4,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_002",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "formula semantics. The resulting descriptions were embedded using the all-MiniLM-L6-v2 [page=11; chunk_id=paper_01_p011_displayed_equation_9c4fe9a265; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_011.png]",
+      "paper_id": "paper_01",
+      "page": 11,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_003",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "text-embedding-3-small model, which produces a 1,536-dimensional vector (OpenAI 2024). [page=12; chunk_id=paper_01_p012_displayed_equation_ba6fd80f20; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_012.png]",
+      "paper_id": "paper_01",
+      "page": 12,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_004",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from [page=13; chunk_id=paper_01_p013_displayed_equation_15b001ab83; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_013.png]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": ""
+    },
+    {
+      "name": "defined_as",
+      "node_name": "defined as",
+      "type": "Variable",
+      "description": "weight: defined as [page=13; chunk_id=paper_01_p013_displayed_equation_15b001ab83; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_013.png]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_005",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "(𝑙+1) = [ [page=14; chunk_id=paper_01_p014_displayed_equation_ab389319d7; section_id=paper_01_section_clustering; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_014.png]",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_clustering"
+    },
+    {
+      "name": "paper_01_eq_006",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} [page=14; chunk_id=paper_01_p014_displayed_equation_c83ebffa90; section_id=paper_01_section_clustering; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_014.png]",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_clustering"
+    },
+    {
+      "name": "paper_01_eq_007",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2 [page=15; chunk_id=paper_01_p015_displayed_equation_4f6d2f9e1b; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_008",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration. [page=15; chunk_id=paper_01_p015_displayed_equation_524d1b9cfd; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_009",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211 [page=15; chunk_id=paper_01_p015_displayed_equation_9d9238ef94; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_010",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved [page=15; chunk_id=paper_01_p015_displayed_equation_e1c48cc9c1; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_015.png]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_011",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To [page=16; chunk_id=paper_01_p016_displayed_equation_36e6a188a6; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_016.png]",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_012",
+      "node_name": "Algorithm Update Rule",
+      "type": "Equation",
+      "description": "and an increased iteration budget was used to reduce premature convergence failures. The model performance was evaluated using the coefficient of determination (R²) and root mean [page=19; chunk_id=paper_01_p019_algorithm_update_rule_ca888d5a5c; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_019.png]",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_confidence"
+    },
+    {
+      "name": "paper_01_eq_013",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "𝑑𝑛𝑜𝑟𝑚= √∑( [page=20; chunk_id=paper_01_p020_displayed_equation_a9cd94ff9d; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_020.png]",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_confidence"
+    },
+    {
+      "name": "paper_01_eq_014",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "2.7.3 Physics- and knowledge-graph-based confidence [page=21; chunk_id=paper_01_p021_displayed_equation_2021c720d7; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_021.png]",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_confidence"
+    },
+    {
+      "name": "paper_01_eq_015",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "𝑆𝑠𝑡𝑎𝑟𝑡= 𝑆𝑓𝑖𝑡+ 𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦 [page=21; chunk_id=paper_01_p021_displayed_equation_c202da6369; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_021.png]",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_confidence"
+    },
+    {
+      "name": "paper_01_eq_016",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. [page=22; chunk_id=paper_01_p022_displayed_equation_5f3ac4fa11; section_id=paper_01_section_confidence; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_022.png]",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_confidence"
+    },
+    {
+      "name": "paper_01_eq_017",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "In this study, the weights were set to α = 0.4, β = 0.3, γ = 0.2, and δ = 0.1, reflecting the relative [page=23; chunk_id=paper_01_p023_displayed_equation_72dc1422c9; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_023.png]",
+      "paper_id": "paper_01",
+      "page": 23,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_018",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "the training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form [page=28; chunk_id=paper_01_p028_displayed_equation_dfe715e229; section_id=paper_01_section_case; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_028.png]",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_case"
+    },
+    {
+      "name": "paper_01_eq_019",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "TextGraphs-17: Graph-Based Methods for Natural Language Processing, 61-77. [page=34; chunk_id=paper_01_p034_displayed_equation_7f748017c7; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_034.png]",
+      "paper_id": "paper_01",
+      "page": 34,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_020",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "(e.g., laser_power_100_300_W) [page=45; chunk_id=paper_01_p045_displayed_equation_c61c31f8f6; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_045.png]",
+      "paper_id": "paper_01",
+      "page": 45,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_021",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "following C_d = D_p ln(E / E_c), [page=46; chunk_id=paper_01_p046_displayed_equation_4fa12381c1; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_046.png]",
+      "paper_id": "paper_01",
+      "page": 46,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_022",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\", [page=47; chunk_id=paper_01_p047_displayed_equation_94609c8bd2; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_047.png]",
+      "paper_id": "paper_01",
+      "page": 47,
+      "section_id": ""
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_01_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "defined_as",
+      "target_type": "Variable",
+      "evidence": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from ontology triples, and 𝐸𝑆 denotes similarity-based edges derived from hybrid embeddings. For a node pair (𝑖, 𝑗), the edge weight is defined as [page=13; chunk_id=paper_01_p013_displayed_equation_15b001ab83; section_id=; source_file=paper_01_cha.pdf; image_path=outputs/page_images/paper_01/page_013.png]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": ""
+    }
+  ]
+}

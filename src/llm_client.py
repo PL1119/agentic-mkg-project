@@ -3,7 +3,10 @@ import base64
 from pathlib import Path
 from typing import Dict, List
 
-from config import LLM_PROVIDER, OPENAI_API_KEY, OPENAI_MODEL, EMBEDDING_MODEL
+try:
+    from .config import LLM_PROVIDER, OPENAI_API_KEY, OPENAI_MODEL, EMBEDDING_MODEL
+except ImportError:
+    from config import LLM_PROVIDER, OPENAI_API_KEY, OPENAI_MODEL, EMBEDDING_MODEL
 
 
 class LLMClient:

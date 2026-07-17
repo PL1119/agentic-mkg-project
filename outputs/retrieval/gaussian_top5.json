@@ -1,0 +1,663 @@
+{
+  "query": "gaussian",
+  "top_k": 5,
+  "retrieval_method": "tfidf_cosine",
+  "matches": [
+    {
+      "node_id": "Gaussian beam profile",
+      "internal_id": "Gaussian beam profile",
+      "display_label": "Gaussian beam profile",
+      "node_type": "Assumption",
+      "node_name": "Gaussian beam profile",
+      "description": "Laser intensity follows Gaussian distribution",
+      "paper_id": "paper_04",
+      "paper_ids": [
+        "paper_04"
+      ],
+      "page": 45,
+      "pages": [
+        45
+      ],
+      "section_id": "",
+      "section_name": "",
+      "equation": "",
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": [],
+      "score": 0.4758438794011594,
+      "rank": 1,
+      "neighbors": [
+        {
+          "node_id": "paper_04_eq_003",
+          "internal_id": "paper_04_eq_003",
+          "display_label": "Gaussian laser heat source",
+          "node_type": "Model",
+          "node_name": "Gaussian laser heat source",
+          "description": "Radial Gaussian flux",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 45,
+          "pages": [
+            45
+          ],
+          "section_id": "paper_04_section_laser",
+          "section_name": "7.4 Modelling of laser energy",
+          "equation": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+          "inputs": [
+            "laser power",
+            "laser absorptance",
+            "beam radius",
+            "radial distance"
+          ],
+          "outputs": [
+            "laser heat source"
+          ],
+          "assumptions": [
+            "Gaussian beam profile"
+          ],
+          "phenomena": [
+            "laser absorption"
+          ],
+          "evidence": [
+            "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_04_eq_003",
+          "target": "Gaussian beam profile",
+          "relation": "requires_assumption",
+          "evidence": "Laser energy is modeled according to Gaussian distribution.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "paper_04_eq_003",
+      "internal_id": "paper_04_eq_003",
+      "display_label": "Gaussian laser heat source",
+      "node_type": "Model",
+      "node_name": "Gaussian laser heat source",
+      "description": "Radial Gaussian flux",
+      "paper_id": "paper_04",
+      "paper_ids": [
+        "paper_04"
+      ],
+      "page": 45,
+      "pages": [
+        45
+      ],
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "equation": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+      "inputs": [
+        "laser power",
+        "laser absorptance",
+        "beam radius",
+        "radial distance"
+      ],
+      "outputs": [
+        "laser heat source"
+      ],
+      "assumptions": [
+        "Gaussian beam profile"
+      ],
+      "phenomena": [
+        "laser absorption"
+      ],
+      "evidence": [
+        "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+      ],
+      "score": 0.45837133797071766,
+      "rank": 2,
+      "neighbors": [
+        {
+          "node_id": "Gaussian beam profile",
+          "internal_id": "Gaussian beam profile",
+          "display_label": "Gaussian beam profile",
+          "node_type": "Assumption",
+          "node_name": "Gaussian beam profile",
+          "description": "Laser intensity follows Gaussian distribution",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 45,
+          "pages": [
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "laser absorptance",
+          "internal_id": "laser absorptance",
+          "display_label": "laser absorptance",
+          "node_type": "MaterialProperty",
+          "node_name": "laser absorptance",
+          "description": "Absorptance A",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 45,
+          "pages": [
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "laser heat source",
+          "internal_id": "laser heat source",
+          "display_label": "laser heat source",
+          "node_type": "Variable",
+          "node_name": "laser heat source",
+          "description": "Heat input q",
+          "paper_id": "paper_04",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "page": 45,
+          "pages": [
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "laser power",
+          "internal_id": "laser power",
+          "display_label": "laser power",
+          "node_type": "ProcessParameter",
+          "node_name": "laser power",
+          "description": "Laser power P",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02",
+            "paper_04",
+            "paper_05"
+          ],
+          "page": 3,
+          "pages": [
+            3,
+            4,
+            45
+          ],
+          "section_id": "",
+          "section_name": "",
+          "equation": "",
+          "inputs": [],
+          "outputs": [],
+          "assumptions": [],
+          "phenomena": [],
+          "evidence": []
+        },
+        {
+          "node_id": "paper_02_eq_001",
+          "internal_id": "paper_02_eq_001",
+          "display_label": "Effective absorptivity model",
+          "node_type": "Model",
+          "node_name": "Effective absorptivity model",
+          "description": "Scaling-law absorptivity model",
+          "paper_id": "paper_02",
+          "paper_ids": [
+            "paper_02"
+          ],
+          "page": 3,
+          "pages": [
+            3
+          ],
+          "section_id": "paper_02_section_model",
+          "section_name": "2. Analytical Modeling",
+          "equation": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+          "inputs": [
+            "laser power",
+            "scanning speed",
+            "minimum absorptivity",
+            "thermal properties"
+          ],
+          "outputs": [
+            "effective laser absorptivity"
+          ],
+          "assumptions": [
+            "empirical transition/keyhole scaling law"
+          ],
+          "phenomena": [
+            "laser absorption"
+          ],
+          "evidence": [
+            "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "source": "paper_02_eq_001",
+          "target": "paper_04_eq_003",
+          "relation": "models_same_phenomenon",
+          "evidence": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.",
+          "confidence": "high",
+          "paper_ids": [
+            "paper_02",
+            "paper_04"
+          ],
+          "pages": []
+        },
+        {
+          "source": "paper_04_eq_003",
+          "target": "laser power",
+          "relation": "has_input",
+          "evidence": "P is laser power.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            45
+          ]
+        },
+        {
+          "source": "paper_04_eq_003",
+          "target": "laser absorptance",
+          "relation": "has_input",
+          "evidence": "A is laser energy absorptance.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            45
+          ]
+        },
+        {
+          "source": "paper_04_eq_003",
+          "target": "laser heat source",
+          "relation": "has_output",
+          "evidence": "q is the Gaussian laser heat input.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            45
+          ]
+        },
+        {
+          "source": "paper_04_eq_003",
+          "target": "Gaussian beam profile",
+          "relation": "requires_assumption",
+          "evidence": "Laser energy is modeled according to Gaussian distribution.",
+          "confidence": "",
+          "paper_ids": [
+            "paper_04"
+          ],
+          "pages": [
+            45
+          ]
+        }
+      ]
+    }
+  ],
+  "subgraph": {
+    "nodes": [
+      {
+        "node_id": "Gaussian beam profile",
+        "internal_id": "Gaussian beam profile",
+        "display_label": "Gaussian beam profile",
+        "node_type": "Assumption",
+        "node_name": "Gaussian beam profile",
+        "description": "Laser intensity follows Gaussian distribution",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "effective laser absorptivity",
+        "internal_id": "effective laser absorptivity",
+        "display_label": "effective laser absorptivity",
+        "node_type": "MaterialProperty",
+        "node_name": "effective laser absorptivity",
+        "description": "Process-dependent absorbed fraction",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 3,
+        "pages": [
+          3,
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "laser absorptance",
+        "internal_id": "laser absorptance",
+        "display_label": "laser absorptance",
+        "node_type": "MaterialProperty",
+        "node_name": "laser absorptance",
+        "description": "Absorptance A",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "laser heat source",
+        "internal_id": "laser heat source",
+        "display_label": "laser heat source",
+        "node_type": "Variable",
+        "node_name": "laser heat source",
+        "description": "Heat input q",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "laser power",
+        "internal_id": "laser power",
+        "display_label": "laser power",
+        "node_type": "ProcessParameter",
+        "node_name": "laser power",
+        "description": "Laser power P",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02",
+          "paper_04",
+          "paper_05"
+        ],
+        "page": 3,
+        "pages": [
+          3,
+          4,
+          45
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      },
+      {
+        "node_id": "paper_02_eq_001",
+        "internal_id": "paper_02_eq_001",
+        "display_label": "Effective absorptivity model",
+        "node_type": "Model",
+        "node_name": "Effective absorptivity model",
+        "description": "Scaling-law absorptivity model",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "equation": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+        "inputs": [
+          "laser power",
+          "scanning speed",
+          "minimum absorptivity",
+          "thermal properties"
+        ],
+        "outputs": [
+          "effective laser absorptivity"
+        ],
+        "assumptions": [
+          "empirical transition/keyhole scaling law"
+        ],
+        "phenomena": [
+          "laser absorption"
+        ],
+        "evidence": [
+          "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+        ]
+      },
+      {
+        "node_id": "paper_04_eq_003",
+        "internal_id": "paper_04_eq_003",
+        "display_label": "Gaussian laser heat source",
+        "node_type": "Model",
+        "node_name": "Gaussian laser heat source",
+        "description": "Radial Gaussian flux",
+        "paper_id": "paper_04",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "page": 45,
+        "pages": [
+          45
+        ],
+        "section_id": "paper_04_section_laser",
+        "section_name": "7.4 Modelling of laser energy",
+        "equation": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+        "inputs": [
+          "laser power",
+          "laser absorptance",
+          "beam radius",
+          "radial distance"
+        ],
+        "outputs": [
+          "laser heat source"
+        ],
+        "assumptions": [
+          "Gaussian beam profile"
+        ],
+        "phenomena": [
+          "laser absorption"
+        ],
+        "evidence": [
+          "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+        ]
+      },
+      {
+        "node_id": "paper_05_eq_001",
+        "internal_id": "paper_05_eq_001",
+        "display_label": "Porosity response surface",
+        "node_type": "Model",
+        "node_name": "Porosity response surface",
+        "description": "Quadratic Doehlert response surface",
+        "paper_id": "paper_05",
+        "paper_ids": [
+          "paper_05"
+        ],
+        "page": 3,
+        "pages": [
+          3
+        ],
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "equation": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+        "inputs": [
+          "scanning speed",
+          "laser power",
+          "hatch distance"
+        ],
+        "outputs": [
+          "porosity"
+        ],
+        "assumptions": [
+          "second-order polynomial response surface",
+          "ordinary least-squares fit"
+        ],
+        "phenomena": [
+          "LPBF densification"
+        ],
+        "evidence": [
+          "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+        ]
+      },
+      {
+        "node_id": "scanning speed",
+        "internal_id": "scanning speed",
+        "display_label": "scanning speed",
+        "node_type": "ProcessParameter",
+        "node_name": "scanning speed",
+        "description": "Heat-source speed u",
+        "paper_id": "paper_02",
+        "paper_ids": [
+          "paper_02",
+          "paper_05"
+        ],
+        "page": 3,
+        "pages": [
+          3,
+          4
+        ],
+        "section_id": "",
+        "section_name": "",
+        "equation": "",
+        "inputs": [],
+        "outputs": [],
+        "assumptions": [],
+        "phenomena": [],
+        "evidence": []
+      }
+    ],
+    "edges": [
+      {
+        "source": "paper_04_eq_003",
+        "target": "Gaussian beam profile",
+        "relation": "requires_assumption",
+        "evidence": "Laser energy is modeled according to Gaussian distribution.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          45
+        ]
+      },
+      {
+        "source": "paper_02_eq_001",
+        "target": "paper_04_eq_003",
+        "relation": "models_same_phenomenon",
+        "evidence": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.",
+        "confidence": "high",
+        "paper_ids": [
+          "paper_02",
+          "paper_04"
+        ],
+        "pages": []
+      },
+      {
+        "source": "paper_04_eq_003",
+        "target": "laser power",
+        "relation": "has_input",
+        "evidence": "P is laser power.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          45
+        ]
+      },
+      {
+        "source": "paper_04_eq_003",
+        "target": "laser absorptance",
+        "relation": "has_input",
+        "evidence": "A is laser energy absorptance.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          45
+        ]
+      },
+      {
+        "source": "paper_04_eq_003",
+        "target": "laser heat source",
+        "relation": "has_output",
+        "evidence": "q is the Gaussian laser heat input.",
+        "confidence": "",
+        "paper_ids": [
+          "paper_04"
+        ],
+        "pages": [
+          45
+        ]
+      }
+    ]
+  }
+}

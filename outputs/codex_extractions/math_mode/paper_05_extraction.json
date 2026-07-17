@@ -1,0 +1,371 @@
+{
+  "paper_id": "paper_05",
+  "markdown": "Rule-based fallback extraction for paper_05 in math mode.",
+  "sections": [
+    {
+      "id": "paper_05_section_page_001",
+      "name": "Page 1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_05_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_05_section_results",
+      "name": "3.1.1 Process parameter optimization",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_05_section_page_008",
+      "name": "Page 8",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "paper_05_section_page_018",
+      "name": "Page 18",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_05_section_page_019",
+      "name": "Page 19",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "id": "paper_05_section_page_020",
+      "name": "Page 20",
+      "pages": [
+        20
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_05_eq_001",
+      "page": 1,
+      "section_id": "",
+      "latex": "However, phase/texture and microstructure analyses indicate that Ti-0.44O-",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "However, phase/texture and microstructure analyses indicate that Ti-0.44O- [page=1; chunk_id=paper_05_p001_displayed_equation_9ebf5f0d95; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_001.png]"
+    },
+    {
+      "id": "paper_05_eq_002",
+      "page": 2,
+      "section_id": "",
+      "latex": "2020a). This β-texture thereby determines the α- or α′-texture",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "2020a). This β-texture thereby determines the α- or α′-texture [page=2; chunk_id=paper_05_p002_displayed_equation_9795870a73; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_002.png]"
+    },
+    {
+      "id": "paper_05_eq_003",
+      "page": 2,
+      "section_id": "",
+      "latex": "minimize volume porosity in the as-printed state. Such a statistical approach, which is rather seldom used in the existing literature for",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [],
+      "outputs": [
+        "porosity"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "minimize volume porosity in the as-printed state. Such a statistical approach, which is rather seldom used in the existing literature for [page=2; chunk_id=paper_05_p002_optimization_objective_6e04692e3d; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_002.png]"
+    },
+    {
+      "id": "paper_05_eq_004",
+      "page": 6,
+      "section_id": "paper_05_section_results",
+      "latex": "0.1Au-(0.3/0.5/1.0)Y, the minimum distance between individual",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "0.1Au-(0.3/0.5/1.0)Y, the minimum distance between individual [page=6; chunk_id=paper_05_p006_displayed_equation_5f84c4fdb8; section_id=paper_05_section_results; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_006.png]"
+    },
+    {
+      "id": "paper_05_eq_005",
+      "page": 8,
+      "section_id": "",
+      "latex": "as plate-like or lenticular α′-laths (Wysocki et al., 2017), α-grains,",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "as plate-like or lenticular α′-laths (Wysocki et al., 2017), α-grains, [page=8; chunk_id=paper_05_p008_displayed_equation_4874f7ef8a; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_008.png]"
+    },
+    {
+      "id": "paper_05_eq_006",
+      "page": 18,
+      "section_id": "",
+      "latex": "s41467-018-05819-9",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "s41467-018-05819-9 [page=18; chunk_id=paper_05_p018_displayed_equation_1218a6708a; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_018.png]"
+    },
+    {
+      "id": "paper_05_eq_007",
+      "page": 18,
+      "section_id": "",
+      "latex": "Chen, L.-Y., Liang, S.-X., Liu, Y., and Zhang, L.-C. (2021). Additive manufacturing of",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Chen, L.-Y., Liang, S.-X., Liu, Y., and Zhang, L.-C. (2021). Additive manufacturing of [page=18; chunk_id=paper_05_p018_displayed_equation_b0afe06c26; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_018.png]"
+    },
+    {
+      "id": "paper_05_eq_008",
+      "page": 19,
+      "section_id": "",
+      "latex": "1007/978-3-540-73036-1",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "1007/978-3-540-73036-1 [page=19; chunk_id=paper_05_p019_displayed_equation_06f112c0d5; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]"
+    },
+    {
+      "id": "paper_05_eq_009",
+      "page": 19,
+      "section_id": "",
+      "latex": "Na, T.-W., Kim, W. R., Yang, S.-M., Kwon, O., Park, J. M., Kim, G.-H., et al. (2018). Effect of",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Na, T.-W., Kim, W. R., Yang, S.-M., Kwon, O., Park, J. M., Kim, G.-H., et al. (2018). Effect of [page=19; chunk_id=paper_05_p019_displayed_equation_50a02571bf; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]"
+    },
+    {
+      "id": "paper_05_eq_010",
+      "page": 19,
+      "section_id": "",
+      "latex": "B978-0-12-812456-7.00001-9",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "B978-0-12-812456-7.00001-9 [page=19; chunk_id=paper_05_p019_displayed_equation_6eb967f848; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]"
+    },
+    {
+      "id": "paper_05_eq_011",
+      "page": 19,
+      "section_id": "",
+      "latex": "Ueda, K., Nakaoka, S., and Narushima, T. (2013). β-Grain Reﬁnement of α+β-Type",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Ueda, K., Nakaoka, S., and Narushima, T. (2013). β-Grain Reﬁnement of α+β-Type [page=19; chunk_id=paper_05_p019_displayed_equation_8ae39de733; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]"
+    },
+    {
+      "id": "paper_05_eq_012",
+      "page": 20,
+      "section_id": "",
+      "latex": "s11661-020-05880-4",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "s11661-020-05880-4 [page=20; chunk_id=paper_05_p020_displayed_equation_adf8b38530; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_020.png]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_05_eq_001",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "However, phase/texture and microstructure analyses indicate that Ti-0.44O- [page=1; chunk_id=paper_05_p001_displayed_equation_9ebf5f0d95; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_001.png]",
+      "paper_id": "paper_05",
+      "page": 1,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_002",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "2020a). This β-texture thereby determines the α- or α′-texture [page=2; chunk_id=paper_05_p002_displayed_equation_9795870a73; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_002.png]",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_003",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "minimize volume porosity in the as-printed state. Such a statistical approach, which is rather seldom used in the existing literature for [page=2; chunk_id=paper_05_p002_optimization_objective_6e04692e3d; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_002.png]",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "porosity",
+      "node_name": "porosity",
+      "type": "PerformanceMetric",
+      "description": "Output inferred from unit [page=2; chunk_id=paper_05_p002_optimization_objective_6e04692e3d; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_002.png]",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_004",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "0.1Au-(0.3/0.5/1.0)Y, the minimum distance between individual [page=6; chunk_id=paper_05_p006_displayed_equation_5f84c4fdb8; section_id=paper_05_section_results; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_006.png]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_results"
+    },
+    {
+      "name": "paper_05_eq_005",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "as plate-like or lenticular α′-laths (Wysocki et al., 2017), α-grains, [page=8; chunk_id=paper_05_p008_displayed_equation_4874f7ef8a; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_008.png]",
+      "paper_id": "paper_05",
+      "page": 8,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_006",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "s41467-018-05819-9 [page=18; chunk_id=paper_05_p018_displayed_equation_1218a6708a; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_018.png]",
+      "paper_id": "paper_05",
+      "page": 18,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_007",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Chen, L.-Y., Liang, S.-X., Liu, Y., and Zhang, L.-C. (2021). Additive manufacturing of [page=18; chunk_id=paper_05_p018_displayed_equation_b0afe06c26; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_018.png]",
+      "paper_id": "paper_05",
+      "page": 18,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_008",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "1007/978-3-540-73036-1 [page=19; chunk_id=paper_05_p019_displayed_equation_06f112c0d5; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]",
+      "paper_id": "paper_05",
+      "page": 19,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_009",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Na, T.-W., Kim, W. R., Yang, S.-M., Kwon, O., Park, J. M., Kim, G.-H., et al. (2018). Effect of [page=19; chunk_id=paper_05_p019_displayed_equation_50a02571bf; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]",
+      "paper_id": "paper_05",
+      "page": 19,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_010",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "B978-0-12-812456-7.00001-9 [page=19; chunk_id=paper_05_p019_displayed_equation_6eb967f848; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]",
+      "paper_id": "paper_05",
+      "page": 19,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_011",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Ueda, K., Nakaoka, S., and Narushima, T. (2013). β-Grain Reﬁnement of α+β-Type [page=19; chunk_id=paper_05_p019_displayed_equation_8ae39de733; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_019.png]",
+      "paper_id": "paper_05",
+      "page": 19,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_012",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "s11661-020-05880-4 [page=20; chunk_id=paper_05_p020_displayed_equation_adf8b38530; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_020.png]",
+      "paper_id": "paper_05",
+      "page": 20,
+      "section_id": ""
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "minimize volume porosity in the as-printed state. Such a statistical approach, which is rather seldom used in the existing literature for [page=2; chunk_id=paper_05_p002_optimization_objective_6e04692e3d; section_id=; source_file=paper_05_titanium_optimization.pdf; image_path=outputs/page_images/paper_05/page_002.png]",
+      "paper_id": "paper_05",
+      "page": 2,
+      "section_id": ""
+    }
+  ]
+}

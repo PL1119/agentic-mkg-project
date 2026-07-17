@@ -1,0 +1,4445 @@
+{
+  "paper_id": "paper_03",
+  "markdown": "Rule-based fallback extraction for paper_03 in page mode.",
+  "sections": [
+    {
+      "id": "paper_03_section_page_001",
+      "name": "Page 1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_03_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_03_section_page_003",
+      "name": "Page 3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_03_section_page_004",
+      "name": "Page 4",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "paper_03_section_page_005",
+      "name": "Page 5",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "paper_03_section_page_006",
+      "name": "Page 6",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_03_section_page_007",
+      "name": "Page 7",
+      "pages": [
+        7
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_03_eq_001",
+      "page": 2,
+      "section_id": "paper_03_section_page_002",
+      "latex": "˙ρ = −ρ∇· v",
+      "equation_name": "Equation 1",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "˙ρ = −ρ∇· v [page=2]"
+    },
+    {
+      "id": "paper_03_eq_002",
+      "page": 2,
+      "section_id": "paper_03_section_page_002",
+      "latex": "ρ ˙v = −∇pI + µ∇2v + ρg + b",
+      "equation_name": "Equation 2",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]"
+    },
+    {
+      "id": "paper_03_eq_003",
+      "page": 2,
+      "section_id": "paper_03_section_page_002",
+      "latex": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql",
+      "equation_name": "Equation 3",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]"
+    },
+    {
+      "id": "paper_03_eq_004",
+      "page": 2,
+      "section_id": "paper_03_section_page_002",
+      "latex": "where ρ is the density, v the velocity, p the pressure, I the unity",
+      "equation_name": "Equation 4",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]"
+    },
+    {
+      "id": "paper_03_eq_005",
+      "page": 2,
+      "section_id": "paper_03_section_page_002",
+      "latex": "p = c2",
+      "equation_name": "Equation 5",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "p = c2 [page=2]"
+    },
+    {
+      "id": "paper_03_eq_006",
+      "page": 2,
+      "section_id": "paper_03_section_page_002",
+      "latex": "0 (ρ −ρ0)",
+      "equation_name": "Equation 6",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "0 (ρ −ρ0) [page=2]"
+    },
+    {
+      "id": "paper_03_eq_007",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "! ˙ρi",
+      "equation_name": "Equation 7",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "! ˙ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_008",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "\" ≈ρi",
+      "equation_name": "Equation 8",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "\" ≈ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_009",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "¯ρij rij",
+      "equation_name": "Equation 9",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "¯ρij rij [page=3]"
+    },
+    {
+      "id": "paper_03_eq_010",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj",
+      "equation_name": "Equation 10",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]"
+    },
+    {
+      "id": "paper_03_eq_011",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ρi",
+      "equation_name": "Equation 11",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_012",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "∇Wij V j +",
+      "equation_name": "Equation 12",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "∇Wij V j + [page=3]"
+    },
+    {
+      "id": "paper_03_eq_013",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ρi",
+      "equation_name": "Equation 13",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_014",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "πij∇Wij Vj + g + 1",
+      "equation_name": "Equation 14",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]"
+    },
+    {
+      "id": "paper_03_eq_015",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ρi",
+      "equation_name": "Equation 15",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_016",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "cp ρi",
+      "equation_name": "Equation 16",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "cp ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_017",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ρ j",
+      "equation_name": "Equation 17",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ρ j [page=3]"
+    },
+    {
+      "id": "paper_03_eq_018",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "πij vji · ∇Wij +",
+      "equation_name": "Equation 18",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "πij vji · ∇Wij + [page=3]"
+    },
+    {
+      "id": "paper_03_eq_019",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "cp ρi",
+      "equation_name": "Equation 19",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "cp ρi [page=3]"
+    },
+    {
+      "id": "paper_03_eq_020",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ρj",
+      "equation_name": "Equation 20",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ρj [page=3]"
+    },
+    {
+      "id": "paper_03_eq_021",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "|ri −r j|2 + η2 · ∇Wij",
+      "equation_name": "Equation 21",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]"
+    },
+    {
+      "id": "paper_03_eq_022",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-",
+      "equation_name": "Equation 22",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]"
+    },
+    {
+      "id": "paper_03_eq_023",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ing the dimension factor and •ij = •i −• j for abbreviation,",
+      "equation_name": "Equation 23",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]"
+    },
+    {
+      "id": "paper_03_eq_024",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "Γi = ,",
+      "equation_name": "Equation 24",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "Γi = , [page=3]"
+    },
+    {
+      "id": "paper_03_eq_025",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "SPH free surface problems, and δ = 0.0001 a smoothing param-",
+      "equation_name": "Equation 25",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]"
+    },
+    {
+      "id": "paper_03_eq_026",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h",
+      "equation_name": "Equation 26",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]"
+    },
+    {
+      "id": "paper_03_eq_027",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "= −1",
+      "equation_name": "Equation 27",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "= −1 [page=3]"
+    },
+    {
+      "id": "paper_03_eq_028",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "ˆpi(T) = 0.54 Pa exp",
+      "equation_name": "Equation 28",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]"
+    },
+    {
+      "id": "paper_03_eq_029",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm",
+      "equation_name": "Equation 29",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]"
+    },
+    {
+      "id": "paper_03_eq_030",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm",
+      "equation_name": "Equation 30",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]"
+    },
+    {
+      "id": "paper_03_eq_031",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm",
+      "equation_name": "Equation 31",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]"
+    },
+    {
+      "id": "paper_03_eq_032",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "equation_name": "Equation 32",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]"
+    },
+    {
+      "id": "paper_03_eq_033",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "cases consider a laser power of P = 200 W with a scan speed",
+      "equation_name": "Equation 33",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]"
+    },
+    {
+      "id": "paper_03_eq_034",
+      "page": 3,
+      "section_id": "paper_03_section_page_003",
+      "latex": "of v = 1.5 m/s.",
+      "equation_name": "Equation 34",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "enthalpy",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "evaporation",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "of v = 1.5 m/s. [page=3]"
+    },
+    {
+      "id": "paper_03_eq_035",
+      "page": 4,
+      "section_id": "paper_03_section_page_004",
+      "latex": "ρ0",
+      "equation_name": "Equation 35",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "ρ0 [page=4]"
+    },
+    {
+      "id": "paper_03_eq_036",
+      "page": 4,
+      "section_id": "paper_03_section_page_004",
+      "latex": "Linear density energy (LED = P/v) is considered as a syn-",
+      "equation_name": "Equation 36",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn- [page=4]"
+    },
+    {
+      "id": "paper_03_eq_037",
+      "page": 4,
+      "section_id": "paper_03_section_page_004",
+      "latex": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially",
+      "equation_name": "Equation 37",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]"
+    },
+    {
+      "id": "paper_03_eq_038",
+      "page": 4,
+      "section_id": "paper_03_section_page_004",
+      "latex": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig.",
+      "equation_name": "Equation 38",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]"
+    },
+    {
+      "id": "paper_03_eq_039",
+      "page": 4,
+      "section_id": "paper_03_section_page_004",
+      "latex": "of v = 3 m/s, the powder bed is characterized by a limited laser",
+      "equation_name": "Equation 39",
+      "kind": "Equation",
+      "computes": "recoil pressure",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "evaporation",
+        "melt pool"
+      ],
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]"
+    },
+    {
+      "id": "paper_03_eq_040",
+      "page": 5,
+      "section_id": "paper_03_section_page_005",
+      "latex": "temperature contours at t = 0.13 ms. The distribution of these",
+      "equation_name": "Equation 40",
+      "kind": "Equation",
+      "computes": "melt pool width",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature"
+      ],
+      "outputs": [
+        "melt pool width"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "melt pool"
+      ],
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these [page=5]"
+    },
+    {
+      "id": "paper_03_eq_041",
+      "page": 5,
+      "section_id": "paper_03_section_page_005",
+      "latex": "with their experimental ﬁndings. In the case of P = 150 W and",
+      "equation_name": "Equation 41",
+      "kind": "Equation",
+      "computes": "melt pool width",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature"
+      ],
+      "outputs": [
+        "melt pool width"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "melt pool"
+      ],
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and [page=5]"
+    },
+    {
+      "id": "paper_03_eq_042",
+      "page": 5,
+      "section_id": "paper_03_section_page_005",
+      "latex": "v = 1 m/s, the melt pool width calculated and measured by [34]",
+      "equation_name": "Equation 42",
+      "kind": "Equation",
+      "computes": "melt pool width",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "temperature"
+      ],
+      "outputs": [
+        "melt pool width"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "melt pool"
+      ],
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34] [page=5]"
+    },
+    {
+      "id": "paper_03_eq_043",
+      "page": 6,
+      "section_id": "paper_03_section_page_006",
+      "latex": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m.",
+      "equation_name": "Equation 43",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "density"
+      ],
+      "outputs": [
+        "porosity",
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]"
+    },
+    {
+      "id": "paper_03_eq_044",
+      "page": 6,
+      "section_id": "paper_03_section_page_006",
+      "latex": "wf (ε) = −614.2 ε−0.231 + 331.5",
+      "equation_name": "Equation 44",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "scan speed",
+        "density"
+      ],
+      "outputs": [
+        "porosity",
+        "recoil pressure"
+      ],
+      "assumptions": [],
+      "phenomena": [
+        "recoil pressure",
+        "heat transfer",
+        "keyhole",
+        "melt pool"
+      ],
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_03_eq_001",
+      "node_name": "Equation 1",
+      "type": "Equation",
+      "description": "˙ρ = −ρ∇· v [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "laser power",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "scan_speed",
+      "node_name": "scan speed",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "temperature",
+      "node_name": "temperature",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "density",
+      "node_name": "density",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "recoil_pressure",
+      "node_name": "recoil pressure",
+      "type": "PerformanceMetric",
+      "description": "Detected from page text [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "paper_03_eq_002",
+      "node_name": "Equation 2",
+      "type": "Equation",
+      "description": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "name": "paper_03_eq_003",
+      "node_name": "Equation 3",
+      "type": "Equation",
+      "description": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "name": "paper_03_eq_004",
+      "node_name": "Equation 4",
+      "type": "Equation",
+      "description": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "name": "paper_03_eq_005",
+      "node_name": "Equation 5",
+      "type": "Equation",
+      "description": "p = c2 [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "name": "paper_03_eq_006",
+      "node_name": "Equation 6",
+      "type": "Equation",
+      "description": "0 (ρ −ρ0) [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "name": "paper_03_eq_007",
+      "node_name": "Equation 7",
+      "type": "Equation",
+      "description": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "enthalpy",
+      "node_name": "enthalpy",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "paper_03_eq_008",
+      "node_name": "Equation 8",
+      "type": "Equation",
+      "description": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_009",
+      "node_name": "Equation 9",
+      "type": "Equation",
+      "description": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_010",
+      "node_name": "Equation 10",
+      "type": "Equation",
+      "description": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_011",
+      "node_name": "Equation 11",
+      "type": "Equation",
+      "description": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_012",
+      "node_name": "Equation 12",
+      "type": "Equation",
+      "description": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_013",
+      "node_name": "Equation 13",
+      "type": "Equation",
+      "description": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_014",
+      "node_name": "Equation 14",
+      "type": "Equation",
+      "description": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_015",
+      "node_name": "Equation 15",
+      "type": "Equation",
+      "description": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_016",
+      "node_name": "Equation 16",
+      "type": "Equation",
+      "description": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_017",
+      "node_name": "Equation 17",
+      "type": "Equation",
+      "description": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_018",
+      "node_name": "Equation 18",
+      "type": "Equation",
+      "description": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_019",
+      "node_name": "Equation 19",
+      "type": "Equation",
+      "description": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_020",
+      "node_name": "Equation 20",
+      "type": "Equation",
+      "description": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_021",
+      "node_name": "Equation 21",
+      "type": "Equation",
+      "description": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_022",
+      "node_name": "Equation 22",
+      "type": "Equation",
+      "description": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_023",
+      "node_name": "Equation 23",
+      "type": "Equation",
+      "description": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_024",
+      "node_name": "Equation 24",
+      "type": "Equation",
+      "description": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_025",
+      "node_name": "Equation 25",
+      "type": "Equation",
+      "description": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_026",
+      "node_name": "Equation 26",
+      "type": "Equation",
+      "description": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_027",
+      "node_name": "Equation 27",
+      "type": "Equation",
+      "description": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_028",
+      "node_name": "Equation 28",
+      "type": "Equation",
+      "description": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_029",
+      "node_name": "Equation 29",
+      "type": "Equation",
+      "description": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_030",
+      "node_name": "Equation 30",
+      "type": "Equation",
+      "description": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_031",
+      "node_name": "Equation 31",
+      "type": "Equation",
+      "description": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_032",
+      "node_name": "Equation 32",
+      "type": "Equation",
+      "description": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_033",
+      "node_name": "Equation 33",
+      "type": "Equation",
+      "description": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_034",
+      "node_name": "Equation 34",
+      "type": "Equation",
+      "description": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "name": "paper_03_eq_035",
+      "node_name": "Equation 35",
+      "type": "Equation",
+      "description": "ρ0 [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "name": "paper_03_eq_036",
+      "node_name": "Equation 36",
+      "type": "Equation",
+      "description": "Linear density energy (LED = P/v) is considered as a syn- [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "name": "paper_03_eq_037",
+      "node_name": "Equation 37",
+      "type": "Equation",
+      "description": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "name": "paper_03_eq_038",
+      "node_name": "Equation 38",
+      "type": "Equation",
+      "description": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "name": "paper_03_eq_039",
+      "node_name": "Equation 39",
+      "type": "Equation",
+      "description": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "name": "paper_03_eq_040",
+      "node_name": "Equation 40",
+      "type": "Equation",
+      "description": "temperature contours at t = 0.13 ms. The distribution of these [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "name": "melt_pool_width",
+      "node_name": "melt pool width",
+      "type": "PerformanceMetric",
+      "description": "Detected from page text [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": ""
+    },
+    {
+      "name": "paper_03_eq_041",
+      "node_name": "Equation 41",
+      "type": "Equation",
+      "description": "with their experimental ﬁndings. In the case of P = 150 W and [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "name": "paper_03_eq_042",
+      "node_name": "Equation 42",
+      "type": "Equation",
+      "description": "v = 1 m/s, the melt pool width calculated and measured by [34] [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "name": "paper_03_eq_043",
+      "node_name": "Equation 43",
+      "type": "Equation",
+      "description": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "name": "porosity",
+      "node_name": "porosity",
+      "type": "PerformanceMetric",
+      "description": "Detected from page text [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": ""
+    },
+    {
+      "name": "paper_03_eq_044",
+      "node_name": "Equation 44",
+      "type": "Equation",
+      "description": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "˙ρ = −ρ∇· v [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "˙ρ = −ρ∇· v [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "˙ρ = −ρ∇· v [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "˙ρ = −ρ∇· v [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "˙ρ = −ρ∇· v [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρ ˙v = −∇pI + µ∇2v + ρg + b [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρ cp ˙T = τ : ∇v + ∇· (k∇T) + Ql [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_004",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "where ρ is the density, v the velocity, p the pressure, I the unity [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "p = c2 [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "p = c2 [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "p = c2 [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "p = c2 [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_005",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "p = c2 [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "0 (ρ −ρ0) [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "0 (ρ −ρ0) [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "0 (ρ −ρ0) [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "0 (ρ −ρ0) [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_006",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "0 (ρ −ρ0) [page=2]",
+      "paper_id": "paper_03",
+      "page": 2,
+      "section_id": "paper_03_section_page_002"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_007",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "! ˙ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_008",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "\" ≈ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_009",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "¯ρij rij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_010",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_011",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_012",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "∇Wij V j + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_013",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_014",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "πij∇Wij Vj + g + 1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_015",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_016",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_017",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρ j [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_018",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "πij vji · ∇Wij + [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_019",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "cp ρi [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_020",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρj [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_021",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "|ri −r j|2 + η2 · ∇Wij [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_022",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "in which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_023",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ing the dimension factor and •ij = •i −• j for abbreviation, [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_024",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "Γi = , [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_025",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "SPH free surface problems, and δ = 0.0001 a smoothing param- [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_026",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "the smoothing length h. In Eq. (7), a small parameter η = 0.1h [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_027",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "= −1 [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_028",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ˆpi(T) = 0.54 Pa exp [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_029",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_030",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_031",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_032",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "with a smoothing length of h = 1.2dx for the SPH kernel in all [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_033",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "cases consider a laser power of P = 200 W with a scan speed [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "enthalpy",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_034",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "of v = 1.5 m/s. [page=3]",
+      "paper_id": "paper_03",
+      "page": 3,
+      "section_id": "paper_03_section_page_003"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ0 [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ0 [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ0 [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ρ0 [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_035",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ρ0 [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn- [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn- [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn- [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn- [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_036",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "Linear density energy (LED = P/v) is considered as a syn- [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_037",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "ranging from 50 to 250 W at a ﬁxed v = 1.5 m/s were initially [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_038",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "from 1 to 3 m/s at a ﬁxed P = 150 W. Results are given in Fig. [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_039",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "of v = 3 m/s, the powder bed is characterized by a limited laser [page=4]",
+      "paper_id": "paper_03",
+      "page": 4,
+      "section_id": "paper_03_section_page_004"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_040",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "temperature contours at t = 0.13 ms. The distribution of these [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_041",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "with their experimental ﬁndings. In the case of P = 150 W and [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34] [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34] [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34] [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_042",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "melt_pool_width",
+      "target_type": "PerformanceMetric",
+      "evidence": "v = 1 m/s, the melt pool width calculated and measured by [34] [page=5]",
+      "paper_id": "paper_03",
+      "page": 5,
+      "section_id": "paper_03_section_page_005"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_043",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "case v = 3 m/s of Fig. 5 which corresponds to LED = 50 J/m. [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "scan_speed",
+      "target_type": "ProcessParameter",
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    },
+    {
+      "source": "paper_03_eq_044",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "recoil_pressure",
+      "target_type": "PerformanceMetric",
+      "evidence": "wf (ε) = −614.2 ε−0.231 + 331.5 [page=6]",
+      "paper_id": "paper_03",
+      "page": 6,
+      "section_id": "paper_03_section_page_006"
+    }
+  ]
+}

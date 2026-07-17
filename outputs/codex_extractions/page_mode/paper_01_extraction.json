@@ -1,0 +1,1379 @@
+{
+  "paper_id": "paper_01",
+  "markdown": "Rule-based fallback extraction for paper_01 in page mode.",
+  "sections": [
+    {
+      "id": "paper_01_section_page_001",
+      "name": "Page 1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_01_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_01_section_page_003",
+      "name": "Page 3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_01_section_page_004",
+      "name": "Page 4",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "paper_01_section_page_005",
+      "name": "Page 5",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "paper_01_section_page_006",
+      "name": "Page 6",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_01_section_page_007",
+      "name": "Page 7",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "paper_01_section_page_008",
+      "name": "Page 8",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "paper_01_section_page_009",
+      "name": "Page 9",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "paper_01_section_page_010",
+      "name": "Page 10",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "paper_01_section_page_011",
+      "name": "Page 11",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "paper_01_section_page_012",
+      "name": "Page 12",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "paper_01_section_page_013",
+      "name": "Page 13",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "paper_01_section_page_014",
+      "name": "Page 14",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "paper_01_section_page_015",
+      "name": "Page 15",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "paper_01_section_page_016",
+      "name": "Page 16",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "id": "paper_01_section_page_017",
+      "name": "Page 17",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "id": "paper_01_section_page_018",
+      "name": "Page 18",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_01_section_page_019",
+      "name": "Page 19",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "id": "paper_01_section_page_020",
+      "name": "Page 20",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "id": "paper_01_section_page_021",
+      "name": "Page 21",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "id": "paper_01_section_page_022",
+      "name": "Page 22",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "id": "paper_01_section_page_023",
+      "name": "Page 23",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "id": "paper_01_section_page_024",
+      "name": "Page 24",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "id": "paper_01_section_page_025",
+      "name": "Page 25",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "id": "paper_01_section_page_026",
+      "name": "Page 26",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "id": "paper_01_section_page_027",
+      "name": "Page 27",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "id": "paper_01_section_page_028",
+      "name": "Page 28",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "paper_01_section_page_029",
+      "name": "Page 29",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "id": "paper_01_section_page_030",
+      "name": "Page 30",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "id": "paper_01_section_page_031",
+      "name": "Page 31",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "id": "paper_01_section_page_032",
+      "name": "Page 32",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "id": "paper_01_section_page_033",
+      "name": "Page 33",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "id": "paper_01_section_page_034",
+      "name": "Page 34",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "id": "paper_01_section_page_035",
+      "name": "Page 35",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "paper_01_section_page_036",
+      "name": "Page 36",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "id": "paper_01_section_page_037",
+      "name": "Page 37",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "paper_01_section_page_038",
+      "name": "Page 38",
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "paper_01_section_page_039",
+      "name": "Page 39",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "paper_01_section_page_040",
+      "name": "Page 40",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "id": "paper_01_section_page_041",
+      "name": "Page 41",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "id": "paper_01_section_page_042",
+      "name": "Page 42",
+      "pages": [
+        42
+      ]
+    },
+    {
+      "id": "paper_01_section_page_043",
+      "name": "Page 43",
+      "pages": [
+        43
+      ]
+    },
+    {
+      "id": "paper_01_section_page_044",
+      "name": "Page 44",
+      "pages": [
+        44
+      ]
+    },
+    {
+      "id": "paper_01_section_page_045",
+      "name": "Page 45",
+      "pages": [
+        45
+      ]
+    },
+    {
+      "id": "paper_01_section_page_046",
+      "name": "Page 46",
+      "pages": [
+        46
+      ]
+    },
+    {
+      "id": "paper_01_section_page_047",
+      "name": "Page 47",
+      "pages": [
+        47
+      ]
+    },
+    {
+      "id": "paper_01_section_page_048",
+      "name": "Page 48",
+      "pages": [
+        48
+      ]
+    },
+    {
+      "id": "paper_01_section_page_049",
+      "name": "Page 49",
+      "pages": [
+        49
+      ]
+    },
+    {
+      "id": "paper_01_section_page_050",
+      "name": "Page 50",
+      "pages": [
+        50
+      ]
+    },
+    {
+      "id": "paper_01_section_page_051",
+      "name": "Page 51",
+      "pages": [
+        51
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_01_eq_001",
+      "page": 13,
+      "section_id": "paper_01_section_page_013",
+      "latex": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from",
+      "equation_name": "Equation 1",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from [page=13]"
+    },
+    {
+      "id": "paper_01_eq_002",
+      "page": 13,
+      "section_id": "paper_01_section_page_013",
+      "latex": "𝜔𝑖𝑗= {",
+      "equation_name": "Equation 2",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝜔𝑖𝑗= { [page=13]"
+    },
+    {
+      "id": "paper_01_eq_003",
+      "page": 13,
+      "section_id": "paper_01_section_page_013",
+      "latex": "where 𝛼= 0.6 , and 𝑛𝑖𝑗 is the number of observed relations between 𝑖 and 𝑗.",
+      "equation_name": "Equation 3",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "where 𝛼= 0.6 , and 𝑛𝑖𝑗 is the number of observed relations between 𝑖 and 𝑗. [page=13]"
+    },
+    {
+      "id": "paper_01_eq_004",
+      "page": 13,
+      "section_id": "paper_01_section_page_013",
+      "latex": "𝑠𝑖𝑚(𝑒𝑖, 𝑒𝑗) = 1 − 𝑑𝑐𝑜𝑠(𝑒𝑖, 𝑒𝑗)",
+      "equation_name": "Equation 4",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑠𝑖𝑚(𝑒𝑖, 𝑒𝑗) = 1 − 𝑑𝑐𝑜𝑠(𝑒𝑖, 𝑒𝑗) [page=13]"
+    },
+    {
+      "id": "paper_01_eq_005",
+      "page": 13,
+      "section_id": "paper_01_section_page_013",
+      "latex": "Similarity edges are added only among the 𝑘= 10 nearest neighbors whose similarity exceeds",
+      "equation_name": "Equation 5",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Similarity edges are added only among the 𝑘= 10 nearest neighbors whose similarity exceeds [page=13]"
+    },
+    {
+      "id": "paper_01_eq_006",
+      "page": 13,
+      "section_id": "paper_01_section_page_013",
+      "latex": "a threshold of 𝜃𝑠𝑖𝑚= 0.7. This design prioritizes an explicit ontology structure when available,",
+      "equation_name": "Equation 6",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "a threshold of 𝜃𝑠𝑖𝑚= 0.7. This design prioritizes an explicit ontology structure when available, [page=13]"
+    },
+    {
+      "id": "paper_01_eq_007",
+      "page": 14,
+      "section_id": "paper_01_section_page_014",
+      "latex": "𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+      "equation_name": "Equation 7",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} [page=14]"
+    },
+    {
+      "id": "paper_01_eq_008",
+      "page": 14,
+      "section_id": "paper_01_section_page_014",
+      "latex": "𝐶𝑞= {𝑞} ∪  𝑁(𝑞),",
+      "equation_name": "Equation 8",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝐶𝑞= {𝑞} ∪ 𝑁(𝑞), [page=14]"
+    },
+    {
+      "id": "paper_01_eq_009",
+      "page": 14,
+      "section_id": "paper_01_section_page_014",
+      "latex": "𝑐𝑘=",
+      "equation_name": "Equation 9",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑐𝑘= [page=14]"
+    },
+    {
+      "id": "paper_01_eq_010",
+      "page": 14,
+      "section_id": "paper_01_section_page_014",
+      "latex": "(𝑙+1) = [",
+      "equation_name": "Equation 10",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "(𝑙+1) = [ [page=14]"
+    },
+    {
+      "id": "paper_01_eq_011",
+      "page": 15,
+      "section_id": "paper_01_section_page_015",
+      "latex": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211",
+      "equation_name": "Equation 11",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211 [page=15]"
+    },
+    {
+      "id": "paper_01_eq_012",
+      "page": 15,
+      "section_id": "paper_01_section_page_015",
+      "latex": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2",
+      "equation_name": "Equation 12",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2 [page=15]"
+    },
+    {
+      "id": "paper_01_eq_013",
+      "page": 15,
+      "section_id": "paper_01_section_page_015",
+      "latex": "clusters, satisfying the stopping criterion  (𝜃𝑠𝑡𝑜𝑝= 20) with a compression ratio of 6.2%. The",
+      "equation_name": "Equation 13",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "clusters, satisfying the stopping criterion (𝜃𝑠𝑡𝑜𝑝= 20) with a compression ratio of 6.2%. The [page=15]"
+    },
+    {
+      "id": "paper_01_eq_014",
+      "page": 15,
+      "section_id": "paper_01_section_page_015",
+      "latex": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved",
+      "equation_name": "Equation 14",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved [page=15]"
+    },
+    {
+      "id": "paper_01_eq_015",
+      "page": 15,
+      "section_id": "paper_01_section_page_015",
+      "latex": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration.",
+      "equation_name": "Equation 15",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "density"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration. [page=15]"
+    },
+    {
+      "id": "paper_01_eq_016",
+      "page": 16,
+      "section_id": "paper_01_section_page_016",
+      "latex": "𝑋= {𝑥1,∙ ∙ ∙ , 𝑥𝑚}",
+      "equation_name": "Equation 16",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑋= {𝑥1,∙ ∙ ∙ , 𝑥𝑚} [page=16]"
+    },
+    {
+      "id": "paper_01_eq_017",
+      "page": 16,
+      "section_id": "paper_01_section_page_016",
+      "latex": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To",
+      "equation_name": "Equation 17",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To [page=16]"
+    },
+    {
+      "id": "paper_01_eq_018",
+      "page": 19,
+      "section_id": "paper_01_section_page_019",
+      "latex": "𝑦= 𝑓(𝑥1,∙ ∙ ∙ , 𝑥𝑚; 𝜃)",
+      "equation_name": "Equation 18",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑦= 𝑓(𝑥1,∙ ∙ ∙ , 𝑥𝑚; 𝜃) [page=19]"
+    },
+    {
+      "id": "paper_01_eq_019",
+      "page": 20,
+      "section_id": "paper_01_section_page_020",
+      "latex": "𝑑(𝑥) = {",
+      "equation_name": "Equation 19",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑑(𝑥) = { [page=20]"
+    },
+    {
+      "id": "paper_01_eq_020",
+      "page": 20,
+      "section_id": "paper_01_section_page_020",
+      "latex": "𝑑𝑛𝑜𝑟𝑚= √∑(",
+      "equation_name": "Equation 20",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑑𝑛𝑜𝑟𝑚= √∑( [page=20]"
+    },
+    {
+      "id": "paper_01_eq_021",
+      "page": 20,
+      "section_id": "paper_01_section_page_020",
+      "latex": "𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚)",
+      "equation_name": "Equation 21",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚) [page=20]"
+    },
+    {
+      "id": "paper_01_eq_022",
+      "page": 21,
+      "section_id": "paper_01_section_page_021",
+      "latex": "𝑆𝑓𝑖𝑡= 𝑐𝑙𝑖𝑝(𝑅2, 0, 1)",
+      "equation_name": "Equation 22",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑓𝑖𝑡= 𝑐𝑙𝑖𝑝(𝑅2, 0, 1) [page=21]"
+    },
+    {
+      "id": "paper_01_eq_023",
+      "page": 21,
+      "section_id": "paper_01_section_page_021",
+      "latex": "𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦= 1 −min (1 , 𝐶𝐼 𝑤𝑖𝑑𝑡ℎ",
+      "equation_name": "Equation 23",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦= 1 −min (1 , 𝐶𝐼 𝑤𝑖𝑑𝑡ℎ [page=21]"
+    },
+    {
+      "id": "paper_01_eq_024",
+      "page": 21,
+      "section_id": "paper_01_section_page_021",
+      "latex": "𝑆𝑠𝑡𝑎𝑟𝑡= 𝑆𝑓𝑖𝑡+ 𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦",
+      "equation_name": "Equation 24",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑠𝑡𝑎𝑟𝑡= 𝑆𝑓𝑖𝑡+ 𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦 [page=21]"
+    },
+    {
+      "id": "paper_01_eq_025",
+      "page": 22,
+      "section_id": "paper_01_section_page_022",
+      "latex": "𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛= 1 −min(0.3, 0.05 × 𝑁𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛𝑠).",
+      "equation_name": "Equation 25",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛= 1 −min(0.3, 0.05 × 𝑁𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛𝑠). [page=22]"
+    },
+    {
+      "id": "paper_01_eq_026",
+      "page": 22,
+      "section_id": "paper_01_section_page_022",
+      "latex": "𝑆𝑠𝑖𝑔𝑛= 1 −𝑁𝑚𝑖𝑠𝑚𝑎𝑡𝑐ℎ",
+      "equation_name": "Equation 26",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑠𝑖𝑔𝑛= 1 −𝑁𝑚𝑖𝑠𝑚𝑎𝑡𝑐ℎ [page=22]"
+    },
+    {
+      "id": "paper_01_eq_027",
+      "page": 22,
+      "section_id": "paper_01_section_page_022",
+      "latex": "𝑆𝑝ℎ𝑦𝑠= 𝑆𝑟𝑒𝑔𝑖𝑚𝑒 × 𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛 × 𝑆𝑠𝑖𝑔𝑛 ,",
+      "equation_name": "Equation 27",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝑆𝑝ℎ𝑦𝑠= 𝑆𝑟𝑒𝑔𝑖𝑚𝑒 × 𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛 × 𝑆𝑠𝑖𝑔𝑛 , [page=22]"
+    },
+    {
+      "id": "paper_01_eq_028",
+      "page": 22,
+      "section_id": "paper_01_section_page_022",
+      "latex": "where 𝑆𝑟𝑒𝑔𝑖𝑚𝑒= 1.0 in the current implementation, as the explicit process regime validation",
+      "equation_name": "Equation 28",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "where 𝑆𝑟𝑒𝑔𝑖𝑚𝑒= 1.0 in the current implementation, as the explicit process regime validation [page=22]"
+    },
+    {
+      "id": "paper_01_eq_029",
+      "page": 22,
+      "section_id": "paper_01_section_page_022",
+      "latex": "𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦.",
+      "equation_name": "Equation 29",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. [page=22]"
+    },
+    {
+      "id": "paper_01_eq_030",
+      "page": 23,
+      "section_id": "paper_01_section_page_023",
+      "latex": "In this study, the weights were set to α = 0.4, β = 0.3, γ = 0.2, and δ = 0.1, reflecting the relative",
+      "equation_name": "Equation 30",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "In this study, the weights were set to α = 0.4, β = 0.3, γ = 0.2, and δ = 0.1, reflecting the relative [page=23]"
+    },
+    {
+      "id": "paper_01_eq_031",
+      "page": 28,
+      "section_id": "paper_01_section_page_028",
+      "latex": "(1) Jacobian working curve: 𝐶𝑑= 𝐾1 ln (",
+      "equation_name": "Equation 31",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "(1) Jacobian working curve: 𝐶𝑑= 𝐾1 ln ( [page=28]"
+    },
+    {
+      "id": "paper_01_eq_032",
+      "page": 28,
+      "section_id": "paper_01_section_page_028",
+      "latex": "(2) Ration form, 𝐶𝑑= 𝐾1",
+      "equation_name": "Equation 32",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "(2) Ration form, 𝐶𝑑= 𝐾1 [page=28]"
+    },
+    {
+      "id": "paper_01_eq_033",
+      "page": 28,
+      "section_id": "paper_01_section_page_028",
+      "latex": "(3) Exponential form, 𝐶𝑑= 𝐾1 exp (−",
+      "equation_name": "Equation 33",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "(3) Exponential form, 𝐶𝑑= 𝐾1 exp (− [page=28]"
+    },
+    {
+      "id": "paper_01_eq_034",
+      "page": 46,
+      "section_id": "paper_01_section_page_046",
+      "latex": "following C_d = D_p ln(E / E_c),",
+      "equation_name": "Equation 34",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "following C_d = D_p ln(E / E_c), [page=46]"
+    },
+    {
+      "id": "paper_01_eq_035",
+      "page": 46,
+      "section_id": "paper_01_section_page_046",
+      "latex": "- C_d = D_p ln(E / E_c)",
+      "equation_name": "Equation 35",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "- C_d = D_p ln(E / E_c) [page=46]"
+    },
+    {
+      "id": "paper_01_eq_036",
+      "page": 47,
+      "section_id": "paper_01_section_page_047",
+      "latex": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\",",
+      "equation_name": "Equation 36",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\", [page=47]"
+    },
+    {
+      "id": "paper_01_eq_037",
+      "page": 50,
+      "section_id": "paper_01_section_page_050",
+      "latex": "Input variable set 𝑋 = {𝑥1,∙ ∙ ∙ , 𝑥𝑚}",
+      "equation_name": "Equation 37",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Input variable set 𝑋 = {𝑥1,∙ ∙ ∙ , 𝑥𝑚} [page=50]"
+    },
+    {
+      "id": "paper_01_eq_038",
+      "page": 50,
+      "section_id": "paper_01_section_page_050",
+      "latex": "Ensure: Set of symbolic equation candidates {𝑓𝑖̂(𝑋)}𝑖=1",
+      "equation_name": "Equation 38",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Ensure: Set of symbolic equation candidates {𝑓𝑖̂(𝑋)}𝑖=1 [page=50]"
+    },
+    {
+      "id": "paper_01_eq_039",
+      "page": 50,
+      "section_id": "paper_01_section_page_050",
+      "latex": "3: Construct user prompt requesting 𝑀 equations of the form 𝑦= 𝑓(𝑋)",
+      "equation_name": "Equation 39",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "3: Construct user prompt requesting 𝑀 equations of the form 𝑦= 𝑓(𝑋) [page=50]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_01_eq_001",
+      "node_name": "Equation 1",
+      "type": "Equation",
+      "description": "We construct a hybrid graph 𝐺= (𝑉, 𝐸𝑅∪ 𝐸𝑆), where 𝐸𝑅 denotes relation-based edges from [page=13]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_page_013"
+    },
+    {
+      "name": "paper_01_eq_002",
+      "node_name": "Equation 2",
+      "type": "Equation",
+      "description": "𝜔𝑖𝑗= { [page=13]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_page_013"
+    },
+    {
+      "name": "paper_01_eq_003",
+      "node_name": "Equation 3",
+      "type": "Equation",
+      "description": "where 𝛼= 0.6 , and 𝑛𝑖𝑗 is the number of observed relations between 𝑖 and 𝑗. [page=13]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_page_013"
+    },
+    {
+      "name": "paper_01_eq_004",
+      "node_name": "Equation 4",
+      "type": "Equation",
+      "description": "𝑠𝑖𝑚(𝑒𝑖, 𝑒𝑗) = 1 − 𝑑𝑐𝑜𝑠(𝑒𝑖, 𝑒𝑗) [page=13]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_page_013"
+    },
+    {
+      "name": "paper_01_eq_005",
+      "node_name": "Equation 5",
+      "type": "Equation",
+      "description": "Similarity edges are added only among the 𝑘= 10 nearest neighbors whose similarity exceeds [page=13]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_page_013"
+    },
+    {
+      "name": "paper_01_eq_006",
+      "node_name": "Equation 6",
+      "type": "Equation",
+      "description": "a threshold of 𝜃𝑠𝑖𝑚= 0.7. This design prioritizes an explicit ontology structure when available, [page=13]",
+      "paper_id": "paper_01",
+      "page": 13,
+      "section_id": "paper_01_section_page_013"
+    },
+    {
+      "name": "paper_01_eq_007",
+      "node_name": "Equation 7",
+      "type": "Equation",
+      "description": "𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} [page=14]",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_page_014"
+    },
+    {
+      "name": "paper_01_eq_008",
+      "node_name": "Equation 8",
+      "type": "Equation",
+      "description": "𝐶𝑞= {𝑞} ∪ 𝑁(𝑞), [page=14]",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_page_014"
+    },
+    {
+      "name": "paper_01_eq_009",
+      "node_name": "Equation 9",
+      "type": "Equation",
+      "description": "𝑐𝑘= [page=14]",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_page_014"
+    },
+    {
+      "name": "paper_01_eq_010",
+      "node_name": "Equation 10",
+      "type": "Equation",
+      "description": "(𝑙+1) = [ [page=14]",
+      "paper_id": "paper_01",
+      "page": 14,
+      "section_id": "paper_01_section_page_014"
+    },
+    {
+      "name": "paper_01_eq_011",
+      "node_name": "Equation 11",
+      "type": "Equation",
+      "description": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211 [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "name": "density",
+      "node_name": "density",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": ""
+    },
+    {
+      "name": "paper_01_eq_012",
+      "node_name": "Equation 12",
+      "type": "Equation",
+      "description": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2 [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "name": "paper_01_eq_013",
+      "node_name": "Equation 13",
+      "type": "Equation",
+      "description": "clusters, satisfying the stopping criterion (𝜃𝑠𝑡𝑜𝑝= 20) with a compression ratio of 6.2%. The [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "name": "paper_01_eq_014",
+      "node_name": "Equation 14",
+      "type": "Equation",
+      "description": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "name": "paper_01_eq_015",
+      "node_name": "Equation 15",
+      "type": "Equation",
+      "description": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration. [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "name": "paper_01_eq_016",
+      "node_name": "Equation 16",
+      "type": "Equation",
+      "description": "𝑋= {𝑥1,∙ ∙ ∙ , 𝑥𝑚} [page=16]",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": "paper_01_section_page_016"
+    },
+    {
+      "name": "paper_01_eq_017",
+      "node_name": "Equation 17",
+      "type": "Equation",
+      "description": "top-k nearest entities (k = 10 in all experiments) were retrieved based on cosine similarity. To [page=16]",
+      "paper_id": "paper_01",
+      "page": 16,
+      "section_id": "paper_01_section_page_016"
+    },
+    {
+      "name": "paper_01_eq_018",
+      "node_name": "Equation 18",
+      "type": "Equation",
+      "description": "𝑦= 𝑓(𝑥1,∙ ∙ ∙ , 𝑥𝑚; 𝜃) [page=19]",
+      "paper_id": "paper_01",
+      "page": 19,
+      "section_id": "paper_01_section_page_019"
+    },
+    {
+      "name": "paper_01_eq_019",
+      "node_name": "Equation 19",
+      "type": "Equation",
+      "description": "𝑑(𝑥) = { [page=20]",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_page_020"
+    },
+    {
+      "name": "paper_01_eq_020",
+      "node_name": "Equation 20",
+      "type": "Equation",
+      "description": "𝑑𝑛𝑜𝑟𝑚= √∑( [page=20]",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_page_020"
+    },
+    {
+      "name": "paper_01_eq_021",
+      "node_name": "Equation 21",
+      "type": "Equation",
+      "description": "𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚) [page=20]",
+      "paper_id": "paper_01",
+      "page": 20,
+      "section_id": "paper_01_section_page_020"
+    },
+    {
+      "name": "paper_01_eq_022",
+      "node_name": "Equation 22",
+      "type": "Equation",
+      "description": "𝑆𝑓𝑖𝑡= 𝑐𝑙𝑖𝑝(𝑅2, 0, 1) [page=21]",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_page_021"
+    },
+    {
+      "name": "paper_01_eq_023",
+      "node_name": "Equation 23",
+      "type": "Equation",
+      "description": "𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦= 1 −min (1 , 𝐶𝐼 𝑤𝑖𝑑𝑡ℎ [page=21]",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_page_021"
+    },
+    {
+      "name": "paper_01_eq_024",
+      "node_name": "Equation 24",
+      "type": "Equation",
+      "description": "𝑆𝑠𝑡𝑎𝑟𝑡= 𝑆𝑓𝑖𝑡+ 𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦 [page=21]",
+      "paper_id": "paper_01",
+      "page": 21,
+      "section_id": "paper_01_section_page_021"
+    },
+    {
+      "name": "paper_01_eq_025",
+      "node_name": "Equation 25",
+      "type": "Equation",
+      "description": "𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛= 1 −min(0.3, 0.05 × 𝑁𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛𝑠). [page=22]",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_page_022"
+    },
+    {
+      "name": "paper_01_eq_026",
+      "node_name": "Equation 26",
+      "type": "Equation",
+      "description": "𝑆𝑠𝑖𝑔𝑛= 1 −𝑁𝑚𝑖𝑠𝑚𝑎𝑡𝑐ℎ [page=22]",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_page_022"
+    },
+    {
+      "name": "paper_01_eq_027",
+      "node_name": "Equation 27",
+      "type": "Equation",
+      "description": "𝑆𝑝ℎ𝑦𝑠= 𝑆𝑟𝑒𝑔𝑖𝑚𝑒 × 𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛 × 𝑆𝑠𝑖𝑔𝑛 , [page=22]",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_page_022"
+    },
+    {
+      "name": "paper_01_eq_028",
+      "node_name": "Equation 28",
+      "type": "Equation",
+      "description": "where 𝑆𝑟𝑒𝑔𝑖𝑚𝑒= 1.0 in the current implementation, as the explicit process regime validation [page=22]",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_page_022"
+    },
+    {
+      "name": "paper_01_eq_029",
+      "node_name": "Equation 29",
+      "type": "Equation",
+      "description": "𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. [page=22]",
+      "paper_id": "paper_01",
+      "page": 22,
+      "section_id": "paper_01_section_page_022"
+    },
+    {
+      "name": "paper_01_eq_030",
+      "node_name": "Equation 30",
+      "type": "Equation",
+      "description": "In this study, the weights were set to α = 0.4, β = 0.3, γ = 0.2, and δ = 0.1, reflecting the relative [page=23]",
+      "paper_id": "paper_01",
+      "page": 23,
+      "section_id": "paper_01_section_page_023"
+    },
+    {
+      "name": "paper_01_eq_031",
+      "node_name": "Equation 31",
+      "type": "Equation",
+      "description": "(1) Jacobian working curve: 𝐶𝑑= 𝐾1 ln ( [page=28]",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_page_028"
+    },
+    {
+      "name": "paper_01_eq_032",
+      "node_name": "Equation 32",
+      "type": "Equation",
+      "description": "(2) Ration form, 𝐶𝑑= 𝐾1 [page=28]",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_page_028"
+    },
+    {
+      "name": "paper_01_eq_033",
+      "node_name": "Equation 33",
+      "type": "Equation",
+      "description": "(3) Exponential form, 𝐶𝑑= 𝐾1 exp (− [page=28]",
+      "paper_id": "paper_01",
+      "page": 28,
+      "section_id": "paper_01_section_page_028"
+    },
+    {
+      "name": "paper_01_eq_034",
+      "node_name": "Equation 34",
+      "type": "Equation",
+      "description": "following C_d = D_p ln(E / E_c), [page=46]",
+      "paper_id": "paper_01",
+      "page": 46,
+      "section_id": "paper_01_section_page_046"
+    },
+    {
+      "name": "paper_01_eq_035",
+      "node_name": "Equation 35",
+      "type": "Equation",
+      "description": "- C_d = D_p ln(E / E_c) [page=46]",
+      "paper_id": "paper_01",
+      "page": 46,
+      "section_id": "paper_01_section_page_046"
+    },
+    {
+      "name": "paper_01_eq_036",
+      "node_name": "Equation 36",
+      "type": "Equation",
+      "description": "\"latex\": \"C_d = D_p \\\\ln(E / E_c)\", [page=47]",
+      "paper_id": "paper_01",
+      "page": 47,
+      "section_id": "paper_01_section_page_047"
+    },
+    {
+      "name": "paper_01_eq_037",
+      "node_name": "Equation 37",
+      "type": "Equation",
+      "description": "Input variable set 𝑋 = {𝑥1,∙ ∙ ∙ , 𝑥𝑚} [page=50]",
+      "paper_id": "paper_01",
+      "page": 50,
+      "section_id": "paper_01_section_page_050"
+    },
+    {
+      "name": "paper_01_eq_038",
+      "node_name": "Equation 38",
+      "type": "Equation",
+      "description": "Ensure: Set of symbolic equation candidates {𝑓𝑖̂(𝑋)}𝑖=1 [page=50]",
+      "paper_id": "paper_01",
+      "page": 50,
+      "section_id": "paper_01_section_page_050"
+    },
+    {
+      "name": "paper_01_eq_039",
+      "node_name": "Equation 39",
+      "type": "Equation",
+      "description": "3: Construct user prompt requesting 𝑀 equations of the form 𝑦= 𝑓(𝑋) [page=50]",
+      "paper_id": "paper_01",
+      "page": 50,
+      "section_id": "paper_01_section_page_050"
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_01_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "𝜃𝑠𝑡𝑜𝑝= 20. Applying this procedure to our 994-entity knowledge graph resulted in 211 [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "source": "paper_01_eq_012",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "In contrast, 𝜃𝑠𝑖𝑚= 0.7 produced 325 Layer-1 clusters that reliably converged to 20 Layer-2 [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "source": "paper_01_eq_013",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "clusters, satisfying the stopping criterion (𝜃𝑠𝑡𝑜𝑝= 20) with a compression ratio of 6.2%. The [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "source": "paper_01_eq_014",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "nearly constant (CV < 0.2%), indicating structural robustness. Among these, 𝛼= 0.6 achieved [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    },
+    {
+      "source": "paper_01_eq_015",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "𝜃𝑠𝑖𝑚= 0.7 and 𝛼= 0.6 were adopted as the final configuration. [page=15]",
+      "paper_id": "paper_01",
+      "page": 15,
+      "section_id": "paper_01_section_page_015"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "paper_id": "paper_02",
+  "markdown": "Rule-based fallback extraction for paper_02 in math mode.",
+  "sections": [
+    {
+      "id": "paper_02_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_02_section_model",
+      "name": "2. Analytical Modeling",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_02_section_page_006",
+      "name": "Page 6",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_02_section_page_009",
+      "name": "Page 9",
+      "pages": [
+        9
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_02_eq_001",
+      "page": 2,
+      "section_id": "",
+      "latex": "used in the simulations. Although iteration-based numerical methods can save the cost of experimental equipment, the computational cost of these methods is still too high to be",
+      "equation_name": "Algorithm Update Rule",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "used in the simulations. Although iteration-based numerical methods can save the cost of experimental equipment, the computational cost of these methods is still too high to be [page=2; chunk_id=paper_02_p002_algorithm_update_rule_ed2473118d; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_002.png]"
+    },
+    {
+      "id": "paper_02_eq_002",
+      "page": 3,
+      "section_id": "paper_02_section_model",
+      "latex": "Ae = 0.70",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [
+        "keyhole"
+      ],
+      "evidence": "regime and keyhole melting regime [20]. It can be expressed as: Ae = 0.70 [page=3; chunk_id=paper_02_p003_displayed_equation_b29ffaa233; section_id=paper_02_section_model; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_003.png]"
+    },
+    {
+      "id": "paper_02_eq_003",
+      "page": 6,
+      "section_id": "",
+      "latex": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s).",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "temperature"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s). [page=6; chunk_id=paper_02_p006_displayed_equation_48181a6f7e; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_006.png]"
+    },
+    {
+      "id": "paper_02_eq_004",
+      "page": 9,
+      "section_id": "",
+      "latex": "Tang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39-48.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [],
+      "outputs": [
+        "porosity"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Tang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39-48. [page=9; chunk_id=paper_02_p009_displayed_equation_348a1490ac; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_009.png]"
+    },
+    {
+      "id": "paper_02_eq_005",
+      "page": 9,
+      "section_id": "",
+      "latex": "keyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 2014, 214, 2915-2925.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [
+        "keyhole"
+      ],
+      "evidence": "keyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 2014, 214, 2915-2925. [page=9; chunk_id=paper_02_p009_displayed_equation_9bd7613655; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_009.png]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_02_eq_001",
+      "node_name": "Algorithm Update Rule",
+      "type": "Equation",
+      "description": "used in the simulations. Although iteration-based numerical methods can save the cost of experimental equipment, the computational cost of these methods is still too high to be [page=2; chunk_id=paper_02_p002_algorithm_update_rule_ed2473118d; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_002.png]",
+      "paper_id": "paper_02",
+      "page": 2,
+      "section_id": ""
+    },
+    {
+      "name": "paper_02_eq_002",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Ae = 0.70 [page=3; chunk_id=paper_02_p003_displayed_equation_b29ffaa233; section_id=paper_02_section_model; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_003.png]",
+      "paper_id": "paper_02",
+      "page": 3,
+      "section_id": "paper_02_section_model"
+    },
+    {
+      "name": "paper_02_eq_003",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "pool (bottom) of Case 1 (Power = 100 W, Speed = 500 mm/s). (b) Temperature distribution (top) and molten pool (bottom) of Case 7 (Power = 195 W, Speed = 500 mm/s). [page=6; chunk_id=paper_02_p006_displayed_equation_48181a6f7e; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_006.png]",
+      "paper_id": "paper_02",
+      "page": 6,
+      "section_id": ""
+    },
+    {
+      "name": "paper_02_eq_004",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Tang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39-48. [page=9; chunk_id=paper_02_p009_displayed_equation_348a1490ac; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_009.png]",
+      "paper_id": "paper_02",
+      "page": 9,
+      "section_id": ""
+    },
+    {
+      "name": "porosity",
+      "node_name": "porosity",
+      "type": "PerformanceMetric",
+      "description": "Output inferred from unit [page=9; chunk_id=paper_02_p009_displayed_equation_348a1490ac; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_009.png]",
+      "paper_id": "paper_02",
+      "page": 9,
+      "section_id": ""
+    },
+    {
+      "name": "paper_02_eq_005",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "keyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 2014, 214, 2915-2925. [page=9; chunk_id=paper_02_p009_displayed_equation_9bd7613655; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_009.png]",
+      "paper_id": "paper_02",
+      "page": 9,
+      "section_id": ""
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_02_eq_004",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "Tang, M.; Pistorius, P.C.; Beuth, J.L. Prediction of lack-of-fusion porosity for powder bed fusion. Addit. Manuf. 2017, 14, 39-48. [page=9; chunk_id=paper_02_p009_displayed_equation_348a1490ac; section_id=; source_file=paper_02_analytical_molten_pool.pdf; image_path=outputs/page_images/paper_02/page_009.png]",
+      "paper_id": "paper_02",
+      "page": 9,
+      "section_id": ""
+    }
+  ]
+}

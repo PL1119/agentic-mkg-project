@@ -1,0 +1,406 @@
+{
+  "paper_id": "paper_05",
+  "markdown": "Rule-based fallback extraction for paper_05 in page mode.",
+  "sections": [
+    {
+      "id": "paper_05_section_page_001",
+      "name": "Page 1",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "paper_05_section_page_002",
+      "name": "Page 2",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "paper_05_section_page_003",
+      "name": "Page 3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_05_section_page_004",
+      "name": "Page 4",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "paper_05_section_page_005",
+      "name": "Page 5",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "paper_05_section_page_006",
+      "name": "Page 6",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "paper_05_section_page_007",
+      "name": "Page 7",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "paper_05_section_page_008",
+      "name": "Page 8",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "paper_05_section_page_009",
+      "name": "Page 9",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "paper_05_section_page_010",
+      "name": "Page 10",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "paper_05_section_page_011",
+      "name": "Page 11",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "paper_05_section_page_012",
+      "name": "Page 12",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "paper_05_section_page_013",
+      "name": "Page 13",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "paper_05_section_page_014",
+      "name": "Page 14",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "paper_05_section_page_015",
+      "name": "Page 15",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "paper_05_section_page_016",
+      "name": "Page 16",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "id": "paper_05_section_page_017",
+      "name": "Page 17",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "id": "paper_05_section_page_018",
+      "name": "Page 18",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "id": "paper_05_section_page_019",
+      "name": "Page 19",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "id": "paper_05_section_page_020",
+      "name": "Page 20",
+      "pages": [
+        20
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_05_eq_001",
+      "page": 3,
+      "section_id": "paper_05_section_page_003",
+      "latex": "design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were",
+      "equation_name": "Equation 1",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "hatch distance"
+      ],
+      "outputs": [
+        "porosity"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were [page=3]"
+    },
+    {
+      "id": "paper_05_eq_002",
+      "page": 4,
+      "section_id": "paper_05_section_page_004",
+      "latex": "parameters). For visualization, Eq. 1 was transformed in the",
+      "equation_name": "Equation 2",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "hatch distance",
+        "temperature"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the [page=4]"
+    },
+    {
+      "id": "paper_05_eq_003",
+      "page": 6,
+      "section_id": "paper_05_section_page_006",
+      "latex": "coefﬁcients of Eq. 1, which indicate whether the respective term has",
+      "equation_name": "Equation 3",
+      "kind": "Equation",
+      "computes": "porosity",
+      "variables": [],
+      "inputs": [
+        "laser power",
+        "hatch distance",
+        "temperature",
+        "density"
+      ],
+      "outputs": [
+        "porosity"
+      ],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_05_eq_001",
+      "node_name": "Equation 1",
+      "type": "Equation",
+      "description": "design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_page_003"
+    },
+    {
+      "name": "laser_power",
+      "node_name": "laser power",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "hatch_distance",
+      "node_name": "hatch distance",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "porosity",
+      "node_name": "porosity",
+      "type": "PerformanceMetric",
+      "description": "Detected from page text [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_002",
+      "node_name": "Equation 2",
+      "type": "Equation",
+      "description": "parameters). For visualization, Eq. 1 was transformed in the [page=4]",
+      "paper_id": "paper_05",
+      "page": 4,
+      "section_id": "paper_05_section_page_004"
+    },
+    {
+      "name": "temperature",
+      "node_name": "temperature",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=4]",
+      "paper_id": "paper_05",
+      "page": 4,
+      "section_id": ""
+    },
+    {
+      "name": "paper_05_eq_003",
+      "node_name": "Equation 3",
+      "type": "Equation",
+      "description": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_page_006"
+    },
+    {
+      "name": "density",
+      "node_name": "density",
+      "type": "ProcessParameter",
+      "description": "Detected from page text [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": ""
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_page_003"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_page_003"
+    },
+    {
+      "source": "paper_05_eq_001",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "design, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were [page=3]",
+      "paper_id": "paper_05",
+      "page": 3,
+      "section_id": "paper_05_section_page_003"
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the [page=4]",
+      "paper_id": "paper_05",
+      "page": 4,
+      "section_id": "paper_05_section_page_004"
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the [page=4]",
+      "paper_id": "paper_05",
+      "page": 4,
+      "section_id": "paper_05_section_page_004"
+    },
+    {
+      "source": "paper_05_eq_002",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "parameters). For visualization, Eq. 1 was transformed in the [page=4]",
+      "paper_id": "paper_05",
+      "page": 4,
+      "section_id": "paper_05_section_page_004"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "laser_power",
+      "target_type": "ProcessParameter",
+      "evidence": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_page_006"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "hatch_distance",
+      "target_type": "ProcessParameter",
+      "evidence": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_page_006"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "temperature",
+      "target_type": "ProcessParameter",
+      "evidence": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_page_006"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "density",
+      "target_type": "ProcessParameter",
+      "evidence": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_page_006"
+    },
+    {
+      "source": "paper_05_eq_003",
+      "source_type": "Equation",
+      "relation": "has_output",
+      "target": "porosity",
+      "target_type": "PerformanceMetric",
+      "evidence": "coefﬁcients of Eq. 1, which indicate whether the respective term has [page=6]",
+      "paper_id": "paper_05",
+      "page": 6,
+      "section_id": "paper_05_section_page_006"
+    }
+  ]
+}

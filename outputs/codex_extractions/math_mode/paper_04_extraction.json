@@ -1,0 +1,576 @@
+{
+  "paper_id": "paper_04",
+  "markdown": "Rule-based fallback extraction for paper_04 in math mode.",
+  "sections": [
+    {
+      "id": "paper_04_section_page_003",
+      "name": "Page 3",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "paper_04_section_page_009",
+      "name": "Page 9",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "paper_04_section_page_037",
+      "name": "Page 37",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "id": "paper_04_section_page_039",
+      "name": "Page 39",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "id": "paper_04_section_page_042",
+      "name": "Page 42",
+      "pages": [
+        42
+      ]
+    },
+    {
+      "id": "paper_04_section_thermal",
+      "name": "7.1 Governing equation for heat transfer analysis",
+      "pages": [
+        44
+      ]
+    },
+    {
+      "id": "paper_04_section_page_048",
+      "name": "Page 48",
+      "pages": [
+        48
+      ]
+    },
+    {
+      "id": "paper_04_section_page_049",
+      "name": "Page 49",
+      "pages": [
+        49
+      ]
+    },
+    {
+      "id": "paper_04_section_page_050",
+      "name": "Page 50",
+      "pages": [
+        50
+      ]
+    },
+    {
+      "id": "paper_04_section_page_051",
+      "name": "Page 51",
+      "pages": [
+        51
+      ]
+    },
+    {
+      "id": "paper_04_section_page_052",
+      "name": "Page 52",
+      "pages": [
+        52
+      ]
+    },
+    {
+      "id": "paper_04_section_page_053",
+      "name": "Page 53",
+      "pages": [
+        53
+      ]
+    },
+    {
+      "id": "paper_04_section_page_055",
+      "name": "Page 55",
+      "pages": [
+        55
+      ]
+    }
+  ],
+  "equations": [
+    {
+      "id": "paper_04_eq_001",
+      "page": 3,
+      "section_id": "",
+      "latex": "from two or more sides) and minimize distortion, improving dimensional accuracy.",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "from two or more sides) and minimize distortion, improving dimensional accuracy. [page=3; chunk_id=paper_04_p003_optimization_objective_8c440f6f76; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_003.png]"
+    },
+    {
+      "id": "paper_04_eq_002",
+      "page": 9,
+      "section_id": "",
+      "latex": "argon, to minimize the risk of surface oxidation; (iv) According to the pre-deﬁned layer thickness, the ﬁrst layer is spread on",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [
+        "layer thickness"
+      ],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "argon, to minimize the risk of surface oxidation; (iv) According to the pre-deﬁned layer thickness, the ﬁrst layer is spread on [page=9; chunk_id=paper_04_p009_optimization_objective_b3a2c99fcc; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_009.png]"
+    },
+    {
+      "id": "paper_04_eq_003",
+      "page": 37,
+      "section_id": "",
+      "latex": "300 mm/s and (d) 225 J/m and 400 mm/s [43].",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "300 mm/s and (d) 225 J/m and 400 mm/s [43]. [page=37; chunk_id=paper_04_p037_displayed_equation_a9052b7da7; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_037.png]"
+    },
+    {
+      "id": "paper_04_eq_004",
+      "page": 39,
+      "section_id": "",
+      "latex": "material is broken down into miniature spheres to minimize the surface energy. Another deﬁnition states that when liquid",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "material is broken down into miniature spheres to minimize the surface energy. Another deﬁnition states that when liquid [page=39; chunk_id=paper_04_p039_optimization_objective_5653bf07bd; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_039.png]"
+    },
+    {
+      "id": "paper_04_eq_005",
+      "page": 42,
+      "section_id": "",
+      "latex": "the surface roughness problem to a limited extent. And conventional polishing seems to be the best method to minimize surface roughness. But it was stated that parts with polished surfaces had a higher strain to failure when compared to asb",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "the surface roughness problem to a limited extent. And conventional polishing seems to be the best method to minimize surface roughness. But it was stated that parts with polished surfaces had a higher strain to failure when compared to asbuilt parts [369]. Th [page=42; chunk_id=paper_04_p042_optimization_objective_6aac1c7660; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_042.png]"
+    },
+    {
+      "id": "paper_04_eq_006",
+      "page": 44,
+      "section_id": "paper_04_section_thermal",
+      "latex": "boundary condition is mathematically represented as kn",
+      "equation_name": "Boundary Condition Block",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [
+        "boundary or initial condition mentioned in source text"
+      ],
+      "phenomena": [],
+      "evidence": "boundary condition is mathematically represented as kn [page=44; chunk_id=paper_04_p044_boundary_condition_block_a862c47e78; section_id=paper_04_section_thermal; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_044.png]"
+    },
+    {
+      "id": "paper_04_eq_007",
+      "page": 48,
+      "section_id": "",
+      "latex": "and minimize overheating in the formed product. The control algorithm is trained and veriﬁed using accurate simulations of",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "and minimize overheating in the formed product. The control algorithm is trained and veriﬁed using accurate simulations of [page=48; chunk_id=paper_04_p048_optimization_objective_66602e7f2a; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_048.png]"
+    },
+    {
+      "id": "paper_04_eq_008",
+      "page": 49,
+      "section_id": "",
+      "latex": "a fully connected neural network that takes in the state’s current representation and predicts an action to maximize the expected reward. The Policy Network is implemented as a two-layer multi-layer perceptron with hyperbolic tangent activa",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [
+        {
+          "symbol": "Network",
+          "meaning": "implemented as a two-layer multi-layer perceptron with hyperbolic tangent",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "a fully connected neural network that takes in the state’s current representation and predicts an action to maximize the expected reward. The Policy Network is implemented as a two-layer multi-layer perceptron with hyperbolic tangent activation functions and 6 [page=49; chunk_id=paper_04_p049_optimization_objective_690a1b06bd; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_049.png]"
+    },
+    {
+      "id": "paper_04_eq_009",
+      "page": 49,
+      "section_id": "",
+      "latex": "reward, aiming to maximize the cumulative reward. (b) The state is represented by cross sections of the domain in the x-y, y-z, and x-z planes near the location of the laser, for the three previous timesteps of the simulation. (c) The polic",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "reward, aiming to maximize the cumulative reward. (b) The state is represented by cross sections of the domain in the x-y, y-z, and x-z planes near the location of the laser, for the three previous timesteps of the simulation. (c) The policy network is [page=49; chunk_id=paper_04_p049_optimization_objective_78c18ef7f2; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_049.png]"
+    },
+    {
+      "id": "paper_04_eq_010",
+      "page": 50,
+      "section_id": "",
+      "latex": "075-15-2021-1333 dated 30.09.2021). The authors would like to",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "075-15-2021-1333 dated 30.09.2021). The authors would like to [page=50; chunk_id=paper_04_p050_displayed_equation_081a84f178; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_050.png]"
+    },
+    {
+      "id": "paper_04_eq_011",
+      "page": 50,
+      "section_id": "",
+      "latex": "various process parameters is also dealt with to minimize the defects in the ﬁnal product.",
+      "equation_name": "Optimization Objective",
+      "kind": "Model",
+      "computes": "",
+      "variables": [
+        {
+          "symbol": "parameters",
+          "meaning": "also dealt with to minimize the",
+          "type": "Variable"
+        }
+      ],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "various process parameters is also dealt with to minimize the defects in the ﬁnal product. [page=50; chunk_id=paper_04_p050_optimization_objective_d6ab732594; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_050.png]"
+    },
+    {
+      "id": "paper_04_eq_012",
+      "page": 51,
+      "section_id": "",
+      "latex": "s11665-014-0958-z.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "s11665-014-0958-z. [page=51; chunk_id=paper_04_p051_displayed_equation_94e7d12885; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_051.png]"
+    },
+    {
+      "id": "paper_04_eq_013",
+      "page": 52,
+      "section_id": "",
+      "latex": "en_SE/products/machines-systems/additiveproductionsystems/; 2019.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "en_SE/products/machines-systems/additiveproductionsystems/; 2019. [page=52; chunk_id=paper_04_p052_displayed_equation_40cc85468d; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_052.png]"
+    },
+    {
+      "id": "paper_04_eq_014",
+      "page": 52,
+      "section_id": "",
+      "latex": "aurora-labs-increases-rmp1-metal-3d-printing-speed-by-",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "aurora-labs-increases-rmp1-metal-3d-printing-speed-by- [page=52; chunk_id=paper_04_p052_displayed_equation_efc931cf81; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_052.png]"
+    },
+    {
+      "id": "paper_04_eq_015",
+      "page": 53,
+      "section_id": "",
+      "latex": "Products/advanced-manufacturing/additivemanufacturing-factory.html; 2019. Accessed March 21,2019.",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "Products/advanced-manufacturing/additivemanufacturing-factory.html; 2019. Accessed March 21,2019. [page=53; chunk_id=paper_04_p053_displayed_equation_51d79765ba; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_053.png]"
+    },
+    {
+      "id": "paper_04_eq_016",
+      "page": 53,
+      "section_id": "",
+      "latex": "solutions/metal/systems_equipment; 2019. Accessed March",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "solutions/metal/systems_equipment; 2019. Accessed March [page=53; chunk_id=paper_04_p053_displayed_equation_e7cef1e31d; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_053.png]"
+    },
+    {
+      "id": "paper_04_eq_017",
+      "page": 55,
+      "section_id": "",
+      "latex": "[176] Toda-Caraballo I, Galindo-Nava EI, Rivera-Dı´az-del-",
+      "equation_name": "Displayed Equation",
+      "kind": "Equation",
+      "computes": "",
+      "variables": [],
+      "inputs": [],
+      "outputs": [],
+      "assumptions": [],
+      "phenomena": [],
+      "evidence": "[176] Toda-Caraballo I, Galindo-Nava EI, Rivera-Dı´az-del- Castillo PE. Understanding the factors inﬂuencing yield [page=55; chunk_id=paper_04_p055_displayed_equation_2b2359a884; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_055.png]"
+    }
+  ],
+  "entities": [
+    {
+      "name": "paper_04_eq_001",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "from two or more sides) and minimize distortion, improving dimensional accuracy. [page=3; chunk_id=paper_04_p003_optimization_objective_8c440f6f76; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_003.png]",
+      "paper_id": "paper_04",
+      "page": 3,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_002",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "argon, to minimize the risk of surface oxidation; (iv) According to the pre-deﬁned layer thickness, the ﬁrst layer is spread on [page=9; chunk_id=paper_04_p009_optimization_objective_b3a2c99fcc; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_009.png]",
+      "paper_id": "paper_04",
+      "page": 9,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_003",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "300 mm/s and (d) 225 J/m and 400 mm/s [43]. [page=37; chunk_id=paper_04_p037_displayed_equation_a9052b7da7; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_037.png]",
+      "paper_id": "paper_04",
+      "page": 37,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_004",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "material is broken down into miniature spheres to minimize the surface energy. Another deﬁnition states that when liquid [page=39; chunk_id=paper_04_p039_optimization_objective_5653bf07bd; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_039.png]",
+      "paper_id": "paper_04",
+      "page": 39,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_005",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "the surface roughness problem to a limited extent. And conventional polishing seems to be the best method to minimize surface roughness. But it was stated that parts with polished [page=42; chunk_id=paper_04_p042_optimization_objective_6aac1c7660; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_042.png]",
+      "paper_id": "paper_04",
+      "page": 42,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_006",
+      "node_name": "Boundary Condition Block",
+      "type": "Equation",
+      "description": "boundary condition is mathematically represented as kn [page=44; chunk_id=paper_04_p044_boundary_condition_block_a862c47e78; section_id=paper_04_section_thermal; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_044.png]",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_thermal"
+    },
+    {
+      "name": "boundary_or_initial_condition_mentioned_in_source_text",
+      "node_name": "boundary or initial condition mentioned in source text",
+      "type": "Assumption",
+      "description": "boundary or initial condition mentioned in source text [page=44; chunk_id=paper_04_p044_boundary_condition_block_a862c47e78; section_id=paper_04_section_thermal; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_044.png]",
+      "paper_id": "paper_04",
+      "page": 44,
+      "section_id": "paper_04_section_thermal"
+    },
+    {
+      "name": "paper_04_eq_007",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "and minimize overheating in the formed product. The control algorithm is trained and veriﬁed using accurate simulations of [page=48; chunk_id=paper_04_p048_optimization_objective_66602e7f2a; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_048.png]",
+      "paper_id": "paper_04",
+      "page": 48,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_008",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "a fully connected neural network that takes in the state’s current representation and predicts an action to maximize the expected reward. The Policy Network is implemented as a two [page=49; chunk_id=paper_04_p049_optimization_objective_690a1b06bd; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_049.png]",
+      "paper_id": "paper_04",
+      "page": 49,
+      "section_id": ""
+    },
+    {
+      "name": "implemented_as_a_two_layer_multi_layer_perceptron_with_hyperbolic_tangent",
+      "node_name": "implemented as a two-layer multi-layer perceptron with hyperbolic tangent",
+      "type": "Variable",
+      "description": "Network: implemented as a two-layer multi-layer perceptron with hyperbolic tangent [page=49; chunk_id=paper_04_p049_optimization_objective_690a1b06bd; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_049.png]",
+      "paper_id": "paper_04",
+      "page": 49,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_009",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "reward, aiming to maximize the cumulative reward. (b) The state is represented by cross sections of the domain in the x-y, y-z, and x-z planes near the location of the laser, for t [page=49; chunk_id=paper_04_p049_optimization_objective_78c18ef7f2; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_049.png]",
+      "paper_id": "paper_04",
+      "page": 49,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_010",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "075-15-2021-1333 dated 30.09.2021). The authors would like to [page=50; chunk_id=paper_04_p050_displayed_equation_081a84f178; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_050.png]",
+      "paper_id": "paper_04",
+      "page": 50,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_011",
+      "node_name": "Optimization Objective",
+      "type": "Model",
+      "description": "various process parameters is also dealt with to minimize the defects in the ﬁnal product. [page=50; chunk_id=paper_04_p050_optimization_objective_d6ab732594; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_050.png]",
+      "paper_id": "paper_04",
+      "page": 50,
+      "section_id": ""
+    },
+    {
+      "name": "also_dealt_with_to_minimize_the",
+      "node_name": "also dealt with to minimize the",
+      "type": "Variable",
+      "description": "parameters: also dealt with to minimize the [page=50; chunk_id=paper_04_p050_optimization_objective_d6ab732594; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_050.png]",
+      "paper_id": "paper_04",
+      "page": 50,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_012",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "s11665-014-0958-z. [page=51; chunk_id=paper_04_p051_displayed_equation_94e7d12885; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_051.png]",
+      "paper_id": "paper_04",
+      "page": 51,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_013",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "en_SE/products/machines-systems/additiveproductionsystems/; 2019. [page=52; chunk_id=paper_04_p052_displayed_equation_40cc85468d; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_052.png]",
+      "paper_id": "paper_04",
+      "page": 52,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_014",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "aurora-labs-increases-rmp1-metal-3d-printing-speed-by- [page=52; chunk_id=paper_04_p052_displayed_equation_efc931cf81; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_052.png]",
+      "paper_id": "paper_04",
+      "page": 52,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_015",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "Products/advanced-manufacturing/additivemanufacturing-factory.html; 2019. Accessed March 21,2019. [page=53; chunk_id=paper_04_p053_displayed_equation_51d79765ba; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_053.png]",
+      "paper_id": "paper_04",
+      "page": 53,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_016",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "solutions/metal/systems_equipment; 2019. Accessed March [page=53; chunk_id=paper_04_p053_displayed_equation_e7cef1e31d; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_053.png]",
+      "paper_id": "paper_04",
+      "page": 53,
+      "section_id": ""
+    },
+    {
+      "name": "paper_04_eq_017",
+      "node_name": "Displayed Equation",
+      "type": "Equation",
+      "description": "[176] Toda-Caraballo I, Galindo-Nava EI, Rivera-Dı´az-del- [page=55; chunk_id=paper_04_p055_displayed_equation_2b2359a884; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_055.png]",
+      "paper_id": "paper_04",
+      "page": 55,
+      "section_id": ""
+    }
+  ],
+  "triples": [
+    {
+      "source": "paper_04_eq_008",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "implemented_as_a_two_layer_multi_layer_perceptron_with_hyperbolic_tangent",
+      "target_type": "Variable",
+      "evidence": "a fully connected neural network that takes in the state’s current representation and predicts an action to maximize the expected reward. The Policy Network is implemented as a two-layer multi-layer perceptron with hyperbolic tangent activation functions and 6 [page=49; chunk_id=paper_04_p049_optimization_objective_690a1b06bd; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_049.png]",
+      "paper_id": "paper_04",
+      "page": 49,
+      "section_id": ""
+    },
+    {
+      "source": "paper_04_eq_011",
+      "source_type": "Equation",
+      "relation": "has_input",
+      "target": "also_dealt_with_to_minimize_the",
+      "target_type": "Variable",
+      "evidence": "various process parameters is also dealt with to minimize the defects in the ﬁnal product. [page=50; chunk_id=paper_04_p050_optimization_objective_d6ab732594; section_id=; source_file=paper_04_lpbf_review.pdf; image_path=outputs/page_images/paper_04/page_050.png]",
+      "paper_id": "paper_04",
+      "page": 50,
+      "section_id": ""
+    }
+  ]
+}
