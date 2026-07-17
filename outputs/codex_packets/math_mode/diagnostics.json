@@ -1,0 +1,18 @@
+{
+  "mode_used": "math",
+  "papers_prepared": 5,
+  "packets_created": 5,
+  "mathematical_chunks_included": 82,
+  "chunks_excluded": 0,
+  "exclusion_reasons": {},
+  "pages_represented": 49,
+  "page_image_references_preserved": 82,
+  "average_payload_size": 1474.0,
+  "median_payload_size": 1399.0,
+  "total_payload_characters": 7370,
+  "page_mode_payload_characters": 567684,
+  "reduction_percentage": 98.7,
+  "invalid_chunk_records": 0,
+  "fallback_events": [],
+  "papers_with_zero_mathematical_chunks": []
+}

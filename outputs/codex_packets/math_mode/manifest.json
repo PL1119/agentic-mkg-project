@@ -1,0 +1,15 @@
+{
+  "workflow_version": "2.0",
+  "chunking_mode": "math",
+  "paper_count": 5,
+  "extractor_prompt": "prompts/extractor_prompt.md",
+  "packets": [
+    "outputs/codex_packets/math_mode/paper_01_extractor_packet.json",
+    "outputs/codex_packets/math_mode/paper_02_extractor_packet.json",
+    "outputs/codex_packets/math_mode/paper_03_extractor_packet.json",
+    "outputs/codex_packets/math_mode/paper_04_extractor_packet.json",
+    "outputs/codex_packets/math_mode/paper_05_extractor_packet.json"
+  ],
+  "extraction_output_dir": "outputs/codex_extractions",
+  "diagnostics_file": "outputs/codex_packets/math_mode/diagnostics.json"
+}
