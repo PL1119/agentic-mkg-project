@@ -1,0 +1,37 @@
+# Phase 3 Design Package
+
+This directory contains the Phase 3 audit and architecture-design artifacts for the repository as it exists on July 21, 2026.
+
+Recommended reading order:
+
+1. `CURRENT_SYSTEM_AUDIT.md`
+2. `REFERENCE_PAPER_ANALYSIS.md`
+3. `GAP_ANALYSIS.md`
+4. `ENGINEERING_KNOWLEDGE_SCHEMA.md`
+5. `AGENT_ARCHITECTURE.md`
+6. `GRAPH_RAG_DESIGN.md`
+7. `DISTRIBUTED_COLLABORATION_DESIGN.md`
+8. `PHASE3_ROADMAP.md`
+9. `OPEN_RESEARCH_QUESTIONS.md`
+
+Document summary:
+
+- `CURRENT_SYSTEM_AUDIT.md`: Code-backed audit of storage, graphs, retrieval, agents, and workflow boundaries.
+- `REFERENCE_PAPER_ANALYSIS.md`: Paper-by-paper analysis of RAGraph, G-Retriever, and the Buehler ontologic multi-agent framework, limited to genuinely accessible PDF content.
+- `GAP_ANALYSIS.md`: Comparison matrix across the current repo, the three papers, and the proposed target system.
+- `ENGINEERING_KNOWLEDGE_SCHEMA.md`: Minimal ontology and lifecycle for representing the PI's "what, how, why, and when" requirement.
+- `AGENT_ARCHITECTURE.md`: Formal contracts for Builder, Implementer, Verifier, Graph Update Controller, and orchestration.
+- `GRAPH_RAG_DESIGN.md`: Target retrieval architecture options, tradeoffs, and recommendation.
+- `DISTRIBUTED_COLLABORATION_DESIGN.md`: High-level future design for multi-device shared scientific knowledge.
+- `PHASE3_ROADMAP.md`: Safe phased rollout plan that preserves current behavior.
+- `OPEN_RESEARCH_QUESTIONS.md`: Unresolved questions that still need PI decisions.
+
+Scope guardrails followed in this design package:
+
+- No production Python code was modified.
+- No production prompts were modified.
+- No extraction schemas were modified.
+- No graph generation behavior was modified.
+- No retrieval behavior was modified.
+- No tests were modified.
+- No outputs were regenerated.
