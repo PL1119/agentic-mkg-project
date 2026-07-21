@@ -13,6 +13,7 @@ Recommended reading order:
 7. `DISTRIBUTED_COLLABORATION_DESIGN.md`
 8. `PHASE3_ROADMAP.md`
 9. `OPEN_RESEARCH_QUESTIONS.md`
+10. `PHASE3A1_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -25,6 +26,7 @@ Document summary:
 - `DISTRIBUTED_COLLABORATION_DESIGN.md`: High-level future design for multi-device shared scientific knowledge.
 - `PHASE3_ROADMAP.md`: Safe phased rollout plan that preserves current behavior.
 - `OPEN_RESEARCH_QUESTIONS.md`: Unresolved questions that still need PI decisions.
+- `PHASE3A1_IMPLEMENTATION.md`: The isolated implementation details for the first approved milestone, including data contracts, lifecycle rules, validation, and rollback boundaries.
 
 Scope guardrails followed in this design package:
 

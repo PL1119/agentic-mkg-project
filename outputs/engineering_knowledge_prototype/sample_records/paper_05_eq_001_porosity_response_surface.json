@@ -1,0 +1,140 @@
+{
+  "alternatives": [],
+  "applicable_materials": [
+    "commercially pure titanium"
+  ],
+  "applicable_regimes": [
+    "LPBF densification"
+  ],
+  "assumptions": [
+    {
+      "condition_type": "assumption",
+      "description": "second-order polynomial response surface",
+      "directly_extracted": null,
+      "evidence": [
+        "ev_43c246cfe72b"
+      ],
+      "structured_range": null
+    },
+    {
+      "condition_type": "assumption",
+      "description": "ordinary least-squares fit",
+      "directly_extracted": null,
+      "evidence": [
+        "ev_43c246cfe72b"
+      ],
+      "structured_range": null
+    }
+  ],
+  "boundary_conditions": [],
+  "calibration_requirements": [],
+  "canonical_equation_key": null,
+  "created_at": "2026-07-21T12:00:00Z",
+  "created_by": "phase3a1_prototype",
+  "evidence": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "ev_43c246cfe72b",
+      "evidence_strength": "moderate",
+      "evidence_text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+      "evidence_type": "text",
+      "extraction_agent": "codex_extractor",
+      "page": 3,
+      "paper_id": "paper_05",
+      "section_id": "paper_05_section_optimization",
+      "section_name": "2.1 Process parameter optimization",
+      "source_file": "paper_05.pdf",
+      "verification_agent": null
+    }
+  ],
+  "evidence_strength": "moderate",
+  "extraction_status": "under_review",
+  "implementation_procedure": [],
+  "initial_conditions": [],
+  "inputs": [
+    {
+      "description": null,
+      "name": "scanning speed",
+      "role": "input",
+      "source_evidence": [],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": null,
+      "name": "laser power",
+      "role": "input",
+      "source_evidence": [],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": null,
+      "name": "hatch distance",
+      "role": "input",
+      "source_evidence": [],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "invalidity_conditions": [],
+  "limitations": [],
+  "model_family": "second-order polynomial response surface",
+  "name": "Porosity response surface",
+  "normalized_equation": null,
+  "notes": [
+    "No operating range is asserted because the source excerpt in current artifacts does not provide one."
+  ],
+  "numerical_considerations": [],
+  "original_equation": null,
+  "outputs": [
+    {
+      "description": null,
+      "name": "porosity",
+      "role": "output",
+      "source_evidence": [],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "parameters": [],
+  "physical_meaning": null,
+  "provenance": {
+    "chunk_id": null,
+    "created_at": "2026-07-21T12:00:00Z",
+    "extracting_actor": "phase3a1_prototype",
+    "page": 3,
+    "paper_id": "paper_05",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_05_section_optimization",
+    "section_name": "2.1 Process parameter optimization",
+    "source_artifact": "outputs/codex_synthesized/synthesized_mkg.json",
+    "source_file": "paper_05.pdf"
+  },
+  "purpose": "Estimate porosity sensitivity to process parameters during LPBF titanium optimization.",
+  "record_id": "ekr_emp_9a99ab948aeb",
+  "record_type": "empirical_correlation",
+  "schema_version": "phase3a1.v1",
+  "source_scope": {
+    "chunk_id": null,
+    "page": 3,
+    "paper_id": "paper_05",
+    "section_id": "paper_05_section_optimization",
+    "section_name": "2.1 Process parameter optimization",
+    "source_file": "paper_05.pdf"
+  },
+  "status_rationale": null,
+  "target_quantities": [
+    "porosity"
+  ],
+  "transition_history": [],
+  "validity_conditions": [],
+  "validity_ranges": [],
+  "variables": [],
+  "verification_status": "unverified"
+}

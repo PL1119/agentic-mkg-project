@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "verification_result.schema.json",
+  "title": "VerificationResult",
+  "type": "object",
+  "required": [
+    "verification_id",
+    "subject_record_id",
+    "verifier",
+    "verification_categories",
+    "overall_status",
+    "findings",
+    "limitations",
+    "evidence",
+    "timestamp"
+  ],
+  "properties": {
+    "verification_id": { "type": "string", "minLength": 1 },
+    "subject_record_id": { "type": "string", "minLength": 1 },
+    "verifier": { "type": "string", "minLength": 1 },
+    "verification_categories": { "type": "array", "items": { "type": "string" } },
+    "overall_status": {
+      "type": "string",
+      "enum": [
+        "unverified",
+        "verified",
+        "verified_with_limitations",
+        "contested",
+        "rejected",
+        "deprecated"
+      ]
+    },
+    "findings": { "type": "array", "items": { "type": "string" } },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "timestamp": { "type": "string", "minLength": 1 },
+    "rationale": { "type": ["string", "null"] }
+  }
+}

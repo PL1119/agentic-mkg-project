@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "update_proposal.schema.json",
+  "title": "UpdateProposal",
+  "type": "object",
+  "required": [
+    "proposal_id",
+    "operation",
+    "proposer",
+    "rationale",
+    "evidence",
+    "status",
+    "created_at",
+    "schema_version"
+  ],
+  "properties": {
+    "proposal_id": { "type": "string", "minLength": 1 },
+    "operation": {
+      "type": "string",
+      "enum": [
+        "ADD_RECORD",
+        "UPDATE_RECORD",
+        "ADD_RELATION",
+        "CONTEST_RECORD",
+        "DEPRECATE_RECORD"
+      ]
+    },
+    "proposer": { "type": "string", "minLength": 1 },
+    "rationale": { "type": "string", "minLength": 1 },
+    "evidence": { "type": "array", "items": { "type": "string" } },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "submitted",
+        "under_review",
+        "accepted",
+        "rejected",
+        "contested",
+        "deferred"
+      ]
+    },
+    "created_at": { "type": "string", "minLength": 1 },
+    "schema_version": { "type": "string", "minLength": 1 },
+    "target_record_id": { "type": ["string", "null"] },
+    "target_relation": { "type": ["object", "null"] },
+    "proposed_payload": { "type": ["object", "null"] }
+  }
+}
