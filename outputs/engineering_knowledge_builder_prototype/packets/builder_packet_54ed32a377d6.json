@@ -1,0 +1,77 @@
+{
+  "assumptions": [
+    "cluster has at least three members"
+  ],
+  "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+  "equation_id": "paper_01_eq_001",
+  "equation_kind": "Model",
+  "equation_name": "Equation-centered cluster",
+  "equation_text": "C_q = {q} \\cup N(q)",
+  "evidence": [
+    {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "direct_quotation": false,
+      "evidence_id": "paper_01_eq_001_evidence_statement",
+      "evidence_kind": "verified_equation_evidence",
+      "evidence_text": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+      "page": 14,
+      "section_id": "paper_01_section_clustering",
+      "source_artifact_path": "outputs/codex_verified/paper_01_verified.json"
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "paper_01_eq_001_page_text",
+      "evidence_kind": "page_text",
+      "evidence_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+      "page": 14,
+      "section_id": "paper_01_section_clustering",
+      "source_artifact_path": "outputs/codex_packets/page_mode/paper_01_extractor_packet.json"
+    },
+    {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "direct_quotation": true,
+      "evidence_id": "paper_01_eq_001_math_chunk",
+      "evidence_kind": "math_chunk_context",
+      "evidence_text": "are identified as follows: 𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+      "page": 14,
+      "section_id": "paper_01_section_clustering",
+      "source_artifact_path": "outputs/codex_packets/math_mode/paper_01_extractor_packet.json"
+    }
+  ],
+  "existing_extracted_entities": [
+    {
+      "description": "Equation plus adjacent modeling components",
+      "name": "paper_01_eq_001",
+      "node_name": "Equation-centered cluster",
+      "page": 14,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_clustering",
+      "type": "Model"
+    }
+  ],
+  "existing_extracted_relations": [],
+  "packet_id": "builder_packet_54ed32a377d6",
+  "page": 14,
+  "page_image_reference": "outputs/page_images/paper_01/page_014.png",
+  "paper_id": "paper_01",
+  "phenomena": [],
+  "raw_source_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+  "schema_version": "phase3a2.builder_input.v1",
+  "section_id": "paper_01_section_clustering",
+  "section_name": "2.4 Hierarchical MKG construction",
+  "source_artifact_path": "outputs/codex_verified/paper_01_verified.json",
+  "source_file": "paper_01_cha.pdf",
+  "variable_definitions": [
+    {
+      "meaning": "equation node",
+      "symbol": "q",
+      "type": "Variable"
+    },
+    {
+      "meaning": "adjacent variables and assumptions",
+      "symbol": "N(q)",
+      "type": "Variable"
+    }
+  ]
+}

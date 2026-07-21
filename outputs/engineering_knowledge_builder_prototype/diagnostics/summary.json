@@ -1,0 +1,52 @@
+{
+  "builder_outputs_received": 12,
+  "direct_vs_inferred_field_counts": {
+    "direct": 10,
+    "inferred": 46,
+    "unknown": 16
+  },
+  "duplicate_candidate_rate": 0.0,
+  "evidence_coverage": {
+    "records_with_evidence": 12,
+    "records_without_evidence": 0
+  },
+  "input_packets": 12,
+  "missing_field_frequency": {
+    "applicability": 1,
+    "invalidity_conditions": 12,
+    "physical_meaning": 1
+  },
+  "proposal_status_counts": {
+    "draft": 12
+  },
+  "proposals_generated": 12,
+  "provenance_completeness": {
+    "complete_records": 12,
+    "incomplete_records": 0
+  },
+  "records_parsed": 12,
+  "records_rejected": 0,
+  "records_validated": 12,
+  "records_with_applicability": 11,
+  "records_with_implementation_guidance": 12,
+  "records_with_invalidity_information": 0,
+  "records_with_physical_meaning": 11,
+  "records_with_purpose": 12,
+  "source_artifact_choice": {
+    "artifact_counts": {
+      "extractor_outputs": 5,
+      "math_chunks": 5,
+      "math_packets": 5,
+      "page_packets": 5,
+      "verified_outputs": 5
+    },
+    "selected_primary_source": "outputs/codex_verified/*.json",
+    "selection_rationale": [
+      "Verified outputs provide the richest structured scientific fields already checked by the existing verifier stage.",
+      "Math-mode packets and chunk artifacts preserve chunk IDs, raw equation context, and page-image provenance that the Builder packet needs.",
+      "Page-mode packets provide reliable full-page raw source text when chunk matching is incomplete.",
+      "synthesized_mkg.json is retrieval-oriented and loses too much per-equation evidence detail to serve as the primary Builder source."
+    ]
+  },
+  "validation_error_categories": {}
+}

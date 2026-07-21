@@ -1,0 +1,64 @@
+{
+  "assumptions": [
+    "confidence weights are user-defined"
+  ],
+  "chunk_id": null,
+  "equation_id": "paper_01_eq_003",
+  "equation_kind": "Model",
+  "equation_name": "Total extrapolation confidence",
+  "equation_text": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
+  "evidence": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "paper_01_eq_003_evidence_statement",
+      "evidence_kind": "verified_equation_evidence",
+      "evidence_text": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.",
+      "page": 22,
+      "section_id": "paper_01_section_confidence",
+      "source_artifact_path": "outputs/codex_verified/paper_01_verified.json"
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "paper_01_eq_003_page_text",
+      "evidence_kind": "page_text",
+      "evidence_text": "- 22 -\n \n𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛= 1 −min(0.3, 0.05 × 𝑁𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛𝑠). \n(15) \n \nFurthermore, the AM knowledge graph encodes the causal influence relations between the \nprocess parameters and performance metrics, including the expected sign of influence. In this \nstudy, the signs of the fitted model parameters were compared with the influence signs \nspecified in the knowledge graph to assess consistency. \n \n𝑆𝑠𝑖𝑔𝑛= 1 −𝑁𝑚𝑖𝑠𝑚𝑎𝑡𝑐ℎ\n𝑁𝑚𝑎𝑡𝑐ℎ𝑒𝑑\n . \n(16) \n \nThe physics- and knowledge-graph-based confidence component is computed multiplicatively \nas \n \n𝑆𝑝ℎ𝑦𝑠= 𝑆𝑟𝑒𝑔𝑖𝑚𝑒 × 𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛 × 𝑆𝑠𝑖𝑔𝑛 ,  \n(17) \n \nwhere 𝑆𝑟𝑒𝑔𝑖𝑚𝑒= 1.0 in the current implementation, as the explicit process regime validation \nhas not yet been incorporated. \n2.7.4 Final confidence score and interpretation \nThe final extrapolation confidence score was computed as a weighted linear combination of all \nconfidence components (Storm et al., 2017). \n \n𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. \n(18) \n \nwhere 𝛼, 𝛽, 𝛾, and 𝛿 are user-defined weights that control the relative contribution of each \ncomponent. The resulting confidence score lies in the range [0, 1], and represents a relative \nmeasure of extrapolation reliability. It is not intended as a strict criterion for extrapolation \nvalidity but rather as a quantitative indicator for comparing extrapolated predictions generated \nunder different models or operating conditions. \nA larger weight was assigned to the distance-based component to reflect the widely accepted \nprinciple that the prediction reliability degrades as inputs move farther outside the training",
+      "page": 22,
+      "section_id": "paper_01_section_confidence",
+      "source_artifact_path": "outputs/codex_packets/page_mode/paper_01_extractor_packet.json"
+    }
+  ],
+  "existing_extracted_entities": [
+    {
+      "description": "Weighted confidence aggregation",
+      "name": "paper_01_eq_003",
+      "node_name": "Total extrapolation confidence",
+      "page": 22,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "type": "Model"
+    }
+  ],
+  "existing_extracted_relations": [],
+  "packet_id": "builder_packet_d128fd72890e",
+  "page": 22,
+  "page_image_reference": "outputs/page_images/paper_01/page_022.png",
+  "paper_id": "paper_01",
+  "phenomena": [
+    "extrapolation reliability"
+  ],
+  "raw_source_text": "- 22 -\n \n𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛= 1 −min(0.3, 0.05 × 𝑁𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛𝑠). \n(15) \n \nFurthermore, the AM knowledge graph encodes the causal influence relations between the \nprocess parameters and performance metrics, including the expected sign of influence. In this \nstudy, the signs of the fitted model parameters were compared with the influence signs \nspecified in the knowledge graph to assess consistency. \n \n𝑆𝑠𝑖𝑔𝑛= 1 −𝑁𝑚𝑖𝑠𝑚𝑎𝑡𝑐ℎ\n𝑁𝑚𝑎𝑡𝑐ℎ𝑒𝑑\n . \n(16) \n \nThe physics- and knowledge-graph-based confidence component is computed multiplicatively \nas \n \n𝑆𝑝ℎ𝑦𝑠= 𝑆𝑟𝑒𝑔𝑖𝑚𝑒 × 𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛 × 𝑆𝑠𝑖𝑔𝑛 ,  \n(17) \n \nwhere 𝑆𝑟𝑒𝑔𝑖𝑚𝑒= 1.0 in the current implementation, as the explicit process regime validation \nhas not yet been incorporated. \n2.7.4 Final confidence score and interpretation \nThe final extrapolation confidence score was computed as a weighted linear combination of all \nconfidence components (Storm et al., 2017). \n \n𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. \n(18) \n \nwhere 𝛼, 𝛽, 𝛾, and 𝛿 are user-defined weights that control the relative contribution of each \ncomponent. The resulting confidence score lies in the range [0, 1], and represents a relative \nmeasure of extrapolation reliability. It is not intended as a strict criterion for extrapolation \nvalidity but rather as a quantitative indicator for comparing extrapolated predictions generated \nunder different models or operating conditions. \nA larger weight was assigned to the distance-based component to reflect the widely accepted \nprinciple that the prediction reliability degrades as inputs move farther outside the training",
+  "schema_version": "phase3a2.builder_input.v1",
+  "section_id": "paper_01_section_confidence",
+  "section_name": "2.7 Confidence scoring framework",
+  "source_artifact_path": "outputs/codex_verified/paper_01_verified.json",
+  "source_file": "paper_01_cha.pdf",
+  "variable_definitions": [
+    {
+      "meaning": "user-defined component weights",
+      "symbol": "alpha,beta,gamma,delta",
+      "type": "Variable"
+    }
+  ]
+}

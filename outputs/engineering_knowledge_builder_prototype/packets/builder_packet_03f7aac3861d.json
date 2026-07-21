@@ -1,0 +1,233 @@
+{
+  "assumptions": [
+    "surface particle exposed to evaporation"
+  ],
+  "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+  "equation_id": "paper_03_eq_001",
+  "equation_kind": "Model",
+  "equation_name": "Evaporation recoil force",
+  "equation_text": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+  "evidence": [
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "direct_quotation": false,
+      "evidence_id": "paper_03_eq_001_evidence_statement",
+      "evidence_kind": "verified_equation_evidence",
+      "evidence_text": "An additional force per unit mass associated with recoil pressure is included in the momentum equation.",
+      "page": 3,
+      "section_id": "paper_03_section_model",
+      "source_artifact_path": "outputs/codex_verified/paper_03_verified.json"
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "paper_03_eq_001_page_text",
+      "evidence_kind": "page_text",
+      "evidence_text": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378–384\n! ˙ρi\n\" ≈ρi\n#\nj\n⎛⎜⎜⎜⎜⎜⎝vi j + 2δ h c0\n¯ρij rij\n|ri −r j|2 + η2\n⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj\n(5)\n! ˙vi\n\" ≈\n#\nj\n−1\nρi\n* p j\nΓi\n+ pi\nΓ j\n+\n∇Wij V j +\n(6)\n#\nj\n1\nρi\n* 2µiµj\nµi + µ j\n+\nπij∇Wij Vj + g + 1\nρi\nbi\n! ˙Ti\n\" ≈\n#\nj\n1\ncp ρi\n* µiµj\nµi + µ j\n+ mi\nρ j\nπij vji · ∇Wij +\n(7)\n#\nj\n1\ncp ρi\n* 4kik j\nki + k j\n+ mi\nρj\nTij\nrij\n|ri −r j|2 + η2 · ∇Wij\nin which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-\ning the dimension factor and •ij = •i −• j for abbreviation,\nΓi = ,\nj V jWi j is a renormalization coeﬃcient broadly used in\nSPH free surface problems, and δ = 0.0001 a smoothing param-\neter for the δ–SPH scheme of Antuono et al. [10]. The SPH ker-\nnel W is considered to be a Wendland quintic kernel [23] with\nthe smoothing length h. In Eq. (7), a small parameter η = 0.1h\nis inserted in the denominator to prevent the fraction from sin-\ngularity. Please note that an adaptation of Cleary’s multi-phase\nSPH scheme [24] has been used for discretizing the Laplace\noperator in the heat transfer equation.\nSurface tension and thermo-capillary forces play a pivotal\nrole in modeling LPBF processes as they signiﬁcantly aﬀect the\ngeometry of the melt pool. See in [25] for the experimental evi-\ndence. In this work, the surface tension model follows the con-\ntinuum surface force (CSF) formulation of Brackbill et al. [26],\ncombined with a tangential term expressing the Marangoni ef-\nfect suggested by Tong and Browne [27]. Previous studies such\nas [18] and [22] have already demonstrated the successful adop-\ntion of this approach in an SPH framework to simulate LPBF\nprocesses.\nThe recoil pressure induced by the evaporation process oc-\ncurring at the surface of a melt pool is the main mechanism\nof keyhole generation during laser during laser-metal process-\ning. Semak and Matsunawa [28] demonstrated this behavior by\nperforming a theoretical analysis. In order to account for this\ncrucial eﬀect within the present simulation framework, an ad-\nditional force per unit mass associated with the recoil pressure,\nˆp, is included in the momentum equation of particle i as:\nFevap\ni\n= −1\nmi\nˆpi(T) Ai ni\n(8)\nwherein Ai is the surface area of particle i, ni its surface nor-\nmal, and the temperature-dependent recoil pressure term ˆp(T)\nis similar to what [25] and [19] used in LPBF simulations, cal-\nculated from:\nˆpi(T) = 0.54 Pa exp\n-\n−HvMm\nR\n* 1\nT −1\nTv\n./\ni\n(9)\nwhere Pa is the ambient pressure, Hv the enthalpy of evapora-\ntion, Mm the molar weight, R the molar gas constant, and Tv the\nboiling temperature. This term acts on the SPH particle located\non the melt pool surface.\n3. Results and discussion\nThe test case studied here pertains to a single-track laser\npowder bed fusion of Inconel® 718, with the material data from\n[19] (see Tab. 1). A three-dimensional SPH model of this pro-\ncess was built by taking one powder layer of uniformly-spaced\nmaterial grains with a diameter of 30 µm deposited on a ﬁxed\n390×210×50 mm solid substrate. The resulting initial packing\ndensity of the homogeneous powder bed is roughly 52%. Fig. 2\nshows the geometry and initial conﬁguration of this problem.\n𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\n𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm\n𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\nLaser\nFig. 2. Initial conﬁguration of the 3D LPBF simulation.\nA total of approx. 76k SPH particles were used to discretize\nthe entire computational domain, leading to medium resolution\nwith a regular particle spacing of 4.38 µm. As mentioned in\nthe previous section, we consider a Wendland quintic function\nwith a smoothing length of h = 1.2dx for the SPH kernel in all\nsimulations. Due to numerical stability reasons, h has a larger\nmagnitude of 1.8dx for surface and molten particles. Please also\nnote that the validation of the present SPH code has been carried\nout by several analytical and experimental benchmark tests in\nour previous publications [17, 22, 29, 30, 31], hence will not be\nrepeated in this short manuscript.\n3.1. Eﬀect of recoil pressure\nAs explained in Sec. 2, the recoil pressure induced by the\nevaporation process has a signiﬁcant impact on the melt pool\ndynamics. Two LPBF simulations, i.e., with and without recoil\npressure, were carried out to demonstrate this eﬀect. Both test\ncases consider a laser power of P = 200 W with a scan speed\nof v = 1.5 m/s.\nFig. 3 shows the melt pool shape and vertical velocity com-\nponents of these two cases simulated by the present SPH code.\nAccording to the experimental evidence (e.g., see in [32, 25]),\nthe recoil pressure deforms the liquid surface by pushing the\nliquid sidewards and leads to deeper penetration of the vapor-\nliquid interface. Comparing the predicted melt pool shapes in\nFig. 3 conﬁrms this procedure. On the top row, the magnitude\nand distribution of the vertical velocity component illustrate\nhow the material ﬂow in the melt pool can vary signiﬁcantly\nwhen the recoil pressure is taken into account. Vapor-induced\nvelocities dominate the process dynamics, heavily pushing the\nﬂow downwards at the front of the melt pool. It can also be seen\nthat the inclusion of recoil pressure in this SPH model produces\nThis is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.",
+      "page": 3,
+      "section_id": "paper_03_section_model",
+      "source_artifact_path": "outputs/codex_packets/page_mode/paper_03_extractor_packet.json"
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "direct_quotation": true,
+      "evidence_id": "paper_03_eq_001_math_chunk",
+      "evidence_kind": "math_chunk_context",
+      "evidence_text": "with a smoothing length of h = 1.2dx for the SPH kernel in all simulations. Due to numerical stability reasons, h has a larger",
+      "page": 3,
+      "section_id": "paper_03_section_model",
+      "source_artifact_path": "outputs/codex_packets/math_mode/paper_03_extractor_packet.json"
+    }
+  ],
+  "existing_extracted_entities": [
+    {
+      "description": "SPH surface-force contribution",
+      "name": "paper_03_eq_001",
+      "node_name": "Evaporation recoil force",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "Model"
+    },
+    {
+      "description": "Evaporation pressure relation",
+      "name": "paper_03_eq_002",
+      "node_name": "Temperature-dependent recoil pressure",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "Equation"
+    },
+    {
+      "description": "Temperature T at a free-surface particle",
+      "name": "surface temperature",
+      "node_name": "surface temperature",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "Variable"
+    },
+    {
+      "description": "SPH particle surface area",
+      "name": "particle surface area",
+      "node_name": "particle surface area",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "Variable"
+    },
+    {
+      "description": "Particle outward normal",
+      "name": "surface normal",
+      "node_name": "surface normal",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "Variable"
+    },
+    {
+      "description": "Material boiling temperature",
+      "name": "boiling temperature",
+      "node_name": "boiling temperature",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "MaterialProperty"
+    },
+    {
+      "description": "Evaporation enthalpy",
+      "name": "enthalpy of evaporation",
+      "node_name": "enthalpy of evaporation",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "MaterialProperty"
+    },
+    {
+      "description": "Surrounding pressure",
+      "name": "ambient pressure",
+      "node_name": "ambient pressure",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "BoundaryCondition"
+    },
+    {
+      "description": "Force imposed on surface particle",
+      "name": "evaporation recoil force",
+      "node_name": "evaporation recoil force",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "PerformanceMetric"
+    },
+    {
+      "description": "Surface vaporization",
+      "name": "metal evaporation",
+      "node_name": "metal evaporation",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "type": "Phenomenon"
+    }
+  ],
+  "existing_extracted_relations": [
+    {
+      "evidence": "The recoil pressure is calculated as a function of T.",
+      "page": 3,
+      "paper_id": "paper_03",
+      "relation": "has_input",
+      "section_id": "paper_03_section_model",
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "target": "surface temperature",
+      "target_type": "Variable"
+    },
+    {
+      "evidence": "Tv is the boiling temperature.",
+      "page": 3,
+      "paper_id": "paper_03",
+      "relation": "has_input",
+      "section_id": "paper_03_section_model",
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "target": "boiling temperature",
+      "target_type": "MaterialProperty"
+    },
+    {
+      "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+      "page": 3,
+      "paper_id": "paper_03",
+      "relation": "has_output",
+      "section_id": "paper_03_section_model",
+      "source": "paper_03_eq_002",
+      "source_type": "Equation",
+      "target": "recoil pressure",
+      "target_type": "Phenomenon"
+    },
+    {
+      "evidence": "Ai is the surface area of particle i.",
+      "page": 3,
+      "paper_id": "paper_03",
+      "relation": "has_input",
+      "section_id": "paper_03_section_model",
+      "source": "paper_03_eq_001",
+      "source_type": "Model",
+      "target": "particle surface area",
+      "target_type": "Variable"
+    },
+    {
+      "evidence": "ni is the surface normal.",
+      "page": 3,
+      "paper_id": "paper_03",
+      "relation": "has_input",
+      "section_id": "paper_03_section_model",
+      "source": "paper_03_eq_001",
+      "source_type": "Model",
+      "target": "surface normal",
+      "target_type": "Variable"
+    },
+    {
+      "evidence": "The force is included in the momentum equation of particle i.",
+      "page": 3,
+      "paper_id": "paper_03",
+      "relation": "has_output",
+      "section_id": "paper_03_section_model",
+      "source": "paper_03_eq_001",
+      "source_type": "Model",
+      "target": "evaporation recoil force",
+      "target_type": "PerformanceMetric"
+    }
+  ],
+  "packet_id": "builder_packet_03f7aac3861d",
+  "page": 3,
+  "page_image_reference": "outputs/page_images/paper_03/page_003.png",
+  "paper_id": "paper_03",
+  "phenomena": [
+    "recoil pressure",
+    "keyhole formation"
+  ],
+  "raw_source_text": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378–384\n! ˙ρi\n\" ≈ρi\n#\nj\n⎛⎜⎜⎜⎜⎜⎝vi j + 2δ h c0\n¯ρij rij\n|ri −r j|2 + η2\n⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj\n(5)\n! ˙vi\n\" ≈\n#\nj\n−1\nρi\n* p j\nΓi\n+ pi\nΓ j\n+\n∇Wij V j +\n(6)\n#\nj\n1\nρi\n* 2µiµj\nµi + µ j\n+\nπij∇Wij Vj + g + 1\nρi\nbi\n! ˙Ti\n\" ≈\n#\nj\n1\ncp ρi\n* µiµj\nµi + µ j\n+ mi\nρ j\nπij vji · ∇Wij +\n(7)\n#\nj\n1\ncp ρi\n* 4kik j\nki + k j\n+ mi\nρj\nTij\nrij\n|ri −r j|2 + η2 · ∇Wij\nin which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-\ning the dimension factor and •ij = •i −• j for abbreviation,\nΓi = ,\nj V jWi j is a renormalization coeﬃcient broadly used in\nSPH free surface problems, and δ = 0.0001 a smoothing param-\neter for the δ–SPH scheme of Antuono et al. [10]. The SPH ker-\nnel W is considered to be a Wendland quintic kernel [23] with\nthe smoothing length h. In Eq. (7), a small parameter η = 0.1h\nis inserted in the denominator to prevent the fraction from sin-\ngularity. Please note that an adaptation of Cleary’s multi-phase\nSPH scheme [24] has been used for discretizing the Laplace\noperator in the heat transfer equation.\nSurface tension and thermo-capillary forces play a pivotal\nrole in modeling LPBF processes as they signiﬁcantly aﬀect the\ngeometry of the melt pool. See in [25] for the experimental evi-\ndence. In this work, the surface tension model follows the con-\ntinuum surface force (CSF) formulation of Brackbill et al. [26],\ncombined with a tangential term expressing the Marangoni ef-\nfect suggested by Tong and Browne [27]. Previous studies such\nas [18] and [22] have already demonstrated the successful adop-\ntion of this approach in an SPH framework to simulate LPBF\nprocesses.\nThe recoil pressure induced by the evaporation process oc-\ncurring at the surface of a melt pool is the main mechanism\nof keyhole generation during laser during laser-metal process-\ning. Semak and Matsunawa [28] demonstrated this behavior by\nperforming a theoretical analysis. In order to account for this\ncrucial eﬀect within the present simulation framework, an ad-\nditional force per unit mass associated with the recoil pressure,\nˆp, is included in the momentum equation of particle i as:\nFevap\ni\n= −1\nmi\nˆpi(T) Ai ni\n(8)\nwherein Ai is the surface area of particle i, ni its surface nor-\nmal, and the temperature-dependent recoil pressure term ˆp(T)\nis similar to what [25] and [19] used in LPBF simulations, cal-\nculated from:\nˆpi(T) = 0.54 Pa exp\n-\n−HvMm\nR\n* 1\nT −1\nTv\n./\ni\n(9)\nwhere Pa is the ambient pressure, Hv the enthalpy of evapora-\ntion, Mm the molar weight, R the molar gas constant, and Tv the\nboiling temperature. This term acts on the SPH particle located\non the melt pool surface.\n3. Results and discussion\nThe test case studied here pertains to a single-track laser\npowder bed fusion of Inconel® 718, with the material data from\n[19] (see Tab. 1). A three-dimensional SPH model of this pro-\ncess was built by taking one powder layer of uniformly-spaced\nmaterial grains with a diameter of 30 µm deposited on a ﬁxed\n390×210×50 mm solid substrate. The resulting initial packing\ndensity of the homogeneous powder bed is roughly 52%. Fig. 2\nshows the geometry and initial conﬁguration of this problem.\n𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\n𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm\n𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\nLaser\nFig. 2. Initial conﬁguration of the 3D LPBF simulation.\nA total of approx. 76k SPH particles were used to discretize\nthe entire computational domain, leading to medium resolution\nwith a regular particle spacing of 4.38 µm. As mentioned in\nthe previous section, we consider a Wendland quintic function\nwith a smoothing length of h = 1.2dx for the SPH kernel in all\nsimulations. Due to numerical stability reasons, h has a larger\nmagnitude of 1.8dx for surface and molten particles. Please also\nnote that the validation of the present SPH code has been carried\nout by several analytical and experimental benchmark tests in\nour previous publications [17, 22, 29, 30, 31], hence will not be\nrepeated in this short manuscript.\n3.1. Eﬀect of recoil pressure\nAs explained in Sec. 2, the recoil pressure induced by the\nevaporation process has a signiﬁcant impact on the melt pool\ndynamics. Two LPBF simulations, i.e., with and without recoil\npressure, were carried out to demonstrate this eﬀect. Both test\ncases consider a laser power of P = 200 W with a scan speed\nof v = 1.5 m/s.\nFig. 3 shows the melt pool shape and vertical velocity com-\nponents of these two cases simulated by the present SPH code.\nAccording to the experimental evidence (e.g., see in [32, 25]),\nthe recoil pressure deforms the liquid surface by pushing the\nliquid sidewards and leads to deeper penetration of the vapor-\nliquid interface. Comparing the predicted melt pool shapes in\nFig. 3 conﬁrms this procedure. On the top row, the magnitude\nand distribution of the vertical velocity component illustrate\nhow the material ﬂow in the melt pool can vary signiﬁcantly\nwhen the recoil pressure is taken into account. Vapor-induced\nvelocities dominate the process dynamics, heavily pushing the\nﬂow downwards at the front of the melt pool. It can also be seen\nthat the inclusion of recoil pressure in this SPH model produces\nThis is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.",
+  "schema_version": "phase3a2.builder_input.v1",
+  "section_id": "paper_03_section_model",
+  "section_name": "2. Numerical method",
+  "source_artifact_path": "outputs/codex_verified/paper_03_verified.json",
+  "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+  "variable_definitions": [
+    {
+      "meaning": "temperature-dependent recoil pressure",
+      "symbol": "p_hat(T)",
+      "type": "Variable"
+    },
+    {
+      "meaning": "particle surface area",
+      "symbol": "A_i",
+      "type": "Variable"
+    },
+    {
+      "meaning": "with a smoothing length of h = 1.2dx for the SPH kernel in all",
+      "symbol": null,
+      "type": "ContextDefinition"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "alternatives": [],
+  "applicable_materials": [],
+  "applicable_regimes": [
+    "Source-scoped context involving energy transport",
+    "Source-scoped context involving melting and solidification"
+  ],
+  "assumptions": [
+    {
+      "condition_type": "assumption",
+      "description": "phase-averaged thermophysical properties",
+      "directly_extracted": true,
+      "evidence": [
+        "ev_4bc93ace546b"
+      ],
+      "structured_range": null
+    }
+  ],
+  "boundary_conditions": [],
+  "calibration_requirements": [],
+  "canonical_equation_key": null,
+  "created_at": "2026-07-21T23:29:22Z",
+  "created_by": "phase3a2.builder_prototype.v1",
+  "evidence": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "ev_4bc93ace546b",
+      "evidence_strength": "moderate",
+      "evidence_text": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "section_id": "paper_04_section_fluid",
+      "section_name": "7.3 Governing equation for thermo fluid analysis",
+      "source_file": "paper_04_lpbf_review.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_01c2797800a3",
+      "evidence_strength": "moderate",
+      "evidence_text": "εx ¼ vu\nvx; εy ¼ vv\nvy; εz ¼ vw\nvz\n(6)\ngxy ¼ vu\nvy þ vv\nvx; gyz ¼ vv\nvz þ vw\nvy; gzx ¼ vw\nvx þ vu\nvz\n(7)\nwhere u, v and w represent the displacements along the x, y\nand z direction. εx, εy and εz represents the normal strains in x,\ny and z directions respectively and gxy, gyz and gzx represents\nthe shear strain in xy, yz, and zx planes respectively. The\nthermal strains are considered to be equal in three directions\nconsidering isotropic material. The sum of the incremental\nplastic strain, incremental thermal strain and incremental\nelastic strain gives the increment of the total strain, which is\nrepresented as\nfdεg ¼\n&\ndεt'\nþ fdεpg þ fdεeg\n(8)\nThe incremental stress can be mathematically represented\naccording to the Prandtl-Reuss ﬂow rule and Von-Mises yield\ncriteria as,\nfdsg ¼\n(\nDep\n)\nfdεg % ½De*fagðDTÞ\n(9)\nwhere\n(\nDep\n)\n¼\n \n½De* % ½De*\n#vf\nvs\n*#vf\nvs\n*T\n½Dε*\n1\n3G þ ET\n!\n(10)\nwhere ½De* is the elasticity matrix consisting of mechanical\nproperties like Poisson’s ratio m and Young’s Modulus E (GPa),\nET is the local slope between stress and plastic strain of the\nparticular material, G represents the shear modulus (GPa) and\na is the thermal expansion. The ﬁrst part of the equation of\n½Dep* is due to the elastic response of the material or recovery\nof elastic response when the materials in the plastic zone. The\nsecond term of the equation is due to the plastic ﬂow of ma-\nterial, which is zero when the material is elastic zone only.\nThe mechanical boundary conditions in modeling and real\npractical cases are very similar.\n7.3.\nGoverning equation for thermo ﬂuid analysis\nAccording to Mishra and Kumar [411], The governing equation\nof the analysis take into account the mass, momentum and\nenergy transport in the powder and in the solid domain. The\nequation to represent the mass transport is\nVu ¼ 0\n(11)\nwhere u represents the molten metal ﬂow velocity vector. All\nthe energy that is given in the form of the laser is consumed in\nheating the metal and melting it and is also helpful in\ncompensating the heat losses to the surroundings. The\nequation for the energy transport is\nv\n$\nrCpT\n%\nvt\nþ u:V\n$\nrCpT\n%\n¼ V:ðkVTÞ þ q\n(12)\nwhere r is the mixture density, T is the temperature, Cp is the\nspeciﬁc heat capacity at constant pressure, t is time and k is\nthe thermal conductivity. The quantities r, Cp and k are\nfunctions of powder layer and liquid metal properties. These\nproperties are functions of solid and liquid metal properties in\nstages of solidiﬁcation. During melting in the powder layer,\nthe values of r, Cp, and k are determined by averaging the\nvalues in the liquid and powder phase.\nr ¼\n$\n1 % fL\n%\nrp þ fLrL\n(13)\nk ¼\n$\n1 % fL\n%\nkp þ fLkL\n(14)\nCp ¼ 1\nr\n&$\n1 % fL\n%\nrpCpS þ fLrLCpL\n'\nþ Lvam\nvT\n(15)\nIn above equations, fL is the liquid fraction, rL is liquid\nmetal density, kL is thermal conductivity and CpL is the speciﬁc\nheat capacity of liquid metal. rp is the powder layer density\nand kp is the powder thermal conductivity. The eq. (15) ap-\nproximates the effective speciﬁc heat capacity of the powder\nlayer considering the solideliquid phase change. In Eq. (15),\nCpS is used as the speciﬁc heat of solid powder and is usually\nconsidered the same as that of bulk solid. The quantity L is the\nlatent heat of phase change, and am is the mass fraction given\nas\nam ¼ 1\n2\n$\nfLrL %\n$\n1 % fL\n%\nrp\n%\n$\nfLrL þ\n$\n1 % fL\n%\nrp\n%\n(16)\nThe liquid fraction fL is calculated as\nfL ¼\n8\n>\n>\n>\n<\n>\n>\n>\n:\n0\nT % TS\nTL % TS\n1\nT < TS\nTS + T + TL\nT > TL\n(17)\nIn Eq. (17), TS and TL are solidus and liquidus temperatures\nof the material. In the solid domain as well as the solidifying\nmaterial, the values of r, cp, and k to be used in Eq. (12) are\ndetermined using same Eq. (13)e(15), except for using rS and kS\nin place of rP and kP.\n7.4.\nModelling of laser energy\nLPBF process typically uses laser as a heat source to melt the\npowders. It has been also noted that the laser spot has the\nmaximum intensity at its center and it gradually decreases\ntowards the periphery. The laser energy hence is modelled\ngenerally according to the Gaussian distribution and its\nequation is given as:\nq ¼ 2AP\npR2 exp\n!%2r2\nR2\n\"\n(18)\nwhere P is laser power, r is radial distance from a point on\npowder bed surface to the center of laser spot, R is the effec-\ntive radius, A is laser energy absorptance of material.\n7.5.\nNumerical modelling of LPBF process\nAM has brought a change in how things were done from the\nbeginning of designing and getting the parts to life and in\nﬁelds of innovations. AM has revolutionized many industries\nby decreasing the cost and manufacturing complex compo-\nnents [1,2,7]. In the design step, the designers are accompa-\nnied by the latest software available in the market. The\nj o u r n a l o f m a t e r i a l s r e s e a r c h a n d t e c h n o l o g y 2 0 2 2 ; 2 0 : 2 1 0 9 e2 1 7 2\n2153",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "section_id": "paper_04_section_fluid",
+      "section_name": "7.3 Governing equation for thermo fluid analysis",
+      "source_file": "paper_04_lpbf_review.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_fa5a2d5b5bb9",
+      "evidence_strength": "strong",
+      "evidence_text": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "section_id": "paper_04_section_fluid",
+      "section_name": "7.3 Governing equation for thermo fluid analysis",
+      "source_file": "paper_04_lpbf_review.pdf",
+      "verification_agent": null
+    }
+  ],
+  "evidence_strength": "moderate",
+  "extraction_status": "proposed",
+  "implementation_procedure": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Thermofluid energy transport.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "phase-averaged thermophysical properties",
+        "q",
+        "u"
+      ],
+      "supporting_evidence": [
+        "ev_4bc93ace546b",
+        "ev_01c2797800a3",
+        "ev_fa5a2d5b5bb9"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Thermofluid energy transport"
+      ],
+      "required_inputs": [
+        "phase-averaged thermophysical properties",
+        "q",
+        "u"
+      ],
+      "supporting_evidence": [
+        "ev_4bc93ace546b",
+        "ev_01c2797800a3",
+        "ev_fa5a2d5b5bb9"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "initial_conditions": [],
+  "inputs": [],
+  "invalidity_conditions": [],
+  "limitations": [],
+  "model_family": null,
+  "name": "Thermofluid energy transport",
+  "normalized_equation": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+  "notes": [
+    "Source packet builder_packet_595d3a267b68 was generated under phase3a2.builder_input.v1."
+  ],
+  "numerical_considerations": [],
+  "original_equation": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+  "outputs": [
+    {
+      "description": null,
+      "name": "Thermofluid energy transport",
+      "role": "output",
+      "source_evidence": [
+        "ev_4bc93ace546b"
+      ],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "parameters": [],
+  "physical_meaning": "Represents the source-scoped behavior associated with energy transport, melting and solidification.",
+  "provenance": {
+    "chunk_id": null,
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 45,
+    "paper_id": "paper_04",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_04_section_fluid",
+    "section_name": "7.3 Governing equation for thermo fluid analysis",
+    "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+    "source_file": "paper_04_lpbf_review.pdf"
+  },
+  "purpose": "Computes or represents thermofluid energy transport.",
+  "record_id": "ekr_eq_5192251b4127",
+  "record_type": "equation",
+  "schema_version": "phase3a1.v1",
+  "source_scope": {
+    "chunk_id": null,
+    "page": 45,
+    "paper_id": "paper_04",
+    "section_id": "paper_04_section_fluid",
+    "section_name": "7.3 Governing equation for thermo fluid analysis",
+    "source_file": "paper_04_lpbf_review.pdf"
+  },
+  "status_rationale": null,
+  "target_quantities": [],
+  "transition_history": [],
+  "validity_conditions": [],
+  "validity_ranges": [],
+  "variables": [
+    {
+      "description": "molten metal velocity",
+      "name": "molten metal velocity",
+      "role": "variable",
+      "source_evidence": [
+        "ev_4bc93ace546b"
+      ],
+      "symbol": "u",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "heat source",
+      "name": "heat source",
+      "role": "variable",
+      "source_evidence": [
+        "ev_4bc93ace546b"
+      ],
+      "symbol": "q",
+      "unit": null,
+      "value": null
+    }
+  ],
+  "verification_status": "unverified"
+}

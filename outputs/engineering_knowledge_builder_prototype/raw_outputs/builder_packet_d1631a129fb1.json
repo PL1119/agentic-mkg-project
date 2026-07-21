@@ -1,0 +1,333 @@
+{
+  "authoritative": false,
+  "builder_version": "phase3a2.builder_prototype.v1",
+  "candidate_records": [
+    {
+      "alternatives": [],
+      "applicable_materials": [],
+      "applicable_regimes": [
+        "Source-scoped context involving extrapolation confidence decay"
+      ],
+      "assumptions": [
+        {
+          "condition_type": "assumption",
+          "description": "training bounds define extrapolation distance",
+          "directly_extracted": true,
+          "evidence": [
+            "ev_9c95d7b6917e"
+          ],
+          "structured_range": null
+        }
+      ],
+      "boundary_conditions": [],
+      "calibration_requirements": [],
+      "canonical_equation_key": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "created_by": "phase3a2.builder_prototype.v1",
+      "evidence": [
+        {
+          "chunk_id": null,
+          "direct_quotation": false,
+          "evidence_id": "ev_9c95d7b6917e",
+          "evidence_strength": "moderate",
+          "evidence_text": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).",
+          "evidence_type": "paraphrase",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 20,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_confidence",
+          "section_name": "2.7 Confidence scoring framework",
+          "source_file": "paper_01_cha.pdf",
+          "verification_agent": null
+        },
+        {
+          "chunk_id": null,
+          "direct_quotation": true,
+          "evidence_id": "ev_6ebed70870f7",
+          "evidence_strength": "moderate",
+          "evidence_text": "- 20 -\nthe training domain, and the consistency with domain knowledge encoded in the graph. \nConfidence analysis is performed on experimentally acquired data, extrapolation evaluation \npoints, and analytically fitted models that are calibrated using nonlinear least-squares \noptimization (Vugrin et al., 2007). The final confidence score integrates extrapolation distance, \nstatistical evidence, and physics-based consistency into a quantitative indicator. \n2.7.1 Extrapolation distance and distance-based confidence \nExtrapolation distance quantifies the extent to which an evaluation point lies outside the \ntraining domain (Chen, 2015). For variable 𝑥 with training [𝑥𝑚𝑖𝑛, 𝑥𝑚𝑎𝑥] , the extrapolation \ndistance is defined as follows: \n \n𝑑(𝑥) = {\n𝑥− 𝑥𝑚𝑎𝑥 ,\n𝑥𝑚𝑖𝑛−𝑥 ,\n0\n𝑥> 𝑥𝑚𝑎𝑥\n𝑥< 𝑥𝑚𝑖𝑛\n𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒.\n \n(9) \n \nFor multivariate extrapolation, the extrapolation distances computed for the individual \nvariables were normalized by their respective training ranges and combined using a Euclidean \nformulation to obtain a single normalized extrapolation distance. \n \n𝑑𝑛𝑜𝑟𝑚= √∑(\n𝑑(𝑥𝑖)\n𝑥𝑚𝑎𝑥,𝑖− 𝑥𝑚𝑖𝑛,𝑖\n)\n2\n𝑖\n \n(10) \n \nThe normalized extrapolation distance was then mapped to a confidence score using an \nexponential decay function. \n \n𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚) \n(11) \n \nwhere 𝛼𝑑 is a parameter that controls the rate at which confidence decreases as the \nextrapolation distance increases. This formulation ensures that predictions within the training \ndomain incur no penalty, whereas confidence decreases smoothly and monotonically in the \nextrapolation regions.",
+          "evidence_type": "text",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 20,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_confidence",
+          "section_name": "2.7 Confidence scoring framework",
+          "source_file": "paper_01_cha.pdf",
+          "verification_agent": null
+        },
+        {
+          "chunk_id": null,
+          "direct_quotation": true,
+          "evidence_id": "ev_7db7a7329adb",
+          "evidence_strength": "strong",
+          "evidence_text": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+          "evidence_type": "equation",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 20,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_confidence",
+          "section_name": "2.7 Confidence scoring framework",
+          "source_file": "paper_01_cha.pdf",
+          "verification_agent": null
+        }
+      ],
+      "evidence_strength": "moderate",
+      "extraction_status": "proposed",
+      "implementation_procedure": [
+        {
+          "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Distance-based confidence.",
+          "order": 1,
+          "produced_outputs": [],
+          "required_inputs": [
+            "alpha_d",
+            "d_norm",
+            "training bounds define extrapolation distance"
+          ],
+          "supporting_evidence": [
+            "ev_9c95d7b6917e",
+            "ev_6ebed70870f7",
+            "ev_7db7a7329adb"
+          ],
+          "unit_notes": [],
+          "warnings": [
+            "This step is inferred from the source packet and is not yet authoritative."
+          ]
+        },
+        {
+          "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+          "order": 2,
+          "produced_outputs": [
+            "Distance-based confidence"
+          ],
+          "required_inputs": [
+            "alpha_d",
+            "d_norm",
+            "training bounds define extrapolation distance"
+          ],
+          "supporting_evidence": [
+            "ev_9c95d7b6917e",
+            "ev_6ebed70870f7",
+            "ev_7db7a7329adb"
+          ],
+          "unit_notes": [],
+          "warnings": [
+            "Do not assume unsupported units, calibration constants, or validity ranges."
+          ]
+        }
+      ],
+      "initial_conditions": [],
+      "inputs": [],
+      "invalidity_conditions": [],
+      "limitations": [],
+      "model_family": null,
+      "name": "Distance-based confidence",
+      "normalized_equation": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+      "notes": [
+        "Source packet builder_packet_d1631a129fb1 was generated under phase3a2.builder_input.v1."
+      ],
+      "numerical_considerations": [],
+      "original_equation": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+      "outputs": [
+        {
+          "description": null,
+          "name": "Distance-based confidence",
+          "role": "output",
+          "source_evidence": [
+            "ev_9c95d7b6917e"
+          ],
+          "symbol": null,
+          "unit": null,
+          "value": null
+        }
+      ],
+      "parameters": [],
+      "physical_meaning": "Represents the source-scoped behavior associated with extrapolation confidence decay.",
+      "provenance": {
+        "chunk_id": null,
+        "created_at": "2026-07-21T23:29:22Z",
+        "extracting_actor": "phase3a2.builder_prototype.v1",
+        "page": 20,
+        "paper_id": "paper_01",
+        "schema_version": "phase3a1.v1",
+        "section_id": "paper_01_section_confidence",
+        "section_name": "2.7 Confidence scoring framework",
+        "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+        "source_file": "paper_01_cha.pdf"
+      },
+      "purpose": "Computes or represents distance-based confidence.",
+      "record_id": "ekr_eq_46280fde433f",
+      "record_type": "equation",
+      "schema_version": "phase3a1.v1",
+      "source_scope": {
+        "chunk_id": null,
+        "page": 20,
+        "paper_id": "paper_01",
+        "section_id": "paper_01_section_confidence",
+        "section_name": "2.7 Confidence scoring framework",
+        "source_file": "paper_01_cha.pdf"
+      },
+      "status_rationale": null,
+      "target_quantities": [],
+      "transition_history": [],
+      "validity_conditions": [],
+      "validity_ranges": [],
+      "variables": [
+        {
+          "description": "normalized extrapolation distance",
+          "name": "normalized extrapolation distance",
+          "role": "variable",
+          "source_evidence": [
+            "ev_9c95d7b6917e"
+          ],
+          "symbol": "d_norm",
+          "unit": null,
+          "value": null
+        },
+        {
+          "description": "confidence decay-rate parameter",
+          "name": "confidence decay-rate parameter",
+          "role": "variable",
+          "source_evidence": [
+            "ev_9c95d7b6917e"
+          ],
+          "symbol": "alpha_d",
+          "unit": null,
+          "value": null
+        }
+      ],
+      "verification_status": "unverified"
+    }
+  ],
+  "confidence_notes": [
+    "Builder output is non-authoritative and intended for later review only.",
+    "Record evidence strength is moderate."
+  ],
+  "field_support_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "direct",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "inferred_field_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "rejected_candidates": [],
+  "schema_version": "phase3a2.builder_output.v1",
+  "source_packet_id": "builder_packet_d1631a129fb1",
+  "timestamp": "2026-07-21T23:29:22Z",
+  "unsupported_notes": [
+    "units left unknown when the packet does not provide explicit support",
+    "invalidity_conditions left absent when the packet does not provide explicit support"
+  ]
+}

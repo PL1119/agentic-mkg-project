@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "builder_output.schema.json",
+  "title": "BuilderOutput",
+  "type": "object",
+  "required": [
+    "source_packet_id",
+    "builder_version",
+    "timestamp",
+    "candidate_records",
+    "field_support_annotations",
+    "confidence_notes",
+    "unsupported_notes",
+    "inferred_field_annotations",
+    "rejected_candidates",
+    "authoritative",
+    "schema_version"
+  ],
+  "properties": {
+    "source_packet_id": { "type": "string", "minLength": 1 },
+    "builder_version": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "minLength": 1 },
+    "candidate_records": { "type": "array", "items": { "type": "object" } },
+    "field_support_annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field_path", "label", "supporting_evidence_ids"],
+        "properties": {
+          "field_path": { "type": "string", "minLength": 1 },
+          "label": {
+            "type": "string",
+            "enum": ["direct", "paraphrased", "inferred", "unknown", "not_applicable"]
+          },
+          "supporting_evidence_ids": { "type": "array", "items": { "type": "string" } },
+          "rationale": { "type": ["string", "null"] },
+          "confidence": { "type": ["string", "null"] },
+          "warning": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "confidence_notes": { "type": "array", "items": { "type": "string" } },
+    "unsupported_notes": { "type": "array", "items": { "type": "string" } },
+    "inferred_field_annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["field_path", "label", "supporting_evidence_ids"],
+        "properties": {
+          "field_path": { "type": "string", "minLength": 1 },
+          "label": {
+            "type": "string",
+            "enum": ["direct", "paraphrased", "inferred", "unknown", "not_applicable"]
+          },
+          "supporting_evidence_ids": { "type": "array", "items": { "type": "string" } },
+          "rationale": { "type": ["string", "null"] },
+          "confidence": { "type": ["string", "null"] },
+          "warning": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "rejected_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["candidate_name", "reason", "details"],
+        "properties": {
+          "candidate_name": { "type": "string", "minLength": 1 },
+          "reason": { "type": "string", "minLength": 1 },
+          "details": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "authoritative": { "type": "boolean" },
+    "schema_version": { "type": "string", "minLength": 1 }
+  }
+}

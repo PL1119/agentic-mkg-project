@@ -1,0 +1,130 @@
+{
+  "assumptions": [
+    "training bounds define extrapolation distance"
+  ],
+  "chunk_id": null,
+  "equation_id": "paper_01_eq_002",
+  "equation_kind": "Equation",
+  "equation_name": "Distance-based confidence",
+  "equation_text": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+  "evidence": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "paper_01_eq_002_evidence_statement",
+      "evidence_kind": "verified_equation_evidence",
+      "evidence_text": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).",
+      "page": 20,
+      "section_id": "paper_01_section_confidence",
+      "source_artifact_path": "outputs/codex_verified/paper_01_verified.json"
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "paper_01_eq_002_page_text",
+      "evidence_kind": "page_text",
+      "evidence_text": "- 20 -\nthe training domain, and the consistency with domain knowledge encoded in the graph. \nConfidence analysis is performed on experimentally acquired data, extrapolation evaluation \npoints, and analytically fitted models that are calibrated using nonlinear least-squares \noptimization (Vugrin et al., 2007). The final confidence score integrates extrapolation distance, \nstatistical evidence, and physics-based consistency into a quantitative indicator. \n2.7.1 Extrapolation distance and distance-based confidence \nExtrapolation distance quantifies the extent to which an evaluation point lies outside the \ntraining domain (Chen, 2015). For variable 𝑥 with training [𝑥𝑚𝑖𝑛, 𝑥𝑚𝑎𝑥] , the extrapolation \ndistance is defined as follows: \n \n𝑑(𝑥) = {\n𝑥− 𝑥𝑚𝑎𝑥 ,\n𝑥𝑚𝑖𝑛−𝑥 ,\n0\n𝑥> 𝑥𝑚𝑎𝑥\n𝑥< 𝑥𝑚𝑖𝑛\n𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒.\n \n(9) \n \nFor multivariate extrapolation, the extrapolation distances computed for the individual \nvariables were normalized by their respective training ranges and combined using a Euclidean \nformulation to obtain a single normalized extrapolation distance. \n \n𝑑𝑛𝑜𝑟𝑚= √∑(\n𝑑(𝑥𝑖)\n𝑥𝑚𝑎𝑥,𝑖− 𝑥𝑚𝑖𝑛,𝑖\n)\n2\n𝑖\n \n(10) \n \nThe normalized extrapolation distance was then mapped to a confidence score using an \nexponential decay function. \n \n𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚) \n(11) \n \nwhere 𝛼𝑑 is a parameter that controls the rate at which confidence decreases as the \nextrapolation distance increases. This formulation ensures that predictions within the training \ndomain incur no penalty, whereas confidence decreases smoothly and monotonically in the \nextrapolation regions.",
+      "page": 20,
+      "section_id": "paper_01_section_confidence",
+      "source_artifact_path": "outputs/codex_packets/page_mode/paper_01_extractor_packet.json"
+    }
+  ],
+  "existing_extracted_entities": [
+    {
+      "description": "Exponential distance penalty",
+      "name": "paper_01_eq_002",
+      "node_name": "Distance-based confidence",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "type": "Equation"
+    },
+    {
+      "description": "Distance outside normalized training bounds",
+      "name": "normalized extrapolation distance",
+      "node_name": "normalized extrapolation distance",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "type": "Variable"
+    },
+    {
+      "description": "Controls confidence decay",
+      "name": "distance decay rate",
+      "node_name": "distance decay rate",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "type": "Variable"
+    },
+    {
+      "description": "Distance component of confidence",
+      "name": "distance confidence score",
+      "node_name": "distance confidence score",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "type": "PerformanceMetric"
+    }
+  ],
+  "existing_extracted_relations": [
+    {
+      "evidence": "Sdist = exp(-alpha_d dnorm).",
+      "page": 20,
+      "paper_id": "paper_01",
+      "relation": "has_input",
+      "section_id": "paper_01_section_confidence",
+      "source": "paper_01_eq_002",
+      "source_type": "Equation",
+      "target": "normalized extrapolation distance",
+      "target_type": "Variable"
+    },
+    {
+      "evidence": "alpha_d controls the rate at which confidence decreases.",
+      "page": 20,
+      "paper_id": "paper_01",
+      "relation": "has_input",
+      "section_id": "paper_01_section_confidence",
+      "source": "paper_01_eq_002",
+      "source_type": "Equation",
+      "target": "distance decay rate",
+      "target_type": "Variable"
+    },
+    {
+      "evidence": "The normalized extrapolation distance was mapped to a confidence score.",
+      "page": 20,
+      "paper_id": "paper_01",
+      "relation": "has_output",
+      "section_id": "paper_01_section_confidence",
+      "source": "paper_01_eq_002",
+      "source_type": "Equation",
+      "target": "distance confidence score",
+      "target_type": "PerformanceMetric"
+    }
+  ],
+  "packet_id": "builder_packet_d1631a129fb1",
+  "page": 20,
+  "page_image_reference": "outputs/page_images/paper_01/page_020.png",
+  "paper_id": "paper_01",
+  "phenomena": [
+    "extrapolation confidence decay"
+  ],
+  "raw_source_text": "- 20 -\nthe training domain, and the consistency with domain knowledge encoded in the graph. \nConfidence analysis is performed on experimentally acquired data, extrapolation evaluation \npoints, and analytically fitted models that are calibrated using nonlinear least-squares \noptimization (Vugrin et al., 2007). The final confidence score integrates extrapolation distance, \nstatistical evidence, and physics-based consistency into a quantitative indicator. \n2.7.1 Extrapolation distance and distance-based confidence \nExtrapolation distance quantifies the extent to which an evaluation point lies outside the \ntraining domain (Chen, 2015). For variable 𝑥 with training [𝑥𝑚𝑖𝑛, 𝑥𝑚𝑎𝑥] , the extrapolation \ndistance is defined as follows: \n \n𝑑(𝑥) = {\n𝑥− 𝑥𝑚𝑎𝑥 ,\n𝑥𝑚𝑖𝑛−𝑥 ,\n0\n𝑥> 𝑥𝑚𝑎𝑥\n𝑥< 𝑥𝑚𝑖𝑛\n𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒.\n \n(9) \n \nFor multivariate extrapolation, the extrapolation distances computed for the individual \nvariables were normalized by their respective training ranges and combined using a Euclidean \nformulation to obtain a single normalized extrapolation distance. \n \n𝑑𝑛𝑜𝑟𝑚= √∑(\n𝑑(𝑥𝑖)\n𝑥𝑚𝑎𝑥,𝑖− 𝑥𝑚𝑖𝑛,𝑖\n)\n2\n𝑖\n \n(10) \n \nThe normalized extrapolation distance was then mapped to a confidence score using an \nexponential decay function. \n \n𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚) \n(11) \n \nwhere 𝛼𝑑 is a parameter that controls the rate at which confidence decreases as the \nextrapolation distance increases. This formulation ensures that predictions within the training \ndomain incur no penalty, whereas confidence decreases smoothly and monotonically in the \nextrapolation regions.",
+  "schema_version": "phase3a2.builder_input.v1",
+  "section_id": "paper_01_section_confidence",
+  "section_name": "2.7 Confidence scoring framework",
+  "source_artifact_path": "outputs/codex_verified/paper_01_verified.json",
+  "source_file": "paper_01_cha.pdf",
+  "variable_definitions": [
+    {
+      "meaning": "normalized extrapolation distance",
+      "symbol": "d_norm",
+      "type": "Variable"
+    },
+    {
+      "meaning": "confidence decay-rate parameter",
+      "symbol": "alpha_d",
+      "type": "Variable"
+    }
+  ]
+}

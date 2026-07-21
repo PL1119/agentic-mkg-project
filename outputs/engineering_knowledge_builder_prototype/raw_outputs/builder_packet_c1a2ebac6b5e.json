@@ -1,0 +1,321 @@
+{
+  "authoritative": false,
+  "builder_version": "phase3a2.builder_prototype.v1",
+  "candidate_records": [
+    {
+      "alternatives": [],
+      "applicable_materials": [],
+      "applicable_regimes": [
+        "Source-scoped context involving heat conduction"
+      ],
+      "assumptions": [],
+      "boundary_conditions": [],
+      "calibration_requirements": [],
+      "canonical_equation_key": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "created_by": "phase3a2.builder_prototype.v1",
+      "evidence": [
+        {
+          "chunk_id": null,
+          "direct_quotation": false,
+          "evidence_id": "ev_733cac9e039c",
+          "evidence_strength": "moderate",
+          "evidence_text": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed.",
+          "evidence_type": "paraphrase",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 44,
+          "paper_id": "paper_04",
+          "section_id": "paper_04_section_thermal",
+          "section_name": "7.1 Governing equation for heat transfer analysis",
+          "source_file": "paper_04_lpbf_review.pdf",
+          "verification_agent": null
+        },
+        {
+          "chunk_id": null,
+          "direct_quotation": true,
+          "evidence_id": "ev_e264b6df4514",
+          "evidence_strength": "moderate",
+          "evidence_text": "computed tomography (CT) has been used to study the effect\nof metallurgical defects that critically inﬂuence the aniso-\ntropic fatigue resistance of additively manufactured parts\nunder cyclic loading [400]. Based on X-ray CT data, extreme\nvalue statistics were utilized to forecast the anticipated\ndefect population in the critical near-surface region of fa-\ntigue samples. The elevated temp cyclic loading governed\nlow cycle fatigue experiments of a laser powder bead fused\nAlSi10Mg\nalloy\nwere\ninvestigated\nby\nBao\net\nal.\n[401].\nFollowing stress relief (2 h at 300 !C), three temperatures\n(100 !C, 250 !C, and 400 !C) and two cyclic loading waveforms\n(standard triangular and dwell-type trapezoidal waveforms)\nwere used to investigate both the mechanical response and\nrelated microstructural changes of this additively manufac-\ntured (AM) aluminum alloy. The bulk mechanical reactions\nwere found to soften in a cyclic pattern, with less stress\nrelaxation and less energy wasted per cycle.\nZhang et al. [402] studied the high-cycle and very-high-\ncycle fatigue lifetime prediction of additively manufactured\nAlSi10Mg via the crystal plasticity ﬁnite element method. The\nfatigue life of the sample with defects is much lower than that\nwithout defects. 0! specimens have a better fatigue perfor-\nmance than 90! ones. This work is beneﬁcial in determining\nthe fatigue lifetime and helps to improve the fatigue behavior\nof AlSi10Mg. The population, morphology, and dimensions of\nporosity, as well as the lack of fusion defects, were all quan-\ntiﬁed\nusing\nhigh-resolution\nsynchrotron\nradiation\nX-ray\ncomputed tomography (CT). The larger-sized ﬂaws in the LPBF\nproduct alloy are more essential for crack initiation than the\ngrains, resulting in low fatigue resistance and a wide variation\nin fatigue life. Using a combination of statistics of extremes\nand the Murakami model, the fatigue strength was then\nevaluated in terms of the defect population [403]. In situ X-ray\nimaging was used to assess fatigue fracture propagation from\nvarious ﬂaws in an additively made AlSi10Mg alloy [404]. The\ncrack propagation phase was estimated to account for 35e60%\nof overall fatigue life, with a greater proportion at high stress\namplitudes. Ravi et al. studied the crack closure mechanism of\nan additively generated, naturally occurring, tortuous, 3D\nmicrostructurally small fatigue crack (SFC) in Inconel 718. In-\nsitu non-destructive characterization employing high-energy\nX-ray diffraction techniques is used to track the evolution of\nthe 3D microstructure and micromechanical response in the\ncrack front region. Based on the stress state of twelve grains\nexamined at the crack tip, the crack closure events of the SFC\nfront were found to be spatially diverse in terms of loading\nprogression driven by the local stress state of the grains [405].\nChoo et al. [406] used in-situ synchrotron x-ray computed\nmicrotomography study methodologies to investigate the\ndeformation and fracture behavior of a laser powder bed\nfusion produced stainless steel. Using high-resolution syn-\nchrotron x-ray computed microtomography, the tensile plas-\ntic deformation and fracture behavior of a laser powder bed\nfusion treated 316 L stainless steel alloy were examined in situ\n(sXCT).\nHu et al. investigated the effect of in-situ micro-rolling on\nthe strength and ductility of the part fabricated by wire arc\nhybrid additive manufacturing [407]. The WAAM processed\npart comprised higher defects, whereas, after micro-rolling,\nthe defects were removed and microstructure also improved,\nimproving the mechanical properties of parts. Nezhadfar et al.\n[408] studied the structural integrity and effects of build\norientation on microstructure, porosity, and fatigue behavior\nof additively manufactured aluminum alloys. Xie et al. [409]\nstudied\nthe\neffect\nof\nrolling\non\nthe\nWAAM\nprocessed\nAleMgeMn alloy. The results show that advanced HRAM can\nresult in signiﬁcant grain reﬁnement and enhance the mate-\nrial failure resistance compared with standard WAAM.\n7.\nNumerical modelling, optimization, and\nmachine learning techniques\n7.1.\nGoverning equation for heat transfer analysis\nShiva et al. [410] elaborated for heat transfer analysis;\ngenerally, heat input is taken under the Gaussian distribu-\ntion, and the losses due to convection and radiation are also\naccounted for. The transient thermal analysis must deter-\nmine the temperature history at each speciﬁc point of the\ndeposited material over the substrate and across the powder\nbed. The heat conduction governing equation in three di-\nmensions is given as\nkm\n!v2T\nvx2 þ v2T\nvy2 þ v2T\nvz2\n\"\n¼ rCp\n!vT\nvt % V vT\nvy\n\"\n(2)\nwhere V is the velocity vector (m s%1), r is the density of the\nmaterial (kg m%1), Cp represents the speciﬁc heat (J kg%1 K%1), T\nis the temperature (K), km represents the thermal conductivity\n(W m%1 K%1). The thermal conductivity which will compensate\nthe ﬂow of ﬂuid in the molten metal is given as\nkm ¼\n#\nko; T < Tm\nko þ k0; T & Tm\n(3)\nwhere Tm represents the melting point of the material, k’ is\nused in the thermal model as the additional value for the\nconvection heat transfer capability and ko represents the\nthermal conductivity of the materials used. The natural\nboundary condition is mathematically represented as\nkn\nvT\nvn % q þ hðT % ToÞ þ sε\n$\nT4 % To\n4%\n¼ 0\n(4)\nwhere s represents the StefaneBoltzmann constant, ε repre-\nsents the emissivity, kn is thermal conductivity (W m%1K%1)\nnormal to the surface, q is the imposed heat ﬂux onto the\nsurface (W), h is the convection heat transfer coefﬁcient\n(Wm%2K%1) and To is the ambient temperature (K). The initial\ncondition is set to be t ¼ 0 for the analysis of transient heat\ntransfer as\nTðx; y; z; 0Þ ¼ T0\n(5)\nwhere T0 represents the initial temperature (K).\n7.2.\nGoverning equation of mechanical analysis\nThe mechanical analysis is usually carried out by a method\nincluding the incremental variation of stress and strain. In\ncartesian coordinates, the relation for the strain-displacement\nis given as\nj o u r n a l o f m a t e r i a l s r e s e a r c h a n d t e c h n o l o g y 2 0 2 2 ; 2 0 : 2 1 0 9 e2 1 7 2\n2152",
+          "evidence_type": "text",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 44,
+          "paper_id": "paper_04",
+          "section_id": "paper_04_section_thermal",
+          "section_name": "7.1 Governing equation for heat transfer analysis",
+          "source_file": "paper_04_lpbf_review.pdf",
+          "verification_agent": null
+        },
+        {
+          "chunk_id": null,
+          "direct_quotation": true,
+          "evidence_id": "ev_bdc67afe54f9",
+          "evidence_strength": "strong",
+          "evidence_text": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+          "evidence_type": "equation",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 44,
+          "paper_id": "paper_04",
+          "section_id": "paper_04_section_thermal",
+          "section_name": "7.1 Governing equation for heat transfer analysis",
+          "source_file": "paper_04_lpbf_review.pdf",
+          "verification_agent": null
+        }
+      ],
+      "evidence_strength": "moderate",
+      "extraction_status": "proposed",
+      "implementation_procedure": [
+        {
+          "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Three-dimensional heat conduction equation.",
+          "order": 1,
+          "produced_outputs": [],
+          "required_inputs": [
+            "T",
+            "k_m"
+          ],
+          "supporting_evidence": [
+            "ev_733cac9e039c",
+            "ev_e264b6df4514",
+            "ev_bdc67afe54f9"
+          ],
+          "unit_notes": [],
+          "warnings": [
+            "This step is inferred from the source packet and is not yet authoritative."
+          ]
+        },
+        {
+          "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+          "order": 2,
+          "produced_outputs": [
+            "Three-dimensional heat conduction equation"
+          ],
+          "required_inputs": [
+            "T",
+            "k_m"
+          ],
+          "supporting_evidence": [
+            "ev_733cac9e039c",
+            "ev_e264b6df4514",
+            "ev_bdc67afe54f9"
+          ],
+          "unit_notes": [],
+          "warnings": [
+            "Do not assume unsupported units, calibration constants, or validity ranges."
+          ]
+        }
+      ],
+      "initial_conditions": [],
+      "inputs": [],
+      "invalidity_conditions": [],
+      "limitations": [],
+      "model_family": null,
+      "name": "Three-dimensional heat conduction equation",
+      "normalized_equation": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+      "notes": [
+        "Source packet builder_packet_c1a2ebac6b5e was generated under phase3a2.builder_input.v1."
+      ],
+      "numerical_considerations": [],
+      "original_equation": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+      "outputs": [
+        {
+          "description": null,
+          "name": "Three-dimensional heat conduction equation",
+          "role": "output",
+          "source_evidence": [
+            "ev_733cac9e039c"
+          ],
+          "symbol": null,
+          "unit": null,
+          "value": null
+        }
+      ],
+      "parameters": [],
+      "physical_meaning": "Represents the source-scoped behavior associated with heat conduction.",
+      "provenance": {
+        "chunk_id": null,
+        "created_at": "2026-07-21T23:29:22Z",
+        "extracting_actor": "phase3a2.builder_prototype.v1",
+        "page": 44,
+        "paper_id": "paper_04",
+        "schema_version": "phase3a1.v1",
+        "section_id": "paper_04_section_thermal",
+        "section_name": "7.1 Governing equation for heat transfer analysis",
+        "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+        "source_file": "paper_04_lpbf_review.pdf"
+      },
+      "purpose": "Computes or represents three-dimensional heat conduction equation.",
+      "record_id": "ekr_eq_65d26d873326",
+      "record_type": "equation",
+      "schema_version": "phase3a1.v1",
+      "source_scope": {
+        "chunk_id": null,
+        "page": 44,
+        "paper_id": "paper_04",
+        "section_id": "paper_04_section_thermal",
+        "section_name": "7.1 Governing equation for heat transfer analysis",
+        "source_file": "paper_04_lpbf_review.pdf"
+      },
+      "status_rationale": null,
+      "target_quantities": [],
+      "transition_history": [],
+      "validity_conditions": [],
+      "validity_ranges": [],
+      "variables": [
+        {
+          "description": "temperature",
+          "name": "temperature",
+          "role": "variable",
+          "source_evidence": [
+            "ev_733cac9e039c"
+          ],
+          "symbol": "T",
+          "unit": null,
+          "value": null
+        },
+        {
+          "description": "thermal conductivity",
+          "name": "thermal conductivity",
+          "role": "variable",
+          "source_evidence": [
+            "ev_733cac9e039c"
+          ],
+          "symbol": "k_m",
+          "unit": null,
+          "value": null
+        }
+      ],
+      "verification_status": "unverified"
+    }
+  ],
+  "confidence_notes": [
+    "Builder output is non-authoritative and intended for later review only.",
+    "Record evidence strength is moderate."
+  ],
+  "field_support_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "inferred_field_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_733cac9e039c",
+        "ev_e264b6df4514",
+        "ev_bdc67afe54f9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "rejected_candidates": [],
+  "schema_version": "phase3a2.builder_output.v1",
+  "source_packet_id": "builder_packet_c1a2ebac6b5e",
+  "timestamp": "2026-07-21T23:29:22Z",
+  "unsupported_notes": [
+    "units left unknown when the packet does not provide explicit support",
+    "invalidity_conditions left absent when the packet does not provide explicit support"
+  ]
+}

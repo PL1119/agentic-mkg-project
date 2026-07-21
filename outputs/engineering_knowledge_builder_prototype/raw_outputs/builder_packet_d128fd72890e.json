@@ -1,0 +1,320 @@
+{
+  "authoritative": false,
+  "builder_version": "phase3a2.builder_prototype.v1",
+  "candidate_records": [
+    {
+      "alternatives": [],
+      "applicable_materials": [],
+      "applicable_regimes": [
+        "Source-scoped context involving extrapolation reliability"
+      ],
+      "assumptions": [
+        {
+          "condition_type": "assumption",
+          "description": "confidence weights are user-defined",
+          "directly_extracted": true,
+          "evidence": [
+            "ev_e38cbbac4686"
+          ],
+          "structured_range": null
+        }
+      ],
+      "boundary_conditions": [],
+      "calibration_requirements": [],
+      "canonical_equation_key": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "created_by": "phase3a2.builder_prototype.v1",
+      "evidence": [
+        {
+          "chunk_id": null,
+          "direct_quotation": false,
+          "evidence_id": "ev_e38cbbac4686",
+          "evidence_strength": "moderate",
+          "evidence_text": "The final extrapolation confidence score was computed as a weighted linear combination of all confidence components.",
+          "evidence_type": "paraphrase",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 22,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_confidence",
+          "section_name": "2.7 Confidence scoring framework",
+          "source_file": "paper_01_cha.pdf",
+          "verification_agent": null
+        },
+        {
+          "chunk_id": null,
+          "direct_quotation": true,
+          "evidence_id": "ev_6822007744b5",
+          "evidence_strength": "moderate",
+          "evidence_text": "- 22 -\n \n𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛= 1 −min(0.3, 0.05 × 𝑁𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛𝑠). \n(15) \n \nFurthermore, the AM knowledge graph encodes the causal influence relations between the \nprocess parameters and performance metrics, including the expected sign of influence. In this \nstudy, the signs of the fitted model parameters were compared with the influence signs \nspecified in the knowledge graph to assess consistency. \n \n𝑆𝑠𝑖𝑔𝑛= 1 −𝑁𝑚𝑖𝑠𝑚𝑎𝑡𝑐ℎ\n𝑁𝑚𝑎𝑡𝑐ℎ𝑒𝑑\n . \n(16) \n \nThe physics- and knowledge-graph-based confidence component is computed multiplicatively \nas \n \n𝑆𝑝ℎ𝑦𝑠= 𝑆𝑟𝑒𝑔𝑖𝑚𝑒 × 𝑆𝑎𝑠𝑠𝑢𝑚𝑝𝑡𝑖𝑜𝑛 × 𝑆𝑠𝑖𝑔𝑛 ,  \n(17) \n \nwhere 𝑆𝑟𝑒𝑔𝑖𝑚𝑒= 1.0 in the current implementation, as the explicit process regime validation \nhas not yet been incorporated. \n2.7.4 Final confidence score and interpretation \nThe final extrapolation confidence score was computed as a weighted linear combination of all \nconfidence components (Storm et al., 2017). \n \n𝐶𝑡𝑜𝑡𝑎𝑙= 𝛼𝑆𝑑𝑖𝑠𝑡+ 𝛽𝑆𝑠𝑡𝑎𝑡+ 𝛾𝑆𝑝ℎ𝑦𝑠+ 𝛿𝑆𝑢𝑛𝑐𝑒𝑟𝑡𝑎𝑖𝑛𝑡𝑦. \n(18) \n \nwhere 𝛼, 𝛽, 𝛾, and 𝛿 are user-defined weights that control the relative contribution of each \ncomponent. The resulting confidence score lies in the range [0, 1], and represents a relative \nmeasure of extrapolation reliability. It is not intended as a strict criterion for extrapolation \nvalidity but rather as a quantitative indicator for comparing extrapolated predictions generated \nunder different models or operating conditions. \nA larger weight was assigned to the distance-based component to reflect the widely accepted \nprinciple that the prediction reliability degrades as inputs move farther outside the training",
+          "evidence_type": "text",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 22,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_confidence",
+          "section_name": "2.7 Confidence scoring framework",
+          "source_file": "paper_01_cha.pdf",
+          "verification_agent": null
+        },
+        {
+          "chunk_id": null,
+          "direct_quotation": true,
+          "evidence_id": "ev_64183e39535a",
+          "evidence_strength": "strong",
+          "evidence_text": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
+          "evidence_type": "equation",
+          "extraction_agent": "phase3a2.builder_prototype.v1",
+          "page": 22,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_confidence",
+          "section_name": "2.7 Confidence scoring framework",
+          "source_file": "paper_01_cha.pdf",
+          "verification_agent": null
+        }
+      ],
+      "evidence_strength": "moderate",
+      "extraction_status": "proposed",
+      "implementation_procedure": [
+        {
+          "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Total extrapolation confidence.",
+          "order": 1,
+          "produced_outputs": [],
+          "required_inputs": [
+            "alpha,beta,gamma,delta",
+            "confidence weights are user-defined"
+          ],
+          "supporting_evidence": [
+            "ev_e38cbbac4686",
+            "ev_6822007744b5",
+            "ev_64183e39535a"
+          ],
+          "unit_notes": [],
+          "warnings": [
+            "This step is inferred from the source packet and is not yet authoritative."
+          ]
+        },
+        {
+          "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+          "order": 2,
+          "produced_outputs": [
+            "Total extrapolation confidence"
+          ],
+          "required_inputs": [
+            "alpha,beta,gamma,delta",
+            "confidence weights are user-defined"
+          ],
+          "supporting_evidence": [
+            "ev_e38cbbac4686",
+            "ev_6822007744b5",
+            "ev_64183e39535a"
+          ],
+          "unit_notes": [],
+          "warnings": [
+            "Do not assume unsupported units, calibration constants, or validity ranges."
+          ]
+        }
+      ],
+      "initial_conditions": [],
+      "inputs": [],
+      "invalidity_conditions": [],
+      "limitations": [],
+      "model_family": null,
+      "name": "Total extrapolation confidence",
+      "normalized_equation": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
+      "notes": [
+        "Source packet builder_packet_d128fd72890e was generated under phase3a2.builder_input.v1."
+      ],
+      "numerical_considerations": [],
+      "original_equation": "C_{total}=\\alpha S_{dist}+\\beta S_{stat}+\\gamma S_{phys}+\\delta S_{uncertainty}",
+      "outputs": [
+        {
+          "description": null,
+          "name": "Total extrapolation confidence",
+          "role": "output",
+          "source_evidence": [
+            "ev_e38cbbac4686"
+          ],
+          "symbol": null,
+          "unit": null,
+          "value": null
+        }
+      ],
+      "parameters": [],
+      "physical_meaning": "Represents the source-scoped behavior associated with extrapolation reliability.",
+      "provenance": {
+        "chunk_id": null,
+        "created_at": "2026-07-21T23:29:22Z",
+        "extracting_actor": "phase3a2.builder_prototype.v1",
+        "page": 22,
+        "paper_id": "paper_01",
+        "schema_version": "phase3a1.v1",
+        "section_id": "paper_01_section_confidence",
+        "section_name": "2.7 Confidence scoring framework",
+        "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+        "source_file": "paper_01_cha.pdf"
+      },
+      "purpose": "Computes or represents total extrapolation confidence.",
+      "record_id": "ekr_model_b1d26e515722",
+      "record_type": "model",
+      "schema_version": "phase3a1.v1",
+      "source_scope": {
+        "chunk_id": null,
+        "page": 22,
+        "paper_id": "paper_01",
+        "section_id": "paper_01_section_confidence",
+        "section_name": "2.7 Confidence scoring framework",
+        "source_file": "paper_01_cha.pdf"
+      },
+      "status_rationale": null,
+      "target_quantities": [],
+      "transition_history": [],
+      "validity_conditions": [],
+      "validity_ranges": [],
+      "variables": [
+        {
+          "description": "user-defined component weights",
+          "name": "user-defined component weights",
+          "role": "variable",
+          "source_evidence": [
+            "ev_e38cbbac4686"
+          ],
+          "symbol": "alpha,beta,gamma,delta",
+          "unit": null,
+          "value": null
+        }
+      ],
+      "verification_status": "unverified"
+    }
+  ],
+  "confidence_notes": [
+    "Builder output is non-authoritative and intended for later review only.",
+    "Record evidence strength is moderate."
+  ],
+  "field_support_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "direct",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "inferred_field_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_e38cbbac4686",
+        "ev_6822007744b5",
+        "ev_64183e39535a"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "rejected_candidates": [],
+  "schema_version": "phase3a2.builder_output.v1",
+  "source_packet_id": "builder_packet_d128fd72890e",
+  "timestamp": "2026-07-21T23:29:22Z",
+  "unsupported_notes": [
+    "units left unknown when the packet does not provide explicit support",
+    "invalidity_conditions left absent when the packet does not provide explicit support"
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "packet_id": "builder_packet_54ed32a377d6",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_d1631a129fb1",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_d128fd72890e",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_7ad362ee47ce",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_632afdf2353c",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_d40ec8d79505",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_03f7aac3861d",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_40cdd4e0e1cd",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_c1a2ebac6b5e",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_595d3a267b68",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_8d862c637a8b",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  },
+  {
+    "packet_id": "builder_packet_3846a44095be",
+    "system_prompt_file": "prompts/engineering_knowledge_builder/builder_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A2 Builder System Prompt\n\nYou are the offline Builder prototype for the Phase 3A2 engineering-knowledge workflow.\n\nRules:\n\n1. Extract only scientific knowledge supported by the supplied packet.\n2. Preserve exact paper, page, sectio",
+    "task_prompt_file": "prompts/engineering_knowledge_builder/builder_task_prompt.md",
+    "task_prompt_preview": "# Builder Task\n\nRead the packet below and produce a JSON object that follows the Builder output schema.\n\nRequired behavior:\n\n- Capture what the equation or model is.\n- Capture why it matters only when supported or clearly inferred from the packet.\n- Capture how to apply it without inventing unsupported scientific detail.\n- Capture when it is applicable only if the packet supports that claim.\n- Keep direct evidence and inferred knowledge clearly separated.\n- Preserve exact pac"
+  }
+]

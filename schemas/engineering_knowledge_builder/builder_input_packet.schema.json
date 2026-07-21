@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "builder_input_packet.schema.json",
+  "title": "BuilderInputPacket",
+  "type": "object",
+  "required": [
+    "packet_id",
+    "paper_id",
+    "source_file",
+    "page",
+    "raw_source_text",
+    "equation_text",
+    "evidence",
+    "source_artifact_path",
+    "schema_version"
+  ],
+  "properties": {
+    "packet_id": { "type": "string", "minLength": 1 },
+    "paper_id": { "type": "string", "minLength": 1 },
+    "source_file": { "type": "string", "minLength": 1 },
+    "page": { "type": "integer" },
+    "section_id": { "type": ["string", "null"] },
+    "section_name": { "type": ["string", "null"] },
+    "chunk_id": { "type": ["string", "null"] },
+    "raw_source_text": { "type": "string", "minLength": 1 },
+    "equation_text": { "type": "string", "minLength": 1 },
+    "existing_extracted_entities": { "type": "array", "items": { "type": "object" } },
+    "existing_extracted_relations": { "type": "array", "items": { "type": "object" } },
+    "variable_definitions": { "type": "array", "items": { "type": "object" } },
+    "assumptions": { "type": "array", "items": { "type": "string" } },
+    "phenomena": { "type": "array", "items": { "type": "string" } },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["evidence_id", "evidence_text", "evidence_kind"],
+        "properties": {
+          "evidence_id": { "type": "string", "minLength": 1 },
+          "evidence_text": { "type": "string", "minLength": 1 },
+          "evidence_kind": { "type": "string", "minLength": 1 },
+          "page": { "type": ["integer", "null"] },
+          "section_id": { "type": ["string", "null"] },
+          "chunk_id": { "type": ["string", "null"] },
+          "source_artifact_path": { "type": ["string", "null"] },
+          "direct_quotation": { "type": "boolean" }
+        }
+      }
+    },
+    "page_image_reference": { "type": ["string", "null"] },
+    "source_artifact_path": { "type": "string", "minLength": 1 },
+    "schema_version": { "type": "string", "minLength": 1 },
+    "equation_id": { "type": ["string", "null"] },
+    "equation_name": { "type": ["string", "null"] },
+    "equation_kind": { "type": ["string", "null"] }
+  }
+}

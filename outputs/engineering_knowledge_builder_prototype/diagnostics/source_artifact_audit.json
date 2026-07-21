@@ -1,0 +1,16 @@
+{
+  "artifact_counts": {
+    "extractor_outputs": 5,
+    "math_chunks": 5,
+    "math_packets": 5,
+    "page_packets": 5,
+    "verified_outputs": 5
+  },
+  "selected_primary_source": "outputs/codex_verified/*.json",
+  "selection_rationale": [
+    "Verified outputs provide the richest structured scientific fields already checked by the existing verifier stage.",
+    "Math-mode packets and chunk artifacts preserve chunk IDs, raw equation context, and page-image provenance that the Builder packet needs.",
+    "Page-mode packets provide reliable full-page raw source text when chunk matching is incomplete.",
+    "synthesized_mkg.json is retrieval-oriented and loses too much per-equation evidence detail to serve as the primary Builder source."
+  ]
+}
