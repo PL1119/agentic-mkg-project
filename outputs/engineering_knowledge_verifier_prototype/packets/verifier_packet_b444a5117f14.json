@@ -1,0 +1,806 @@
+{
+  "applicable_materials": [],
+  "applicable_regimes": [],
+  "builder_confidence_notes": [
+    "Builder output is non-authoritative and intended for later review only.",
+    "Record evidence strength is moderate."
+  ],
+  "builder_unsupported_notes": [
+    "physical_meaning unsupported directly by the packet and left inferred-or-absent only",
+    "units left unknown when the packet does not provide explicit support",
+    "invalidity_conditions left absent when the packet does not provide explicit support"
+  ],
+  "engineering_record": {
+    "alternatives": [],
+    "applicable_materials": [],
+    "applicable_regimes": [],
+    "assumptions": [
+      {
+        "condition_type": "assumption",
+        "description": "cluster has at least three members",
+        "directly_extracted": true,
+        "evidence": [
+          "ev_5a4fe1764109"
+        ],
+        "structured_range": null
+      }
+    ],
+    "boundary_conditions": [],
+    "calibration_requirements": [],
+    "canonical_equation_key": null,
+    "created_at": "2026-07-21T23:29:22Z",
+    "created_by": "phase3a2.builder_prototype.v1",
+    "evidence": [
+      {
+        "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+        "direct_quotation": false,
+        "evidence_id": "ev_5a4fe1764109",
+        "evidence_strength": "moderate",
+        "evidence_text": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+        "evidence_type": "paraphrase",
+        "extraction_agent": "phase3a2.builder_prototype.v1",
+        "page": 14,
+        "paper_id": "paper_01",
+        "section_id": "paper_01_section_clustering",
+        "section_name": "2.4 Hierarchical MKG construction",
+        "source_file": "paper_01_cha.pdf",
+        "verification_agent": null
+      },
+      {
+        "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+        "direct_quotation": true,
+        "evidence_id": "ev_4aebb8c2053d",
+        "evidence_strength": "moderate",
+        "evidence_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+        "evidence_type": "text",
+        "extraction_agent": "phase3a2.builder_prototype.v1",
+        "page": 14,
+        "paper_id": "paper_01",
+        "section_id": "paper_01_section_clustering",
+        "section_name": "2.4 Hierarchical MKG construction",
+        "source_file": "paper_01_cha.pdf",
+        "verification_agent": null
+      },
+      {
+        "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+        "direct_quotation": true,
+        "evidence_id": "ev_8af7d36150f1",
+        "evidence_strength": "moderate",
+        "evidence_text": "are identified as follows: 𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+        "evidence_type": "text",
+        "extraction_agent": "phase3a2.builder_prototype.v1",
+        "page": 14,
+        "paper_id": "paper_01",
+        "section_id": "paper_01_section_clustering",
+        "section_name": "2.4 Hierarchical MKG construction",
+        "source_file": "paper_01_cha.pdf",
+        "verification_agent": null
+      },
+      {
+        "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+        "direct_quotation": true,
+        "evidence_id": "ev_1cbcbb8afde4",
+        "evidence_strength": "strong",
+        "evidence_text": "C_q = {q} \\cup N(q)",
+        "evidence_type": "equation",
+        "extraction_agent": "phase3a2.builder_prototype.v1",
+        "page": 14,
+        "paper_id": "paper_01",
+        "section_id": "paper_01_section_clustering",
+        "section_name": "2.4 Hierarchical MKG construction",
+        "source_file": "paper_01_cha.pdf",
+        "verification_agent": null
+      }
+    ],
+    "evidence_strength": "moderate",
+    "extraction_status": "proposed",
+    "implementation_procedure": [
+      {
+        "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Equation-centered cluster.",
+        "order": 1,
+        "produced_outputs": [],
+        "required_inputs": [
+          "N(q)",
+          "cluster has at least three members",
+          "q"
+        ],
+        "supporting_evidence": [
+          "ev_5a4fe1764109",
+          "ev_4aebb8c2053d",
+          "ev_8af7d36150f1",
+          "ev_1cbcbb8afde4"
+        ],
+        "unit_notes": [],
+        "warnings": [
+          "This step is inferred from the source packet and is not yet authoritative."
+        ]
+      },
+      {
+        "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+        "order": 2,
+        "produced_outputs": [
+          "Equation-centered cluster"
+        ],
+        "required_inputs": [
+          "N(q)",
+          "cluster has at least three members",
+          "q"
+        ],
+        "supporting_evidence": [
+          "ev_5a4fe1764109",
+          "ev_4aebb8c2053d",
+          "ev_8af7d36150f1",
+          "ev_1cbcbb8afde4"
+        ],
+        "unit_notes": [],
+        "warnings": [
+          "Do not assume unsupported units, calibration constants, or validity ranges."
+        ]
+      }
+    ],
+    "initial_conditions": [],
+    "inputs": [],
+    "invalidity_conditions": [],
+    "limitations": [],
+    "model_family": null,
+    "name": "Equation-centered cluster",
+    "normalized_equation": "C_q = {q} \\cup N(q)",
+    "notes": [
+      "Source packet builder_packet_54ed32a377d6 was generated under phase3a2.builder_input.v1."
+    ],
+    "numerical_considerations": [],
+    "original_equation": "C_q = {q} \\cup N(q)",
+    "outputs": [
+      {
+        "description": null,
+        "name": "Equation-centered cluster",
+        "role": "output",
+        "source_evidence": [
+          "ev_5a4fe1764109"
+        ],
+        "symbol": null,
+        "unit": null,
+        "value": null
+      }
+    ],
+    "parameters": [],
+    "physical_meaning": null,
+    "provenance": {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 14,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "purpose": "Computes or represents equation-centered cluster.",
+    "record_id": "ekr_model_f343c96b4ffa",
+    "record_type": "model",
+    "schema_version": "phase3a1.v1",
+    "source_scope": {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "page": 14,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "status_rationale": null,
+    "target_quantities": [],
+    "transition_history": [],
+    "validity_conditions": [],
+    "validity_ranges": [],
+    "variables": [
+      {
+        "description": "equation node",
+        "name": "equation node",
+        "role": "variable",
+        "source_evidence": [
+          "ev_5a4fe1764109"
+        ],
+        "symbol": "q",
+        "unit": null,
+        "value": null
+      },
+      {
+        "description": "adjacent variables and assumptions",
+        "name": "adjacent variables and assumptions",
+        "role": "variable",
+        "source_evidence": [
+          "ev_5a4fe1764109"
+        ],
+        "symbol": "N(q)",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "verification_status": "unverified"
+  },
+  "existing_assumptions": [
+    "cluster has at least three members"
+  ],
+  "existing_variable_definitions": [
+    {
+      "meaning": "equation node",
+      "symbol": "q",
+      "type": "Variable"
+    },
+    {
+      "meaning": "adjacent variables and assumptions",
+      "symbol": "N(q)",
+      "type": "Variable"
+    }
+  ],
+  "field_support_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_5a4fe1764109",
+        "ev_4aebb8c2053d",
+        "ev_8af7d36150f1",
+        "ev_1cbcbb8afde4"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_5a4fe1764109",
+        "ev_4aebb8c2053d",
+        "ev_8af7d36150f1",
+        "ev_1cbcbb8afde4"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_5a4fe1764109"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": null,
+      "field_path": "physical_meaning",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_5a4fe1764109"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "direct",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_5a4fe1764109"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": null,
+      "field_path": "applicable_regimes",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_5a4fe1764109"
+      ],
+      "warning": null
+    }
+  ],
+  "implementation_guidance": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Equation-centered cluster.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "N(q)",
+        "cluster has at least three members",
+        "q"
+      ],
+      "supporting_evidence": [
+        "ev_5a4fe1764109",
+        "ev_4aebb8c2053d",
+        "ev_8af7d36150f1",
+        "ev_1cbcbb8afde4"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Equation-centered cluster"
+      ],
+      "required_inputs": [
+        "N(q)",
+        "cluster has at least three members",
+        "q"
+      ],
+      "supporting_evidence": [
+        "ev_5a4fe1764109",
+        "ev_4aebb8c2053d",
+        "ev_8af7d36150f1",
+        "ev_1cbcbb8afde4"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "normalized_equation_text": "C_q = {q} \\cup N(q)",
+  "original_equation_text": "C_q = {q} \\cup N(q)",
+  "schema_version": "phase3a3.verifier_input.v1",
+  "source_builder_packet_id": "builder_packet_54ed32a377d6",
+  "source_evidence": [
+    {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "direct_quotation": false,
+      "evidence_id": "ev_5a4fe1764109",
+      "evidence_strength": "moderate",
+      "evidence_text": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 14,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "direct_quotation": true,
+      "evidence_id": "ev_4aebb8c2053d",
+      "evidence_strength": "moderate",
+      "evidence_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 14,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "direct_quotation": true,
+      "evidence_id": "ev_8af7d36150f1",
+      "evidence_strength": "moderate",
+      "evidence_text": "are identified as follows: 𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 14,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "direct_quotation": true,
+      "evidence_id": "ev_1cbcbb8afde4",
+      "evidence_strength": "strong",
+      "evidence_text": "C_q = {q} \\cup N(q)",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 14,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    }
+  ],
+  "source_provenance": {
+    "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 14,
+    "paper_id": "paper_01",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_01_section_clustering",
+    "section_name": "2.4 Hierarchical MKG construction",
+    "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+    "source_file": "paper_01_cha.pdf"
+  },
+  "source_text_context": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+  "update_proposal": {
+    "created_at": "2026-07-21T23:29:22Z",
+    "evidence": [
+      "ev_5a4fe1764109",
+      "ev_4aebb8c2053d",
+      "ev_8af7d36150f1",
+      "ev_1cbcbb8afde4"
+    ],
+    "operation": "ADD_RECORD",
+    "proposal_id": "proposal_d108cf5b356a",
+    "proposed_payload": {
+      "authoritative": false,
+      "builder_identity": "phase3a2.builder_prototype.v1",
+      "field_support_annotations": [
+        {
+          "confidence": "moderate",
+          "field_path": "purpose",
+          "label": "inferred",
+          "rationale": "Purpose is inferred from the equation name and packet evidence.",
+          "supporting_evidence_ids": [
+            "ev_5a4fe1764109",
+            "ev_4aebb8c2053d",
+            "ev_8af7d36150f1",
+            "ev_1cbcbb8afde4"
+          ],
+          "warning": "Inferred Builder field. Non-authoritative until later review."
+        },
+        {
+          "confidence": "moderate",
+          "field_path": "implementation_procedure",
+          "label": "inferred",
+          "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+          "supporting_evidence_ids": [
+            "ev_5a4fe1764109",
+            "ev_4aebb8c2053d",
+            "ev_8af7d36150f1",
+            "ev_1cbcbb8afde4"
+          ],
+          "warning": "Inferred Builder field. Non-authoritative until later review."
+        },
+        {
+          "confidence": null,
+          "field_path": "invalidity_conditions",
+          "label": "unknown",
+          "rationale": null,
+          "supporting_evidence_ids": [
+            "ev_5a4fe1764109"
+          ],
+          "warning": null
+        },
+        {
+          "confidence": null,
+          "field_path": "physical_meaning",
+          "label": "unknown",
+          "rationale": null,
+          "supporting_evidence_ids": [
+            "ev_5a4fe1764109"
+          ],
+          "warning": null
+        },
+        {
+          "confidence": null,
+          "field_path": "assumptions",
+          "label": "direct",
+          "rationale": null,
+          "supporting_evidence_ids": [
+            "ev_5a4fe1764109"
+          ],
+          "warning": null
+        },
+        {
+          "confidence": null,
+          "field_path": "applicable_regimes",
+          "label": "unknown",
+          "rationale": null,
+          "supporting_evidence_ids": [
+            "ev_5a4fe1764109"
+          ],
+          "warning": null
+        }
+      ],
+      "record": {
+        "alternatives": [],
+        "applicable_materials": [],
+        "applicable_regimes": [],
+        "assumptions": [
+          {
+            "condition_type": "assumption",
+            "description": "cluster has at least three members",
+            "directly_extracted": true,
+            "evidence": [
+              "ev_5a4fe1764109"
+            ],
+            "structured_range": null
+          }
+        ],
+        "boundary_conditions": [],
+        "calibration_requirements": [],
+        "canonical_equation_key": null,
+        "created_at": "2026-07-21T23:29:22Z",
+        "created_by": "phase3a2.builder_prototype.v1",
+        "evidence": [
+          {
+            "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+            "direct_quotation": false,
+            "evidence_id": "ev_5a4fe1764109",
+            "evidence_strength": "moderate",
+            "evidence_text": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+            "evidence_type": "paraphrase",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 14,
+            "paper_id": "paper_01",
+            "section_id": "paper_01_section_clustering",
+            "section_name": "2.4 Hierarchical MKG construction",
+            "source_file": "paper_01_cha.pdf",
+            "verification_agent": null
+          },
+          {
+            "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+            "direct_quotation": true,
+            "evidence_id": "ev_4aebb8c2053d",
+            "evidence_strength": "moderate",
+            "evidence_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+            "evidence_type": "text",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 14,
+            "paper_id": "paper_01",
+            "section_id": "paper_01_section_clustering",
+            "section_name": "2.4 Hierarchical MKG construction",
+            "source_file": "paper_01_cha.pdf",
+            "verification_agent": null
+          },
+          {
+            "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+            "direct_quotation": true,
+            "evidence_id": "ev_8af7d36150f1",
+            "evidence_strength": "moderate",
+            "evidence_text": "are identified as follows: 𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+            "evidence_type": "text",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 14,
+            "paper_id": "paper_01",
+            "section_id": "paper_01_section_clustering",
+            "section_name": "2.4 Hierarchical MKG construction",
+            "source_file": "paper_01_cha.pdf",
+            "verification_agent": null
+          },
+          {
+            "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+            "direct_quotation": true,
+            "evidence_id": "ev_1cbcbb8afde4",
+            "evidence_strength": "strong",
+            "evidence_text": "C_q = {q} \\cup N(q)",
+            "evidence_type": "equation",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 14,
+            "paper_id": "paper_01",
+            "section_id": "paper_01_section_clustering",
+            "section_name": "2.4 Hierarchical MKG construction",
+            "source_file": "paper_01_cha.pdf",
+            "verification_agent": null
+          }
+        ],
+        "evidence_strength": "moderate",
+        "extraction_status": "proposed",
+        "implementation_procedure": [
+          {
+            "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Equation-centered cluster.",
+            "order": 1,
+            "produced_outputs": [],
+            "required_inputs": [
+              "N(q)",
+              "cluster has at least three members",
+              "q"
+            ],
+            "supporting_evidence": [
+              "ev_5a4fe1764109",
+              "ev_4aebb8c2053d",
+              "ev_8af7d36150f1",
+              "ev_1cbcbb8afde4"
+            ],
+            "unit_notes": [],
+            "warnings": [
+              "This step is inferred from the source packet and is not yet authoritative."
+            ]
+          },
+          {
+            "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+            "order": 2,
+            "produced_outputs": [
+              "Equation-centered cluster"
+            ],
+            "required_inputs": [
+              "N(q)",
+              "cluster has at least three members",
+              "q"
+            ],
+            "supporting_evidence": [
+              "ev_5a4fe1764109",
+              "ev_4aebb8c2053d",
+              "ev_8af7d36150f1",
+              "ev_1cbcbb8afde4"
+            ],
+            "unit_notes": [],
+            "warnings": [
+              "Do not assume unsupported units, calibration constants, or validity ranges."
+            ]
+          }
+        ],
+        "initial_conditions": [],
+        "inputs": [],
+        "invalidity_conditions": [],
+        "limitations": [],
+        "model_family": null,
+        "name": "Equation-centered cluster",
+        "normalized_equation": "C_q = {q} \\cup N(q)",
+        "notes": [
+          "Source packet builder_packet_54ed32a377d6 was generated under phase3a2.builder_input.v1."
+        ],
+        "numerical_considerations": [],
+        "original_equation": "C_q = {q} \\cup N(q)",
+        "outputs": [
+          {
+            "description": null,
+            "name": "Equation-centered cluster",
+            "role": "output",
+            "source_evidence": [
+              "ev_5a4fe1764109"
+            ],
+            "symbol": null,
+            "unit": null,
+            "value": null
+          }
+        ],
+        "parameters": [],
+        "physical_meaning": null,
+        "provenance": {
+          "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 14,
+          "paper_id": "paper_01",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_01_section_clustering",
+          "section_name": "2.4 Hierarchical MKG construction",
+          "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+          "source_file": "paper_01_cha.pdf"
+        },
+        "purpose": "Computes or represents equation-centered cluster.",
+        "record_id": "ekr_model_f343c96b4ffa",
+        "record_type": "model",
+        "schema_version": "phase3a1.v1",
+        "source_scope": {
+          "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+          "page": 14,
+          "paper_id": "paper_01",
+          "section_id": "paper_01_section_clustering",
+          "section_name": "2.4 Hierarchical MKG construction",
+          "source_file": "paper_01_cha.pdf"
+        },
+        "status_rationale": null,
+        "target_quantities": [],
+        "transition_history": [],
+        "validity_conditions": [],
+        "validity_ranges": [],
+        "variables": [
+          {
+            "description": "equation node",
+            "name": "equation node",
+            "role": "variable",
+            "source_evidence": [
+              "ev_5a4fe1764109"
+            ],
+            "symbol": "q",
+            "unit": null,
+            "value": null
+          },
+          {
+            "description": "adjacent variables and assumptions",
+            "name": "adjacent variables and assumptions",
+            "role": "variable",
+            "source_evidence": [
+              "ev_5a4fe1764109"
+            ],
+            "symbol": "N(q)",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "verification_status": "unverified"
+      },
+      "source_packet": {
+        "assumptions": [
+          "cluster has at least three members"
+        ],
+        "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+        "equation_id": "paper_01_eq_001",
+        "equation_kind": "Model",
+        "equation_name": "Equation-centered cluster",
+        "equation_text": "C_q = {q} \\cup N(q)",
+        "evidence": [
+          {
+            "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+            "direct_quotation": false,
+            "evidence_id": "paper_01_eq_001_evidence_statement",
+            "evidence_kind": "verified_equation_evidence",
+            "evidence_text": "An equation-centered cluster is defined as Cq={q} union N(q), and created whenever |Cq| >= 3.",
+            "page": 14,
+            "section_id": "paper_01_section_clustering",
+            "source_artifact_path": "outputs/codex_verified/paper_01_verified.json"
+          },
+          {
+            "chunk_id": null,
+            "direct_quotation": true,
+            "evidence_id": "paper_01_eq_001_page_text",
+            "evidence_kind": "page_text",
+            "evidence_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+            "page": 14,
+            "section_id": "paper_01_section_clustering",
+            "source_artifact_path": "outputs/codex_packets/page_mode/paper_01_extractor_packet.json"
+          },
+          {
+            "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+            "direct_quotation": true,
+            "evidence_id": "paper_01_eq_001_math_chunk",
+            "evidence_kind": "math_chunk_context",
+            "evidence_text": "are identified as follows: 𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝}",
+            "page": 14,
+            "section_id": "paper_01_section_clustering",
+            "source_artifact_path": "outputs/codex_packets/math_mode/paper_01_extractor_packet.json"
+          }
+        ],
+        "existing_extracted_entities": [
+          {
+            "description": "Equation plus adjacent modeling components",
+            "name": "paper_01_eq_001",
+            "node_name": "Equation-centered cluster",
+            "page": 14,
+            "paper_id": "paper_01",
+            "section_id": "paper_01_section_clustering",
+            "type": "Model"
+          }
+        ],
+        "existing_extracted_relations": [],
+        "packet_id": "builder_packet_54ed32a377d6",
+        "page": 14,
+        "page_image_reference": "outputs/page_images/paper_01/page_014.png",
+        "paper_id": "paper_01",
+        "phenomena": [],
+        "raw_source_text": "- 14 -\nwhile using embedding-based similarity to complement sparsely connected regions. Appendix \nC provides the formal definitions.  \nAll original entities and relations are preserved in Layer 0 (L0), ensuring that fine-grained \nknowledge remains accessible for downstream reasoning and drill-down retrieval. The higher \nlayers retain explicit mapping to L0 to guarantee interpretability. \nIn Layer 1, ontology-type constraints are applied to form equation-centric clusters representing \nthe local physical modeling units. For each equation, the adjacent variables and assumptions \nare identified as follows: \n \n𝑁(𝑞) = {𝑣 | (𝑞, 𝑣) ∈ 𝐸𝑅, 𝑣∈ 𝑉𝑣𝑎𝑟 ∪ 𝑉𝑎𝑠𝑠𝑢𝑚𝑝} \n(3) \n \nAn equation-centered cluster is then defined as: \n \n𝐶𝑞= {𝑞} ∪  𝑁(𝑞),  \n(4) \n \nand created whenever |𝐶𝑞| ≥3. This constraint ensures that the equations remain grouped \nwith their modeling components rather than dispersed across heterogeneous \ncommunities. \nEntities not assigned to equation-centric clusters were grouped by applying the Louvain \nalgorithm to the hybrid graph (Blondel et al., 2008). For higher layers (layers 2 and above), \nclusters from the previous layer were treated as units for another round of Louvain clustering. \nFor each cluster 𝐶𝑘, we computed the centroid embedding as \n \n𝑐𝑘=\n1\n|𝐶𝑘| ∑𝑒𝑖\n𝑖∈𝐶𝑘\n, \n(5) \n \nand generated a one-sentence semantic summary𝑠𝑘 using GPT-4o mini(OpenAI, 2024). The \nnew embedding for the next layer is constructed as \n \n𝑒𝑘\n(𝑙+1) = [\n0384\n𝑇𝑒𝑥𝑡𝐸𝑚𝑏𝑒𝑑(𝑠𝑘)], \n(6) \n \nyielding a 1,920-dimensional hybrid representation.",
+        "schema_version": "phase3a2.builder_input.v1",
+        "section_id": "paper_01_section_clustering",
+        "section_name": "2.4 Hierarchical MKG construction",
+        "source_artifact_path": "outputs/codex_verified/paper_01_verified.json",
+        "source_file": "paper_01_cha.pdf",
+        "variable_definitions": [
+          {
+            "meaning": "equation node",
+            "symbol": "q",
+            "type": "Variable"
+          },
+          {
+            "meaning": "adjacent variables and assumptions",
+            "symbol": "N(q)",
+            "type": "Variable"
+          }
+        ]
+      }
+    },
+    "proposer": "phase3a2.builder_prototype.v1",
+    "rationale": "Add non-authoritative EngineeringKnowledgeRecord proposed from packet builder_packet_54ed32a377d6 for later review.",
+    "schema_version": "phase3a1.v1",
+    "status": "draft",
+    "target_record_id": null,
+    "target_relation": null
+  },
+  "verifier_packet_id": "verifier_packet_b444a5117f14"
+}

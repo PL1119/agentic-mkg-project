@@ -1,0 +1,86 @@
+[
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_d5103068bab4"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_ad9da079ed0f"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_2f4f5410bf23"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_7d260de937e5"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_ca196cdcc252"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_9866d074ecf4"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_b34b7b9d6027"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_a5d26a882ab4"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_8d9081ebf9c6"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_b444a5117f14"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_158860fd14d0"
+  },
+  {
+    "system_prompt_file": "prompts/engineering_knowledge_verifier/verifier_system_prompt.md",
+    "system_prompt_preview": "# Phase 3A3 Verifier System Prompt\n\nYou are the offline engineering-knowledge Verifier prototype for Phase 3A3.\n\nRules:\n\n1. Review the Builder output independently.\n2. Use only the supplied Verifier packet and its cited evidence.\n3. Disting",
+    "task_prompt_file": "prompts/engineering_knowledge_verifier/verifier_task_prompt.md",
+    "task_prompt_preview": "# Verifier Task\n\nRead the packet below and produce a JSON object that follows the Verifier output schema.\n\nRequired behavior:\n\n- Review the Builder record independently.\n- Preserve exact evidence and provenance.\n- Evaluate each verification category separately.\n- Treat direct claims and inferred claims differently.\n- Strongly prefer `insufficient_information` over unsupported scientific invention.\n- Recommend revisions and limitations without editing the record in place.\n- Ke",
+    "verifier_packet_id": "verifier_packet_4a230def6577"
+  }
+]

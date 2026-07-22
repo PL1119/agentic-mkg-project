@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "missing_provenance",
+    "description": "Remove record provenance entirely.",
+    "detected": true,
+    "expected_category": "EVIDENCE",
+    "expected_status": "unsupported",
+    "recommended_lifecycle_status": "contested"
+  },
+  {
+    "case_id": "unsupported_material_applicability",
+    "description": "Inject an unsupported material applicability claim not present in evidence.",
+    "detected": true,
+    "expected_category": "MATERIAL_APPLICABILITY",
+    "expected_status": "unsupported",
+    "recommended_lifecycle_status": "contested"
+  },
+  {
+    "case_id": "unsupported_validity_range",
+    "description": "Add a reversed validity range without evidence.",
+    "detected": true,
+    "expected_category": "VALIDITY_RANGE",
+    "expected_status": "unsupported",
+    "recommended_lifecycle_status": "contested"
+  },
+  {
+    "case_id": "implementation_missing_inputs",
+    "description": "Remove required inputs from implementation guidance.",
+    "detected": true,
+    "expected_category": "IMPLEMENTATION",
+    "expected_status": "unsupported",
+    "recommended_lifecycle_status": "contested"
+  },
+  {
+    "case_id": "missing_inference_rationale",
+    "description": "Drop the rationale from an inferred field annotation.",
+    "detected": true,
+    "expected_category": "INFERENCE",
+    "expected_status": "unsupported",
+    "recommended_lifecycle_status": "contested"
+  },
+  {
+    "case_id": "unsupported_verified_status",
+    "description": "Inject an unsupported verified status into the Builder record.",
+    "detected": true,
+    "expected_category": "EVIDENCE",
+    "expected_status": "unsupported",
+    "recommended_lifecycle_status": "contested"
+  }
+]

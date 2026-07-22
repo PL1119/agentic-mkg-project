@@ -1,0 +1,76 @@
+{
+  "category_result_counts": {
+    "ASSUMPTION": 12,
+    "BOUNDARY_CONDITION": 12,
+    "DIMENSIONAL": 12,
+    "EVIDENCE": 12,
+    "IMPLEMENTATION": 12,
+    "INFERENCE": 12,
+    "INITIAL_CONDITION": 12,
+    "INVALIDITY": 12,
+    "MATERIAL_APPLICABILITY": 12,
+    "NUMERICAL": 12,
+    "REGIME_APPLICABILITY": 12,
+    "TRANSCRIPTION": 12,
+    "UNIT": 12,
+    "VALIDITY_RANGE": 12,
+    "VARIABLE_DEFINITION": 12
+  },
+  "category_status_counts": {
+    "insufficient_information": 87,
+    "not_checked": 12,
+    "supported": 22,
+    "supported_with_limitations": 59
+  },
+  "contradicted_findings": 0,
+  "deterministic_check_failures": 0,
+  "evidence_coverage": {
+    "results_with_evidence": 12,
+    "results_without_evidence": 0
+  },
+  "inferred_claims_accepted": 0,
+  "inferred_claims_limited": 12,
+  "inferred_claims_rejected": 0,
+  "input_source_selection": {
+    "artifact_counts": {
+      "builder_packets": 12,
+      "raw_outputs": 12,
+      "update_proposals": 12,
+      "validated_records": 12
+    },
+    "selected_input_unit": "proposal_anchored_join",
+    "selection_rationale": [
+      "The Builder proposal is the strongest anchor because it already contains the proposed EngineeringKnowledgeRecord and field-support annotations.",
+      "The matching Builder raw output contributes confidence notes and unsupported-field notes without mutating any A2 artifact.",
+      "The embedded Builder source packet preserves page, section, chunk, and source-text provenance in the same deterministic join."
+    ]
+  },
+  "insufficient_information_findings": 87,
+  "not_applicable_count": 0,
+  "not_checked_count": 12,
+  "outputs_parsed": 12,
+  "outputs_received": 12,
+  "provenance_completeness": {
+    "complete_results": 12,
+    "incomplete_results": 0
+  },
+  "recommended_lifecycle_statuses": {
+    "under_review": 12
+  },
+  "records_missing_information": 12,
+  "records_requiring_revision": 12,
+  "records_with_applicability_concerns": 13,
+  "records_with_implementation_concerns": 0,
+  "records_with_invalidity_information": 0,
+  "results_rejected": 0,
+  "results_validated": 12,
+  "supported_findings": 22,
+  "supported_with_limitations_findings": 59,
+  "synthetic_negative_case_detection_rate": {
+    "detected": 6,
+    "rate": 1.0,
+    "total": 6
+  },
+  "unsupported_findings": 0,
+  "verifier_packets": 12
+}

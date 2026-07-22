@@ -1,0 +1,507 @@
+{
+  "authoritative": false,
+  "evidence_references": [
+    "ev_40b103253c82",
+    "ev_870b7acdd7ff",
+    "ev_ebb0fa7f4806"
+  ],
+  "limitations": [
+    "invalidity_conditions left absent when the packet does not provide explicit support",
+    "units left unknown when the packet does not provide explicit support"
+  ],
+  "original_proposal": {
+    "created_at": "2026-07-21T23:29:22Z",
+    "evidence": [
+      "ev_870b7acdd7ff",
+      "ev_ebb0fa7f4806",
+      "ev_40b103253c82"
+    ],
+    "operation": "ADD_RECORD",
+    "proposal_id": "proposal_309b0cafcad4",
+    "proposed_payload": {
+      "authoritative": false,
+      "builder_identity": "phase3a2.builder_prototype.v1",
+      "field_support_annotations": [
+        {
+          "confidence": "moderate",
+          "field_path": "purpose",
+          "label": "inferred",
+          "rationale": "Purpose is inferred from the equation name and packet evidence.",
+          "supporting_evidence_ids": [
+            "ev_870b7acdd7ff",
+            "ev_ebb0fa7f4806",
+            "ev_40b103253c82"
+          ],
+          "warning": "Inferred Builder field. Non-authoritative until later review."
+        },
+        {
+          "confidence": "moderate",
+          "field_path": "implementation_procedure",
+          "label": "inferred",
+          "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+          "supporting_evidence_ids": [
+            "ev_870b7acdd7ff",
+            "ev_ebb0fa7f4806",
+            "ev_40b103253c82"
+          ],
+          "warning": "Inferred Builder field. Non-authoritative until later review."
+        },
+        {
+          "confidence": null,
+          "field_path": "invalidity_conditions",
+          "label": "unknown",
+          "rationale": null,
+          "supporting_evidence_ids": [
+            "ev_870b7acdd7ff"
+          ],
+          "warning": null
+        },
+        {
+          "confidence": "moderate",
+          "field_path": "physical_meaning",
+          "label": "inferred",
+          "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+          "supporting_evidence_ids": [
+            "ev_870b7acdd7ff",
+            "ev_ebb0fa7f4806",
+            "ev_40b103253c82"
+          ],
+          "warning": "Inferred Builder field. Non-authoritative until later review."
+        },
+        {
+          "confidence": null,
+          "field_path": "assumptions",
+          "label": "direct",
+          "rationale": null,
+          "supporting_evidence_ids": [
+            "ev_870b7acdd7ff"
+          ],
+          "warning": null
+        },
+        {
+          "confidence": "moderate",
+          "field_path": "applicable_regimes",
+          "label": "inferred",
+          "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+          "supporting_evidence_ids": [
+            "ev_870b7acdd7ff",
+            "ev_ebb0fa7f4806",
+            "ev_40b103253c82"
+          ],
+          "warning": "Inferred Builder field. Non-authoritative until later review."
+        }
+      ],
+      "record": {
+        "alternatives": [],
+        "applicable_materials": [],
+        "applicable_regimes": [
+          "Source-scoped context involving LPBF densification"
+        ],
+        "assumptions": [
+          {
+            "condition_type": "assumption",
+            "description": "second-order polynomial response surface",
+            "directly_extracted": true,
+            "evidence": [
+              "ev_870b7acdd7ff"
+            ],
+            "structured_range": null
+          },
+          {
+            "condition_type": "assumption",
+            "description": "ordinary least-squares fit",
+            "directly_extracted": true,
+            "evidence": [
+              "ev_870b7acdd7ff"
+            ],
+            "structured_range": null
+          }
+        ],
+        "boundary_conditions": [],
+        "calibration_requirements": [],
+        "canonical_equation_key": null,
+        "created_at": "2026-07-21T23:29:22Z",
+        "created_by": "phase3a2.builder_prototype.v1",
+        "evidence": [
+          {
+            "chunk_id": null,
+            "direct_quotation": false,
+            "evidence_id": "ev_870b7acdd7ff",
+            "evidence_strength": "moderate",
+            "evidence_text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+            "evidence_type": "paraphrase",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "section_name": "2.1 Process parameter optimization",
+            "source_file": "paper_05_titanium_optimization.pdf",
+            "verification_agent": null
+          },
+          {
+            "chunk_id": null,
+            "direct_quotation": true,
+            "evidence_id": "ev_ebb0fa7f4806",
+            "evidence_strength": "moderate",
+            "evidence_text": "Bermingham et al. (2015), Mantri et al. (2017), Xue et al. (2019),\nZhang et al. (2019), Zhang et al. (2020b), Wang et al. (2021), and\nKennedy et al. (2022). Additionally, the possibility of Y2O3 particles\nacting as the nuclei for β-grain formation in titanium is discussed\n(Tian et al., 2006; Xu et al., 2020; Wang et al., 2021; Kennedy et al.,\n2022), among other possible inﬂuences of yttrium or Y2O3, which\nwill be addressed later. Within the present study, the combined\neffects of the described alloying elements are investigated in order to\ndevelop a (more) biocompatible near-α or (α+β) titanium alloy\ntailored to LPBF printing. The effects of yttrium and boron additions\non biocompatibility or potential toxicity were investigated by\nFeyerabend et al. (2010), Ebel et al. (2011), Bahl et al. (2014),\nMálek et al. (2014), and Weng et al. (2020). To conclude, small\namounts of yttrium and boron seem to be acceptable as alloying\nelements.\nTo summarize, in regard to the described limitations and\nchallenges, the present study provides a suitable set of processing\nparameters for LPBF printing of CP titanium grade 1 powder,\nachieving low residual porosity in the as-printed state for small\nsamples and high static mechanical properties of strength and\nductility in the as-printed milled state. Based on this, LPBF\nprinting of small CP titanium components directly usable in\napplications\nwithout\ndynamic\nloads\nmight\nbe\nachievable.\nMoreover, the present study proposes a new titanium alloy for\nmedical implant applications with the alloying elements oxygen,\niron, carbon, silicon, gold, boron, and yttrium as the potential\ncandidate to achieve a lower anisotropy after LPBF processing\nand a suspected higher biocompatibility than conventional (α+β)\ntitanium alloys established for medical applications. Nevertheless,\nfurther investigations are necessary for LPBF processing of this alloy.\nIn\naddition,\nthe\npresent\nknowledge\nand\nunderstanding\nof\nmicrostructure formation of yttrium-alloyed titanium alloys is\ncomplemented, and the current knowledge gaps and frontiers\nrequiring further investigations are highlighted.\n2 Materials and methods\n2.1 LPBF\n2.1.1 CP titanium powder\nSpherical CP titanium powder of two production batches was\nobtained from ECKART TLS GmbH, Germany, with a chemical\ncomposition of Ti-0.174O-0.016C-0.12Fe and Ti-0.15O-0.012C-\n0.19Fe and a D50 value of approximately 31 and 27 µm and\nD90\nvalue\nof\napproximately\n48\nand\n42 μm,\nrespectively,\naccording to the provided inspection certiﬁcate 3.1 (EN 10204).\nConsequently, both chemical compositions correspond to CP\ntitanium grade 1 according to ASTM F67 (0.08% carbon, 0.20%\niron, and 0.18% oxygen maximum) (ASTM International, 2013b) in\nthe as-received state. Powder sieving was performed under a\nprotective argon atmosphere using meshes with mesh widths of\n45 µm and 63 μm.\n2.1.2 Process parameter optimization\nFor volume process parameter optimization, a Doehlert design\n(Doehlert,\n1970)\nwas\nused\nanalogous\nto\nthe\nstudies\nof\nPerevoshchikova et al. (2017), who used this experimental design\nsuccessfully for LPBF printing of a nickel-based superalloy. Within\nthe present study, the effects of the laser power, scanning speed, and\nhatch distance (distance between parallel scan tracks) on the\nporosity was studied using the ﬁrst alloy batch (reused, sieved\npowder). These process parameters varied between 40 and 360 W\n(seven variations in terms of the Doehlert matrix used), 100 and\n2,000 mm/s (ﬁve variations), and 50 and 130 µm (three variations),\nrespectively. The parameter ranges were chosen with respect to\nprocess parameters described in the literature for LPBF printing of\nCP titanium and to a process parameter set provided by the machine\nmanufacturer. In order to provide a comprehensive analysis, all\nthree parameter ranges were chosen to be rather large to cover a wide\nvariety of process parameters. Since it was assumed that the laser\npower has the most signiﬁcant inﬂuence on the porosity, seven\nvariations were used for this parameter within the Doehlert design,\nwhereas ﬁve and three (assumed to have the least inﬂuence) were\napplied for the scanning speed and hatch distance, respectively.\nCubical samples with an edge length of approximately 10 mm\n(excluding printed support structures) were printed using a\nSLM®125\nLPBF\nmachine\nfrom\nSLM\nSolutions\nGroup\nAG,\nGermany.\nA\nnon-rotating\nstripe\npattern\nwith\nstripes\nperpendicular to the gas ﬂow direction, a titanium substrate plate\nheated to 200°C, an argon gas ﬂow velocity of 6 m/s (ﬂow velocity\nmeasured within the piping of the LPBF machine), and a layer\nthickness of 30 µm were used. Regarding the border process\nparameters, which can be set independently, the laser power and\nscanning speed also varied according to the Doehlert design in\nconjunction with the volume process parameters. Two borders were\nprinted after performing the hatching of the volume. These border\nprocess parameters are not of relevance in volume process\nparameter optimization, since the border was excluded during\nporosity measurements (see Section 2.4) but were studied in\norder\nto\nobtain\na\nsuitable\ncombination.\nOther\nparameters\naffecting border and volume processing, but which were not seen\nto be relevant for the present study, were either kept according to the\nvalues provided by the LPBF machine manufacturer or set to values\nthat were assumed to be appropriate for the experiment. Before the\nLPBF process started, the building chamber was ﬂushed several\ntimes with argon of purity 99.999%. The process was started with an\noxygen value of approximately 0.04%, measured by using the\nmachine software. Due to the comparable small amount of\npowder used for printing, the surplus powder of the overﬂow\ncontainer was reused once without prior sieving during the\nprinting of the specimens. The hold time until continuation of\nthe print job is negligible as described later. The resulting porosity\nwas optically determined on metallographic samples as described in\nSection 2.4.\nIn order to calculate the response surface, the procedure of\nPerevoshchikova et al. (2017) was applied. A second order\npolynomial function was used to describe the inﬂuence of the\nthree process parameters on the porosity, P:\nP ! aX1 + bX2 + cX3 + dX2\n1 + eX2\n2 + fX2\n3 + gX1X2 + hX1X3\n+ iX2X3 + j,\n(1)\nwith X1, X2, and X3 being the coded values of the scanning speed,\nlaser power, and hatch distance, respectively (for details on Doehlert\ndesign, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were\nFrontiers in Bioengineering and Biotechnology\nfrontiersin.org\n03\nHaase et al.\n10.3389/fbioe.2023.1260925",
+            "evidence_type": "text",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "section_name": "2.1 Process parameter optimization",
+            "source_file": "paper_05_titanium_optimization.pdf",
+            "verification_agent": null
+          },
+          {
+            "chunk_id": null,
+            "direct_quotation": true,
+            "evidence_id": "ev_40b103253c82",
+            "evidence_strength": "strong",
+            "evidence_text": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+            "evidence_type": "equation",
+            "extraction_agent": "phase3a2.builder_prototype.v1",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "section_name": "2.1 Process parameter optimization",
+            "source_file": "paper_05_titanium_optimization.pdf",
+            "verification_agent": null
+          }
+        ],
+        "evidence_strength": "moderate",
+        "extraction_status": "proposed",
+        "implementation_procedure": [
+          {
+            "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Porosity response surface.",
+            "order": 1,
+            "produced_outputs": [],
+            "required_inputs": [
+              "X1",
+              "X2",
+              "X3",
+              "ordinary least-squares fit",
+              "second-order polynomial response surface"
+            ],
+            "supporting_evidence": [
+              "ev_870b7acdd7ff",
+              "ev_ebb0fa7f4806",
+              "ev_40b103253c82"
+            ],
+            "unit_notes": [],
+            "warnings": [
+              "This step is inferred from the source packet and is not yet authoritative."
+            ]
+          },
+          {
+            "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+            "order": 2,
+            "produced_outputs": [
+              "Porosity response surface"
+            ],
+            "required_inputs": [
+              "X1",
+              "X2",
+              "X3",
+              "ordinary least-squares fit",
+              "second-order polynomial response surface"
+            ],
+            "supporting_evidence": [
+              "ev_870b7acdd7ff",
+              "ev_ebb0fa7f4806",
+              "ev_40b103253c82"
+            ],
+            "unit_notes": [],
+            "warnings": [
+              "Do not assume unsupported units, calibration constants, or validity ranges."
+            ]
+          }
+        ],
+        "initial_conditions": [],
+        "inputs": [],
+        "invalidity_conditions": [],
+        "limitations": [],
+        "model_family": null,
+        "name": "Porosity response surface",
+        "normalized_equation": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+        "notes": [
+          "Source packet builder_packet_3846a44095be was generated under phase3a2.builder_input.v1."
+        ],
+        "numerical_considerations": [],
+        "original_equation": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+        "outputs": [
+          {
+            "description": null,
+            "name": "Porosity response surface",
+            "role": "output",
+            "source_evidence": [
+              "ev_870b7acdd7ff"
+            ],
+            "symbol": null,
+            "unit": null,
+            "value": null
+          }
+        ],
+        "parameters": [],
+        "physical_meaning": "Represents the source-scoped behavior associated with LPBF densification.",
+        "provenance": {
+          "chunk_id": null,
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_05",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_05_section_optimization",
+          "section_name": "2.1 Process parameter optimization",
+          "source_artifact": "outputs/codex_verified/paper_05_verified.json",
+          "source_file": "paper_05_titanium_optimization.pdf"
+        },
+        "purpose": "Computes or represents porosity response surface.",
+        "record_id": "ekr_model_e9d8ea42bf35",
+        "record_type": "model",
+        "schema_version": "phase3a1.v1",
+        "source_scope": {
+          "chunk_id": null,
+          "page": 3,
+          "paper_id": "paper_05",
+          "section_id": "paper_05_section_optimization",
+          "section_name": "2.1 Process parameter optimization",
+          "source_file": "paper_05_titanium_optimization.pdf"
+        },
+        "status_rationale": null,
+        "target_quantities": [],
+        "transition_history": [],
+        "validity_conditions": [],
+        "validity_ranges": [],
+        "variables": [
+          {
+            "description": "coded scanning speed",
+            "name": "coded scanning speed",
+            "role": "variable",
+            "source_evidence": [
+              "ev_870b7acdd7ff"
+            ],
+            "symbol": "X1",
+            "unit": null,
+            "value": null
+          },
+          {
+            "description": "coded laser power",
+            "name": "coded laser power",
+            "role": "variable",
+            "source_evidence": [
+              "ev_870b7acdd7ff"
+            ],
+            "symbol": "X2",
+            "unit": null,
+            "value": null
+          },
+          {
+            "description": "coded hatch distance",
+            "name": "coded hatch distance",
+            "role": "variable",
+            "source_evidence": [
+              "ev_870b7acdd7ff"
+            ],
+            "symbol": "X3",
+            "unit": null,
+            "value": null
+          }
+        ],
+        "verification_status": "unverified"
+      },
+      "source_packet": {
+        "assumptions": [
+          "second-order polynomial response surface",
+          "ordinary least-squares fit"
+        ],
+        "chunk_id": null,
+        "equation_id": "paper_05_eq_001",
+        "equation_kind": "Model",
+        "equation_name": "Porosity response surface",
+        "equation_text": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+        "evidence": [
+          {
+            "chunk_id": null,
+            "direct_quotation": false,
+            "evidence_id": "paper_05_eq_001_evidence_statement",
+            "evidence_kind": "verified_equation_evidence",
+            "evidence_text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "source_artifact_path": "outputs/codex_verified/paper_05_verified.json"
+          },
+          {
+            "chunk_id": null,
+            "direct_quotation": true,
+            "evidence_id": "paper_05_eq_001_page_text",
+            "evidence_kind": "page_text",
+            "evidence_text": "Bermingham et al. (2015), Mantri et al. (2017), Xue et al. (2019),\nZhang et al. (2019), Zhang et al. (2020b), Wang et al. (2021), and\nKennedy et al. (2022). Additionally, the possibility of Y2O3 particles\nacting as the nuclei for β-grain formation in titanium is discussed\n(Tian et al., 2006; Xu et al., 2020; Wang et al., 2021; Kennedy et al.,\n2022), among other possible inﬂuences of yttrium or Y2O3, which\nwill be addressed later. Within the present study, the combined\neffects of the described alloying elements are investigated in order to\ndevelop a (more) biocompatible near-α or (α+β) titanium alloy\ntailored to LPBF printing. The effects of yttrium and boron additions\non biocompatibility or potential toxicity were investigated by\nFeyerabend et al. (2010), Ebel et al. (2011), Bahl et al. (2014),\nMálek et al. (2014), and Weng et al. (2020). To conclude, small\namounts of yttrium and boron seem to be acceptable as alloying\nelements.\nTo summarize, in regard to the described limitations and\nchallenges, the present study provides a suitable set of processing\nparameters for LPBF printing of CP titanium grade 1 powder,\nachieving low residual porosity in the as-printed state for small\nsamples and high static mechanical properties of strength and\nductility in the as-printed milled state. Based on this, LPBF\nprinting of small CP titanium components directly usable in\napplications\nwithout\ndynamic\nloads\nmight\nbe\nachievable.\nMoreover, the present study proposes a new titanium alloy for\nmedical implant applications with the alloying elements oxygen,\niron, carbon, silicon, gold, boron, and yttrium as the potential\ncandidate to achieve a lower anisotropy after LPBF processing\nand a suspected higher biocompatibility than conventional (α+β)\ntitanium alloys established for medical applications. Nevertheless,\nfurther investigations are necessary for LPBF processing of this alloy.\nIn\naddition,\nthe\npresent\nknowledge\nand\nunderstanding\nof\nmicrostructure formation of yttrium-alloyed titanium alloys is\ncomplemented, and the current knowledge gaps and frontiers\nrequiring further investigations are highlighted.\n2 Materials and methods\n2.1 LPBF\n2.1.1 CP titanium powder\nSpherical CP titanium powder of two production batches was\nobtained from ECKART TLS GmbH, Germany, with a chemical\ncomposition of Ti-0.174O-0.016C-0.12Fe and Ti-0.15O-0.012C-\n0.19Fe and a D50 value of approximately 31 and 27 µm and\nD90\nvalue\nof\napproximately\n48\nand\n42 μm,\nrespectively,\naccording to the provided inspection certiﬁcate 3.1 (EN 10204).\nConsequently, both chemical compositions correspond to CP\ntitanium grade 1 according to ASTM F67 (0.08% carbon, 0.20%\niron, and 0.18% oxygen maximum) (ASTM International, 2013b) in\nthe as-received state. Powder sieving was performed under a\nprotective argon atmosphere using meshes with mesh widths of\n45 µm and 63 μm.\n2.1.2 Process parameter optimization\nFor volume process parameter optimization, a Doehlert design\n(Doehlert,\n1970)\nwas\nused\nanalogous\nto\nthe\nstudies\nof\nPerevoshchikova et al. (2017), who used this experimental design\nsuccessfully for LPBF printing of a nickel-based superalloy. Within\nthe present study, the effects of the laser power, scanning speed, and\nhatch distance (distance between parallel scan tracks) on the\nporosity was studied using the ﬁrst alloy batch (reused, sieved\npowder). These process parameters varied between 40 and 360 W\n(seven variations in terms of the Doehlert matrix used), 100 and\n2,000 mm/s (ﬁve variations), and 50 and 130 µm (three variations),\nrespectively. The parameter ranges were chosen with respect to\nprocess parameters described in the literature for LPBF printing of\nCP titanium and to a process parameter set provided by the machine\nmanufacturer. In order to provide a comprehensive analysis, all\nthree parameter ranges were chosen to be rather large to cover a wide\nvariety of process parameters. Since it was assumed that the laser\npower has the most signiﬁcant inﬂuence on the porosity, seven\nvariations were used for this parameter within the Doehlert design,\nwhereas ﬁve and three (assumed to have the least inﬂuence) were\napplied for the scanning speed and hatch distance, respectively.\nCubical samples with an edge length of approximately 10 mm\n(excluding printed support structures) were printed using a\nSLM®125\nLPBF\nmachine\nfrom\nSLM\nSolutions\nGroup\nAG,\nGermany.\nA\nnon-rotating\nstripe\npattern\nwith\nstripes\nperpendicular to the gas ﬂow direction, a titanium substrate plate\nheated to 200°C, an argon gas ﬂow velocity of 6 m/s (ﬂow velocity\nmeasured within the piping of the LPBF machine), and a layer\nthickness of 30 µm were used. Regarding the border process\nparameters, which can be set independently, the laser power and\nscanning speed also varied according to the Doehlert design in\nconjunction with the volume process parameters. Two borders were\nprinted after performing the hatching of the volume. These border\nprocess parameters are not of relevance in volume process\nparameter optimization, since the border was excluded during\nporosity measurements (see Section 2.4) but were studied in\norder\nto\nobtain\na\nsuitable\ncombination.\nOther\nparameters\naffecting border and volume processing, but which were not seen\nto be relevant for the present study, were either kept according to the\nvalues provided by the LPBF machine manufacturer or set to values\nthat were assumed to be appropriate for the experiment. Before the\nLPBF process started, the building chamber was ﬂushed several\ntimes with argon of purity 99.999%. The process was started with an\noxygen value of approximately 0.04%, measured by using the\nmachine software. Due to the comparable small amount of\npowder used for printing, the surplus powder of the overﬂow\ncontainer was reused once without prior sieving during the\nprinting of the specimens. The hold time until continuation of\nthe print job is negligible as described later. The resulting porosity\nwas optically determined on metallographic samples as described in\nSection 2.4.\nIn order to calculate the response surface, the procedure of\nPerevoshchikova et al. (2017) was applied. A second order\npolynomial function was used to describe the inﬂuence of the\nthree process parameters on the porosity, P:\nP ! aX1 + bX2 + cX3 + dX2\n1 + eX2\n2 + fX2\n3 + gX1X2 + hX1X3\n+ iX2X3 + j,\n(1)\nwith X1, X2, and X3 being the coded values of the scanning speed,\nlaser power, and hatch distance, respectively (for details on Doehlert\ndesign, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were\nFrontiers in Bioengineering and Biotechnology\nfrontiersin.org\n03\nHaase et al.\n10.3389/fbioe.2023.1260925",
+            "page": 3,
+            "section_id": "paper_05_section_optimization",
+            "source_artifact_path": "outputs/codex_packets/page_mode/paper_05_extractor_packet.json"
+          }
+        ],
+        "existing_extracted_entities": [
+          {
+            "description": "Quadratic Doehlert response surface",
+            "name": "paper_05_eq_001",
+            "node_name": "Porosity response surface",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "type": "Model"
+          },
+          {
+            "description": "Coded variable X1",
+            "name": "scanning speed",
+            "node_name": "scanning speed",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "type": "ProcessParameter"
+          },
+          {
+            "description": "Coded variable X2",
+            "name": "laser power",
+            "node_name": "laser power",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "type": "ProcessParameter"
+          },
+          {
+            "description": "Coded variable X3",
+            "name": "hatch distance",
+            "node_name": "hatch distance",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "type": "ProcessParameter"
+          },
+          {
+            "description": "Predicted pore fraction",
+            "name": "porosity",
+            "node_name": "porosity",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "type": "PerformanceMetric"
+          },
+          {
+            "description": "Quadratic functional form",
+            "name": "second-order polynomial response surface",
+            "node_name": "second-order polynomial response surface",
+            "page": 3,
+            "paper_id": "paper_05",
+            "section_id": "paper_05_section_optimization",
+            "type": "Assumption"
+          }
+        ],
+        "existing_extracted_relations": [
+          {
+            "evidence": "X1 is coded scanning speed.",
+            "page": 3,
+            "paper_id": "paper_05",
+            "relation": "has_input",
+            "section_id": "paper_05_section_optimization",
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "target": "scanning speed",
+            "target_type": "ProcessParameter"
+          },
+          {
+            "evidence": "X2 is coded laser power.",
+            "page": 3,
+            "paper_id": "paper_05",
+            "relation": "has_input",
+            "section_id": "paper_05_section_optimization",
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "target": "laser power",
+            "target_type": "ProcessParameter"
+          },
+          {
+            "evidence": "X3 is coded hatch distance.",
+            "page": 3,
+            "paper_id": "paper_05",
+            "relation": "has_input",
+            "section_id": "paper_05_section_optimization",
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "target": "hatch distance",
+            "target_type": "ProcessParameter"
+          },
+          {
+            "evidence": "The polynomial describes the process-parameter influence on porosity P.",
+            "page": 3,
+            "paper_id": "paper_05",
+            "relation": "has_output",
+            "section_id": "paper_05_section_optimization",
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "target": "porosity",
+            "target_type": "PerformanceMetric"
+          },
+          {
+            "evidence": "A second-order polynomial function was used.",
+            "page": 3,
+            "paper_id": "paper_05",
+            "relation": "requires_assumption",
+            "section_id": "paper_05_section_optimization",
+            "source": "paper_05_eq_001",
+            "source_type": "Model",
+            "target": "second-order polynomial response surface",
+            "target_type": "Assumption"
+          }
+        ],
+        "packet_id": "builder_packet_3846a44095be",
+        "page": 3,
+        "page_image_reference": "outputs/page_images/paper_05/page_003.png",
+        "paper_id": "paper_05",
+        "phenomena": [
+          "LPBF densification"
+        ],
+        "raw_source_text": "Bermingham et al. (2015), Mantri et al. (2017), Xue et al. (2019),\nZhang et al. (2019), Zhang et al. (2020b), Wang et al. (2021), and\nKennedy et al. (2022). Additionally, the possibility of Y2O3 particles\nacting as the nuclei for β-grain formation in titanium is discussed\n(Tian et al., 2006; Xu et al., 2020; Wang et al., 2021; Kennedy et al.,\n2022), among other possible inﬂuences of yttrium or Y2O3, which\nwill be addressed later. Within the present study, the combined\neffects of the described alloying elements are investigated in order to\ndevelop a (more) biocompatible near-α or (α+β) titanium alloy\ntailored to LPBF printing. The effects of yttrium and boron additions\non biocompatibility or potential toxicity were investigated by\nFeyerabend et al. (2010), Ebel et al. (2011), Bahl et al. (2014),\nMálek et al. (2014), and Weng et al. (2020). To conclude, small\namounts of yttrium and boron seem to be acceptable as alloying\nelements.\nTo summarize, in regard to the described limitations and\nchallenges, the present study provides a suitable set of processing\nparameters for LPBF printing of CP titanium grade 1 powder,\nachieving low residual porosity in the as-printed state for small\nsamples and high static mechanical properties of strength and\nductility in the as-printed milled state. Based on this, LPBF\nprinting of small CP titanium components directly usable in\napplications\nwithout\ndynamic\nloads\nmight\nbe\nachievable.\nMoreover, the present study proposes a new titanium alloy for\nmedical implant applications with the alloying elements oxygen,\niron, carbon, silicon, gold, boron, and yttrium as the potential\ncandidate to achieve a lower anisotropy after LPBF processing\nand a suspected higher biocompatibility than conventional (α+β)\ntitanium alloys established for medical applications. Nevertheless,\nfurther investigations are necessary for LPBF processing of this alloy.\nIn\naddition,\nthe\npresent\nknowledge\nand\nunderstanding\nof\nmicrostructure formation of yttrium-alloyed titanium alloys is\ncomplemented, and the current knowledge gaps and frontiers\nrequiring further investigations are highlighted.\n2 Materials and methods\n2.1 LPBF\n2.1.1 CP titanium powder\nSpherical CP titanium powder of two production batches was\nobtained from ECKART TLS GmbH, Germany, with a chemical\ncomposition of Ti-0.174O-0.016C-0.12Fe and Ti-0.15O-0.012C-\n0.19Fe and a D50 value of approximately 31 and 27 µm and\nD90\nvalue\nof\napproximately\n48\nand\n42 μm,\nrespectively,\naccording to the provided inspection certiﬁcate 3.1 (EN 10204).\nConsequently, both chemical compositions correspond to CP\ntitanium grade 1 according to ASTM F67 (0.08% carbon, 0.20%\niron, and 0.18% oxygen maximum) (ASTM International, 2013b) in\nthe as-received state. Powder sieving was performed under a\nprotective argon atmosphere using meshes with mesh widths of\n45 µm and 63 μm.\n2.1.2 Process parameter optimization\nFor volume process parameter optimization, a Doehlert design\n(Doehlert,\n1970)\nwas\nused\nanalogous\nto\nthe\nstudies\nof\nPerevoshchikova et al. (2017), who used this experimental design\nsuccessfully for LPBF printing of a nickel-based superalloy. Within\nthe present study, the effects of the laser power, scanning speed, and\nhatch distance (distance between parallel scan tracks) on the\nporosity was studied using the ﬁrst alloy batch (reused, sieved\npowder). These process parameters varied between 40 and 360 W\n(seven variations in terms of the Doehlert matrix used), 100 and\n2,000 mm/s (ﬁve variations), and 50 and 130 µm (three variations),\nrespectively. The parameter ranges were chosen with respect to\nprocess parameters described in the literature for LPBF printing of\nCP titanium and to a process parameter set provided by the machine\nmanufacturer. In order to provide a comprehensive analysis, all\nthree parameter ranges were chosen to be rather large to cover a wide\nvariety of process parameters. Since it was assumed that the laser\npower has the most signiﬁcant inﬂuence on the porosity, seven\nvariations were used for this parameter within the Doehlert design,\nwhereas ﬁve and three (assumed to have the least inﬂuence) were\napplied for the scanning speed and hatch distance, respectively.\nCubical samples with an edge length of approximately 10 mm\n(excluding printed support structures) were printed using a\nSLM®125\nLPBF\nmachine\nfrom\nSLM\nSolutions\nGroup\nAG,\nGermany.\nA\nnon-rotating\nstripe\npattern\nwith\nstripes\nperpendicular to the gas ﬂow direction, a titanium substrate plate\nheated to 200°C, an argon gas ﬂow velocity of 6 m/s (ﬂow velocity\nmeasured within the piping of the LPBF machine), and a layer\nthickness of 30 µm were used. Regarding the border process\nparameters, which can be set independently, the laser power and\nscanning speed also varied according to the Doehlert design in\nconjunction with the volume process parameters. Two borders were\nprinted after performing the hatching of the volume. These border\nprocess parameters are not of relevance in volume process\nparameter optimization, since the border was excluded during\nporosity measurements (see Section 2.4) but were studied in\norder\nto\nobtain\na\nsuitable\ncombination.\nOther\nparameters\naffecting border and volume processing, but which were not seen\nto be relevant for the present study, were either kept according to the\nvalues provided by the LPBF machine manufacturer or set to values\nthat were assumed to be appropriate for the experiment. Before the\nLPBF process started, the building chamber was ﬂushed several\ntimes with argon of purity 99.999%. The process was started with an\noxygen value of approximately 0.04%, measured by using the\nmachine software. Due to the comparable small amount of\npowder used for printing, the surplus powder of the overﬂow\ncontainer was reused once without prior sieving during the\nprinting of the specimens. The hold time until continuation of\nthe print job is negligible as described later. The resulting porosity\nwas optically determined on metallographic samples as described in\nSection 2.4.\nIn order to calculate the response surface, the procedure of\nPerevoshchikova et al. (2017) was applied. A second order\npolynomial function was used to describe the inﬂuence of the\nthree process parameters on the porosity, P:\nP ! aX1 + bX2 + cX3 + dX2\n1 + eX2\n2 + fX2\n3 + gX1X2 + hX1X3\n+ iX2X3 + j,\n(1)\nwith X1, X2, and X3 being the coded values of the scanning speed,\nlaser power, and hatch distance, respectively (for details on Doehlert\ndesign, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were\nFrontiers in Bioengineering and Biotechnology\nfrontiersin.org\n03\nHaase et al.\n10.3389/fbioe.2023.1260925",
+        "schema_version": "phase3a2.builder_input.v1",
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "source_artifact_path": "outputs/codex_verified/paper_05_verified.json",
+        "source_file": "paper_05_titanium_optimization.pdf",
+        "variable_definitions": [
+          {
+            "meaning": "coded scanning speed",
+            "symbol": "X1",
+            "type": "Variable"
+          },
+          {
+            "meaning": "coded laser power",
+            "symbol": "X2",
+            "type": "Variable"
+          },
+          {
+            "meaning": "coded hatch distance",
+            "symbol": "X3",
+            "type": "Variable"
+          }
+        ]
+      }
+    },
+    "proposer": "phase3a2.builder_prototype.v1",
+    "rationale": "Add non-authoritative EngineeringKnowledgeRecord proposed from packet builder_packet_3846a44095be for later review.",
+    "schema_version": "phase3a1.v1",
+    "status": "draft",
+    "target_record_id": null,
+    "target_relation": null
+  },
+  "original_proposal_id": "proposal_309b0cafcad4",
+  "proposal_id": "proposal_57bf0a1335ad",
+  "requested_revisions": [
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "review_status": "reviewed_non_authoritative",
+  "source_builder_packet_id": "builder_packet_3846a44095be",
+  "subject_record_id": "ekr_model_e9d8ea42bf35",
+  "verification_result_id": "ver_566e1caf4972",
+  "verifier_recommendation": "under_review"
+}

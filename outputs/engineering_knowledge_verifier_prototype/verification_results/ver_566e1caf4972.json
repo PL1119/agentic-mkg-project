@@ -1,0 +1,364 @@
+{
+  "assessment_mode": "deterministic_offline_prototype",
+  "authoritative": false,
+  "category_results": [
+    {
+      "affected_fields": [
+        "original_equation",
+        "normalized_equation"
+      ],
+      "category": "TRANSCRIPTION",
+      "confidence": "high",
+      "evidence_ids": [
+        "ev_40b103253c82"
+      ],
+      "findings": [
+        "Direct equation evidence is available for the record text."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Original equation text is present and directly anchored to equation evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables"
+      ],
+      "category": "VARIABLE_DEFINITION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806",
+        "ev_40b103253c82"
+      ],
+      "findings": [
+        "3 variable definitions were found."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "category": "UNIT",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit unit text is available in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "unit"
+      ],
+      "category": "DIMENSIONAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "not_checked",
+      "summary": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "assumptions"
+      ],
+      "category": "ASSUMPTION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_870b7acdd7ff"
+      ],
+      "findings": [
+        "second-order polynomial response surface",
+        "ordinary least-squares fit"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Assumptions entries are present with evidence references.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "initial_conditions"
+      ],
+      "category": "INITIAL_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No initial conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "boundary_conditions"
+      ],
+      "category": "BOUNDARY_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No boundary conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_materials"
+      ],
+      "category": "MATERIAL_APPLICABILITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No material applicability claim is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_regimes"
+      ],
+      "category": "REGIME_APPLICABILITY",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806",
+        "ev_40b103253c82"
+      ],
+      "findings": [
+        "Source-scoped context involving LPBF densification"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Regime applicability claim is traceable to packet evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "validity_ranges"
+      ],
+      "category": "VALIDITY_RANGE",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit validity range is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "invalidity_conditions"
+      ],
+      "category": "INVALIDITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [
+        "Document known unsupported regimes or state that they remain unknown."
+      ],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "implementation_procedure"
+      ],
+      "category": "IMPLEMENTATION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_40b103253c82",
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806"
+      ],
+      "findings": [
+        "Collect the source-scoped inputs and parameters needed to evaluate Porosity response surface.",
+        "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "numerical_considerations",
+        "calibration_requirements"
+      ],
+      "category": "NUMERICAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit numerical concerns or calibration requirements are documented.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "evidence"
+      ],
+      "category": "EVIDENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806",
+        "ev_40b103253c82"
+      ],
+      "findings": [
+        "purpose is linked to 3 evidence item(s)",
+        "physical_meaning is linked to 3 evidence item(s)"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "category": "INFERENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806",
+        "ev_40b103253c82"
+      ],
+      "findings": [
+        "purpose inference includes rationale and evidence.",
+        "implementation_procedure inference includes rationale and evidence.",
+        "physical_meaning inference includes rationale and evidence.",
+        "applicable_regimes inference includes rationale and evidence."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "verifier_notes": []
+    }
+  ],
+  "contradicted_claims": [],
+  "evidence": [
+    "ev_40b103253c82",
+    "ev_870b7acdd7ff",
+    "ev_ebb0fa7f4806"
+  ],
+  "findings": [
+    "Original equation text is present and directly anchored to equation evidence.",
+    "Structured variables are present, but semantic definitions still depend on source interpretation.",
+    "No explicit unit text is available in the Builder record.",
+    "Dimensional consistency was not checked because explicit units are largely absent.",
+    "Assumptions entries are present with evidence references.",
+    "No initial conditions information is documented in the Builder record.",
+    "No boundary conditions information is documented in the Builder record.",
+    "No material applicability claim is documented by the Builder.",
+    "Regime applicability claim is traceable to packet evidence.",
+    "No explicit validity range is documented by the Builder.",
+    "The Builder record does not identify unsupported regimes or invalidity conditions.",
+    "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+    "No explicit numerical concerns or calibration requirements are documented.",
+    "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+    "Inferred claims are explicitly labeled and justified, but still require cautious downstream use."
+  ],
+  "limitations": [
+    "invalidity_conditions left absent when the packet does not provide explicit support",
+    "units left unknown when the packet does not provide explicit support"
+  ],
+  "missing_information": [
+    "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+    "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+    "INVALIDITY: The Builder record does not identify unsupported regimes or invalidity conditions.",
+    "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder.",
+    "NUMERICAL: No explicit numerical concerns or calibration requirements are documented.",
+    "UNIT: No explicit unit text is available in the Builder record.",
+    "VALIDITY_RANGE: No explicit validity range is documented by the Builder."
+  ],
+  "overall_status": "unverified",
+  "overall_summary": "Important scientific information remains incomplete; under_review is recommended.",
+  "rationale": "Deterministic offline verifier prototype output. Scientific judgment remains conservative and non-authoritative.",
+  "recommended_lifecycle_status": "under_review",
+  "requested_revisions": [
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "schema_version": "phase3a3.verifier_output.v1",
+  "source_proposal_id": "proposal_309b0cafcad4",
+  "subject_record_id": "ekr_model_e9d8ea42bf35",
+  "supported_claims": [
+    "TRANSCRIPTION: Original equation text is present and directly anchored to equation evidence.",
+    "VARIABLE_DEFINITION: Structured variables are present, but semantic definitions still depend on source interpretation.",
+    "ASSUMPTION: Assumptions entries are present with evidence references.",
+    "REGIME_APPLICABILITY: Regime applicability claim is traceable to packet evidence.",
+    "IMPLEMENTATION: Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+    "EVIDENCE: Major reviewed claims are traceable to evidence, but completeness remains limited.",
+    "INFERENCE: Inferred claims are explicitly labeled and justified, but still require cautious downstream use."
+  ],
+  "timestamp": "2026-07-22T15:53:44Z",
+  "unsupported_claims": [],
+  "verification_categories": [
+    "TRANSCRIPTION",
+    "VARIABLE_DEFINITION",
+    "UNIT",
+    "DIMENSIONAL",
+    "ASSUMPTION",
+    "INITIAL_CONDITION",
+    "BOUNDARY_CONDITION",
+    "MATERIAL_APPLICABILITY",
+    "REGIME_APPLICABILITY",
+    "VALIDITY_RANGE",
+    "INVALIDITY",
+    "IMPLEMENTATION",
+    "NUMERICAL",
+    "EVIDENCE",
+    "INFERENCE"
+  ],
+  "verification_id": "ver_566e1caf4972",
+  "verifier": "phase3a3_offline_verifier",
+  "verifier_identity": "phase3a3_offline_verifier",
+  "verifier_packet_id": "verifier_packet_2f4f5410bf23",
+  "verifier_version": "phase3a3.verifier_prototype.v1"
+}

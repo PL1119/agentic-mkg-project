@@ -1,0 +1,77 @@
+[
+  {
+    "case_id": "missing_provenance",
+    "description": "Remove record provenance entirely.",
+    "base_builder_packet_id": "builder_packet_54ed32a377d6",
+    "expected_category": "EVIDENCE",
+    "expected_status": "unsupported",
+    "mutations": [
+      { "op": "remove", "path": "engineering_record.provenance" }
+    ]
+  },
+  {
+    "case_id": "unsupported_material_applicability",
+    "description": "Inject an unsupported material applicability claim not present in evidence.",
+    "base_builder_packet_id": "builder_packet_595d3a267b68",
+    "expected_category": "MATERIAL_APPLICABILITY",
+    "expected_status": "unsupported",
+    "mutations": [
+      { "op": "set", "path": "engineering_record.applicable_materials", "value": ["zirconia ceramic"] }
+    ]
+  },
+  {
+    "case_id": "unsupported_validity_range",
+    "description": "Add a reversed validity range without evidence.",
+    "base_builder_packet_id": "builder_packet_595d3a267b68",
+    "expected_category": "VALIDITY_RANGE",
+    "expected_status": "unsupported",
+    "mutations": [
+      {
+        "op": "set",
+        "path": "engineering_record.validity_ranges",
+        "value": [
+          {
+            "quantity": "temperature",
+            "lower_bound": 2000.0,
+            "upper_bound": 300.0,
+            "lower_inclusive": true,
+            "upper_inclusive": true,
+            "unit": { "unit_text": "K" },
+            "source_evidence": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case_id": "implementation_missing_inputs",
+    "description": "Remove required inputs from implementation guidance.",
+    "base_builder_packet_id": "builder_packet_54ed32a377d6",
+    "expected_category": "IMPLEMENTATION",
+    "expected_status": "unsupported",
+    "mutations": [
+      { "op": "set", "path": "implementation_guidance.0.required_inputs", "value": [] },
+      { "op": "set", "path": "engineering_record.implementation_procedure.0.required_inputs", "value": [] }
+    ]
+  },
+  {
+    "case_id": "missing_inference_rationale",
+    "description": "Drop the rationale from an inferred field annotation.",
+    "base_builder_packet_id": "builder_packet_54ed32a377d6",
+    "expected_category": "INFERENCE",
+    "expected_status": "unsupported",
+    "mutations": [
+      { "op": "set", "path": "field_support_annotations.0.rationale", "value": null }
+    ]
+  },
+  {
+    "case_id": "unsupported_verified_status",
+    "description": "Inject an unsupported verified status into the Builder record.",
+    "base_builder_packet_id": "builder_packet_54ed32a377d6",
+    "expected_category": "EVIDENCE",
+    "expected_status": "unsupported",
+    "mutations": [
+      { "op": "set", "path": "engineering_record.verification_status", "value": "verified" }
+    ]
+  }
+]
