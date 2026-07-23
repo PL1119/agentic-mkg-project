@@ -1,0 +1,18 @@
+{
+  "data_mode": "REAL",
+  "enriched_query_text": "how is recoil pressure modeled Requested task: general_engineering_answer. Implementation guidance is requested.",
+  "form_state": {
+    "comparison_requested": false,
+    "implementation_requested": true,
+    "known_inputs": [],
+    "known_inputs_text": "",
+    "material": "",
+    "maximum_models": 2,
+    "operating_condition": "",
+    "question": "how is recoil pressure modeled",
+    "show_pending_knowledge": false,
+    "task_type": "general_engineering_answer"
+  },
+  "original_user_query": "how is recoil pressure modeled",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED"
+}

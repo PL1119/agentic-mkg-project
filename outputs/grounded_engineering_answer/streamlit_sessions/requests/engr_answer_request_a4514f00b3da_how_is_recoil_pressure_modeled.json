@@ -1,0 +1,54 @@
+{
+  "allow_pending_information_display": false,
+  "comparison_requested": false,
+  "engineering_query": {
+    "evidence_requirement": "preferred",
+    "implementation_requested": true,
+    "known_inputs": [],
+    "known_materials": [],
+    "known_operating_conditions": [],
+    "known_regimes": [],
+    "maximum_candidates": 5,
+    "maximum_support_nodes": 18,
+    "natural_language_query": "how is recoil pressure modeled Requested task: general_engineering_answer. Implementation guidance is requested.",
+    "parsed_constraints": [
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "recoil pressure",
+        "source_phrase": "recoil pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "pressure",
+        "source_phrase": "pressure",
+        "user_supplied": true
+      }
+    ],
+    "query_id": "engr_query_90a6b1051b83",
+    "requested_output": "recoil pressure",
+    "requested_target_quantities": [
+      "recoil pressure",
+      "pressure"
+    ],
+    "requested_task_type": "general_engineering_answer",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.engineering_query.v1",
+    "unresolved_query_requirements": []
+  },
+  "evidence_requirement": "preferred",
+  "execution_mode": "REAL_GOVERNED",
+  "implementation_requested": true,
+  "maximum_models_to_discuss": 2,
+  "original_user_query": "how is recoil pressure modeled",
+  "request_id": "engr_answer_request_a4514f00b3da",
+  "requested_answer_type": "engineering_answer",
+  "requested_detail_level": "standard",
+  "retrieval_result_id": "engr_result_2b9c740aa2f3",
+  "retrieval_result_path": "outputs\\engineering_graph_retrieval\\streamlit_sessions\\results\\engr_result_2b9c740aa2f3_how_is_recoil_pressure_modeled.json",
+  "schema_version": "phase3b2.engineering_answer_request.v1"
+}

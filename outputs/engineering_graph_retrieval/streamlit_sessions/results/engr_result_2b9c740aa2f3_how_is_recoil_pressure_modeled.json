@@ -1,0 +1,58 @@
+{
+  "candidates": [],
+  "deterministic_run_signature": "2e6680c06ce357d7ed0245b17eda26a9ccbf3281d4f661a832f1bd37e7a1b5ce",
+  "eligible_candidate_count": 0,
+  "global_warnings": [
+    "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+  ],
+  "graph_version": null,
+  "pending_matches": [],
+  "query": {
+    "evidence_requirement": "preferred",
+    "implementation_requested": true,
+    "known_inputs": [],
+    "known_materials": [],
+    "known_operating_conditions": [],
+    "known_regimes": [],
+    "maximum_candidates": 5,
+    "maximum_support_nodes": 18,
+    "natural_language_query": "how is recoil pressure modeled Requested task: general_engineering_answer. Implementation guidance is requested.",
+    "parsed_constraints": [
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "recoil pressure",
+        "source_phrase": "recoil pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "pressure",
+        "source_phrase": "pressure",
+        "user_supplied": true
+      }
+    ],
+    "query_id": "engr_query_90a6b1051b83",
+    "requested_output": "recoil pressure",
+    "requested_target_quantities": [
+      "recoil pressure",
+      "pressure"
+    ],
+    "requested_task_type": "retrieve_implementation",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.engineering_query.v1",
+    "unresolved_query_requirements": []
+  },
+  "result_id": "engr_result_2b9c740aa2f3",
+  "retrieval_explanation": "No eligible governed engineering candidates were available for the query under current governance constraints.",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+  "schema_version": "phase3b1.retrieval_result.v1",
+  "support_bundles": [],
+  "timing": {
+    "elapsed_seconds": 0.000332
+  },
+  "unresolved_query_requirements": []
+}

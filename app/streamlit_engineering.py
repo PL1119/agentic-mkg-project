@@ -1,0 +1,336 @@
+"""Phase 3B3 governed engineering Streamlit orchestration."""
+
+from __future__ import annotations
+
+import logging
+import re
+from pathlib import Path
+from typing import Any
+
+from src.engineering_graph_retrieval import compare_with_legacy_retrieval, parse_engineering_query, retrieve_engineering_knowledge
+from src.engineering_graph_retrieval.constants import DATA_MODE_REAL, DATA_MODE_SYNTHETIC, DEFAULT_RETRIEVAL_MODE
+from src.engineering_graph_retrieval.serialization import write_retrieval_json
+from src.engineering_knowledge import model_to_dict, write_json_file
+from src.engineering_knowledge_graph.constants import GRAPH_OUTPUT_ROOT
+from src.engineering_knowledge_graph.serialization import load_current_engineering_graph
+from src.grounded_engineering_answer import build_grounded_engineering_answer, compare_with_legacy_answer
+from src.grounded_engineering_answer.answer_builder import render_grounded_engineering_answer_markdown
+from src.grounded_engineering_answer.constants import (
+    ANSWER_TYPE_APPLICABILITY_ASSESSMENT,
+    ANSWER_TYPE_ENGINEERING_ANSWER,
+    ANSWER_TYPE_EQUATION_EXPLANATION,
+    ANSWER_TYPE_IMPLEMENTATION_GUIDANCE,
+    ANSWER_TYPE_MISSING_INPUT_ANALYSIS,
+    ANSWER_TYPE_MODEL_COMPARISON,
+    REAL_EXECUTION_MODE,
+    SYNTHETIC_EXECUTION_MODE,
+)
+from src.grounded_engineering_answer.request_models import build_engineering_answer_request
+from src.grounded_engineering_answer.serialization import write_grounded_engineering_answer
+from src.grounded_engineering_answer.validation import (
+    validate_engineering_answer_request,
+    validate_grounded_engineering_answer_document,
+)
+
+from .streamlit_components.engineering_query_form import DEFAULT_GOVERNED_FORM_STATE, build_governed_form_state
+from .streamlit_components.mode_selector import DEFAULT_MODE, GOVERNED_ENGINEERING_MODE, LEGACY_MKG_MODE
+
+
+LOGGER = logging.getLogger(__name__)
+UI_RETRIEVAL_OUTPUT_ROOT = Path("outputs") / "engineering_graph_retrieval" / "streamlit_sessions"
+UI_ANSWER_OUTPUT_ROOT = Path("outputs") / "grounded_engineering_answer" / "streamlit_sessions"
+
+REQUESTED_ANSWER_TYPE_BY_TASK = {
+    "general_engineering_answer": ANSWER_TYPE_ENGINEERING_ANSWER,
+    "equation_explanation": ANSWER_TYPE_EQUATION_EXPLANATION,
+    "applicability_assessment": ANSWER_TYPE_APPLICABILITY_ASSESSMENT,
+    "implementation_guidance": ANSWER_TYPE_IMPLEMENTATION_GUIDANCE,
+    "missing_input_analysis": ANSWER_TYPE_MISSING_INPUT_ANALYSIS,
+    "model_comparison": ANSWER_TYPE_MODEL_COMPARISON,
+}
+
+
+class GovernedQueryExecutionError(RuntimeError):
+    """Safe error wrapper for governed UI execution."""
+
+    def __init__(self, user_message: str, *, details: str = "") -> None:
+        super().__init__(user_message)
+        self.user_message = user_message
+        self.details = details
+
+
+def _slugify(text: str) -> str:
+    normalized = re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
+    return normalized or "query"
+
+
+def _mode_state() -> dict[str, Any]:
+    return {
+        "latest_query": "",
+        "latest_retrieval_result": None,
+        "latest_answer": None,
+        "selected_model": None,
+        "expanded_sections": {},
+        "form_inputs": {},
+        "artifact_paths": {},
+        "error": None,
+        "developer_diagnostics": None,
+    }
+
+
+def ensure_phase3_session_state(session_state: dict[str, Any]) -> None:
+    session_state.setdefault("active_mode", DEFAULT_MODE)
+    session_state.setdefault("legacy_state", _mode_state())
+    session_state.setdefault("governed_state", _mode_state())
+    session_state["governed_state"].setdefault("form_inputs", dict(DEFAULT_GOVERNED_FORM_STATE))
+
+
+def build_governed_query_text(form_state: dict[str, Any]) -> str:
+    question = str(form_state.get("question", "")).strip()
+    clauses = [question]
+    if form_state.get("material"):
+        clauses.append(f"Material: {str(form_state['material']).strip()}.")
+    if form_state.get("operating_condition"):
+        clauses.append(f"Operating condition: {str(form_state['operating_condition']).strip()}.")
+    known_inputs = form_state.get("known_inputs") or []
+    if known_inputs:
+        clauses.append(f"Known inputs: {', '.join(str(item) for item in known_inputs)}.")
+    if form_state.get("task_type"):
+        clauses.append(f"Requested task: {str(form_state['task_type']).strip()}.")
+    if form_state.get("implementation_requested"):
+        clauses.append("Implementation guidance is requested.")
+    return " ".join(part for part in clauses if part).strip()
+
+
+def merge_structured_fields_into_query(engineering_query: dict[str, Any], form_state: dict[str, Any]) -> dict[str, Any]:
+    enriched = dict(engineering_query)
+    known_materials = list(enriched.get("known_materials", []))
+    if form_state.get("material") and form_state["material"] not in known_materials:
+        known_materials.append(str(form_state["material"]).strip())
+    enriched["known_materials"] = known_materials
+
+    known_conditions = list(enriched.get("known_operating_conditions", []))
+    if form_state.get("operating_condition"):
+        condition = str(form_state["operating_condition"]).strip()
+        if condition not in known_conditions:
+            known_conditions.append(condition)
+    enriched["known_operating_conditions"] = known_conditions
+
+    known_inputs = list(enriched.get("known_inputs", []))
+    for item in form_state.get("known_inputs", []):
+        if item not in known_inputs:
+            known_inputs.append(item)
+    enriched["known_inputs"] = known_inputs
+
+    enriched["requested_task_type"] = form_state.get("task_type") or enriched.get("requested_task_type")
+    enriched["implementation_requested"] = bool(form_state.get("implementation_requested"))
+    return enriched
+
+
+def describe_governed_graph_status(*, graph_output_root: Path = GRAPH_OUTPUT_ROOT) -> dict[str, Any]:
+    graph_view = load_current_engineering_graph(output_root=graph_output_root)
+    snapshot = getattr(graph_view, "_snapshot")
+    accepted_model_count = sum(
+        1
+        for node in snapshot.nodes
+        if getattr(node, "active", True) and getattr(node.node_type, "value", "") == "EquationModel"
+    )
+    return {
+        "graph_version": snapshot.graph_version,
+        "snapshot_available": bool(snapshot.nodes or snapshot.edges or snapshot.graph_version),
+        "accepted_model_count": accepted_model_count,
+        "pending_count": len(graph_view.list_pending_items()),
+        "rejected_count": len(graph_view.list_rejected_items()),
+        "normal_empty_state": accepted_model_count == 0,
+    }
+
+
+def _write_governed_artifacts(
+    *,
+    original_user_query: str,
+    enriched_query_text: str,
+    form_state: dict[str, Any],
+    retrieval_result: dict[str, Any],
+    request_document: dict[str, Any],
+    answer_document: dict[str, Any],
+    comparison_document: dict[str, Any] | None,
+    retrieval_output_root: Path,
+    answer_output_root: Path,
+) -> dict[str, str]:
+    slug = _slugify(original_user_query)
+    retrieval_paths = {
+        "query_path": retrieval_output_root / "queries" / f"{retrieval_result['query']['query_id']}_{slug}.json",
+        "result_path": retrieval_output_root / "results" / f"{retrieval_result['result_id']}_{slug}.json",
+    }
+    answer_paths = {
+        "request_path": answer_output_root / "requests" / f"{request_document['request_id']}_{slug}.json",
+        "answer_path": answer_output_root / "answers" / f"{answer_document['answer_id']}_{slug}.json",
+        "answer_markdown_path": answer_output_root / "review_reports" / f"{answer_document['answer_id']}_{slug}.md",
+    }
+    query_document = {
+        "original_user_query": original_user_query,
+        "enriched_query_text": enriched_query_text,
+        "form_state": form_state,
+        "retrieval_mode": DEFAULT_RETRIEVAL_MODE,
+        "data_mode": retrieval_result.get("query", {}).get("execution_mode", DATA_MODE_REAL),
+    }
+    write_json_file(query_document, retrieval_paths["query_path"])
+    write_retrieval_json(retrieval_result, retrieval_paths["result_path"])
+    write_json_file(request_document, answer_paths["request_path"])
+    write_grounded_engineering_answer(answer_document, answer_paths["answer_path"])
+    answer_paths["answer_markdown_path"].parent.mkdir(parents=True, exist_ok=True)
+    answer_paths["answer_markdown_path"].write_text(
+        render_grounded_engineering_answer_markdown(answer_document),
+        encoding="utf-8",
+    )
+    if comparison_document is not None:
+        comparison_path = answer_output_root / "comparisons" / f"{request_document['request_id']}_{slug}.json"
+        write_json_file(comparison_document, comparison_path)
+        answer_paths["comparison_path"] = str(comparison_path)
+    return {key: str(value) for key, value in {**retrieval_paths, **answer_paths}.items()}
+
+
+def execute_governed_query(
+    form_state: dict[str, Any],
+    *,
+    graph_output_root: Path = GRAPH_OUTPUT_ROOT,
+    retrieval_output_root: Path = UI_RETRIEVAL_OUTPUT_ROOT,
+    answer_output_root: Path = UI_ANSWER_OUTPUT_ROOT,
+    data_mode: str = DATA_MODE_REAL,
+    developer_allow_synthetic: bool = False,
+) -> dict[str, Any]:
+    state = build_governed_form_state(**form_state)
+    question = str(state.get("question", "")).strip()
+    if not question:
+        raise GovernedQueryExecutionError("Please enter a governed engineering question before running the query.")
+    if data_mode == DATA_MODE_SYNTHETIC and not developer_allow_synthetic:
+        raise GovernedQueryExecutionError("Synthetic governed evaluation is disabled in the normal Streamlit workflow.")
+
+    enriched_query_text = build_governed_query_text(state)
+    execution_mode = SYNTHETIC_EXECUTION_MODE if data_mode == DATA_MODE_SYNTHETIC else REAL_EXECUTION_MODE
+
+    try:
+        graph_status = describe_governed_graph_status(graph_output_root=graph_output_root)
+        graph_view = load_current_engineering_graph(output_root=graph_output_root)
+    except Exception as exc:  # pragma: no cover - defensive path
+        LOGGER.exception("Failed to load governed engineering graph.")
+        raise GovernedQueryExecutionError("The governed engineering graph snapshot could not be loaded.", details=str(exc)) from exc
+
+    try:
+        retrieval_result = model_to_dict(
+            retrieve_engineering_knowledge(
+                enriched_query_text,
+                graph=graph_view,
+                output_root=graph_output_root,
+                data_mode=data_mode,
+                mode=DEFAULT_RETRIEVAL_MODE,
+                include_pending=bool(state.get("show_pending_knowledge", False)),
+            )
+        )
+    except Exception as exc:  # pragma: no cover - defensive path
+        LOGGER.exception("Governed engineering retrieval failed.")
+        raise GovernedQueryExecutionError("Governed engineering retrieval failed for this question.", details=str(exc)) from exc
+
+    try:
+        request = build_engineering_answer_request(
+            question,
+            retrieval_result,
+            retrieval_result_path=str((retrieval_output_root / "results" / f"{retrieval_result['result_id']}_{_slugify(question)}.json")),
+            requested_answer_type=REQUESTED_ANSWER_TYPE_BY_TASK.get(str(state.get("task_type")), ANSWER_TYPE_ENGINEERING_ANSWER),
+            implementation_requested=bool(state.get("implementation_requested", False)),
+            comparison_requested=bool(state.get("comparison_requested", False)),
+            maximum_models_to_discuss=int(state.get("maximum_models", 2)),
+            allow_pending_information_display=bool(state.get("show_pending_knowledge", False)),
+            execution_mode=execution_mode,
+        )
+        request.engineering_query = merge_structured_fields_into_query(request.engineering_query, state)
+        request_document = model_to_dict(request)
+        request_document.pop("retrieval_result", None)
+        request_errors = validate_engineering_answer_request(request_document)
+        if request_errors:
+            raise GovernedQueryExecutionError(
+                "The governed engineering answer request was invalid.",
+                details="; ".join(request_errors),
+            )
+        answer_document = model_to_dict(build_grounded_engineering_answer(request, retrieval_result))
+        answer_document["source_bundles"] = [
+            bundle
+            for bundle in retrieval_result.get("support_bundles", [])
+            if bundle.get("bundle_id") in answer_document.get("support_bundle_ids", [])
+        ]
+        answer_errors = validate_grounded_engineering_answer_document(answer_document)
+        if answer_errors:
+            raise GovernedQueryExecutionError(
+                "The grounded engineering answer failed validation.",
+                details="; ".join(answer_errors),
+            )
+    except GovernedQueryExecutionError:
+        raise
+    except Exception as exc:  # pragma: no cover - defensive path
+        LOGGER.exception("Governed engineering answer generation failed.")
+        raise GovernedQueryExecutionError("Grounded engineering answer generation failed.", details=str(exc)) from exc
+
+    comparison_document = None
+    legacy_retrieval_comparison = None
+    if state.get("comparison_requested"):
+        comparison_document = compare_with_legacy_answer(request, answer_document, retrieval_result)
+        legacy_retrieval_comparison = model_to_dict(
+            compare_with_legacy_retrieval(
+                parse_engineering_query(enriched_query_text, retrieval_mode=DEFAULT_RETRIEVAL_MODE),
+                retrieval_result,
+            )
+        )
+
+    artifact_paths = _write_governed_artifacts(
+        original_user_query=question,
+        enriched_query_text=enriched_query_text,
+        form_state=state,
+        retrieval_result=retrieval_result,
+        request_document=request_document,
+        answer_document=answer_document,
+        comparison_document=comparison_document,
+        retrieval_output_root=retrieval_output_root,
+        answer_output_root=answer_output_root,
+    )
+    selected_model = answer_document.get("selected_model")
+    return {
+        "graph_status": graph_status,
+        "retrieval_result": retrieval_result,
+        "answer": answer_document,
+        "comparison": comparison_document,
+        "legacy_retrieval_comparison": legacy_retrieval_comparison,
+        "selected_model": selected_model,
+        "artifact_paths": artifact_paths,
+        "developer_diagnostics": {
+            "active_mode": GOVERNED_ENGINEERING_MODE,
+            "graph_version": graph_status.get("graph_version"),
+            "retrieval_mode": DEFAULT_RETRIEVAL_MODE,
+            "result_id": retrieval_result.get("result_id"),
+            "answer_id": answer_document.get("answer_id"),
+            "candidate_count": retrieval_result.get("eligible_candidate_count"),
+            "support_bundle_count": len(retrieval_result.get("support_bundles", [])),
+            "deterministic_signature": answer_document.get("deterministic_run_signature"),
+            "timing": retrieval_result.get("timing", {}),
+            "output_paths": artifact_paths,
+        },
+    }
+
+
+def run_mode_execution(
+    mode: str,
+    *,
+    legacy_query: str | None = None,
+    top_k: int = 5,
+    governed_form_state: dict[str, Any] | None = None,
+    legacy_runner=None,
+    governed_runner=None,
+) -> Any:
+    if mode == LEGACY_MKG_MODE:
+        if legacy_runner is None:
+            raise ValueError("A legacy runner is required for legacy mode.")
+        return legacy_runner(str(legacy_query or ""), top_k)
+    if mode == GOVERNED_ENGINEERING_MODE:
+        if governed_runner is None:
+            raise ValueError("A governed runner is required for governed mode.")
+        return governed_runner(governed_form_state or {})
+    raise ValueError(f"Unknown Streamlit mode {mode!r}.")
