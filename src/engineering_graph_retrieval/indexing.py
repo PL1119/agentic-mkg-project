@@ -65,6 +65,8 @@ class EngineeringCandidateRecord:
     numerical_considerations: list[str] = field(default_factory=list)
     alternatives: list[dict[str, Any]] = field(default_factory=list)
     evidence: list[dict[str, Any]] = field(default_factory=list)
+    approved_limitations: list[str] = field(default_factory=list)
+    required_warnings: list[str] = field(default_factory=list)
     verification_summary: dict[str, Any] = field(default_factory=dict)
     governance_summary: dict[str, Any] = field(default_factory=dict)
     provenance: dict[str, Any] = field(default_factory=dict)
@@ -251,6 +253,9 @@ def build_engineering_retrieval_index(
             "verification_status": document.get("verification_status"),
             "accepted_materialized": True,
             "graph_version_introduced": document.get("introduced_in_version"),
+            "promotion_decision_id": document.get("attributes", {}).get("promotion_decision_id"),
+            "promotion_reviewer": document.get("attributes", {}).get("promotion_reviewer"),
+            "promotion_reviewer_role": document.get("attributes", {}).get("promotion_reviewer_role"),
         }
         traceability = deepcopy(snapshot.traceability_index.get(document["node_id"], document.get("provenance", {})))
         provenance = deepcopy(document.get("provenance", {}))
@@ -273,6 +278,7 @@ def build_engineering_retrieval_index(
             "verification": _as_text(verification_summary),
             "evidence": _as_text(evidence),
             "source": _as_text([paper_id, section_name]),
+            "limitations": _as_text(document.get("attributes", {}).get("limitations", [])),
         }
 
         candidates.append(
@@ -307,6 +313,8 @@ def build_engineering_retrieval_index(
                     for alt in related_nodes["ALTERNATIVE_TO"]
                 ],
                 evidence=evidence,
+                approved_limitations=list(document.get("attributes", {}).get("limitations", [])),
+                required_warnings=list(document.get("attributes", {}).get("promotion_required_warnings", [])),
                 verification_summary=verification_summary,
                 governance_summary=governance_summary,
                 provenance=provenance,

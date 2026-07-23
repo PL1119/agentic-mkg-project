@@ -59,6 +59,8 @@ def assemble_engineering_support_bundle(query, candidate_result: RetrievalCandid
             "disqualifying_conditions": list(applicability.disqualifying_conditions),
         },
         missing_information=list(applicability.missing_information),
+        approved_limitations=list(candidate_record.approved_limitations),
+        required_warnings=list(candidate_record.required_warnings),
         warnings=list(candidate_result.warnings),
         verification_summary=dict(candidate_record.verification_summary),
         governance_summary=dict(candidate_record.governance_summary),

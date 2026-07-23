@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PromotionReviewPacket",
+  "type": "object",
+  "required": [
+    "review_packet_id",
+    "proposal_id",
+    "record_id",
+    "record_identity",
+    "source_provenance",
+    "verifier_findings_by_category",
+    "controller_decision",
+    "promotion_readiness",
+    "recommended_action"
+  ],
+  "properties": {
+    "review_packet_id": { "type": "string" },
+    "proposal_id": { "type": "string" },
+    "record_id": { "type": "string" },
+    "record_identity": { "type": "object" },
+    "source_provenance": { "type": "object" },
+    "equation_or_model": { "type": ["string", "null"] },
+    "what_it_represents": { "type": ["string", "null"] },
+    "why_it_matters": { "type": ["string", "null"] },
+    "inputs_and_outputs": { "type": "object" },
+    "assumptions": { "type": "array", "items": { "type": "object" } },
+    "applicability": { "type": "object" },
+    "validity_and_invalidity": { "type": "object" },
+    "implementation_guidance": { "type": "array", "items": { "type": "object" } },
+    "evidence_excerpts": { "type": "array", "items": { "type": "object" } },
+    "builder_annotations": { "type": "array", "items": { "type": "object" } },
+    "verifier_findings_by_category": { "type": "array", "items": { "type": "object" } },
+    "controller_decision": { "type": "object" },
+    "blocking_gaps": { "type": "array", "items": { "type": "object" } },
+    "non_blocking_limitations": { "type": "array", "items": { "type": "object" } },
+    "promotion_readiness": { "type": "object" },
+    "recommended_action": { "type": "string" },
+    "human_review_checklist": { "type": "array", "items": { "type": "string" } },
+    "proposed_final_status": { "type": ["string", "null"] },
+    "acceptance_consequences": { "type": "object" }
+  },
+  "additionalProperties": true
+}

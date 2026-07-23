@@ -83,6 +83,8 @@ class EngineeringSupportBundle:
     alternatives: list[dict[str, Any]] = field(default_factory=list)
     applicability_judgment: dict[str, Any] = field(default_factory=dict)
     missing_information: list[str] = field(default_factory=list)
+    approved_limitations: list[str] = field(default_factory=list)
+    required_warnings: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     verification_summary: dict[str, Any] = field(default_factory=dict)
     governance_summary: dict[str, Any] = field(default_factory=dict)

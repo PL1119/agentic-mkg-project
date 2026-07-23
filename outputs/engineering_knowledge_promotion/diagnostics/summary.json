@@ -1,0 +1,60 @@
+{
+  "approved_records": 0,
+  "approved_with_limitations_records": 0,
+  "blocking_gap_distribution": {
+    "INSUFFICIENT_EVIDENCE": 12,
+    "MISSING_VARIABLE_DEFINITION": 12
+  },
+  "explicit_decisions_loaded": 0,
+  "graph_plans_applied": 0,
+  "graph_plans_created": 0,
+  "graph_version_created": null,
+  "hold_reason_distribution": {
+    "DIMENSIONAL_UNCERTAINTY": 12,
+    "INFERRED_FIELD_TOO_STRONG": 12,
+    "INSUFFICIENT_EVIDENCE": 12,
+    "MISSING_APPLICABILITY_EVIDENCE": 12,
+    "MISSING_IMPLEMENTATION_DETAIL": 19,
+    "MISSING_INVALIDITY_INFORMATION": 24,
+    "MISSING_UNITS": 12,
+    "MISSING_VALIDITY_RANGE": 12,
+    "MISSING_VARIABLE_DEFINITION": 12,
+    "OTHER": 50
+  },
+  "pilot_candidates": [
+    {
+      "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+      "record_id": "ekr_model_e9d8ea42bf35",
+      "record_name": "Porosity response surface",
+      "why_selected": "Closest current real proposal to a user-facing governed query while preserving explicit limitations."
+    },
+    {
+      "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+      "record_id": "ekr_model_da243e9d3b62",
+      "record_name": "Effective absorptivity model",
+      "why_selected": "Closest current real proposal to a user-facing governed query while preserving explicit limitations."
+    },
+    {
+      "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+      "record_id": "ekr_model_b1d26e515722",
+      "record_name": "Total extrapolation confidence",
+      "why_selected": "Closest current real proposal to a user-facing governed query while preserving explicit limitations."
+    }
+  ],
+  "proposals_audited": 12,
+  "provenance_completeness": {
+    "complete": 5,
+    "incomplete": 7
+  },
+  "readiness_class_distribution": {
+    "MORE_EVIDENCE_REQUIRED": 12
+  },
+  "recommended_action_distribution": {
+    "HOLD_FOR_MORE_EVIDENCE": 12
+  },
+  "review_packets_generated": 12,
+  "traceability_completeness": {
+    "complete": 12,
+    "incomplete": 0
+  }
+}

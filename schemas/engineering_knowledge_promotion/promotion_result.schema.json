@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PromotionResult",
+  "type": "object",
+  "required": [
+    "mode",
+    "proposals_audited",
+    "review_packets_generated",
+    "explicit_decisions_loaded",
+    "graph_plans_created",
+    "graph_plans_applied",
+    "promoted_record_ids",
+    "approved_with_limitations_record_ids",
+    "diagnostics",
+    "schema_version"
+  ],
+  "properties": {
+    "mode": { "type": "string" },
+    "proposals_audited": { "type": "integer" },
+    "review_packets_generated": { "type": "integer" },
+    "explicit_decisions_loaded": { "type": "integer" },
+    "graph_plans_created": { "type": "integer" },
+    "graph_plans_applied": { "type": "integer" },
+    "graph_version_created": { "type": ["string", "null"] },
+    "promoted_record_ids": { "type": "array", "items": { "type": "string" } },
+    "approved_with_limitations_record_ids": { "type": "array", "items": { "type": "string" } },
+    "diagnostics": { "type": "object" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

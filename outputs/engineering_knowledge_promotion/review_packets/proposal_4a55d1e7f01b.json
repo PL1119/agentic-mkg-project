@@ -1,0 +1,1012 @@
+{
+  "acceptance_consequences": {
+    "graph_population": "If approved, this record can become eligible for governed retrieval and grounded engineering answers.",
+    "limitations_must_propagate": true
+  },
+  "applicability": {
+    "materials": [],
+    "regimes": [
+      "Source-scoped context involving metal evaporation",
+      "Source-scoped context involving recoil pressure"
+    ]
+  },
+  "assumptions": [],
+  "blocking_gaps": [
+    {
+      "affects_fields": [
+        "variables"
+      ],
+      "blocking": true,
+      "category": "MISSING_VARIABLE_DEFINITION",
+      "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VARIABLE_DEFINITION"
+    },
+    {
+      "affects_fields": [
+        "evidence"
+      ],
+      "blocking": true,
+      "category": "INSUFFICIENT_EVIDENCE",
+      "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.EVIDENCE"
+    }
+  ],
+  "builder_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_77cabdba0b6f"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_77cabdba0b6f"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "controller_decision": {
+    "action": "HOLD_FOR_MORE_EVIDENCE",
+    "reasoning_details": [
+      "Verifier left important scientific questions unresolved, so the proposal should wait for stronger evidence.",
+      "UNIT: No explicit unit text is available in the Builder record.",
+      "ASSUMPTION: No assumptions information is documented in the Builder record.",
+      "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+      "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+      "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder."
+    ],
+    "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ]
+  },
+  "equation_or_model": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+  "evidence_excerpts": [
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": false,
+      "evidence_id": "ev_77cabdba0b6f",
+      "evidence_strength": "moderate",
+      "evidence_text": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": true,
+      "evidence_id": "ev_ca904062101d",
+      "evidence_strength": "moderate",
+      "evidence_text": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378–384\n! ˙ρi\n\" ≈ρi\n#\nj\n⎛⎜⎜⎜⎜⎜⎝vi j + 2δ h c0\n¯ρij rij\n|ri −r j|2 + η2\n⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj\n(5)\n! ˙vi\n\" ≈\n#\nj\n−1\nρi\n* p j\nΓi\n+ pi\nΓ j\n+\n∇Wij V j +\n(6)\n#\nj\n1\nρi\n* 2µiµj\nµi + µ j\n+\nπij∇Wij Vj + g + 1\nρi\nbi\n! ˙Ti\n\" ≈\n#\nj\n1\ncp ρi\n* µiµj\nµi + µ j\n+ mi\nρ j\nπij vji · ∇Wij +\n(7)\n#\nj\n1\ncp ρi\n* 4kik j\nki + k j\n+ mi\nρj\nTij\nrij\n|ri −r j|2 + η2 · ∇Wij\nin which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-\ning the dimension factor and •ij = •i −• j for abbreviation,\nΓi = ,\nj V jWi j is a renormalization coeﬃcient broadly used in\nSPH free surface problems, and δ = 0.0001 a smoothing param-\neter for the δ–SPH scheme of Antuono et al. [10]. The SPH ker-\nnel W is considered to be a Wendland quintic kernel [23] with\nthe smoothing length h. In Eq. (7), a small parameter η = 0.1h\nis inserted in the denominator to prevent the fraction from sin-\ngularity. Please note that an adaptation of Cleary’s multi-phase\nSPH scheme [24] has been used for discretizing the Laplace\noperator in the heat transfer equation.\nSurface tension and thermo-capillary forces play a pivotal\nrole in modeling LPBF processes as they signiﬁcantly aﬀect the\ngeometry of the melt pool. See in [25] for the experimental evi-\ndence. In this work, the surface tension model follows the con-\ntinuum surface force (CSF) formulation of Brackbill et al. [26],\ncombined with a tangential term expressing the Marangoni ef-\nfect suggested by Tong and Browne [27]. Previous studies such\nas [18] and [22] have already demonstrated the successful adop-\ntion of this approach in an SPH framework to simulate LPBF\nprocesses.\nThe recoil pressure induced by the evaporation process oc-\ncurring at the surface of a melt pool is the main mechanism\nof keyhole generation during laser during laser-metal process-\ning. Semak and Matsunawa [28] demonstrated this behavior by\nperforming a theoretical analysis. In order to account for this\ncrucial eﬀect within the present simulation framework, an ad-\nditional force per unit mass associated with the recoil pressure,\nˆp, is included in the momentum equation of particle i as:\nFevap\ni\n= −1\nmi\nˆpi(T) Ai ni\n(8)\nwherein Ai is the surface area of particle i, ni its surface nor-\nmal, and the temperature-dependent recoil pressure term ˆp(T)\nis similar to what [25] and [19] used in LPBF simulations, cal-\nculated from:\nˆpi(T) = 0.54 Pa exp\n-\n−HvMm\nR\n* 1\nT −1\nTv\n./\ni\n(9)\nwhere Pa is the ambient pressure, Hv the enthalpy of evapora-\ntion, Mm the molar weight, R the molar gas constant, and Tv the\nboiling temperature. This term acts on the SPH particle located\non the melt pool surface.\n3. Results and discussion\nThe test case studied here pertains to a single-track laser\npowder bed fusion of Inconel® 718, with the material data from\n[19] (see Tab. 1). A three-dimensional SPH model of this pro-\ncess was built by taking one powder layer of uniformly-spaced\nmaterial grains with a diameter of 30 µm deposited on a ﬁxed\n390×210×50 mm solid substrate. The resulting initial packing\ndensity of the homogeneous powder bed is roughly 52%. Fig. 2\nshows the geometry and initial conﬁguration of this problem.\n𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\n𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm\n𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\nLaser\nFig. 2. Initial conﬁguration of the 3D LPBF simulation.\nA total of approx. 76k SPH particles were used to discretize\nthe entire computational domain, leading to medium resolution\nwith a regular particle spacing of 4.38 µm. As mentioned in\nthe previous section, we consider a Wendland quintic function\nwith a smoothing length of h = 1.2dx for the SPH kernel in all\nsimulations. Due to numerical stability reasons, h has a larger\nmagnitude of 1.8dx for surface and molten particles. Please also\nnote that the validation of the present SPH code has been carried\nout by several analytical and experimental benchmark tests in\nour previous publications [17, 22, 29, 30, 31], hence will not be\nrepeated in this short manuscript.\n3.1. Eﬀect of recoil pressure\nAs explained in Sec. 2, the recoil pressure induced by the\nevaporation process has a signiﬁcant impact on the melt pool\ndynamics. Two LPBF simulations, i.e., with and without recoil\npressure, were carried out to demonstrate this eﬀect. Both test\ncases consider a laser power of P = 200 W with a scan speed\nof v = 1.5 m/s.\nFig. 3 shows the melt pool shape and vertical velocity com-\nponents of these two cases simulated by the present SPH code.\nAccording to the experimental evidence (e.g., see in [32, 25]),\nthe recoil pressure deforms the liquid surface by pushing the\nliquid sidewards and leads to deeper penetration of the vapor-\nliquid interface. Comparing the predicted melt pool shapes in\nFig. 3 conﬁrms this procedure. On the top row, the magnitude\nand distribution of the vertical velocity component illustrate\nhow the material ﬂow in the melt pool can vary signiﬁcantly\nwhen the recoil pressure is taken into account. Vapor-induced\nvelocities dominate the process dynamics, heavily pushing the\nﬂow downwards at the front of the melt pool. It can also be seen\nthat the inclusion of recoil pressure in this SPH model produces\nThis is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": true,
+      "evidence_id": "ev_11f4afc97513",
+      "evidence_strength": "moderate",
+      "evidence_text": "SPH free surface problems, and δ = 0.0001 a smoothing parameter for the δ-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": true,
+      "evidence_id": "ev_f44043f627b9",
+      "evidence_strength": "strong",
+      "evidence_text": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    }
+  ],
+  "human_review_checklist": [
+    "Confirm the equation/model identity is preserved exactly.",
+    "Confirm no unsupported scientific enrichment has been added.",
+    "Confirm limitations are acceptable for user-facing governed retrieval.",
+    "Confirm evidence and provenance support every accepted claim."
+  ],
+  "implementation_guidance": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Temperature-dependent recoil pressure.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "T",
+        "T_v",
+        "The SPH kernel W is considered to be a Wendland quintic kernel [23] with"
+      ],
+      "supporting_evidence": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Temperature-dependent recoil pressure"
+      ],
+      "required_inputs": [
+        "T",
+        "T_v",
+        "The SPH kernel W is considered to be a Wendland quintic kernel [23] with"
+      ],
+      "supporting_evidence": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "inputs_and_outputs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "description": null,
+        "name": "Temperature-dependent recoil pressure",
+        "role": "output",
+        "source_evidence": [
+          "ev_77cabdba0b6f"
+        ],
+        "symbol": null,
+        "unit": null,
+        "value": null
+      }
+    ],
+    "parameters": [],
+    "variables": [
+      {
+        "description": "surface temperature",
+        "name": "surface temperature",
+        "role": "variable",
+        "source_evidence": [
+          "ev_77cabdba0b6f"
+        ],
+        "symbol": "T",
+        "unit": null,
+        "value": null
+      },
+      {
+        "description": "boiling temperature",
+        "name": "boiling temperature",
+        "role": "variable",
+        "source_evidence": [
+          "ev_77cabdba0b6f"
+        ],
+        "symbol": "T_v",
+        "unit": null,
+        "value": null
+      },
+      {
+        "description": "The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+        "name": "The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+        "role": "contextdefinition",
+        "source_evidence": [
+          "ev_77cabdba0b6f"
+        ],
+        "symbol": null,
+        "unit": null,
+        "value": null
+      }
+    ]
+  },
+  "non_blocking_limitations": [
+    {
+      "affects_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_UNITS",
+      "detail": "No explicit unit text is available in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.UNIT"
+    },
+    {
+      "affects_fields": [
+        "unit"
+      ],
+      "blocking": false,
+      "category": "DIMENSIONAL_UNCERTAINTY",
+      "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.DIMENSIONAL"
+    },
+    {
+      "affects_fields": [
+        "assumptions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No assumptions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.ASSUMPTION"
+    },
+    {
+      "affects_fields": [
+        "initial_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No initial conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INITIAL_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "boundary_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No boundary conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.BOUNDARY_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "applicable_materials"
+      ],
+      "blocking": false,
+      "category": "MISSING_APPLICABILITY_EVIDENCE",
+      "detail": "No material applicability claim is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "Regime applicability claim is traceable to packet evidence.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.REGIME_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_VALIDITY_RANGE",
+      "detail": "No explicit validity range is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VALIDITY_RANGE"
+    },
+    {
+      "affects_fields": [
+        "invalidity_conditions"
+      ],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INVALIDITY"
+    },
+    {
+      "affects_fields": [
+        "implementation_procedure"
+      ],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.IMPLEMENTATION"
+    },
+    {
+      "affects_fields": [
+        "numerical_considerations"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "The equation contains division-like structure, but no numerical caveats are documented.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.NUMERICAL"
+    },
+    {
+      "affects_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "INFERRED_FIELD_TOO_STRONG",
+      "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INFERENCE"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Add numerical stability or singularity notes if relevant.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "Document known unsupported regimes or state that they remain unknown.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    }
+  ],
+  "promotion_readiness": {
+    "applicability_status": "insufficient_information/supported_with_limitations",
+    "assumption_status": "insufficient_information",
+    "blocking_gaps": [
+      {
+        "affects_fields": [
+          "variables"
+        ],
+        "blocking": true,
+        "category": "MISSING_VARIABLE_DEFINITION",
+        "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.VARIABLE_DEFINITION"
+      },
+      {
+        "affects_fields": [
+          "evidence"
+        ],
+        "blocking": true,
+        "category": "INSUFFICIENT_EVIDENCE",
+        "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.EVIDENCE"
+      }
+    ],
+    "dimensional_status": "not_checked",
+    "evidence_completeness": "complete",
+    "governance_status": "HOLD_FOR_MORE_EVIDENCE",
+    "implementation_status": "supported_with_limitations",
+    "invalidity_status": "insufficient_information",
+    "non_blocking_limitations": [
+      {
+        "affects_fields": [
+          "variables",
+          "inputs",
+          "outputs",
+          "validity_ranges"
+        ],
+        "blocking": false,
+        "category": "MISSING_UNITS",
+        "detail": "No explicit unit text is available in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.UNIT"
+      },
+      {
+        "affects_fields": [
+          "unit"
+        ],
+        "blocking": false,
+        "category": "DIMENSIONAL_UNCERTAINTY",
+        "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.DIMENSIONAL"
+      },
+      {
+        "affects_fields": [
+          "assumptions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No assumptions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.ASSUMPTION"
+      },
+      {
+        "affects_fields": [
+          "initial_conditions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No initial conditions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INITIAL_CONDITION"
+      },
+      {
+        "affects_fields": [
+          "boundary_conditions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No boundary conditions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.BOUNDARY_CONDITION"
+      },
+      {
+        "affects_fields": [
+          "applicable_materials"
+        ],
+        "blocking": false,
+        "category": "MISSING_APPLICABILITY_EVIDENCE",
+        "detail": "No material applicability claim is documented by the Builder.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+      },
+      {
+        "affects_fields": [
+          "applicable_regimes"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "Regime applicability claim is traceable to packet evidence.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.REGIME_APPLICABILITY"
+      },
+      {
+        "affects_fields": [
+          "validity_ranges"
+        ],
+        "blocking": false,
+        "category": "MISSING_VALIDITY_RANGE",
+        "detail": "No explicit validity range is documented by the Builder.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.VALIDITY_RANGE"
+      },
+      {
+        "affects_fields": [
+          "invalidity_conditions"
+        ],
+        "blocking": false,
+        "category": "MISSING_INVALIDITY_INFORMATION",
+        "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INVALIDITY"
+      },
+      {
+        "affects_fields": [
+          "implementation_procedure"
+        ],
+        "blocking": false,
+        "category": "MISSING_IMPLEMENTATION_DETAIL",
+        "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.IMPLEMENTATION"
+      },
+      {
+        "affects_fields": [
+          "numerical_considerations"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "The equation contains division-like structure, but no numerical caveats are documented.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.NUMERICAL"
+      },
+      {
+        "affects_fields": [
+          "purpose",
+          "implementation_procedure",
+          "physical_meaning",
+          "applicable_regimes"
+        ],
+        "blocking": false,
+        "category": "INFERRED_FIELD_TOO_STRONG",
+        "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INFERENCE"
+      },
+      {
+        "affects_fields": [],
+        "blocking": false,
+        "category": "MISSING_IMPLEMENTATION_DETAIL",
+        "detail": "Add numerical stability or singularity notes if relevant.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "controller_decision.requested_revisions"
+      },
+      {
+        "affects_fields": [],
+        "blocking": false,
+        "category": "MISSING_INVALIDITY_INFORMATION",
+        "detail": "Document known unsupported regimes or state that they remain unknown.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "controller_decision.requested_revisions"
+      }
+    ],
+    "proposal_id": "proposal_4a55d1e7f01b",
+    "provenance_completeness": "complete",
+    "readiness_class": "MORE_EVIDENCE_REQUIRED",
+    "readiness_score": 0,
+    "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+    "record_id": "ekr_eq_d7bc51d39e69",
+    "requires_human_review": true,
+    "schema_version": "phase3b4.readiness_assessment.v1",
+    "scientific_completeness": "incomplete",
+    "score_breakdown": {
+      "applicability": 5,
+      "assumptions": 0,
+      "controller_traceability": 5,
+      "evidence": 20,
+      "identity": 20,
+      "implementation": 10,
+      "invalidity": 0,
+      "provenance": 15,
+      "validity": 0,
+      "variables": 10
+    },
+    "transcription_status": "supported",
+    "unit_status": "insufficient_information",
+    "validity_status": "insufficient_information",
+    "variable_definition_status": "supported_with_limitations",
+    "verification_status": "unverified"
+  },
+  "proposal_id": "proposal_4a55d1e7f01b",
+  "proposed_final_status": "HOLD_FOR_MORE_EVIDENCE",
+  "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+  "record_id": "ekr_eq_d7bc51d39e69",
+  "record_identity": {
+    "equation_text": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+    "name": "Temperature-dependent recoil pressure",
+    "record_type": "equation"
+  },
+  "review_packet_id": "promotion_review_9ab05e49d139",
+  "source_provenance": {
+    "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 3,
+    "paper_id": "paper_03",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_03_section_model",
+    "section_name": "2. Numerical method",
+    "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+    "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+  },
+  "validity_and_invalidity": {
+    "invalidity_conditions": [],
+    "validity_conditions": [],
+    "validity_ranges": []
+  },
+  "verifier_findings_by_category": [
+    {
+      "affected_fields": [
+        "original_equation",
+        "normalized_equation"
+      ],
+      "category": "TRANSCRIPTION",
+      "confidence": "high",
+      "evidence_ids": [
+        "ev_f44043f627b9"
+      ],
+      "findings": [
+        "Direct equation evidence is available for the record text."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Original equation text is present and directly anchored to equation evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables"
+      ],
+      "category": "VARIABLE_DEFINITION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "findings": [
+        "3 variable definitions were found."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "category": "UNIT",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit unit text is available in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "unit"
+      ],
+      "category": "DIMENSIONAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "not_checked",
+      "summary": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "assumptions"
+      ],
+      "category": "ASSUMPTION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No assumptions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "initial_conditions"
+      ],
+      "category": "INITIAL_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No initial conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "boundary_conditions"
+      ],
+      "category": "BOUNDARY_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No boundary conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_materials"
+      ],
+      "category": "MATERIAL_APPLICABILITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No material applicability claim is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_regimes"
+      ],
+      "category": "REGIME_APPLICABILITY",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "findings": [
+        "Source-scoped context involving metal evaporation",
+        "Source-scoped context involving recoil pressure"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Regime applicability claim is traceable to packet evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "validity_ranges"
+      ],
+      "category": "VALIDITY_RANGE",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit validity range is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "invalidity_conditions"
+      ],
+      "category": "INVALIDITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [
+        "Document known unsupported regimes or state that they remain unknown."
+      ],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "implementation_procedure"
+      ],
+      "category": "IMPLEMENTATION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_11f4afc97513",
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_f44043f627b9"
+      ],
+      "findings": [
+        "Collect the source-scoped inputs and parameters needed to evaluate Temperature-dependent recoil pressure.",
+        "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "numerical_considerations"
+      ],
+      "category": "NUMERICAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [
+        "Add numerical stability or singularity notes if relevant."
+      ],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "The equation contains division-like structure, but no numerical caveats are documented.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "evidence"
+      ],
+      "category": "EVIDENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "findings": [
+        "purpose is linked to 4 evidence item(s)",
+        "physical_meaning is linked to 4 evidence item(s)"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "category": "INFERENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "findings": [
+        "purpose inference includes rationale and evidence.",
+        "implementation_procedure inference includes rationale and evidence.",
+        "physical_meaning inference includes rationale and evidence.",
+        "applicable_regimes inference includes rationale and evidence."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "verifier_notes": []
+    }
+  ],
+  "what_it_represents": "Represents the source-scoped behavior associated with metal evaporation, recoil pressure.",
+  "why_it_matters": "Computes or represents temperature-dependent recoil pressure."
+}

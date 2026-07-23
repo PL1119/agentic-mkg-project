@@ -21,6 +21,7 @@ Recommended reading order:
 15. `PHASE3B1_IMPLEMENTATION.md`
 16. `PHASE3B2_IMPLEMENTATION.md`
 17. `PHASE3B3_IMPLEMENTATION.md`
+18. `PHASE3B4_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -41,6 +42,7 @@ Document summary:
 - `PHASE3B1_IMPLEMENTATION.md`: The isolated implementation details for governed engineering graph retrieval, including query parsing, ruled scoring, applicability, connected support bundles, diagnostics, and legacy-comparison boundaries.
 - `PHASE3B2_IMPLEMENTATION.md`: The isolated implementation details for grounded engineering answer generation, including request and answer contracts, grounded-claim validation, conservative recommendation behavior, diagnostics, and legacy-answer comparison.
 - `PHASE3B3_IMPLEMENTATION.md`: The isolated implementation details for dual-mode Streamlit integration, including governed-mode routing, empty-graph behavior, answer rendering, session-state isolation, and UI regression boundaries.
+- `PHASE3B4_IMPLEMENTATION.md`: The isolated implementation details for real engineering-knowledge review and governed promotion, including proposal audits, PI review packets, explicit-approval policy, immutable promotion planning, checksum protection, and abstention-first validation.
 
 Scope guardrails followed in this design package:
 

@@ -1,0 +1,313 @@
+{
+  "answer": {
+    "alternative_models": [],
+    "answer_id": "engr_answer_49c35131a8f5",
+    "answer_summary": "No Controller-approved engineering knowledge is currently available for this question.",
+    "applicability_summary": {
+      "disqualifying_conditions": [],
+      "missing_information": [],
+      "overall_applicability": "insufficient_information",
+      "warnings": []
+    },
+    "assumptions": [],
+    "boundary_conditions": [],
+    "created_at": "2026-07-23T21:51:39Z",
+    "deterministic_run_signature": "32cd0830cdee3882b91d4e99e1d79c757ec2f37a30c2ab836b1ba304707c3845",
+    "equation": null,
+    "evidence": [],
+    "governance_summary": {},
+    "graph_version": null,
+    "grounded_claims": [],
+    "implementation_plan": null,
+    "initial_conditions": [],
+    "invalidity_conditions": [],
+    "known_inputs": [],
+    "limitations": [
+      "This answer uses only retrieved governed engineering support bundles.",
+      "No numerical prediction has been executed."
+    ],
+    "missing_information": [],
+    "numerical_considerations": [],
+    "original_user_query": "How is recoil pressure modeled?",
+    "outcome": "NO_APPROVED_KNOWLEDGE",
+    "parameters": [],
+    "physical_meaning": null,
+    "provenance": {},
+    "request_id": "engr_answer_request_4448784ce38f",
+    "required_inputs": [],
+    "retrieval_result_id": "engr_result_81671ca8779d",
+    "schema_version": "phase3b2.grounded_engineering_answer.v1",
+    "selected_model": null,
+    "source_bundles": [],
+    "support_bundle_ids": [],
+    "synthetic_evaluation": false,
+    "traceability": {},
+    "units": [],
+    "validity_conditions": [],
+    "variables": [],
+    "verification_summary": {},
+    "warnings": [
+      "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+    ],
+    "what_it_predicts": null,
+    "why_it_is_relevant": null
+  },
+  "answer_comparison": {
+    "deterministic_repeatability": true,
+    "engineering_answer_length": 86,
+    "engineering_governance_visibility": false,
+    "engineering_missing_input_visibility": false,
+    "engineering_model_selected": false,
+    "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+    "engineering_provenance_visible": false,
+    "engineering_verification_visibility": false,
+    "legacy_answer": {
+      "answer_status": "grounded",
+      "confidence": 1.0,
+      "direct_answer": "paper_03_eq_002 (Temperature-dependent recoil pressure) outputs recoil pressure from retrieved inputs surface temperature, boiling temperature, enthalpy of evaporation, ambient pressure, supported by retrieved graph facts paper_03_eq_002 has_input surface temperature; paper_03_eq_002 has_input boiling temperature.",
+      "evidence": [
+        {
+          "kind": "node",
+          "node_id": "paper_03_eq_002",
+          "page": "3",
+          "paper_id": "paper_03",
+          "section": "2. Numerical method",
+          "text": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_input",
+          "source": "paper_03_eq_002",
+          "target": "surface temperature",
+          "text": "The recoil pressure is calculated as a function of T."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_input",
+          "source": "paper_03_eq_002",
+          "target": "boiling temperature",
+          "text": "Tv is the boiling temperature."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_output",
+          "source": "paper_03_eq_002",
+          "target": "recoil pressure",
+          "text": "The equation calculates the temperature-dependent recoil pressure term."
+        }
+      ],
+      "limitations": [
+        "This answer is a deterministic summary of retrieved graph content only.",
+        "Confidence reflects retrieval support only, not scientific truth.",
+        "Claims without retrieved node, edge, equation, evidence, or provenance support are excluded."
+      ],
+      "provenance": [
+        {
+          "node_id": "paper_03_eq_002",
+          "page": "3",
+          "paper_id": "paper_03",
+          "section": "2. Numerical method"
+        }
+      ],
+      "query": "How is recoil pressure modeled?",
+      "relevant_equations": [
+        {
+          "assumptions": [],
+          "equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+          "evidence": [
+            "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+          ],
+          "explanation": "Retrieved metadata says this equation outputs recoil pressure. It is associated with metal evaporation, recoil pressure.",
+          "inputs": [
+            "surface temperature",
+            "boiling temperature",
+            "enthalpy of evaporation",
+            "ambient pressure"
+          ],
+          "name": "Temperature-dependent recoil pressure",
+          "node_id": "paper_03_eq_002",
+          "outputs": [
+            "recoil pressure"
+          ],
+          "page": "3",
+          "paper_id": "paper_03",
+          "phenomena": [
+            "metal evaporation",
+            "recoil pressure"
+          ],
+          "section": "2. Numerical method"
+        }
+      ],
+      "supporting_graph_facts": [
+        {
+          "evidence": "The recoil pressure is calculated as a function of T.",
+          "relation": "has_input",
+          "source": "paper_03_eq_002",
+          "target": "surface temperature"
+        },
+        {
+          "evidence": "Tv is the boiling temperature.",
+          "relation": "has_input",
+          "source": "paper_03_eq_002",
+          "target": "boiling temperature"
+        },
+        {
+          "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+          "relation": "has_output",
+          "source": "paper_03_eq_002",
+          "target": "recoil pressure"
+        }
+      ],
+      "variables": [
+        {
+          "description": "Temperature T at a free-surface particle",
+          "name": "surface temperature",
+          "node_id": "surface temperature",
+          "node_type": "Variable",
+          "page": "3",
+          "paper_id": "paper_03",
+          "role": "has_input",
+          "section": ""
+        },
+        {
+          "description": "Material boiling temperature",
+          "name": "boiling temperature",
+          "node_id": "boiling temperature",
+          "node_type": "MaterialProperty",
+          "page": "3",
+          "paper_id": "paper_03",
+          "role": "has_input",
+          "section": ""
+        },
+        {
+          "description": "Vapor-induced pressure on melt surface",
+          "name": "recoil pressure",
+          "node_id": "recoil pressure",
+          "node_type": "Phenomenon",
+          "page": "3",
+          "paper_id": "paper_03",
+          "role": "has_output",
+          "section": ""
+        }
+      ]
+    },
+    "legacy_answer_length": 315,
+    "legacy_answer_status": "grounded",
+    "legacy_equation_visible": true,
+    "legacy_governance_visibility": false,
+    "legacy_missing_input_visibility": false,
+    "legacy_provenance_count": 1,
+    "legacy_verification_visibility": false,
+    "request_id": "engr_answer_request_4448784ce38f"
+  },
+  "query_text": "How is recoil pressure modeled?",
+  "retrieval": {
+    "candidates": [],
+    "deterministic_run_signature": "ae12b5c983fcda01265aed4ce8bbe8d4a42f7c2db3be45740e796324f69cbebf",
+    "eligible_candidate_count": 0,
+    "global_warnings": [
+      "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+    ],
+    "graph_version": null,
+    "pending_matches": [],
+    "query": {
+      "evidence_requirement": "preferred",
+      "implementation_requested": false,
+      "known_inputs": [],
+      "known_materials": [],
+      "known_operating_conditions": [],
+      "known_regimes": [],
+      "maximum_candidates": 5,
+      "maximum_support_nodes": 18,
+      "natural_language_query": "How is recoil pressure modeled?",
+      "parsed_constraints": [
+        {
+          "confidence": 1.0,
+          "constraint_type": "target_quantity",
+          "method": "keyword_match",
+          "normalized_value": "recoil pressure",
+          "source_phrase": "recoil pressure",
+          "user_supplied": true
+        },
+        {
+          "confidence": 1.0,
+          "constraint_type": "target_quantity",
+          "method": "keyword_match",
+          "normalized_value": "pressure",
+          "source_phrase": "pressure",
+          "user_supplied": true
+        }
+      ],
+      "query_id": "engr_query_8505213998e2",
+      "requested_output": "recoil pressure",
+      "requested_target_quantities": [
+        "recoil pressure",
+        "pressure"
+      ],
+      "requested_task_type": "find_equation",
+      "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+      "schema_version": "phase3b1.engineering_query.v1",
+      "unresolved_query_requirements": []
+    },
+    "result_id": "engr_result_81671ca8779d",
+    "retrieval_explanation": "No eligible governed engineering candidates were available for the query under current governance constraints.",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.retrieval_result.v1",
+    "support_bundles": [],
+    "timing": {
+      "elapsed_seconds": 0.001041
+    },
+    "unresolved_query_requirements": []
+  },
+  "retrieval_comparison": {
+    "comparison_id": "engr_compare_81671ca8779d",
+    "comparison_metrics": {
+      "eligible_candidate_count": {
+        "engineering": 0,
+        "legacy": 5
+      },
+      "governance_visibility": {
+        "engineering": false,
+        "legacy": false
+      },
+      "implementation_visibility": {
+        "engineering": false,
+        "legacy": false
+      },
+      "provenance_completeness": {
+        "engineering": 0,
+        "legacy": 5
+      },
+      "top_candidate": {
+        "engineering": null,
+        "legacy": "Temperature-dependent recoil pressure"
+      },
+      "verification_visibility": {
+        "engineering": false,
+        "legacy": false
+      }
+    },
+    "engineering_summary": {
+      "eligible_candidate_count": 0,
+      "support_bundle_count": 0,
+      "warnings": [
+        "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+      ]
+    },
+    "graph_version": null,
+    "legacy_summary": {
+      "match_count": 5,
+      "retrieval_method": "tfidf_cosine",
+      "top_match_ids": [
+        "paper_03_eq_002",
+        "recoil pressure",
+        "paper_03_eq_001",
+        "ambient pressure",
+        "Evaporation recoil force"
+      ]
+    },
+    "query_id": "engr_query_8505213998e2",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.comparison_result.v1"
+  }
+}

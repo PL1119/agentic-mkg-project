@@ -52,6 +52,8 @@
     "alternatives": { "type": "array", "items": { "type": "object" } },
     "applicability_judgment": { "type": "object" },
     "missing_information": { "type": "array", "items": { "type": "string" } },
+    "approved_limitations": { "type": "array", "items": { "type": "string" } },
+    "required_warnings": { "type": "array", "items": { "type": "string" } },
     "warnings": { "type": "array", "items": { "type": "string" } },
     "verification_summary": { "type": "object" },
     "governance_summary": { "type": "object" },

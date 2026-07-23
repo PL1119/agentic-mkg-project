@@ -1,0 +1,708 @@
+{
+  "answer": {
+    "alternative_models": [],
+    "answer_id": "engr_answer_d4b8499be967",
+    "answer_summary": "No Controller-approved engineering knowledge is currently available for this question.",
+    "applicability_summary": {
+      "disqualifying_conditions": [],
+      "missing_information": [],
+      "overall_applicability": "insufficient_information",
+      "warnings": []
+    },
+    "assumptions": [],
+    "boundary_conditions": [],
+    "created_at": "2026-07-23T21:51:40Z",
+    "deterministic_run_signature": "71394bfddedd00babde6ef336a4b8f150248a182c5dc02565d44bfe1d5e1efad",
+    "equation": null,
+    "evidence": [],
+    "governance_summary": {},
+    "graph_version": null,
+    "grounded_claims": [],
+    "implementation_plan": null,
+    "initial_conditions": [],
+    "invalidity_conditions": [],
+    "known_inputs": [],
+    "limitations": [
+      "This answer uses only retrieved governed engineering support bundles.",
+      "No numerical prediction has been executed."
+    ],
+    "missing_information": [],
+    "numerical_considerations": [],
+    "original_user_query": "Is the model applicable to titanium?",
+    "outcome": "NO_APPROVED_KNOWLEDGE",
+    "parameters": [],
+    "physical_meaning": null,
+    "provenance": {},
+    "request_id": "engr_answer_request_0e7303d24b8d",
+    "required_inputs": [],
+    "retrieval_result_id": "engr_result_4ce90b57c944",
+    "schema_version": "phase3b2.grounded_engineering_answer.v1",
+    "selected_model": null,
+    "source_bundles": [],
+    "support_bundle_ids": [],
+    "synthetic_evaluation": false,
+    "traceability": {},
+    "units": [],
+    "validity_conditions": [],
+    "variables": [],
+    "verification_summary": {},
+    "warnings": [
+      "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+    ],
+    "what_it_predicts": null,
+    "why_it_is_relevant": null
+  },
+  "answer_comparison": {
+    "deterministic_repeatability": true,
+    "engineering_answer_length": 86,
+    "engineering_governance_visibility": false,
+    "engineering_missing_input_visibility": false,
+    "engineering_model_selected": false,
+    "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+    "engineering_provenance_visible": false,
+    "engineering_verification_visibility": false,
+    "legacy_answer": {
+      "answer_status": "grounded",
+      "confidence": 0.8923,
+      "direct_answer": "paper_02_eq_001 (Effective absorptivity model) outputs effective laser absorptivity from retrieved inputs laser power, scanning speed, minimum absorptivity, thermal properties, supported by retrieved graph facts paper_02_eq_001 has_input laser power; paper_02_eq_001 has_input scanning speed, under retrieved assumptions empirical transition/keyhole scaling law. paper_04_eq_003 (Gaussian laser heat source) outputs laser heat source from retrieved inputs laser power, laser absorptance, beam radius, radial distance, supported by retrieved graph facts paper_02_eq_001 models_same_phenomenon paper_04_eq_003, under retrieved assumptions Gaussian beam profile. paper_02_eq_002 (Point moving heat source model) outputs temperature field, melt pool dimensions from retrieved inputs laser power, scanning speed, effective laser absorptivity, thermal properties, initial temperature, supported by retrieved graph facts paper_02_eq_002 has_input effective laser absorptivity; paper_02_eq_002 has_output temperature field, under retrieved assumptions semi-infinite medium, temperature-independent material properties, boundary heat loss neglected.",
+      "evidence": [
+        {
+          "kind": "node",
+          "node_id": "paper_02_eq_001",
+          "page": "3",
+          "paper_id": "paper_02",
+          "section": "2. Analytical Modeling",
+          "text": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+        },
+        {
+          "kind": "node",
+          "node_id": "paper_04_eq_003",
+          "page": "45",
+          "paper_id": "paper_04",
+          "section": "7.4 Modelling of laser energy",
+          "text": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+        },
+        {
+          "kind": "node",
+          "node_id": "paper_02_eq_002",
+          "page": "4",
+          "paper_id": "paper_02",
+          "section": "2. Analytical Modeling",
+          "text": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+        },
+        {
+          "kind": "node",
+          "node_id": "paper_04_eq_001",
+          "page": "44",
+          "paper_id": "paper_04",
+          "section": "7.1 Governing equation for heat transfer analysis",
+          "text": "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+        },
+        {
+          "kind": "node",
+          "node_id": "paper_04_eq_002",
+          "page": "45",
+          "paper_id": "paper_04",
+          "section": "7.3 Governing equation for thermo fluid analysis",
+          "text": "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+        },
+        {
+          "kind": "node",
+          "node_id": "paper_05_eq_001",
+          "page": "3",
+          "paper_id": "paper_05",
+          "section": "2.1 Process parameter optimization",
+          "text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_input",
+          "source": "paper_02_eq_001",
+          "target": "laser power",
+          "text": "P is the laser power."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_input",
+          "source": "paper_02_eq_001",
+          "target": "scanning speed",
+          "text": "u is the scanning speed."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_output",
+          "source": "paper_02_eq_001",
+          "target": "effective laser absorptivity",
+          "text": "Ae represents effective absorptivity used by the thermal model."
+        },
+        {
+          "kind": "edge",
+          "relation": "models_same_phenomenon",
+          "source": "paper_02_eq_001",
+          "target": "paper_04_eq_003",
+          "text": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_input",
+          "source": "paper_02_eq_002",
+          "target": "effective laser absorptivity",
+          "text": "Absorptivity is an input for the analytical thermal model."
+        },
+        {
+          "kind": "edge",
+          "relation": "has_output",
+          "source": "paper_02_eq_002",
+          "target": "temperature field",
+          "text": "The point moving heat source computes the temperature distribution."
+        },
+        {
+          "kind": "edge",
+          "relation": "predicts",
+          "source": "paper_02_eq_002",
+          "target": "melt pool dimensions",
+          "text": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature."
+        },
+        {
+          "kind": "edge",
+          "relation": "requires_assumption",
+          "source": "paper_02_eq_002",
+          "target": "semi-infinite medium",
+          "text": "Derived based on the assumption of a semi-infinite medium."
+        },
+        {
+          "kind": "edge",
+          "relation": "requires_assumption",
+          "source": "paper_02_eq_002",
+          "target": "temperature-independent material properties",
+          "text": "Material properties are assumed temperature-independent."
+        },
+        {
+          "kind": "edge",
+          "relation": "requires_assumption",
+          "source": "paper_02_eq_002",
+          "target": "boundary heat loss neglected",
+          "text": "Boundary heat loss is not considered."
+        },
+        {
+          "kind": "edge",
+          "relation": "related_to",
+          "source": "paper_02_eq_002",
+          "target": "thermal conduction",
+          "text": "The point heat-source model considers thermal conduction."
+        },
+        {
+          "kind": "edge",
+          "relation": "shares_output",
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_001",
+          "text": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field."
+        },
+        {
+          "kind": "edge",
+          "relation": "shares_output",
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_002",
+          "text": "Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field."
+        }
+      ],
+      "limitations": [
+        "This answer is a deterministic summary of retrieved graph content only.",
+        "Confidence reflects retrieval support only, not scientific truth.",
+        "Claims without retrieved node, edge, equation, evidence, or provenance support are excluded."
+      ],
+      "provenance": [
+        {
+          "node_id": "paper_02_eq_001",
+          "page": "3",
+          "paper_id": "paper_02",
+          "section": "2. Analytical Modeling"
+        },
+        {
+          "node_id": "paper_04_eq_003",
+          "page": "45",
+          "paper_id": "paper_04",
+          "section": "7.4 Modelling of laser energy"
+        },
+        {
+          "node_id": "paper_02_eq_002",
+          "page": "4",
+          "paper_id": "paper_02",
+          "section": "2. Analytical Modeling"
+        },
+        {
+          "node_id": "paper_04_eq_001",
+          "page": "44",
+          "paper_id": "paper_04",
+          "section": "7.1 Governing equation for heat transfer analysis"
+        },
+        {
+          "node_id": "paper_04_eq_002",
+          "page": "45",
+          "paper_id": "paper_04",
+          "section": "7.3 Governing equation for thermo fluid analysis"
+        },
+        {
+          "node_id": "paper_05_eq_001",
+          "page": "3",
+          "paper_id": "paper_05",
+          "section": "2.1 Process parameter optimization"
+        }
+      ],
+      "query": "Is the model applicable to titanium?",
+      "relevant_equations": [
+        {
+          "assumptions": [
+            "empirical transition/keyhole scaling law"
+          ],
+          "equation": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+          "evidence": [
+            "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+          ],
+          "explanation": "Retrieved metadata says this model outputs effective laser absorptivity. It is associated with laser absorption. Retrieved assumptions include empirical transition/keyhole scaling law.",
+          "inputs": [
+            "laser power",
+            "scanning speed",
+            "minimum absorptivity",
+            "thermal properties"
+          ],
+          "name": "Effective absorptivity model",
+          "node_id": "paper_02_eq_001",
+          "outputs": [
+            "effective laser absorptivity"
+          ],
+          "page": "3",
+          "paper_id": "paper_02",
+          "phenomena": [
+            "laser absorption"
+          ],
+          "section": "2. Analytical Modeling"
+        },
+        {
+          "assumptions": [
+            "Gaussian beam profile"
+          ],
+          "equation": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+          "evidence": [
+            "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+          ],
+          "explanation": "Retrieved metadata says this model outputs laser heat source. It is associated with laser absorption. Retrieved assumptions include Gaussian beam profile.",
+          "inputs": [
+            "laser power",
+            "laser absorptance",
+            "beam radius",
+            "radial distance"
+          ],
+          "name": "Gaussian laser heat source",
+          "node_id": "paper_04_eq_003",
+          "outputs": [
+            "laser heat source"
+          ],
+          "page": "45",
+          "paper_id": "paper_04",
+          "phenomena": [
+            "laser absorption"
+          ],
+          "section": "7.4 Modelling of laser energy"
+        },
+        {
+          "assumptions": [
+            "semi-infinite medium",
+            "temperature-independent material properties",
+            "boundary heat loss neglected"
+          ],
+          "equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+          "evidence": [
+            "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered."
+          ],
+          "explanation": "Retrieved metadata says this model outputs temperature field, melt pool dimensions. It is associated with thermal conduction, melt pool formation. Retrieved assumptions include semi-infinite medium, temperature-independent material properties, boundary heat loss neglected.",
+          "inputs": [
+            "laser power",
+            "scanning speed",
+            "effective laser absorptivity",
+            "thermal properties",
+            "initial temperature"
+          ],
+          "name": "Point moving heat source model",
+          "node_id": "paper_02_eq_002",
+          "outputs": [
+            "temperature field",
+            "melt pool dimensions"
+          ],
+          "page": "4",
+          "paper_id": "paper_02",
+          "phenomena": [
+            "thermal conduction",
+            "melt pool formation"
+          ],
+          "section": "2. Analytical Modeling"
+        },
+        {
+          "assumptions": [],
+          "equation": "k_m\\nabla^2T=\\rho C_p(\\partial T/\\partial t-V\\partial T/\\partial y)",
+          "evidence": [
+            "The heat conduction governing equation in three dimensions determines temperature history in the deposited material and powder bed."
+          ],
+          "explanation": "Retrieved metadata says this equation outputs temperature field. It is associated with heat conduction.",
+          "inputs": [
+            "thermal conductivity",
+            "material density",
+            "specific heat capacity",
+            "heat source velocity"
+          ],
+          "name": "Three-dimensional heat conduction equation",
+          "node_id": "paper_04_eq_001",
+          "outputs": [
+            "temperature field"
+          ],
+          "page": "44",
+          "paper_id": "paper_04",
+          "phenomena": [
+            "heat conduction"
+          ],
+          "section": "7.1 Governing equation for heat transfer analysis"
+        },
+        {
+          "assumptions": [
+            "phase-averaged thermophysical properties"
+          ],
+          "equation": "\\partial(\\rho C_pT)/\\partial t+u\\cdot\\nabla(\\rho C_pT)=\\nabla\\cdot(k\\nabla T)+q",
+          "evidence": [
+            "The energy equation accounts for heating, melting, and heat losses, with properties dependent on powder and liquid phases."
+          ],
+          "explanation": "Retrieved metadata says this equation outputs temperature field. It is associated with energy transport, melting and solidification. Retrieved assumptions include phase-averaged thermophysical properties.",
+          "inputs": [
+            "molten metal velocity",
+            "thermal conductivity",
+            "material density",
+            "specific heat capacity",
+            "laser heat source"
+          ],
+          "name": "Thermofluid energy transport",
+          "node_id": "paper_04_eq_002",
+          "outputs": [
+            "temperature field"
+          ],
+          "page": "45",
+          "paper_id": "paper_04",
+          "phenomena": [
+            "energy transport",
+            "melting and solidification"
+          ],
+          "section": "7.3 Governing equation for thermo fluid analysis"
+        },
+        {
+          "assumptions": [
+            "second-order polynomial response surface",
+            "ordinary least-squares fit"
+          ],
+          "equation": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+          "evidence": [
+            "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+          ],
+          "explanation": "Retrieved metadata says this model outputs porosity. It is associated with LPBF densification. Retrieved assumptions include second-order polynomial response surface, ordinary least-squares fit.",
+          "inputs": [
+            "scanning speed",
+            "laser power",
+            "hatch distance"
+          ],
+          "name": "Porosity response surface",
+          "node_id": "paper_05_eq_001",
+          "outputs": [
+            "porosity"
+          ],
+          "page": "3",
+          "paper_id": "paper_05",
+          "phenomena": [
+            "LPBF densification"
+          ],
+          "section": "2.1 Process parameter optimization"
+        }
+      ],
+      "supporting_graph_facts": [
+        {
+          "evidence": "P is the laser power.",
+          "relation": "has_input",
+          "source": "paper_02_eq_001",
+          "target": "laser power"
+        },
+        {
+          "evidence": "u is the scanning speed.",
+          "relation": "has_input",
+          "source": "paper_02_eq_001",
+          "target": "scanning speed"
+        },
+        {
+          "evidence": "Ae represents effective absorptivity used by the thermal model.",
+          "relation": "has_output",
+          "source": "paper_02_eq_001",
+          "target": "effective laser absorptivity"
+        },
+        {
+          "evidence": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power.",
+          "relation": "models_same_phenomenon",
+          "source": "paper_02_eq_001",
+          "target": "paper_04_eq_003"
+        },
+        {
+          "evidence": "Absorptivity is an input for the analytical thermal model.",
+          "relation": "has_input",
+          "source": "paper_02_eq_002",
+          "target": "effective laser absorptivity"
+        },
+        {
+          "evidence": "The point moving heat source computes the temperature distribution.",
+          "relation": "has_output",
+          "source": "paper_02_eq_002",
+          "target": "temperature field"
+        },
+        {
+          "evidence": "Melt pool shapes are determined by comparing the calculated temperature with melting temperature.",
+          "relation": "predicts",
+          "source": "paper_02_eq_002",
+          "target": "melt pool dimensions"
+        },
+        {
+          "evidence": "Derived based on the assumption of a semi-infinite medium.",
+          "relation": "requires_assumption",
+          "source": "paper_02_eq_002",
+          "target": "semi-infinite medium"
+        },
+        {
+          "evidence": "Material properties are assumed temperature-independent.",
+          "relation": "requires_assumption",
+          "source": "paper_02_eq_002",
+          "target": "temperature-independent material properties"
+        },
+        {
+          "evidence": "Boundary heat loss is not considered.",
+          "relation": "requires_assumption",
+          "source": "paper_02_eq_002",
+          "target": "boundary heat loss neglected"
+        },
+        {
+          "evidence": "The point heat-source model considers thermal conduction.",
+          "relation": "related_to",
+          "source": "paper_02_eq_002",
+          "target": "thermal conduction"
+        },
+        {
+          "evidence": "Point moving heat source model (paper_02) and Three-dimensional heat conduction equation (paper_04) shared output: temperature field.",
+          "relation": "shares_output",
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_001"
+        },
+        {
+          "evidence": "Point moving heat source model (paper_02) and Thermofluid energy transport (paper_04) shared output: temperature field.",
+          "relation": "shares_output",
+          "source": "paper_02_eq_002",
+          "target": "paper_04_eq_002"
+        }
+      ],
+      "variables": [
+        {
+          "description": "Laser power P",
+          "name": "laser power",
+          "node_id": "laser power",
+          "node_type": "ProcessParameter",
+          "page": "3",
+          "paper_id": "paper_02",
+          "role": "has_input",
+          "section": ""
+        },
+        {
+          "description": "Heat-source speed u",
+          "name": "scanning speed",
+          "node_id": "scanning speed",
+          "node_type": "ProcessParameter",
+          "page": "3",
+          "paper_id": "paper_02",
+          "role": "has_input",
+          "section": ""
+        },
+        {
+          "description": "Process-dependent absorbed fraction",
+          "name": "effective laser absorptivity",
+          "node_id": "effective laser absorptivity",
+          "node_type": "MaterialProperty",
+          "page": "3",
+          "paper_id": "paper_02",
+          "role": "has_output",
+          "section": ""
+        },
+        {
+          "description": "Process-dependent absorbed fraction",
+          "name": "effective laser absorptivity",
+          "node_id": "effective laser absorptivity",
+          "node_type": "MaterialProperty",
+          "page": "3",
+          "paper_id": "paper_02",
+          "role": "has_input",
+          "section": ""
+        },
+        {
+          "description": "Predicted temperature distribution",
+          "name": "temperature field",
+          "node_id": "temperature field",
+          "node_type": "PerformanceMetric",
+          "page": "4",
+          "paper_id": "paper_02",
+          "role": "has_output",
+          "section": ""
+        },
+        {
+          "description": "Width, depth and length",
+          "name": "melt pool dimensions",
+          "node_id": "melt pool dimensions",
+          "node_type": "PerformanceMetric",
+          "page": "4",
+          "paper_id": "paper_02",
+          "role": "predicts",
+          "section": ""
+        },
+        {
+          "description": "Geometric thermal-domain assumption",
+          "name": "semi-infinite medium",
+          "node_id": "semi-infinite medium",
+          "node_type": "Assumption",
+          "page": "4",
+          "paper_id": "paper_02",
+          "role": "requires_assumption",
+          "section": ""
+        },
+        {
+          "description": "Properties fixed at melting-temperature values",
+          "name": "temperature-independent material properties",
+          "node_id": "temperature-independent material properties",
+          "node_type": "Assumption",
+          "page": "4",
+          "paper_id": "paper_02",
+          "role": "requires_assumption",
+          "section": ""
+        },
+        {
+          "description": "No part-boundary loss",
+          "name": "boundary heat loss neglected",
+          "node_id": "boundary heat loss neglected",
+          "node_type": "Assumption",
+          "page": "4",
+          "paper_id": "paper_02",
+          "role": "requires_assumption",
+          "section": ""
+        },
+        {
+          "description": "Conductive heat transfer",
+          "name": "thermal conduction",
+          "node_id": "thermal conduction",
+          "node_type": "Phenomenon",
+          "page": "4",
+          "paper_id": "paper_02",
+          "role": "related_to",
+          "section": ""
+        }
+      ]
+    },
+    "legacy_answer_length": 1140,
+    "legacy_answer_status": "grounded",
+    "legacy_equation_visible": true,
+    "legacy_governance_visibility": false,
+    "legacy_missing_input_visibility": false,
+    "legacy_provenance_count": 6,
+    "legacy_verification_visibility": false,
+    "request_id": "engr_answer_request_0e7303d24b8d"
+  },
+  "query_text": "Is the model applicable to titanium?",
+  "retrieval": {
+    "candidates": [],
+    "deterministic_run_signature": "a91a252698afff01196255d11ca3bdbef37c94773c4f05113e31ef404bd42893",
+    "eligible_candidate_count": 0,
+    "global_warnings": [
+      "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+    ],
+    "graph_version": null,
+    "pending_matches": [],
+    "query": {
+      "evidence_requirement": "preferred",
+      "implementation_requested": false,
+      "known_inputs": [],
+      "known_materials": [],
+      "known_operating_conditions": [],
+      "known_regimes": [],
+      "maximum_candidates": 5,
+      "maximum_support_nodes": 18,
+      "natural_language_query": "Is the model applicable to titanium?",
+      "parsed_constraints": [],
+      "query_id": "engr_query_8c860f9b0bc5",
+      "requested_output": null,
+      "requested_target_quantities": [],
+      "requested_task_type": "determine_applicability",
+      "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+      "schema_version": "phase3b1.engineering_query.v1",
+      "unresolved_query_requirements": [
+        "No explicit target quantity was recognized from the query."
+      ]
+    },
+    "result_id": "engr_result_4ce90b57c944",
+    "retrieval_explanation": "No eligible governed engineering candidates were available for the query under current governance constraints.",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.retrieval_result.v1",
+    "support_bundles": [],
+    "timing": {
+      "elapsed_seconds": 0.000593
+    },
+    "unresolved_query_requirements": [
+      "No explicit target quantity was recognized from the query."
+    ]
+  },
+  "retrieval_comparison": {
+    "comparison_id": "engr_compare_4ce90b57c944",
+    "comparison_metrics": {
+      "eligible_candidate_count": {
+        "engineering": 0,
+        "legacy": 5
+      },
+      "governance_visibility": {
+        "engineering": false,
+        "legacy": false
+      },
+      "implementation_visibility": {
+        "engineering": false,
+        "legacy": false
+      },
+      "provenance_completeness": {
+        "engineering": 0,
+        "legacy": 5
+      },
+      "top_candidate": {
+        "engineering": null,
+        "legacy": "Effective absorptivity model"
+      },
+      "verification_visibility": {
+        "engineering": false,
+        "legacy": false
+      }
+    },
+    "engineering_summary": {
+      "eligible_candidate_count": 0,
+      "support_bundle_count": 0,
+      "warnings": [
+        "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+      ]
+    },
+    "graph_version": null,
+    "legacy_summary": {
+      "match_count": 5,
+      "retrieval_method": "tfidf_cosine",
+      "top_match_ids": [
+        "paper_02_eq_001",
+        "paper_02_eq_002",
+        "paper_01_eq_001",
+        "paper_03_eq_001",
+        "paper_01_eq_003"
+      ]
+    },
+    "query_id": "engr_query_8c860f9b0bc5",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.comparison_result.v1"
+  }
+}

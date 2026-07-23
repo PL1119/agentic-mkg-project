@@ -1,0 +1,963 @@
+{
+  "acceptance_consequences": {
+    "graph_population": "If approved, this record can become eligible for governed retrieval and grounded engineering answers.",
+    "limitations_must_propagate": true
+  },
+  "applicability": {
+    "materials": [],
+    "regimes": [
+      "Source-scoped context involving laser absorption"
+    ]
+  },
+  "assumptions": [
+    {
+      "condition_type": "assumption",
+      "description": "Gaussian beam profile",
+      "directly_extracted": true,
+      "evidence": [
+        "ev_ec181d3c5827"
+      ],
+      "structured_range": null
+    }
+  ],
+  "blocking_gaps": [
+    {
+      "affects_fields": [
+        "variables"
+      ],
+      "blocking": true,
+      "category": "MISSING_VARIABLE_DEFINITION",
+      "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VARIABLE_DEFINITION"
+    },
+    {
+      "affects_fields": [
+        "evidence"
+      ],
+      "blocking": true,
+      "category": "INSUFFICIENT_EVIDENCE",
+      "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.EVIDENCE"
+    }
+  ],
+  "builder_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_ec181d3c5827"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "direct",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_ec181d3c5827"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "controller_decision": {
+    "action": "HOLD_FOR_MORE_EVIDENCE",
+    "reasoning_details": [
+      "Verifier left important scientific questions unresolved, so the proposal should wait for stronger evidence.",
+      "UNIT: No explicit unit text is available in the Builder record.",
+      "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+      "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+      "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder.",
+      "VALIDITY_RANGE: No explicit validity range is documented by the Builder."
+    ],
+    "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ]
+  },
+  "equation_or_model": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+  "evidence_excerpts": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "ev_ec181d3c5827",
+      "evidence_strength": "moderate",
+      "evidence_text": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "source_file": "paper_04_lpbf_review.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_b329ac8bd3ff",
+      "evidence_strength": "moderate",
+      "evidence_text": "εx ¼ vu\nvx; εy ¼ vv\nvy; εz ¼ vw\nvz\n(6)\ngxy ¼ vu\nvy þ vv\nvx; gyz ¼ vv\nvz þ vw\nvy; gzx ¼ vw\nvx þ vu\nvz\n(7)\nwhere u, v and w represent the displacements along the x, y\nand z direction. εx, εy and εz represents the normal strains in x,\ny and z directions respectively and gxy, gyz and gzx represents\nthe shear strain in xy, yz, and zx planes respectively. The\nthermal strains are considered to be equal in three directions\nconsidering isotropic material. The sum of the incremental\nplastic strain, incremental thermal strain and incremental\nelastic strain gives the increment of the total strain, which is\nrepresented as\nfdεg ¼\n&\ndεt'\nþ fdεpg þ fdεeg\n(8)\nThe incremental stress can be mathematically represented\naccording to the Prandtl-Reuss ﬂow rule and Von-Mises yield\ncriteria as,\nfdsg ¼\n(\nDep\n)\nfdεg % ½De*fagðDTÞ\n(9)\nwhere\n(\nDep\n)\n¼\n \n½De* % ½De*\n#vf\nvs\n*#vf\nvs\n*T\n½Dε*\n1\n3G þ ET\n!\n(10)\nwhere ½De* is the elasticity matrix consisting of mechanical\nproperties like Poisson’s ratio m and Young’s Modulus E (GPa),\nET is the local slope between stress and plastic strain of the\nparticular material, G represents the shear modulus (GPa) and\na is the thermal expansion. The ﬁrst part of the equation of\n½Dep* is due to the elastic response of the material or recovery\nof elastic response when the materials in the plastic zone. The\nsecond term of the equation is due to the plastic ﬂow of ma-\nterial, which is zero when the material is elastic zone only.\nThe mechanical boundary conditions in modeling and real\npractical cases are very similar.\n7.3.\nGoverning equation for thermo ﬂuid analysis\nAccording to Mishra and Kumar [411], The governing equation\nof the analysis take into account the mass, momentum and\nenergy transport in the powder and in the solid domain. The\nequation to represent the mass transport is\nVu ¼ 0\n(11)\nwhere u represents the molten metal ﬂow velocity vector. All\nthe energy that is given in the form of the laser is consumed in\nheating the metal and melting it and is also helpful in\ncompensating the heat losses to the surroundings. The\nequation for the energy transport is\nv\n$\nrCpT\n%\nvt\nþ u:V\n$\nrCpT\n%\n¼ V:ðkVTÞ þ q\n(12)\nwhere r is the mixture density, T is the temperature, Cp is the\nspeciﬁc heat capacity at constant pressure, t is time and k is\nthe thermal conductivity. The quantities r, Cp and k are\nfunctions of powder layer and liquid metal properties. These\nproperties are functions of solid and liquid metal properties in\nstages of solidiﬁcation. During melting in the powder layer,\nthe values of r, Cp, and k are determined by averaging the\nvalues in the liquid and powder phase.\nr ¼\n$\n1 % fL\n%\nrp þ fLrL\n(13)\nk ¼\n$\n1 % fL\n%\nkp þ fLkL\n(14)\nCp ¼ 1\nr\n&$\n1 % fL\n%\nrpCpS þ fLrLCpL\n'\nþ Lvam\nvT\n(15)\nIn above equations, fL is the liquid fraction, rL is liquid\nmetal density, kL is thermal conductivity and CpL is the speciﬁc\nheat capacity of liquid metal. rp is the powder layer density\nand kp is the powder thermal conductivity. The eq. (15) ap-\nproximates the effective speciﬁc heat capacity of the powder\nlayer considering the solideliquid phase change. In Eq. (15),\nCpS is used as the speciﬁc heat of solid powder and is usually\nconsidered the same as that of bulk solid. The quantity L is the\nlatent heat of phase change, and am is the mass fraction given\nas\nam ¼ 1\n2\n$\nfLrL %\n$\n1 % fL\n%\nrp\n%\n$\nfLrL þ\n$\n1 % fL\n%\nrp\n%\n(16)\nThe liquid fraction fL is calculated as\nfL ¼\n8\n>\n>\n>\n<\n>\n>\n>\n:\n0\nT % TS\nTL % TS\n1\nT < TS\nTS + T + TL\nT > TL\n(17)\nIn Eq. (17), TS and TL are solidus and liquidus temperatures\nof the material. In the solid domain as well as the solidifying\nmaterial, the values of r, cp, and k to be used in Eq. (12) are\ndetermined using same Eq. (13)e(15), except for using rS and kS\nin place of rP and kP.\n7.4.\nModelling of laser energy\nLPBF process typically uses laser as a heat source to melt the\npowders. It has been also noted that the laser spot has the\nmaximum intensity at its center and it gradually decreases\ntowards the periphery. The laser energy hence is modelled\ngenerally according to the Gaussian distribution and its\nequation is given as:\nq ¼ 2AP\npR2 exp\n!%2r2\nR2\n\"\n(18)\nwhere P is laser power, r is radial distance from a point on\npowder bed surface to the center of laser spot, R is the effec-\ntive radius, A is laser energy absorptance of material.\n7.5.\nNumerical modelling of LPBF process\nAM has brought a change in how things were done from the\nbeginning of designing and getting the parts to life and in\nﬁelds of innovations. AM has revolutionized many industries\nby decreasing the cost and manufacturing complex compo-\nnents [1,2,7]. In the design step, the designers are accompa-\nnied by the latest software available in the market. The\nj o u r n a l o f m a t e r i a l s r e s e a r c h a n d t e c h n o l o g y 2 0 2 2 ; 2 0 : 2 1 0 9 e2 1 7 2\n2153",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "source_file": "paper_04_lpbf_review.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_36c674723786",
+      "evidence_strength": "strong",
+      "evidence_text": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "source_file": "paper_04_lpbf_review.pdf",
+      "verification_agent": null
+    }
+  ],
+  "human_review_checklist": [
+    "Confirm the equation/model identity is preserved exactly.",
+    "Confirm no unsupported scientific enrichment has been added.",
+    "Confirm limitations are acceptable for user-facing governed retrieval.",
+    "Confirm evidence and provenance support every accepted claim."
+  ],
+  "implementation_guidance": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Gaussian laser heat source.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "Gaussian beam profile",
+        "P",
+        "R"
+      ],
+      "supporting_evidence": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Gaussian laser heat source"
+      ],
+      "required_inputs": [
+        "Gaussian beam profile",
+        "P",
+        "R"
+      ],
+      "supporting_evidence": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "inputs_and_outputs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "description": null,
+        "name": "Gaussian laser heat source",
+        "role": "output",
+        "source_evidence": [
+          "ev_ec181d3c5827"
+        ],
+        "symbol": null,
+        "unit": null,
+        "value": null
+      }
+    ],
+    "parameters": [],
+    "variables": [
+      {
+        "description": "laser power",
+        "name": "laser power",
+        "role": "variable",
+        "source_evidence": [
+          "ev_ec181d3c5827"
+        ],
+        "symbol": "P",
+        "unit": null,
+        "value": null
+      },
+      {
+        "description": "effective beam radius",
+        "name": "effective beam radius",
+        "role": "variable",
+        "source_evidence": [
+          "ev_ec181d3c5827"
+        ],
+        "symbol": "R",
+        "unit": null,
+        "value": null
+      }
+    ]
+  },
+  "non_blocking_limitations": [
+    {
+      "affects_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_UNITS",
+      "detail": "No explicit unit text is available in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.UNIT"
+    },
+    {
+      "affects_fields": [
+        "unit"
+      ],
+      "blocking": false,
+      "category": "DIMENSIONAL_UNCERTAINTY",
+      "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.DIMENSIONAL"
+    },
+    {
+      "affects_fields": [
+        "initial_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No initial conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INITIAL_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "boundary_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No boundary conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.BOUNDARY_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "applicable_materials"
+      ],
+      "blocking": false,
+      "category": "MISSING_APPLICABILITY_EVIDENCE",
+      "detail": "No material applicability claim is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "Regime applicability claim is traceable to packet evidence.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.REGIME_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_VALIDITY_RANGE",
+      "detail": "No explicit validity range is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VALIDITY_RANGE"
+    },
+    {
+      "affects_fields": [
+        "invalidity_conditions"
+      ],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INVALIDITY"
+    },
+    {
+      "affects_fields": [
+        "implementation_procedure"
+      ],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.IMPLEMENTATION"
+    },
+    {
+      "affects_fields": [
+        "numerical_considerations"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "The equation contains division-like structure, but no numerical caveats are documented.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.NUMERICAL"
+    },
+    {
+      "affects_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "INFERRED_FIELD_TOO_STRONG",
+      "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INFERENCE"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Add numerical stability or singularity notes if relevant.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "Document known unsupported regimes or state that they remain unknown.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    }
+  ],
+  "promotion_readiness": {
+    "applicability_status": "insufficient_information/supported_with_limitations",
+    "assumption_status": "supported",
+    "blocking_gaps": [
+      {
+        "affects_fields": [
+          "variables"
+        ],
+        "blocking": true,
+        "category": "MISSING_VARIABLE_DEFINITION",
+        "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.VARIABLE_DEFINITION"
+      },
+      {
+        "affects_fields": [
+          "evidence"
+        ],
+        "blocking": true,
+        "category": "INSUFFICIENT_EVIDENCE",
+        "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.EVIDENCE"
+      }
+    ],
+    "dimensional_status": "not_checked",
+    "evidence_completeness": "complete",
+    "governance_status": "HOLD_FOR_MORE_EVIDENCE",
+    "implementation_status": "supported_with_limitations",
+    "invalidity_status": "insufficient_information",
+    "non_blocking_limitations": [
+      {
+        "affects_fields": [
+          "variables",
+          "inputs",
+          "outputs",
+          "validity_ranges"
+        ],
+        "blocking": false,
+        "category": "MISSING_UNITS",
+        "detail": "No explicit unit text is available in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.UNIT"
+      },
+      {
+        "affects_fields": [
+          "unit"
+        ],
+        "blocking": false,
+        "category": "DIMENSIONAL_UNCERTAINTY",
+        "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.DIMENSIONAL"
+      },
+      {
+        "affects_fields": [
+          "initial_conditions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No initial conditions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INITIAL_CONDITION"
+      },
+      {
+        "affects_fields": [
+          "boundary_conditions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No boundary conditions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.BOUNDARY_CONDITION"
+      },
+      {
+        "affects_fields": [
+          "applicable_materials"
+        ],
+        "blocking": false,
+        "category": "MISSING_APPLICABILITY_EVIDENCE",
+        "detail": "No material applicability claim is documented by the Builder.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+      },
+      {
+        "affects_fields": [
+          "applicable_regimes"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "Regime applicability claim is traceable to packet evidence.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.REGIME_APPLICABILITY"
+      },
+      {
+        "affects_fields": [
+          "validity_ranges"
+        ],
+        "blocking": false,
+        "category": "MISSING_VALIDITY_RANGE",
+        "detail": "No explicit validity range is documented by the Builder.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.VALIDITY_RANGE"
+      },
+      {
+        "affects_fields": [
+          "invalidity_conditions"
+        ],
+        "blocking": false,
+        "category": "MISSING_INVALIDITY_INFORMATION",
+        "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INVALIDITY"
+      },
+      {
+        "affects_fields": [
+          "implementation_procedure"
+        ],
+        "blocking": false,
+        "category": "MISSING_IMPLEMENTATION_DETAIL",
+        "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.IMPLEMENTATION"
+      },
+      {
+        "affects_fields": [
+          "numerical_considerations"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "The equation contains division-like structure, but no numerical caveats are documented.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.NUMERICAL"
+      },
+      {
+        "affects_fields": [
+          "purpose",
+          "implementation_procedure",
+          "physical_meaning",
+          "applicable_regimes"
+        ],
+        "blocking": false,
+        "category": "INFERRED_FIELD_TOO_STRONG",
+        "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INFERENCE"
+      },
+      {
+        "affects_fields": [],
+        "blocking": false,
+        "category": "MISSING_IMPLEMENTATION_DETAIL",
+        "detail": "Add numerical stability or singularity notes if relevant.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "controller_decision.requested_revisions"
+      },
+      {
+        "affects_fields": [],
+        "blocking": false,
+        "category": "MISSING_INVALIDITY_INFORMATION",
+        "detail": "Document known unsupported regimes or state that they remain unknown.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "controller_decision.requested_revisions"
+      }
+    ],
+    "proposal_id": "proposal_1e2ebd3e30ec",
+    "provenance_completeness": "complete",
+    "readiness_class": "MORE_EVIDENCE_REQUIRED",
+    "readiness_score": 8,
+    "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+    "record_id": "ekr_model_d0658de95faa",
+    "requires_human_review": true,
+    "schema_version": "phase3b4.readiness_assessment.v1",
+    "scientific_completeness": "incomplete",
+    "score_breakdown": {
+      "applicability": 5,
+      "assumptions": 5,
+      "controller_traceability": 5,
+      "evidence": 20,
+      "identity": 20,
+      "implementation": 10,
+      "invalidity": 0,
+      "provenance": 15,
+      "validity": 0,
+      "variables": 10
+    },
+    "transcription_status": "supported",
+    "unit_status": "insufficient_information",
+    "validity_status": "insufficient_information",
+    "variable_definition_status": "supported_with_limitations",
+    "verification_status": "unverified"
+  },
+  "proposal_id": "proposal_1e2ebd3e30ec",
+  "proposed_final_status": "HOLD_FOR_MORE_EVIDENCE",
+  "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+  "record_id": "ekr_model_d0658de95faa",
+  "record_identity": {
+    "equation_text": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+    "name": "Gaussian laser heat source",
+    "record_type": "model"
+  },
+  "review_packet_id": "promotion_review_0eb51f31c056",
+  "source_provenance": {
+    "chunk_id": null,
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 45,
+    "paper_id": "paper_04",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_04_section_laser",
+    "section_name": "7.4 Modelling of laser energy",
+    "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+    "source_file": "paper_04_lpbf_review.pdf"
+  },
+  "validity_and_invalidity": {
+    "invalidity_conditions": [],
+    "validity_conditions": [],
+    "validity_ranges": []
+  },
+  "verifier_findings_by_category": [
+    {
+      "affected_fields": [
+        "original_equation",
+        "normalized_equation"
+      ],
+      "category": "TRANSCRIPTION",
+      "confidence": "high",
+      "evidence_ids": [
+        "ev_36c674723786"
+      ],
+      "findings": [
+        "Direct equation evidence is available for the record text."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Original equation text is present and directly anchored to equation evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables"
+      ],
+      "category": "VARIABLE_DEFINITION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "findings": [
+        "2 variable definitions were found."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "category": "UNIT",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit unit text is available in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "unit"
+      ],
+      "category": "DIMENSIONAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "not_checked",
+      "summary": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "assumptions"
+      ],
+      "category": "ASSUMPTION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_ec181d3c5827"
+      ],
+      "findings": [
+        "Gaussian beam profile"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Assumptions entries are present with evidence references.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "initial_conditions"
+      ],
+      "category": "INITIAL_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No initial conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "boundary_conditions"
+      ],
+      "category": "BOUNDARY_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No boundary conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_materials"
+      ],
+      "category": "MATERIAL_APPLICABILITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No material applicability claim is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_regimes"
+      ],
+      "category": "REGIME_APPLICABILITY",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "findings": [
+        "Source-scoped context involving laser absorption"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Regime applicability claim is traceable to packet evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "validity_ranges"
+      ],
+      "category": "VALIDITY_RANGE",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit validity range is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "invalidity_conditions"
+      ],
+      "category": "INVALIDITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [
+        "Document known unsupported regimes or state that they remain unknown."
+      ],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "implementation_procedure"
+      ],
+      "category": "IMPLEMENTATION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_36c674723786",
+        "ev_b329ac8bd3ff",
+        "ev_ec181d3c5827"
+      ],
+      "findings": [
+        "Collect the source-scoped inputs and parameters needed to evaluate Gaussian laser heat source.",
+        "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "numerical_considerations"
+      ],
+      "category": "NUMERICAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [
+        "Add numerical stability or singularity notes if relevant."
+      ],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "The equation contains division-like structure, but no numerical caveats are documented.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "evidence"
+      ],
+      "category": "EVIDENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "findings": [
+        "purpose is linked to 3 evidence item(s)",
+        "physical_meaning is linked to 3 evidence item(s)"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "category": "INFERENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_ec181d3c5827",
+        "ev_b329ac8bd3ff",
+        "ev_36c674723786"
+      ],
+      "findings": [
+        "purpose inference includes rationale and evidence.",
+        "implementation_procedure inference includes rationale and evidence.",
+        "physical_meaning inference includes rationale and evidence.",
+        "applicable_regimes inference includes rationale and evidence."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "verifier_notes": []
+    }
+  ],
+  "what_it_represents": "Represents the source-scoped behavior associated with laser absorption.",
+  "why_it_matters": "Computes or represents gaussian laser heat source."
+}

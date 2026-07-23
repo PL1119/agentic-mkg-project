@@ -1,0 +1,221 @@
+{
+  "applicability_status": "insufficient_information/supported_with_limitations",
+  "assumption_status": "supported",
+  "blocking_gaps": [
+    {
+      "affects_fields": [
+        "variables"
+      ],
+      "blocking": true,
+      "category": "MISSING_VARIABLE_DEFINITION",
+      "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VARIABLE_DEFINITION"
+    },
+    {
+      "affects_fields": [
+        "evidence"
+      ],
+      "blocking": true,
+      "category": "INSUFFICIENT_EVIDENCE",
+      "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.EVIDENCE"
+    }
+  ],
+  "dimensional_status": "not_checked",
+  "evidence_completeness": "complete",
+  "governance_status": "HOLD_FOR_MORE_EVIDENCE",
+  "implementation_status": "supported_with_limitations",
+  "invalidity_status": "insufficient_information",
+  "non_blocking_limitations": [
+    {
+      "affects_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_UNITS",
+      "detail": "No explicit unit text is available in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.UNIT"
+    },
+    {
+      "affects_fields": [
+        "unit"
+      ],
+      "blocking": false,
+      "category": "DIMENSIONAL_UNCERTAINTY",
+      "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.DIMENSIONAL"
+    },
+    {
+      "affects_fields": [
+        "initial_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No initial conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INITIAL_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "boundary_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No boundary conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.BOUNDARY_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "applicable_materials"
+      ],
+      "blocking": false,
+      "category": "MISSING_APPLICABILITY_EVIDENCE",
+      "detail": "No material applicability claim is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "Regime applicability claim is traceable to packet evidence.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.REGIME_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_VALIDITY_RANGE",
+      "detail": "No explicit validity range is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VALIDITY_RANGE"
+    },
+    {
+      "affects_fields": [
+        "invalidity_conditions"
+      ],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INVALIDITY"
+    },
+    {
+      "affects_fields": [
+        "implementation_procedure"
+      ],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.IMPLEMENTATION"
+    },
+    {
+      "affects_fields": [
+        "numerical_considerations"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "The equation contains division-like structure, but no numerical caveats are documented.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.NUMERICAL"
+    },
+    {
+      "affects_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "INFERRED_FIELD_TOO_STRONG",
+      "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INFERENCE"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Add numerical stability or singularity notes if relevant.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "Document known unsupported regimes or state that they remain unknown.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    }
+  ],
+  "proposal_id": "proposal_ed8924b8a84b",
+  "provenance_completeness": "complete",
+  "readiness_class": "MORE_EVIDENCE_REQUIRED",
+  "readiness_score": 8,
+  "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+  "record_id": "ekr_eq_5192251b4127",
+  "requires_human_review": true,
+  "schema_version": "phase3b4.readiness_assessment.v1",
+  "scientific_completeness": "incomplete",
+  "score_breakdown": {
+    "applicability": 5,
+    "assumptions": 5,
+    "controller_traceability": 5,
+    "evidence": 20,
+    "identity": 20,
+    "implementation": 10,
+    "invalidity": 0,
+    "provenance": 15,
+    "validity": 0,
+    "variables": 10
+  },
+  "transcription_status": "supported",
+  "unit_status": "insufficient_information",
+  "validity_status": "insufficient_information",
+  "variable_definition_status": "supported_with_limitations",
+  "verification_status": "unverified"
+}

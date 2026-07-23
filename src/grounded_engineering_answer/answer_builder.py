@@ -166,10 +166,17 @@ def build_grounded_engineering_answer(request, retrieval_result: dict[str, Any])
         invalidity_conditions=list(selected_bundle.get("invalidity_conditions", [])) if selected_bundle else [],
         implementation_plan=model_to_dict(implementation_plan) if implementation_plan else None,
         numerical_considerations=list(selected_bundle.get("numerical_considerations", [])) if selected_bundle else [],
-        limitations=[
-            "This answer uses only retrieved governed engineering support bundles.",
-            "No numerical prediction has been executed.",
-        ] + (list(selected_bundle.get("warnings", [])) if selected_bundle else []),
+        limitations=list(
+            dict.fromkeys(
+                [
+                    "This answer uses only retrieved governed engineering support bundles.",
+                    "No numerical prediction has been executed.",
+                ]
+                + (list(selected_bundle.get("approved_limitations", [])) if selected_bundle else [])
+                + (list(selected_bundle.get("required_warnings", [])) if selected_bundle else [])
+                + (list(selected_bundle.get("warnings", [])) if selected_bundle else [])
+            )
+        ),
         warnings=list(retrieval_result.get("global_warnings", [])) + ([] if request.execution_mode == REAL_EXECUTION_MODE else ["SYNTHETIC EVALUATION - NOT APPROVED SCIENTIFIC KNOWLEDGE"]),
         grounded_claims=grounded_claims,
         evidence=list(selected_bundle.get("evidence", [])) if selected_bundle else [],

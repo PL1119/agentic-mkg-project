@@ -140,6 +140,8 @@ def rank_engineering_candidates(query, index: EngineeringRetrievalIndex, *, retr
         }
         unmatched_constraints = unmatched_targets + unmatched_io + unmatched_materials + unmatched_regimes + list(applicability.missing_information)
         warnings = list(applicability.warnings)
+        warnings.extend(candidate.required_warnings)
+        warnings.extend(candidate.approved_limitations)
         if query.implementation_requested and not candidate.implementation_procedure:
             warnings.append("Implementation procedure is not available for this candidate.")
 
@@ -154,7 +156,7 @@ def rank_engineering_candidates(query, index: EngineeringRetrievalIndex, *, retr
                 matched_fields=matched_fields,
                 unmatched_query_constraints=sorted(set(item for item in unmatched_constraints if item)),
                 disqualifying_conditions=list(applicability.disqualifying_conditions),
-                warnings=warnings,
+                warnings=sorted(set(item for item in warnings if item)),
                 ranking_explanation=(
                     f"{candidate.candidate_name} ranked with lexical={component_scores['lexical_relevance']:.3f}, "
                     f"target={component_scores['target_quantity_match']:.3f}, applicability={applicability.classification}."

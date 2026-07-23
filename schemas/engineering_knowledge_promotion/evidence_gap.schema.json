@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceGap",
+  "type": "object",
+  "required": ["category", "detail", "blocking", "source"],
+  "properties": {
+    "category": { "type": "string" },
+    "detail": { "type": "string" },
+    "blocking": { "type": "boolean" },
+    "source": { "type": "string" },
+    "affects_fields": { "type": "array", "items": { "type": "string" } },
+    "present_but_unlinked": { "type": "boolean" },
+    "policy_gap": { "type": "boolean" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

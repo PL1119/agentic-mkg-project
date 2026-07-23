@@ -1,0 +1,2565 @@
+{
+  "builder_outputs": [
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/diagnostics/prompt_manifest.json",
+      "sha256": "edc4152344e4a670e25df911c8506492a3a83c0190609e6a1259bcc18da18c0f",
+      "size_bytes": 12545
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/diagnostics/review_table.md",
+      "sha256": "797a8732d8bd1fc16efe4829ff6f3c33a4c6dd34c17f3cbf5019749c5116b13d",
+      "size_bytes": 7742
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/diagnostics/source_artifact_audit.json",
+      "sha256": "7faecdf8c3df587378f4664cb9fb8ea5441266ed9f90acd38ed3d7ef553c37d9",
+      "size_bytes": 768
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/diagnostics/summary.json",
+      "sha256": "fb98f7559b0d23fd559854d7675c6f68a5f359940356626469fb16959da1aa14",
+      "size_bytes": 1754
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/diagnostics/summary.md",
+      "sha256": "39a75c7344375f5477f4d11188a830f14630c2543b64d6533c938081fcfe4bc8",
+      "size_bytes": 516
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_03f7aac3861d.json",
+      "sha256": "842ce1868a85b020d2313111e398914c782946771ade985fe15df1713b1bd1da",
+      "size_bytes": 19069
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_3846a44095be.json",
+      "sha256": "ed5cc04520b04faeac02306f128ebe0d7df4638ccd41174b37a15bc42db3db57",
+      "size_bytes": 19238
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_40cdd4e0e1cd.json",
+      "sha256": "de45977bfff5c7de2c43c5d511cdb78a02327dac978a6ab51fa057fe32bd3c04",
+      "size_bytes": 19085
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_54ed32a377d6.json",
+      "sha256": "ba80772131584d6e87c1dfe0d815a07b4f446c2c5448bb84c92716913e51077f",
+      "size_bytes": 6296
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_595d3a267b68.json",
+      "sha256": "2335307879a5e842935c791ddd101947221d389ec3e61385a75ab9b2f7fe475d",
+      "size_bytes": 14472
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_632afdf2353c.json",
+      "sha256": "d50ee3b86d7b8b916f1c89b9b4cd89e815549dffc23848653983409bb67dd0f2",
+      "size_bytes": 13368
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_7ad362ee47ce.json",
+      "sha256": "cfb71340953d6da85e683aebfd5e0c644b2a9110a63de0a19381662c0df724bb",
+      "size_bytes": 8398
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_8d862c637a8b.json",
+      "sha256": "ca1bdeb5865e7936eccb18c8465376ce9f47d0a61a3a3755c6d13493acaac628",
+      "size_bytes": 15577
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_c1a2ebac6b5e.json",
+      "sha256": "140ec8b7bd5b26c605b63c8cd883a9e53fea1cbb935b8027e11a4f57d49ad257",
+      "size_bytes": 17608
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_d128fd72890e.json",
+      "sha256": "e86eac9f27d820c26694213a4d2c2669386baf07cb2fe3e0492e1a142db96698",
+      "size_bytes": 6180
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_d1631a129fb1.json",
+      "sha256": "624a1ac3a4ba99adb2a338cedcb298b236f5df77b11a1b01ea8ac2fdfe325c50",
+      "size_bytes": 7964
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/packets/builder_packet_d40ec8d79505.json",
+      "sha256": "4392bf42576acdebee85c74e7c7fb8e5bd0f60e00d922e75254e242dfc230a5c",
+      "size_bytes": 14292
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_03f7aac3861d.json",
+      "sha256": "4f03f580d2afff5aaf376421c055ed22f3c787184946ea798fa855d87e1d2c19",
+      "size_bytes": 19292
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_3846a44095be.json",
+      "sha256": "1192646eaaa042899af03a824820764aa62889ac17b849c095f4d659d3a323ff",
+      "size_bytes": 19366
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_40cdd4e0e1cd.json",
+      "sha256": "9c8f6e088131d8d7ea9313e077579211e4c24c807dfc4fc747911a5ee6d3e1a2",
+      "size_bytes": 19020
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_54ed32a377d6.json",
+      "sha256": "e23dc1c08b46825ba5d6d7ab31a176c50b175971cd76654a1dcc7b0762a06e00",
+      "size_bytes": 13055
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_595d3a267b68.json",
+      "sha256": "d22b88e2e85c25cc31fe4fbb1eeb704f1be34096f49469b622e0f46cb127ecc4",
+      "size_bytes": 17117
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_632afdf2353c.json",
+      "sha256": "69f1ac46c1ce3cca7214eac4a0a447d7efbcc1f3e7a3981d7fbc9af8a4f49362",
+      "size_bytes": 17526
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_7ad362ee47ce.json",
+      "sha256": "b9ceb969bb36535d5162617a1404d62a6b91224938af1bc90c54cbae8775d355",
+      "size_bytes": 14631
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_8d862c637a8b.json",
+      "sha256": "83b2012a4e92e5e2467abde027436bad7fa0242a4b6e94987b92f4641ca49247",
+      "size_bytes": 16659
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_c1a2ebac6b5e.json",
+      "sha256": "77fafc566d753ffedc4398416fdc8596d6f692003f216de0605cea726b53b674",
+      "size_bytes": 17895
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_d128fd72890e.json",
+      "sha256": "ef5fe65f0b279a353c3a8a1dd927c329e49f2ab8d2ebc298ba23de080be6c623",
+      "size_bytes": 13565
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_d1631a129fb1.json",
+      "sha256": "c4dea1f8dd34834d5289a7c707bf9b00c156551e65cb0ba09ace998fcbc92a04",
+      "size_bytes": 13606
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/raw_outputs/builder_packet_d40ec8d79505.json",
+      "sha256": "d0726d11d014c16ebcfe075ad71e11e03690f06bf6aa25457d0fdeb2178e143f",
+      "size_bytes": 16460
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_150a84885fbe.json",
+      "sha256": "2652981c33c527979554e564dec6185b448fdf4deec13570a7a108683a53789e",
+      "size_bytes": 37502
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_1e2ebd3e30ec.json",
+      "sha256": "58040b4f9ea6328e0d15d13041fbf619f8d5e38d2e2513af43ea0aabd795343e",
+      "size_bytes": 31233
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_309b0cafcad4.json",
+      "sha256": "601586f04be3fb3b411a9bf7982c9622a146edb8066f5ca29e990c774bf5cea7",
+      "size_bytes": 37597
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_4a55d1e7f01b.json",
+      "sha256": "31cdc243d5ea0bd0d326c3eddc7994ca0edef5c9b9ee78411b3bd1a7eb022cb7",
+      "size_bytes": 37238
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_5179c5e04037.json",
+      "sha256": "ea838d0435014bda0df13e50185d012eb5fd2498d74e0d6b943ec95f47c81961",
+      "size_bytes": 29683
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_5abded670850.json",
+      "sha256": "473e77df0bb8fb5984099497bc544b151cb93bbfa2d6bef78647ebdcb598b9f6",
+      "size_bytes": 34412
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_9d2fba56ac59.json",
+      "sha256": "de1b88a05d6dee9ab166c84e7aea9be5092e0ccb1a8478575d67a023f4401864",
+      "size_bytes": 21798
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_ca8943b8acd4.json",
+      "sha256": "bda4142ec56e821aeb8ab0c67dac5ad99e8199dfafe1a8d712857cd2a3dd9e3e",
+      "size_bytes": 20379
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_ce8e51829fcb.json",
+      "sha256": "c9e4385912b6b7043957cdc05836cd0a3f9a2299244a5fec4b7421eae60f0809",
+      "size_bytes": 29849
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_d108cf5b356a.json",
+      "sha256": "aaf61b6a42b95e310c7d5aefb20b542de22ea99d06fe672e209d5c3b86718ca5",
+      "size_bytes": 18743
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_e8914564f612.json",
+      "sha256": "94a77d6ef06af7d4a1d64f29fdb15cde00bde3ed91c673b7082976a53ef98184",
+      "size_bytes": 18290
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/update_proposals/proposal_ed8924b8a84b.json",
+      "sha256": "f77d35ee67db3858aa56f6a1715b5c7648fc82bb1b3580f4c5d292dda7f8f383",
+      "size_bytes": 30394
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_eq_46280fde433f.json",
+      "sha256": "cbf60cede6a91d82c83219228cc2306c740157215600043299b0cb8d2d8fa5c7",
+      "size_bytes": 7998
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_eq_5192251b4127.json",
+      "sha256": "0efaa462ddcfdf38eb4e87eb7f88041127051447ba9b6325db386c29a8f9eee8",
+      "size_bytes": 11505
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_eq_65d26d873326.json",
+      "sha256": "55cba3058afc83076d387baf87b99fd3a6a08e539ea67bc38b0f733fd37d00aa",
+      "size_bytes": 12334
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_eq_d7bc51d39e69.json",
+      "sha256": "4ddfc1e54d2b9e116df6ae9d0cf1bf6b34d8cc76aa7e50a92543503240a8d5e9",
+      "size_bytes": 13111
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_0b5075dd641f.json",
+      "sha256": "18786dacb07791ad8117009caee81f6892baf362e2d61288c5c31f8555957064",
+      "size_bytes": 13336
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_27b8e1ad77f2.json",
+      "sha256": "9b02bcdc059f7d9c6edc7b2ba45d7ee408c34ac41ca208d89932efdc0c64604e",
+      "size_bytes": 10760
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_65c59913a0bc.json",
+      "sha256": "b3e5afcfd3a2204faadf37dd5dcb0d5d3c4777d236709c7b57b6bac560d70d5a",
+      "size_bytes": 8731
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_b1d26e515722.json",
+      "sha256": "27a508d133cdcf9710d9319dd6c02f6e7d18b56d78b9d1be78050cbc000f4b57",
+      "size_bytes": 8009
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_d0658de95faa.json",
+      "sha256": "ced59c5c505ed5f76848112ac61b63887fdb9fd4eb7f8e9fdb5c29e5920f079f",
+      "size_bytes": 11051
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_da243e9d3b62.json",
+      "sha256": "fa3daf67fe36a56a4bdb140e0ef94db26d013199269be8a24daaeb7b911e14b9",
+      "size_bytes": 11574
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_e9d8ea42bf35.json",
+      "sha256": "8ad8e680fdb077985ca75f0cbd4418083bb0cc930b5a7694e515de90003d9184",
+      "size_bytes": 13662
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_builder_prototype/validated_records/ekr_model_f343c96b4ffa.json",
+      "sha256": "77b433636e0d97fbdce6db67fac7076960d44e69013d2425704a8d42413f7a3f",
+      "size_bytes": 8564
+    }
+  ],
+  "controller_outputs": [
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_0ca038e192b4.json",
+      "sha256": "2d3aaec9da9e4f5db554df9d5f2e131e225b8c0d6676736210f37ba57fb4a913",
+      "size_bytes": 2707
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_11a78b30d1b7.json",
+      "sha256": "33013aaed2a00338d01d42f4df5d4ae0cde57f3d37d856f5af8e8dc00b31995e",
+      "size_bytes": 2535
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_187497eb1e20.json",
+      "sha256": "47e6ddb0ef6af4ef7800fab23db7df0f1bc7629880c534f7f37f3882ddbe4d16",
+      "size_bytes": 2529
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_2b4f98fc0293.json",
+      "sha256": "82f08d439a682558548b83ea3f91e3c495e80187f245bb7f7eb99001745422b4",
+      "size_bytes": 2695
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_2c7a1dc21830.json",
+      "sha256": "a10bedc5fb87a49bd2bd79811514540ff13cd9ae2067a5ec975f1d4064fbb256",
+      "size_bytes": 2647
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_3d6a64b97c60.json",
+      "sha256": "574fe7780f78c22c5cb291ca86d06a746255d34d26bd893b4fbc4465b9103398",
+      "size_bytes": 2633
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_45929d9e3d80.json",
+      "sha256": "f6f2d0c6e7174593abdb6490948c510542e9bc37f39a4b1e6b20045d2d9811c0",
+      "size_bytes": 2661
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_4822381760fc.json",
+      "sha256": "7be6f623047af0d34baec088c851d50d58b21a7de87b4fd2990b0f8a8b35ee5c",
+      "size_bytes": 2607
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_53c689eda550.json",
+      "sha256": "fa42b807a21b8782a592c283949b9f13abee2e2c89a0cd7e893b3cbf6a4cca55",
+      "size_bytes": 2577
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_84ed859d872a.json",
+      "sha256": "a094e152aca7abc90aa9b8620e352d4e76bd2ae683297fc22057cf48a5e2abfd",
+      "size_bytes": 2704
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_a28e0cccb158.json",
+      "sha256": "971573cb6e420cd5c5552471014851484829ad873b726ba759da46b8b7c7778d",
+      "size_bytes": 2601
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/decisions/controller_decision_c1b26f556993.json",
+      "sha256": "bcc77bb433573a5cfd47f915dab09c63f5974586c021c5a133aa2430fc71ef60",
+      "size_bytes": 2642
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/diagnostics/summary.json",
+      "sha256": "f0a786416ffb8f1ea1ee103b274bc2752f77cc2e540f85748d3c8dc376b2554e",
+      "size_bytes": 1135
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/diagnostics/summary.md",
+      "sha256": "6c8a36b101186fe9d226739bd694d9144ef5a6114d894995b9b570b854366cdc",
+      "size_bytes": 272
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/diagnostics/traceability_index.json",
+      "sha256": "67b5fea73204f3e6d936a7ad634da0707d1f3363499aa92cc07f4288eda5f75a",
+      "size_bytes": 8887
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_27209011b6fc.json",
+      "sha256": "4aa1c0d7572325b5d01395bd2e15631620aa97b394e7f198589b0ad3887b2a81",
+      "size_bytes": 41118
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_39707c3c2207.json",
+      "sha256": "8e604d11c1d3933473ec2e0a7c66eb926a4c1af2cecb27d977ffc97fc7c1f693",
+      "size_bytes": 37320
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_433e5bbee4ce.json",
+      "sha256": "3b6ea5fa144801edc323cd8ebe1f0537e5f978341d1b70b3ab2cc50625873eb5",
+      "size_bytes": 57314
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_43b206e89df4.json",
+      "sha256": "7ffd22050a3bcdbf9bfad75849e56cfcae5aa269d7feed8c72878c99afe1925b",
+      "size_bytes": 56566
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_57157c208f4c.json",
+      "sha256": "fbd89c2cc279240d486b814ba59ef5b2318eb6c3b79d30907e9752674d9b23e7",
+      "size_bytes": 48804
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_6abdeda2d912.json",
+      "sha256": "954a09b1a35f21ece2b2534532066c7dd61e684f954672cee10a417a0b2a6679",
+      "size_bytes": 36587
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_82f3e656ea38.json",
+      "sha256": "cbb0f478feca522507b678eb80a241b43185b36ae7274a2c1d9370439999f8ca",
+      "size_bytes": 49383
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_9508aae5c250.json",
+      "sha256": "beddb117127124b435e88a6af0596674862b6d7457235f9f9e4bd6a3c90d2f8b",
+      "size_bytes": 50290
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_9e089abce157.json",
+      "sha256": "153cbbd7d632b6a7eb0cb37f421038c8173865ab7a4f2d280a51bc6b07354d85",
+      "size_bytes": 53316
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_a8f4fffdfb7f.json",
+      "sha256": "0d4bb45e9ef74447273c76ffb93dac88853870bf70f9edab710607588e896e53",
+      "size_bytes": 49276
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_b45b39ec5fec.json",
+      "sha256": "e0e67b4b7a4c58880a006b9bb98b7eab11cfc3ab35488270b52b39070201e644",
+      "size_bytes": 38990
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/packets/controller_packet_c1bbb202d4d3.json",
+      "sha256": "66c95a28895fc5e192ca9e334aa131282df99c3525f1d20a5b2a1786aa737fb1",
+      "size_bytes": 56913
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/recommendation_reports/controller_recommendation_report.md",
+      "sha256": "a951d7a1b2f51eef4d207a687e7b32fd7fa43617293f0712149721b96c6eca66",
+      "size_bytes": 4661
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_0ca038e192b4.json",
+      "sha256": "9382cc029248b6ec91c153ed427ecb93b240e6f9e8a5d35fbbd12f854430c4d2",
+      "size_bytes": 732
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_11a78b30d1b7.json",
+      "sha256": "9adaef85f62aab19a88d32c5d0b0a8317227d4259a92e3b189465fdfb5f78024",
+      "size_bytes": 667
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_187497eb1e20.json",
+      "sha256": "bf665dfa3f8a93b7b62a8476b79c287739cf4b3db1487460b1b916b4df9c0256",
+      "size_bytes": 664
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_2b4f98fc0293.json",
+      "sha256": "58d32cf9c5ba86459e4a52a72cda4880cd56f769d4fafb57f30da2e11022b7f8",
+      "size_bytes": 726
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_2c7a1dc21830.json",
+      "sha256": "92317ff50dfc3d25ed8971b3915fdd893d5ff8d2caac8419c4b96711ccc0e92d",
+      "size_bytes": 735
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_3d6a64b97c60.json",
+      "sha256": "89dc6795443111239ccd8d3fb30fe80c536094837677ce301f5dc81e82b3735e",
+      "size_bytes": 683
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_45929d9e3d80.json",
+      "sha256": "d6ffba7518a475ebff7015234824f952297c43b2f91f3573ea97d43e5bcc05de",
+      "size_bytes": 733
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_4822381760fc.json",
+      "sha256": "51d4a549852522571fcef2aaab22d00e55594b64ab6e9c5fd627b453517b87ec",
+      "size_bytes": 670
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_53c689eda550.json",
+      "sha256": "a3751714426f78c6e036f261eedabc7ed3b2a207467f24a01ef93b807fcd59d5",
+      "size_bytes": 688
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_84ed859d872a.json",
+      "sha256": "039f1d114186491efde59af1675128c1781e3888a970b4f5f94a39f736d52023",
+      "size_bytes": 729
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_a28e0cccb158.json",
+      "sha256": "45f1e846179ae8c7f58122987a723798338e9ca402bc6a6c7154e7fbf21d59d1",
+      "size_bytes": 667
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_controller_prototype/traceability/controller_decision_c1b26f556993.json",
+      "sha256": "bbc10938da51189bd81fbc85b569de47fbc992c8920cf96d7705f929d9f638ca",
+      "size_bytes": 686
+    }
+  ],
+  "governed_graph_outputs": [
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_4b82bfffcb73.json",
+      "sha256": "754db7354a4a17f9c8220268b9cfdb25ebfe90958d2c789fc8784013cbd24535",
+      "size_bytes": 2071
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_55b6cc37ad7f.json",
+      "sha256": "fe025191ab89deb5cd5ffe555f5c3862b9ca5cb6f1db93c112d432a2b21b1ece",
+      "size_bytes": 1957
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_957f66c64663.json",
+      "sha256": "6a5c321302cb939ddf73bbb0c6a27779bda97ac93999a0948e3dc8694fe0648b",
+      "size_bytes": 2003
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_bfc99c6cb916.json",
+      "sha256": "af6855deafbd35a52a48f75069b33e10864c2d81dd4a3b8b44544be26df908bc",
+      "size_bytes": 1972
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_c3a1ca0fae4d.json",
+      "sha256": "bb8f57e201857d60e9895d88765e8b6e852bfce4908332e75d1c9f31a4440811",
+      "size_bytes": 95452
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_d7956c61289d.json",
+      "sha256": "9f7fcfcd552bd94d4cb06cd3d71ffcf8f1252a90407cc53216f70b6a1ce4e47b",
+      "size_bytes": 2070
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_e297f839841a.json",
+      "sha256": "7bd4b63147b666995b2ace3eda781c7326415e338f6da928b40592ea24769741",
+      "size_bytes": 87489
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_e5137b2c31a6.json",
+      "sha256": "6ceb7c04ee948aa069daa0ed414e00f5c1236edf5913ae09271f5e8c58f58b12",
+      "size_bytes": 95604
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_ea45a6a4b71a.json",
+      "sha256": "021ef11f0497c671136bb15098a19a51d7bf7e95aa95f7b43332a158a83955e1",
+      "size_bytes": 82636
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/change_plans/synthetic_evaluation_change_plan_f6f43abd1eeb.json",
+      "sha256": "bcc73e7ee6053c1c7d126821c8748c435541ddeee36e3aaf5a31e2e0406884ac",
+      "size_bytes": 2088
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/diagnostics/synthetic_evaluation_summary.json",
+      "sha256": "fa686b8c1437b84c3f2499a2a60f1b348363f9c076c700b2db92007befcf505c",
+      "size_bytes": 862
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/diagnostics/synthetic_evaluation_summary.md",
+      "sha256": "8c18dbc65bb8ae69fa5034a45a6272d9c735fe16085d23533e39ef72106ae5c7",
+      "size_bytes": 434
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/pending/pending_3b64941c2c36.json",
+      "sha256": "78b196e45fc4125a154b091b38d08bcbe7ac8cf33bebba9f861b36fe62598628",
+      "size_bytes": 1295
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/pending/pending_8eb576802c3d.json",
+      "sha256": "6c353a6c4c8d1947ca2ffc65d9d32fb09992f1e98d41f2978072802a003b4792",
+      "size_bytes": 1069
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/pending/pending_items.json",
+      "sha256": "f8b1546ce44697832ba351dac7f1ade83199f83c6bf2078b444ef4c73d910791",
+      "size_bytes": 2499
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/rejected/rejected_6d794a4bd533.json",
+      "sha256": "dfd9941dce62fd69aedb124c20f18f30d71918966cccb66c019a39f18964c8e3",
+      "size_bytes": 1106
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/rejected/rejected_eda27babcc77.json",
+      "sha256": "1e2c3b19bfba0ea1d16fb3b72363748140aa60511849cfe10a2d29e99fa64643",
+      "size_bytes": 979
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/rejected/rejected_items.json",
+      "sha256": "e6ac943b4f2ab0b60c01327ab67e72e9f3f751f15ef319f31e17fa95ed99dde6",
+      "size_bytes": 2206
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/_synthetic_workspace/review_reports/synthetic_evaluation_review_report.md",
+      "sha256": "d7565c939c37d9124c8322e27f8d0f54955ade54d720e6b1b3cbecb8747facd4",
+      "size_bytes": 1817
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_02939ef594ff.json",
+      "sha256": "4761cc2e47abf0bc88529d728127b9c66bbf6f16ccc8fa1ccfaf67f8a0bc3e65",
+      "size_bytes": 1978
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_28d27998f52a.json",
+      "sha256": "901b2fc159ee7b848849a7729b7d65f5d05efc41be3cd05ecc5ea5108d474b42",
+      "size_bytes": 2080
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_59a80916cb3d.json",
+      "sha256": "92d9e0802218f231ef786d3b7209891cd9fa522c334d9cf4819ed4081c97e4d2",
+      "size_bytes": 2094
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_5e865820e946.json",
+      "sha256": "11d878b9b73a24c5cf78ce57c32e6917cccf0c82e5c0792be98752a7ab26bcc1",
+      "size_bytes": 2092
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_6ab3cd141d81.json",
+      "sha256": "4cfef9d3cae5db01cc745e61a68ba53e8b59af97b9909612810476a0694d49ea",
+      "size_bytes": 1984
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_7dab73d2d835.json",
+      "sha256": "ab7282756b5ff3a4ee8384e499259c6bebff0eb695097dcc5251f1ae61b1bb23",
+      "size_bytes": 1984
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_88354cbab598.json",
+      "sha256": "80013575957e5159142ae49ec1caad35631923e9ac231a71bb4abd8e6797e37d",
+      "size_bytes": 1990
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_92fa621ef9b1.json",
+      "sha256": "63b5a8cfedf34ee5e679c69934dc61ec0777e4051c5398ea7214a6fdb6a46cbb",
+      "size_bytes": 2022
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_978b61fd5bcc.json",
+      "sha256": "6bff5e5fa100999688a1e507461eaa40f6e1cb02d1cf37d1285b3f004609e9f3",
+      "size_bytes": 2026
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_a3d6937d1d6d.json",
+      "sha256": "742729caba74df7fb84605db9cac091425bcdd7c04e86f08721dfcca5b437025",
+      "size_bytes": 2016
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_ed44cc7295ef.json",
+      "sha256": "75abf5838e558de8710c12712d6ad84d89850bd5f3f206dc2c83f347361e07b0",
+      "size_bytes": 2086
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/change_plans/real_controller_run_change_plan_f0ea0035e6f1.json",
+      "sha256": "963851175ea00995eb0d7db29f83172e1a9dba2e2a6d22ca6c60e2d6617baa19",
+      "size_bytes": 2098
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/diagnostics/real_controller_run_summary.json",
+      "sha256": "c1906acf3aaf98d1469f2e1e05c82010bbbda2c2767f2ce04ccdff4df35bad45",
+      "size_bytes": 863
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/diagnostics/real_controller_run_summary.md",
+      "sha256": "0a2ed1fcc70bf762673e6f50336e3d45e156874af0bfeac9d9da8a98c183b891",
+      "size_bytes": 433
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/diagnostics/synthetic_evaluation_summary.json",
+      "sha256": "fa686b8c1437b84c3f2499a2a60f1b348363f9c076c700b2db92007befcf505c",
+      "size_bytes": 862
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/diagnostics/synthetic_evaluation_summary.md",
+      "sha256": "8c18dbc65bb8ae69fa5034a45a6272d9c735fe16085d23533e39ef72106ae5c7",
+      "size_bytes": 434
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_051a9bbf7602.json",
+      "sha256": "a2017fb8b5794f370eec0eee19a0a460eeea73f749054cf6ab97dbe831051860",
+      "size_bytes": 1165
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_364098ffbb55.json",
+      "sha256": "efef74c02bd111e6a3893280b3935d38739d2e74671c28eab32ad504f5e02db1",
+      "size_bytes": 1168
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_46e528937f78.json",
+      "sha256": "4f75c92081ebfec1390066a066dd8b2bf10be85aee8abddec91d85a9b70162b7",
+      "size_bytes": 1299
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_502f185477df.json",
+      "sha256": "10ddfb8393ed7b1e0aab9aade7c90793526222f872931d3503b311ee564283ba",
+      "size_bytes": 1237
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_508c4bf7401d.json",
+      "sha256": "8f573d352d325947df4e80695d5f9505dee279c617b2d852ffa763b646cc2d9e",
+      "size_bytes": 1234
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_69613c93b7cd.json",
+      "sha256": "0f830960ca5d81f3244f53a31eac1edaeb06fdd0baf6ac9c85bed9fa7222e6ba",
+      "size_bytes": 1253
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_84ca4ceebf18.json",
+      "sha256": "9289e1497e3a31fa6b683aaf08ed2927e45bc16cb227a4883b3e043400863818",
+      "size_bytes": 1250
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_901a72e374f7.json",
+      "sha256": "763a4b89574d0070eefb0053f2bb657a26d5a468b3921d0c02a567175e5c240b",
+      "size_bytes": 1293
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_b80d2f129615.json",
+      "sha256": "867b012b22615debbbe74b99c47225d224cb6b3e01ad098fdf6afd8f0ec79a4b",
+      "size_bytes": 1296
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_b94b6b4992a1.json",
+      "sha256": "1b63ccc929b8aad86e0598dfc1ce60f73e0d40735cf31b72bed787987d89ecff",
+      "size_bytes": 1189
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_ce185962f7e3.json",
+      "sha256": "34d1add9c9771147f24144c7ff9946cdfcce24439ec5056e521eecb41639b6ba",
+      "size_bytes": 1234
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_f897bed9c812.json",
+      "sha256": "6af91875a467402bfbf12c03e0e917e0404aa00ee6e96b82524a9fa075c165e5",
+      "size_bytes": 1236
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/pending/pending_items.json",
+      "sha256": "bfbfbacaf7f71b1b7922501d5e926e9f5c652579cf081590f127248e94bdd992",
+      "size_bytes": 15639
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/rejected/rejected_items.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "size_bytes": 4
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/review_reports/real_controller_run_review_report.md",
+      "sha256": "c85fb7a302dd898ccce8402bc27914d6e9b33c0a4fc3144919bccd96fe9e7477",
+      "size_bytes": 2774
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_graph/review_reports/synthetic_evaluation_review_report.md",
+      "sha256": "d7565c939c37d9124c8322e27f8d0f54955ade54d720e6b1b3cbecb8747facd4",
+      "size_bytes": 1817
+    }
+  ],
+  "legacy_answer_source_files": [
+    {
+      "path": "src/grounded_engineering_answer/__init__.py",
+      "sha256": "6caf22a9d0ecfcb48250c84729ea3901f27afbe5311f5c0cbc5cc07ed6a59201",
+      "size_bytes": 1126
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/__init__.cpython-314.pyc",
+      "sha256": "0bc3d4f8d9dc40f2bc467c9285ec638b729c4a202864ba07666ec307a760242a",
+      "size_bytes": 1041
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/answer_builder.cpython-314.pyc",
+      "sha256": "f7eec3ea711b0c64895d0d9cf94bce0a567616d3d399213e5c303a68445e12f0",
+      "size_bytes": 27506
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/answer_models.cpython-314.pyc",
+      "sha256": "45421b2b6aaac1e24cae320ef06441f8d3ab3e0bd8679ef2ad1fb68b6ce71eed",
+      "size_bytes": 8199
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/applicability_summary.cpython-314.pyc",
+      "sha256": "53ad847d3ef1922772ce16850321c6dbb9567d4d963b5b64faeb90411841adfe",
+      "size_bytes": 4533
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/bundle_selection.cpython-314.pyc",
+      "sha256": "1afde0c3bd0d1a65267ee1c223795d9a5e32bc62d5f6c21bec1f67c2911b2ce3",
+      "size_bytes": 7616
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/claim_grounding.cpython-314.pyc",
+      "sha256": "caae80d1c92ea2e7898b790a3dd517ed17e9c48905faab97e44923dee632627c",
+      "size_bytes": 11956
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/comparison.cpython-314.pyc",
+      "sha256": "e63830b66528d085887948b110315278a993bce75ad5ae01aca09f614fb2bac9",
+      "size_bytes": 2750
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/constants.cpython-314.pyc",
+      "sha256": "b959c35def47c1bb27c38aaa52ca3e12fee6e0a9edb2fd02af48133addaf16f7",
+      "size_bytes": 2654
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/diagnostics.cpython-314.pyc",
+      "sha256": "69f7b77cfd70dd3eaa830f088e720d7daf543e8fc1e0c08ac5a4217dc3534d37",
+      "size_bytes": 15023
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/implementation_plan.cpython-314.pyc",
+      "sha256": "e8d472948e9e2b8ed932b3df19c6b07f94a57133d77bfd5bfa7d04f0c623a98c",
+      "size_bytes": 5200
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/missing_information.cpython-314.pyc",
+      "sha256": "bc9294c5bb5915df67ecac8d02e95c4d672e59299af2c155ba3c898a2d22255c",
+      "size_bytes": 3912
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/request_models.cpython-314.pyc",
+      "sha256": "d1880fcb1bd5cab91668f7a154917df6db2848be4f757e71be3bd433e606c2ae",
+      "size_bytes": 5949
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/serialization.cpython-314.pyc",
+      "sha256": "6332290e2b83ed656dca196bfadc91f911f448f52cb28cf4b630b1222674dc6f",
+      "size_bytes": 1311
+    },
+    {
+      "path": "src/grounded_engineering_answer/__pycache__/validation.cpython-314.pyc",
+      "sha256": "069bff06bdfc3c75c9077d3169561b82913c2c7fd47b28211be850f5c1595e37",
+      "size_bytes": 3095
+    },
+    {
+      "path": "src/grounded_engineering_answer/answer_builder.py",
+      "sha256": "5c542a443306605ca35680d087295e0b497b0c67a81350f459abb55a20dbb313",
+      "size_bytes": 20926
+    },
+    {
+      "path": "src/grounded_engineering_answer/answer_models.py",
+      "sha256": "cbfe5724a4f8b82fea3ba49a1aad202ca339375d8526adb725bb8fb78e4e09ad",
+      "size_bytes": 5827
+    },
+    {
+      "path": "src/grounded_engineering_answer/applicability_summary.py",
+      "sha256": "be659c118244a4eabc7ea077ebeaf54c4085811d213d709102a4da7ca4996deb",
+      "size_bytes": 2819
+    },
+    {
+      "path": "src/grounded_engineering_answer/bundle_selection.py",
+      "sha256": "ac5cdcf29c047ae7c6d878cced6e9dade380304524793e5a1a941a1b50e50cac",
+      "size_bytes": 5355
+    },
+    {
+      "path": "src/grounded_engineering_answer/claim_grounding.py",
+      "sha256": "ae0900556ce75ddf8e9b2ab94bbeae8ad1a0c84634debba591c8ac9278ee7f71",
+      "size_bytes": 8964
+    },
+    {
+      "path": "src/grounded_engineering_answer/comparison.py",
+      "sha256": "f7ae9f96eb42a0785e011c07aec244fa11b0584596ca2d07dba0fb0c0096d3c5",
+      "size_bytes": 1769
+    },
+    {
+      "path": "src/grounded_engineering_answer/constants.py",
+      "sha256": "fdf1ddd6a3ca2e8bde772a09e0455e74b40e699f5183b33cad0f96d84f4fcbb1",
+      "size_bytes": 2083
+    },
+    {
+      "path": "src/grounded_engineering_answer/diagnostics.py",
+      "sha256": "0f58ca42bc25544b118a8ec58d8744db54b771660ebcf0c6bd13f63affb7002c",
+      "size_bytes": 9030
+    },
+    {
+      "path": "src/grounded_engineering_answer/implementation_plan.py",
+      "sha256": "9ad36bf28cb120c7fc68b24f29f1d46990259add0ab7d2986adb325e7b7418ab",
+      "size_bytes": 3262
+    },
+    {
+      "path": "src/grounded_engineering_answer/missing_information.py",
+      "sha256": "a4f12bdaa4ad36f76cb964553ce83a0834560caab209a18b493eba8b92c5ed18",
+      "size_bytes": 3375
+    },
+    {
+      "path": "src/grounded_engineering_answer/request_models.py",
+      "sha256": "6d997e779832ed99a653301f1eef71222069dac68b0dd7ad41aaf75750ef9c91",
+      "size_bytes": 3958
+    },
+    {
+      "path": "src/grounded_engineering_answer/serialization.py",
+      "sha256": "27d2f3576cad47205beeba7ee9ed65dada8eda3acddc5ccaab9e7205f9494250",
+      "size_bytes": 486
+    },
+    {
+      "path": "src/grounded_engineering_answer/validation.py",
+      "sha256": "b81a99eccbf5007daabdc8f4fb532fa2e1a038deaabd3e03231d452a9cb5f6fc",
+      "size_bytes": 1339
+    }
+  ],
+  "legacy_retrieval_source_files": [
+    {
+      "path": "src/engineering_graph_retrieval/__init__.py",
+      "sha256": "3aa59bef7df9727183e5e90e3bb441000871108c04e66d9384c9cae62d372d0d",
+      "size_bytes": 995
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/__init__.cpython-314.pyc",
+      "sha256": "c19ecc6adf57fe2641f7cbf22875be3786569671562cc22a1cd1b5b5f4e13e76",
+      "size_bytes": 966
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/applicability.cpython-314.pyc",
+      "sha256": "057e2faaab881b8745dadf7d8fc0c49778a16ba1f62c69badd1c0de6a9e72933",
+      "size_bytes": 8159
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/candidate_ranking.cpython-314.pyc",
+      "sha256": "febae74935942ee5b0d53481496f9504cacec7e29697a3cc27425158ccaefd4f",
+      "size_bytes": 12496
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/comparison.cpython-314.pyc",
+      "sha256": "42d4fab0597ddb7291de1317abb51d8c99fc313712346c30ab1390c8e6c1ccc9",
+      "size_bytes": 5106
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/constants.cpython-314.pyc",
+      "sha256": "fe446fc0c13580abd48aff3b9c0efcd2a159ea55e3c6b6320f6a006284bd52d4",
+      "size_bytes": 2749
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/diagnostics.cpython-314.pyc",
+      "sha256": "9a069402d45a24a4b3db2102515a5ea987db84af1eb567b14c1f1f3555b9c993",
+      "size_bytes": 10225
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/indexing.cpython-314.pyc",
+      "sha256": "50dbfcff02a38964996a37e432be26714908e0d60134fb5f9dae04a3c50c7e7a",
+      "size_bytes": 20518
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/lexical_retrieval.cpython-314.pyc",
+      "sha256": "016d30120441fa1a2b73f954353521c265b2c73e5544f1074b00c0d11a8c93af",
+      "size_bytes": 3525
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/query_models.cpython-314.pyc",
+      "sha256": "7078f514a54b5c5aab170bb1ce3fbfd9cb2b4ea028326eddbf5e2f816f5a0d5c",
+      "size_bytes": 6989
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/query_understanding.cpython-314.pyc",
+      "sha256": "6dca6b099967f7553ea0e255868a20c48dfd81c38fea25f2f8a9df6ec9671511",
+      "size_bytes": 7836
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/result_models.cpython-314.pyc",
+      "sha256": "785ecc4a27a7d486f4e7a2c08f06b65b6c6f14c8e47a556f47a1d405d5d20871",
+      "size_bytes": 8948
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/retrieval.cpython-314.pyc",
+      "sha256": "2804f754d5677b9df46018e9ac1be51ad5c7196c19845ecb2be09053c23ce675",
+      "size_bytes": 13434
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/serialization.cpython-314.pyc",
+      "sha256": "2f0a9ef4c979a2a590eb50200583c010f7c6b05e26c902ff4d0b9235a45f997b",
+      "size_bytes": 2589
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/subgraph_expansion.cpython-314.pyc",
+      "sha256": "add59c051308612036c1c0d5610d60d5ff7e6ab528ac49624c6c2871a91b8828",
+      "size_bytes": 3985
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/support_bundle.cpython-314.pyc",
+      "sha256": "1afb1ccfaccdbe75f77908cae37bf02862ccdef7923a3deb6e83d23dc37717ac",
+      "size_bytes": 5440
+    },
+    {
+      "path": "src/engineering_graph_retrieval/__pycache__/traceability.cpython-314.pyc",
+      "sha256": "e7478535882855cf6af624353ff40bc7e1983548687e5428198616dbf4f57d64",
+      "size_bytes": 1359
+    },
+    {
+      "path": "src/engineering_graph_retrieval/applicability.py",
+      "sha256": "e5de132379c608ed86f73febe27bc8e00c9c436b9b14e8c15dd7c5e05637d96a",
+      "size_bytes": 6681
+    },
+    {
+      "path": "src/engineering_graph_retrieval/candidate_ranking.py",
+      "sha256": "0f3d460d047b37eebfe244a08403e63e1ce85a70c7bc898febd82381eee1f1e4",
+      "size_bytes": 8146
+    },
+    {
+      "path": "src/engineering_graph_retrieval/comparison.py",
+      "sha256": "4dd584d8804f65bb49ab971b9775483afcf08c9fbec937f1e6b31759c9ec610e",
+      "size_bytes": 3330
+    },
+    {
+      "path": "src/engineering_graph_retrieval/constants.py",
+      "sha256": "892c68cee5a1e46dace522317ce46afa7b8a66c24c70aab4b10238f4506e5995",
+      "size_bytes": 2368
+    },
+    {
+      "path": "src/engineering_graph_retrieval/diagnostics.py",
+      "sha256": "572d2014f4bd9c8f13a055933a3748c622fde36c60d8df65e1adee18e9a1421b",
+      "size_bytes": 7464
+    },
+    {
+      "path": "src/engineering_graph_retrieval/indexing.py",
+      "sha256": "393f3e151390fb912184ed1daa722b86f8e59abb780474a9d708a0c3ddaedd29",
+      "size_bytes": 16426
+    },
+    {
+      "path": "src/engineering_graph_retrieval/lexical_retrieval.py",
+      "sha256": "23298368be8642746f5fbda7071c6792cd824a1382fb1370e530b4a96f300e7a",
+      "size_bytes": 1964
+    },
+    {
+      "path": "src/engineering_graph_retrieval/query_models.py",
+      "sha256": "9f3bfad0499d40d566d1920afed08b12b99cf004a0843c1fdc8741c85d40ca7b",
+      "size_bytes": 4422
+    },
+    {
+      "path": "src/engineering_graph_retrieval/query_understanding.py",
+      "sha256": "9cfd0c791d924f5c8d73bde0473d1e66a12b99b1067fff8e4598cd09d93ab8b0",
+      "size_bytes": 6951
+    },
+    {
+      "path": "src/engineering_graph_retrieval/result_models.py",
+      "sha256": "e27626fbf338193969c61ea291712916107d823886ece3b02a6a34880689617b",
+      "size_bytes": 5878
+    },
+    {
+      "path": "src/engineering_graph_retrieval/retrieval.py",
+      "sha256": "fcc353232a6a6e2784f2f5ade65d6e4728aab74e7f535ef7f6cd6c13f4a76b13",
+      "size_bytes": 10544
+    },
+    {
+      "path": "src/engineering_graph_retrieval/serialization.py",
+      "sha256": "afdaa617b2ff247f0ffffa0ddae93d5638148d325699c97c17b078dc854bf583",
+      "size_bytes": 1115
+    },
+    {
+      "path": "src/engineering_graph_retrieval/subgraph_expansion.py",
+      "sha256": "352c27b3ea66d65fd586a4dae51da48ef0670ad7eda1ce16c834b9b7591dcaf9",
+      "size_bytes": 2483
+    },
+    {
+      "path": "src/engineering_graph_retrieval/support_bundle.py",
+      "sha256": "959ed6881d212f3ef1bab101ae17997cd0182f7fa722ba2b3bed6ef7cc939e98",
+      "size_bytes": 4118
+    },
+    {
+      "path": "src/engineering_graph_retrieval/traceability.py",
+      "sha256": "76cd79d0c1389991664f1852b9ca96744f8da7699976fbdb244b191cbe0a7a59",
+      "size_bytes": 595
+    }
+  ],
+  "phase3b1_outputs": [
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_4b82bfffcb73.json",
+      "sha256": "9cdaec98e3f73de2fbee51b7d00d2d3edc52732f3006ad58b71ce7c85947cce9",
+      "size_bytes": 2071
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_55b6cc37ad7f.json",
+      "sha256": "6f3184223d5c8677ccf1456941da54790557f0a34498f8f0a8d0167ee11822ee",
+      "size_bytes": 1957
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_957f66c64663.json",
+      "sha256": "fb38043d354ebce25503b5b75e0cfc3ebfe84cd46dbff2977ab8fc6671b40d25",
+      "size_bytes": 2003
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_bfc99c6cb916.json",
+      "sha256": "0f29761a6d45b21d7d7d51f9e078190d0dea36ad87901f07d886967bf3af26b4",
+      "size_bytes": 1972
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_c3a1ca0fae4d.json",
+      "sha256": "bebd3e24e6b3c300e75121eea885643f671068ca55acaa87e1afa5568554679e",
+      "size_bytes": 96229
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_d7956c61289d.json",
+      "sha256": "089dd76c68386094d2877ed6197edc698847d1acbe5872ba0314f0bf230be6ab",
+      "size_bytes": 2070
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_e297f839841a.json",
+      "sha256": "3e4c332dadfdf1af0409dc40a2e03ac15097e6eec724e9187f2d7a1ae7aa0aab",
+      "size_bytes": 88245
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_e5137b2c31a6.json",
+      "sha256": "97fef53e34a32ba1f85f8d63d285cdf6411bbaf655e2e0b8d420dbece9dd3fef",
+      "size_bytes": 96381
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_ea45a6a4b71a.json",
+      "sha256": "7f336b08995f5436de6574c504d443e4265037d9c8f8b543a5ac69a5fd35d0c9",
+      "size_bytes": 83287
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/change_plans/phase3b1_synthetic_graph_change_plan_f6f43abd1eeb.json",
+      "sha256": "4704862cc6f51502d5fc71c70d2d7c4790623842a0c6a31a120dd75df5884630",
+      "size_bytes": 2088
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/current/graph.graphml",
+      "sha256": "79dcdfac585c41b502e1cc66bb6a89762330ce8ae0e596a862ec8a2e481c17fa",
+      "size_bytes": 132501
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/current/graph_edges.csv",
+      "sha256": "2869b6c71fbb3de32051bcd4455d9e66568e2bcf78ae6a121839422a05053783",
+      "size_bytes": 51698
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/current/graph_nodes.csv",
+      "sha256": "4a8f794b985dc0600ec3cf0e4cff5b13f2215dab9a863c3e3a615bc8c398ab6b",
+      "size_bytes": 69501
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/current/manifest.json",
+      "sha256": "72153655a1e225cceaaa317aed150c04c4694e9f5964b834a07c92a90ecd1131",
+      "size_bytes": 692
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/current/snapshot.json",
+      "sha256": "4a079991d8d948acbe3002ac29c592716b71c394b518185f897c90506490942d",
+      "size_bytes": 272175
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/diagnostics/phase3b1_synthetic_graph_summary.json",
+      "sha256": "95a0c98548fd66daa1cc1647953c8a26a5b0b83a26bd2580461d8d28e04ed9a1",
+      "size_bytes": 898
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/diagnostics/phase3b1_synthetic_graph_summary.md",
+      "sha256": "2aeaa5963f93f60773a2757c73e711b17c12b627295048a71266288b93285cd5",
+      "size_bytes": 454
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/pending/pending_3b64941c2c36.json",
+      "sha256": "0b6f5e76d6974aafcb67e70de51772d2d59518531b0a4b227b4d0fa2d39e505e",
+      "size_bytes": 1295
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/pending/pending_8eb576802c3d.json",
+      "sha256": "38287ea032a167b16284e948b8869585bf4e22e33c58473deaaec57e935dc261",
+      "size_bytes": 1069
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/pending/pending_items.json",
+      "sha256": "bab95ac9b706251b980f9bb369b2de6c1a8347d02492eac9b91f70531a994892",
+      "size_bytes": 2499
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/rejected/rejected_6d794a4bd533.json",
+      "sha256": "7e816b159aed2901107599dbe2a04c663cde0696469bdb11f1a8e23a98513ec2",
+      "size_bytes": 1106
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/rejected/rejected_eda27babcc77.json",
+      "sha256": "9ea4620750138b45542f29c141cb53473760acb4af5706120d3ef9f4af637b03",
+      "size_bytes": 979
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/rejected/rejected_items.json",
+      "sha256": "da6a0028e2f73987d5caece0a2abe10cff3010a9f32d1ae1a1cc8126cdf4abc7",
+      "size_bytes": 2206
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/review_reports/phase3b1_synthetic_graph_review_report.md",
+      "sha256": "ba217a603c9ca0a31ecc05313fda3a465f9abfc60e02c8c4452a5cfd9e6fd302",
+      "size_bytes": 1821
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/snapshots/engineering_graph_v0001/graph.graphml",
+      "sha256": "79dcdfac585c41b502e1cc66bb6a89762330ce8ae0e596a862ec8a2e481c17fa",
+      "size_bytes": 132501
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/snapshots/engineering_graph_v0001/graph_edges.csv",
+      "sha256": "2869b6c71fbb3de32051bcd4455d9e66568e2bcf78ae6a121839422a05053783",
+      "size_bytes": 51698
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/snapshots/engineering_graph_v0001/graph_nodes.csv",
+      "sha256": "4a8f794b985dc0600ec3cf0e4cff5b13f2215dab9a863c3e3a615bc8c398ab6b",
+      "size_bytes": 69501
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/snapshots/engineering_graph_v0001/manifest.json",
+      "sha256": "72153655a1e225cceaaa317aed150c04c4694e9f5964b834a07c92a90ecd1131",
+      "size_bytes": 692
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/_synthetic_graph_workspace/snapshots/engineering_graph_v0001/snapshot.json",
+      "sha256": "4a079991d8d948acbe3002ac29c592716b71c394b518185f897c90506490942d",
+      "size_bytes": 272175
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_compare_models.json",
+      "sha256": "6c9226b5c8425db511fd71c3c6e555210bb78e994db68f84ddef634bf984bf12",
+      "size_bytes": 1296
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_heat_source_model.json",
+      "sha256": "11805cbf256a8985b238197ea9e34eb2883a9573221eb3746eaee6a5b8218a7b",
+      "size_bytes": 1292
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_implementation.json",
+      "sha256": "cd1706e718de3e9745dc8ab3f22188bec2e32df2bc07f23dd07b7a942bcc7561",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_incompatible_material.json",
+      "sha256": "7a6fdd0a6a470a901afb7c0e178cb3494f3a0c35a4cb33f6555793a45be7ab1b",
+      "size_bytes": 1313
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_insufficient_evidence.json",
+      "sha256": "1e7f4df44bc1fc3ae4e046e7f397b0819e9afe261955a3fd393c19f363ac33c6",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_invalidity.json",
+      "sha256": "e38ef0050a5470a5a6530fe239cd5c3d11d05bc0b602f9c07740d47d4b533f36",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_material_applicability.json",
+      "sha256": "521dba83081427009dfcc03e1b339bcf792fcdc58ab56faead2763102fe350f3",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_missing_inputs.json",
+      "sha256": "7fae333089df52d6ecd216dac6011ebe93d0311acb7cba60f7545843b2b4c5a7",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_out_of_domain.json",
+      "sha256": "ea7854edc9d448d833d21f41fd6507474693382b83f052a4bdb7b378963655c0",
+      "size_bytes": 1300
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_pressure_equation.json",
+      "sha256": "12e636b821659e355718e7d5b6e419387a9864c1564a0cb0226512126510a468",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_required_inputs.json",
+      "sha256": "1cb55426feb82ca434f93c7de7e3466ecb84be2917daf6a8153ca2cb14e46090",
+      "size_bytes": 1311
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/real_mode_temperature_applicability.json",
+      "sha256": "bf6f40e857e45ff4884945a3a9827229e9cc18f162a967b406c70e829746ffca",
+      "size_bytes": 1310
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_compare_models.json",
+      "sha256": "20c156cd17c5f08eafcd9f0e61bd9dd41c1b1f69028ca2e19fe80abdebd1929c",
+      "size_bytes": 1323
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_heat_source_model.json",
+      "sha256": "20121b38d2cbb811ff7d6f0b5df321b0728d4b792e42da95bcc0a559725cdd26",
+      "size_bytes": 1319
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_implementation.json",
+      "sha256": "1875e7a1beb5da765d76d3422cfc580acd52e03fc10f663ba622039244f418a1",
+      "size_bytes": 1335
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_incompatible_material.json",
+      "sha256": "f268e07effb2a29073dabea0626a78f3befa12e1a4fe97237ef906040c4a6142",
+      "size_bytes": 1319
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_insufficient_evidence.json",
+      "sha256": "8a82ac3cc0af03a446cbd57e6d6e27504305000c970ecac65d8dbe9e3c02e040",
+      "size_bytes": 1335
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_invalidity.json",
+      "sha256": "656ba5b8a186892582c20155f08974ae9f426dc22df19a1c934a0180159eb549",
+      "size_bytes": 1335
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_material_applicability.json",
+      "sha256": "441c1742229430691423a7ff523712c066ae9ee7b6e7ae6aa83425f5b871adf0",
+      "size_bytes": 1335
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_missing_inputs.json",
+      "sha256": "0236ce95964dba78749fdd92ac1bcaaa49c45d4739ac415ec9a6ebb794f64428",
+      "size_bytes": 1335
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_out_of_domain.json",
+      "sha256": "2f48a5bad3e8843933699d01bb6d5e30252fc51a2ced2dd4ebea9c84de4886d5",
+      "size_bytes": 1325
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_pressure_equation.json",
+      "sha256": "5059f1f74a98d18c6a69eab24f292fc4576f9b8640945cc8b2d38b62dc37b927",
+      "size_bytes": 1337
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_required_inputs.json",
+      "sha256": "d02e068faede05e8bb8450512225f9a131f30e750d8b8fefdfebda1ad8abd509",
+      "size_bytes": 1338
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/comparisons/synthetic_mode_temperature_applicability.json",
+      "sha256": "2cf0c210dd07d423bdc93a8ac7d46dc9e400ff5c5382ddf997dbcd1fbb1247cd",
+      "size_bytes": 1335
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/diagnostics/real_mode_summary.json",
+      "sha256": "a93fd56ea6bdca9bc35ec37c3cea28830f0efcbddd7eac1c069991a7dacf718e",
+      "size_bytes": 877
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/diagnostics/real_mode_summary.md",
+      "sha256": "0b1cc8067064f38472a18c62ea12e387001ff7d6cf27ee99cee3ec495008a27a",
+      "size_bytes": 681
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/diagnostics/synthetic_mode_summary.json",
+      "sha256": "0e6fdc09801318e99223e93590fa03f336fcca2e9d04423a69d6e30fd0890652",
+      "size_bytes": 993
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/diagnostics/synthetic_mode_summary.md",
+      "sha256": "1cf26f334b3fa4dbeb75926af20a67559fed1659fa4303e1240637e113bbdb0b",
+      "size_bytes": 732
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_compare_models.json",
+      "sha256": "6f0c75b731f106cdbe8ec266cc2cef85b3340004c4bc35668ac7a6f4a9807078",
+      "size_bytes": 104
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_heat_source_model.json",
+      "sha256": "ed941780e02a40b510c23634a9b3d95be39b8ae4fc0da6be460478230eab32d1",
+      "size_bytes": 145
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_implementation.json",
+      "sha256": "42e543e0ffda285568d14bc509933a2aa50b3ea63b8483d2a70128980026cd0f",
+      "size_bytes": 118
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_incompatible_material.json",
+      "sha256": "41921984ab8a4796bce2e11765148b5edf5d13319ca6f5321c7ed2a21f6c6498",
+      "size_bytes": 104
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_insufficient_evidence.json",
+      "sha256": "df7a08266c456a4273ec91f5498eca2f8e78239c1b0a41d5ee86ca379e031053",
+      "size_bytes": 120
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_invalidity.json",
+      "sha256": "f98059d2a45e4e24d9cccc9b33362dcaa7b42ad008fc6a67259338b8ff958c2d",
+      "size_bytes": 103
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_material_applicability.json",
+      "sha256": "bf9c04b2890b9348d84d3fb3da6e5e0565891dbd3d8af8436313d26472ff0402",
+      "size_bytes": 119
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_missing_inputs.json",
+      "sha256": "16911de32016859830edacc86fb9d1979640858fe4685410624d52959b63f233",
+      "size_bytes": 104
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_out_of_domain.json",
+      "sha256": "b108d7577fd2989ded86255e3d6d424d7b2ee6e6aa6c36e5ccc964f3e13ae08c",
+      "size_bytes": 111
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_pressure_equation.json",
+      "sha256": "3100245ff5009fd015cc640741bda5165049bd14584bb1748a265824fd306dc7",
+      "size_bytes": 110
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_required_inputs.json",
+      "sha256": "f437b664e3c9ec6fdc9d4930f18d6819fa2ffc23f0d1e31c7978cee2b95468e8",
+      "size_bytes": 125
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/real_mode_temperature_applicability.json",
+      "sha256": "2443fa5ba5049770217076df0df95f2e5c64a792a141ecbc585fb6d3318c5406",
+      "size_bytes": 128
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_compare_models.json",
+      "sha256": "6f0c75b731f106cdbe8ec266cc2cef85b3340004c4bc35668ac7a6f4a9807078",
+      "size_bytes": 104
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_heat_source_model.json",
+      "sha256": "ed941780e02a40b510c23634a9b3d95be39b8ae4fc0da6be460478230eab32d1",
+      "size_bytes": 145
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_implementation.json",
+      "sha256": "42e543e0ffda285568d14bc509933a2aa50b3ea63b8483d2a70128980026cd0f",
+      "size_bytes": 118
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_incompatible_material.json",
+      "sha256": "41921984ab8a4796bce2e11765148b5edf5d13319ca6f5321c7ed2a21f6c6498",
+      "size_bytes": 104
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_insufficient_evidence.json",
+      "sha256": "df7a08266c456a4273ec91f5498eca2f8e78239c1b0a41d5ee86ca379e031053",
+      "size_bytes": 120
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_invalidity.json",
+      "sha256": "f98059d2a45e4e24d9cccc9b33362dcaa7b42ad008fc6a67259338b8ff958c2d",
+      "size_bytes": 103
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_material_applicability.json",
+      "sha256": "bf9c04b2890b9348d84d3fb3da6e5e0565891dbd3d8af8436313d26472ff0402",
+      "size_bytes": 119
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_missing_inputs.json",
+      "sha256": "16911de32016859830edacc86fb9d1979640858fe4685410624d52959b63f233",
+      "size_bytes": 104
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_out_of_domain.json",
+      "sha256": "b108d7577fd2989ded86255e3d6d424d7b2ee6e6aa6c36e5ccc964f3e13ae08c",
+      "size_bytes": 111
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_pressure_equation.json",
+      "sha256": "3100245ff5009fd015cc640741bda5165049bd14584bb1748a265824fd306dc7",
+      "size_bytes": 110
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_required_inputs.json",
+      "sha256": "f437b664e3c9ec6fdc9d4930f18d6819fa2ffc23f0d1e31c7978cee2b95468e8",
+      "size_bytes": 125
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/queries/synthetic_mode_temperature_applicability.json",
+      "sha256": "2443fa5ba5049770217076df0df95f2e5c64a792a141ecbc585fb6d3318c5406",
+      "size_bytes": 128
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_compare_models.json",
+      "sha256": "9cd0f780a63de81572378c827cae9bb7557cbb943b719bed98a7eb07eb5f97b6",
+      "size_bytes": 2008
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_heat_source_model.json",
+      "sha256": "786e8ba94be9a6442de50d85d67fd8cbe599eb41a10cf47af4c489cefe0f4f91",
+      "size_bytes": 2643
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_implementation.json",
+      "sha256": "d5dd4636d598cbf5c255c36fe6668e2b9e8972095c09e14a5e29647ebd0d8c26",
+      "size_bytes": 2046
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_incompatible_material.json",
+      "sha256": "3f3e9cb9b14562f23b780288bbd834e85a717b2d622759bd4b744250ccb28465",
+      "size_bytes": 2028
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_insufficient_evidence.json",
+      "sha256": "f3f09b414dad6c75667d0c27b0cd3549ec5f6ceda556bce8783a00f2cbc8da24",
+      "size_bytes": 2617
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_invalidity.json",
+      "sha256": "ac5a6614b40036cb9f9aa519afd43904f5aef4307cb4076ddaf56497810a6a99",
+      "size_bytes": 2026
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_material_applicability.json",
+      "sha256": "133cb46c0dd6d9511d33bf6878690870d8a3abb4d7b35c9591b1ab0863f1a43a",
+      "size_bytes": 2327
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_missing_inputs.json",
+      "sha256": "d9178dc0b9dfa4429cd13ab5fa9f0e1515cbbbf33946af8f95084424f875d5c8",
+      "size_bytes": 2326
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_out_of_domain.json",
+      "sha256": "78e4138747a31fe9e9df5a3be76c1e9d4db1b8e96b86381c7dc0a2345f405181",
+      "size_bytes": 1613
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_pressure_equation.json",
+      "sha256": "cfe33077a47d2c2545229eba19ece47a0d17d6a0bf5a67df076f357d81393d11",
+      "size_bytes": 2611
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_required_inputs.json",
+      "sha256": "6cc4907ca6b481bcaba91fed7fd3ec8eeab4d0e2fb86c0a5b3e694cb5b2dba92",
+      "size_bytes": 2036
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/real_mode_temperature_applicability.json",
+      "sha256": "fd9a76bc17f20e97bafa42a508d39679a6604ce79c893c0be90e63641acb0c14",
+      "size_bytes": 2908
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_compare_models.json",
+      "sha256": "be4abb8646f6641f50dd7a67629f8a4c18724028ace8a91981acd5900967c71f",
+      "size_bytes": 349769
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_heat_source_model.json",
+      "sha256": "6fdf1120285c4c2170ad9968fe0e8c17e50b94b60d754553f475233aab01b219",
+      "size_bytes": 168951
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_implementation.json",
+      "sha256": "fd7232db5ff533ce5b336c90930abd9a777b40d8a2b4ebb0e5ba14e5bc93e3bf",
+      "size_bytes": 349824
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_incompatible_material.json",
+      "sha256": "8446b0bcc07e68101cc539ac47c9410729a3fbafaba431d50054b92ce8f8b9ae",
+      "size_bytes": 2033
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_insufficient_evidence.json",
+      "sha256": "77a48ee457ac2eb11623c5c05ba0313e3f4c2d3909fcaa2128aa5d9f94b8ffb0",
+      "size_bytes": 350979
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_invalidity.json",
+      "sha256": "be73be763b778ab80630bb15b9647295e8a6caaf64e478ac29203afec4433753",
+      "size_bytes": 349804
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_material_applicability.json",
+      "sha256": "7b687406ce05ff53f1b915a9853e21e9ae0d0bf73d1abf8d9dfb4ddfefe45f46",
+      "size_bytes": 349961
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_missing_inputs.json",
+      "sha256": "f9f7d266078756735f856598be3680e636dbe02bcbaccbff29abe5601f66b813",
+      "size_bytes": 350225
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_out_of_domain.json",
+      "sha256": "2d508b3cd4ab260a408a5b095830feea9e597ad4ce0d48fbaaa78e517e4960ff",
+      "size_bytes": 349187
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_pressure_equation.json",
+      "sha256": "0572fa33c37ca612c15b31e97ff1c2234090a6157faeadd1a7d3d890b5d908ee",
+      "size_bytes": 351214
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_required_inputs.json",
+      "sha256": "3f469299838e9277c15755822dd93cd5870530449fd288b8a693eff22607776f",
+      "size_bytes": 349782
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/results/synthetic_mode_temperature_applicability.json",
+      "sha256": "6c0995cbd332461f549596a1ff917e9b5b20076c8234db4098e5b90415c16894",
+      "size_bytes": 351622
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/review_reports/real_mode_review_report.md",
+      "sha256": "9ea1fec132427d855d6db7bd29874ecce386a9e4ccf195132231e8241ae3cd97",
+      "size_bytes": 7024
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/review_reports/synthetic_mode_review_report.md",
+      "sha256": "5fff5585e3a1b48f7427461963adedf8db5ca4673eca964f1efa9f219b40e0f8",
+      "size_bytes": 16767
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/streamlit_sessions/queries/engr_query_90a6b1051b83_how_is_recoil_pressure_modeled.json",
+      "sha256": "99e20fc221c4881806a34d136b1b19841adcc3599c4c49cc1406a5d8df58426d",
+      "size_bytes": 650
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/streamlit_sessions/results/engr_result_2b9c740aa2f3_how_is_recoil_pressure_modeled.json",
+      "sha256": "d6f86482a7df6ea27aae242ad8bc4a6d80a88bee011ca6b562419515f01d49b1",
+      "size_bytes": 2090
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_compare_models_engr_bundle_a924e599441b.json",
+      "sha256": "e802412f36519bc03aeb50cc4a9d474cd8933df4fb515d620384328d2e1b8d52",
+      "size_bytes": 148990
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_compare_models_engr_bundle_d9b47bf20ec4.json",
+      "sha256": "52d64a58b0cb4dafd2f79e80642b4d72da67546a42babfa20710c0d73f7c2f27",
+      "size_bytes": 163540
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_heat_source_model_engr_bundle_1a1bdc617c19.json",
+      "sha256": "ee463b311debd4a9c5ea2f0b948a7ec51f9eac35c2b90b8106cd0cad7baa2ef0",
+      "size_bytes": 149014
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_implementation_engr_bundle_5c63846b6c3d.json",
+      "sha256": "00235ab9dfc3f7ef7514a2f6a59849550681370ed0c677974eec059a403c1500",
+      "size_bytes": 163544
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_implementation_engr_bundle_f28fea2ee8aa.json",
+      "sha256": "7d1fd8c2123cb5f4933cef7cf4c2172afb741e7e0380e64432014fe715bb5a9f",
+      "size_bytes": 148994
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_insufficient_evidence_engr_bundle_da6669d4948b.json",
+      "sha256": "0c21ee7f3f8edf69e6c7c76bc490d0dee31720acff9e1c240ac4db0bae59eded",
+      "size_bytes": 149174
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_insufficient_evidence_engr_bundle_e426a796aeb6.json",
+      "sha256": "2bc5fe8f49dd1fb233d8c6431fe1bf7b3fba77610074f8a7d842522af16517b3",
+      "size_bytes": 163724
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_invalidity_engr_bundle_d163ddeee5f9.json",
+      "sha256": "8b7840a95c6aac79e5879b7f8b91c78d789dc581580ec201331aefa9601360a1",
+      "size_bytes": 148994
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_invalidity_engr_bundle_ea9f009b3dce.json",
+      "sha256": "47c0bcdba0c7a3077b455f63b4c3d1c329283ccd3210c6adedc7511cb8e2cef6",
+      "size_bytes": 163544
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_material_applicability_engr_bundle_d6b49635d367.json",
+      "sha256": "9e09737884ba4eba8f7fe7218981c5bd125d02b4e3608aa9b45ff8c28c0cf11a",
+      "size_bytes": 163522
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_material_applicability_engr_bundle_dc0d01017c84.json",
+      "sha256": "d4e09dfa8893e09e410106e456abcf3dd68d4f5905dbf889eed2513d41002998",
+      "size_bytes": 148972
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_missing_inputs_engr_bundle_06ca3a0762c9.json",
+      "sha256": "b2020dc0c75a82ca81c83135dc0d46366ca16a782e0824599b18e6ec5cc2907f",
+      "size_bytes": 163571
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_missing_inputs_engr_bundle_27f5cbbe29b9.json",
+      "sha256": "cd95b762cea40cbda73b65e19c0e37c1a5db9aa154ad87029b53e594bbc3c299",
+      "size_bytes": 149021
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_out_of_domain_engr_bundle_1ee2435b9741.json",
+      "sha256": "0d71a06e2f5e6f9c802d86b3444a312136b3a95dabc12ce44097fe1f1d80498a",
+      "size_bytes": 163499
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_out_of_domain_engr_bundle_c1448f6aa492.json",
+      "sha256": "c19c1bed6fcbf19e65eec32dc3ec4d555d663d9453b458b85bfddcc2b941580b",
+      "size_bytes": 148949
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_pressure_equation_engr_bundle_35e2013a04bd.json",
+      "sha256": "bfaf4d09de4b1a7ccee1dbc73203558a76317b2d168ccde61491e3cd501ec93c",
+      "size_bytes": 149270
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_pressure_equation_engr_bundle_bdf4b47d677e.json",
+      "sha256": "19aea0526e9d27e04c02f1c8d1056ff04a6cc99fd540a8cc1ecdb723ca414e93",
+      "size_bytes": 163820
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_required_inputs_engr_bundle_63434ea43581.json",
+      "sha256": "29a54b38f4cdbac368b78d9dc310543d925a1f1cc865ce2d23245ae7b6530fa8",
+      "size_bytes": 163536
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_required_inputs_engr_bundle_9f374a3d6778.json",
+      "sha256": "f4cc56d01bae7221a7dc91aa3e43ff4dc231b51b860c418306cde1425ca47f88",
+      "size_bytes": 148986
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_temperature_applicability_engr_bundle_258374a3451f.json",
+      "sha256": "66d94541c896198c9c64bdb4459c5165fc8e320b54d078c3c8ff49d0b9135f59",
+      "size_bytes": 163845
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_graph_retrieval/support_bundles/synthetic_mode_temperature_applicability_engr_bundle_d8aff0ac20eb.json",
+      "sha256": "82185944fd2c21a24d028b4f0cb6d773423da15ee38c62587014d26b1136bb53",
+      "size_bytes": 149294
+    }
+  ],
+  "phase3b2_outputs": [
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_compare_models_answer.json",
+      "sha256": "92e3c4ede5f9ff6e019e0695f79f67f7b21e4bfafee717018036337a3215bc29",
+      "size_bytes": 1829
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_heat_source_model_answer.json",
+      "sha256": "d63007a8944668fe227cd6bfc09c0350699eff18dc0f5b70be35d7dbb578aea9",
+      "size_bytes": 1920
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_implementation_answer.json",
+      "sha256": "d1d8d58f321951292bc26619417b7545a829eb2878130ddf441520cd467c321d",
+      "size_bytes": 1843
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_incompatible_material_answer.json",
+      "sha256": "516bf41fe9d095210cefbfe2662a2548d81ca6b8c40fcb51af9c7693c54a2d2d",
+      "size_bytes": 1822
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_insufficient_evidence_answer.json",
+      "sha256": "6a99e22175c2d3f24eb7a28d7fe27672fdfe5b8e913b20099fd1a33f405ee23a",
+      "size_bytes": 1838
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_invalidity_answer.json",
+      "sha256": "1923a9bbabb31d9afcfb651917f5e4db783e2a92d2c62f2fe65d89c4a09a6676",
+      "size_bytes": 1832
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_material_applicability_answer.json",
+      "sha256": "7257ad8026ae4bbccaf8a7338ff2332c417a0663e97010e4b9e145324ad56642",
+      "size_bytes": 1836
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_missing_inputs_answer.json",
+      "sha256": "aa54cd437a8b7a10736d987dd305af3b2216fec16619450865ff3a13b1923fc7",
+      "size_bytes": 1857
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_out_of_domain_answer.json",
+      "sha256": "83ff01b7be10b8db5212ede1e08cef1c08f1d2cf8286153f8f6aa0d2e1d10ef9",
+      "size_bytes": 1837
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_pressure_equation_answer.json",
+      "sha256": "a20fbf022ed6f5dae8e99c9f3be1eca74d4990370c95a0802d3b16ad8f2c3721",
+      "size_bytes": 1832
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_required_inputs_answer.json",
+      "sha256": "66e43cb62a3e7e68201df7cf618a852b9727d461932c949d325026570d2722f1",
+      "size_bytes": 1865
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/answers/real_mode_temperature_applicability_answer.json",
+      "sha256": "74a21a272e374ed452d316e9e098146ad891ea2fc0ba3d1d4b1e2817c37242b1",
+      "size_bytes": 1842
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_compare_models_comparison.json",
+      "sha256": "e092ba36b8f24ffba1b840058457e1e74d23ea900b62c9fd3c66f5a781e94dff",
+      "size_bytes": 10163
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_heat_source_model_comparison.json",
+      "sha256": "40ee1850171943bbbba529f7eb03135021885c99437117ea35bc691d00d49768",
+      "size_bytes": 10194
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_implementation_comparison.json",
+      "sha256": "b71316d6302deb5a531b32a5e091c44f3f732ccfd76c639016761683cefa3232",
+      "size_bytes": 5283
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_incompatible_material_comparison.json",
+      "sha256": "82b66922df62ecb053a340ee7a84ec06885459f7f69a21a9c409cc6cb5608f15",
+      "size_bytes": 22317
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_insufficient_evidence_comparison.json",
+      "sha256": "d14d5782dfada24de1bd5c22ea74835989be00b511b7cb82c6ef38be4abc3a1b",
+      "size_bytes": 5278
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_invalidity_comparison.json",
+      "sha256": "653cba8666c202086d04e94e0c7b05f86ab75e8d9d513340cf8c956a3e005b43",
+      "size_bytes": 5272
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_material_applicability_comparison.json",
+      "sha256": "7cfc9a6f4cf7b4683a1a40db1eee26c6b4b63c68a4187aa8b23d7bfbffbda164",
+      "size_bytes": 5276
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_missing_inputs_comparison.json",
+      "sha256": "92be2e8fe95a4af46b60c196c08af514fc3e1b6e5e66fa59ab523b2471b52fd2",
+      "size_bytes": 5269
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_out_of_domain_comparison.json",
+      "sha256": "2abe972a891b3fef89df3e8af8a90bd1b97cac50b1803413555e0dc3f732acc3",
+      "size_bytes": 21671
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_pressure_equation_comparison.json",
+      "sha256": "62a89cb07806107500f14555c2c4f4ff136d0fa73c856c8ec146c582173e43b9",
+      "size_bytes": 5275
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_required_inputs_comparison.json",
+      "sha256": "645c83cfba3166b22f9b8926003f28d30160859580da35ae272de818b92ce29e",
+      "size_bytes": 10173
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/comparisons/real_mode_temperature_applicability_comparison.json",
+      "sha256": "7bc931e2e28a8c8042a1765ef1b6af3d69ecf34e58fb67d16d438ad3aa237b45",
+      "size_bytes": 5282
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/diagnostics/real_mode_summary.json",
+      "sha256": "541a2ca2fa459d387945a483dd418dbf6a5dbd718b8486de6d23873a79fbefaa",
+      "size_bytes": 856
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/diagnostics/real_mode_summary.md",
+      "sha256": "a5c6bb829956f1d13ebe4d19606dfe1d9a6e9bcb5a9c75e6eb7cebadd64fbe53",
+      "size_bytes": 511
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/diagnostics/synthetic_mode_summary.json",
+      "sha256": "e6382d8e9dbebf9c26cd034b35c17323b81d73a4378df7aebfba0c0e11e73c42",
+      "size_bytes": 873
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/diagnostics/synthetic_mode_summary.md",
+      "sha256": "8e2fe5b082d5ddb269265e716aeabfc08200e821ac2a2e653fde38250fa33013",
+      "size_bytes": 530
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_compare_models_request.json",
+      "sha256": "b169859bff9389b96a387ebb7d763df69128a266fd7a17bcef47eed96120a41b",
+      "size_bytes": 1997
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_heat_source_model_request.json",
+      "sha256": "f8c0ebf7ed9b7001fcd4f9f18d6b9edb55e522711a35fab1bd84f5753fba23ae",
+      "size_bytes": 2673
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_implementation_request.json",
+      "sha256": "61cb8c3c11a988b930d5387c443556bc1e1c901e8099775114aade54cab7d33a",
+      "size_bytes": 2048
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_incompatible_material_request.json",
+      "sha256": "e08e647c90afd8e7a5fb10b2d6e3424c3b0daf01b6ff67c58b78c9aafb3928ff",
+      "size_bytes": 2017
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_insufficient_evidence_request.json",
+      "sha256": "75308bc4b19ab6ca6e42da63fccc67525ebe697f3ee56b618640c37c9ee90ba3",
+      "size_bytes": 2622
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_invalidity_request.json",
+      "sha256": "41d4e95f5e993487d014342d0838d49001e1b5dc26d498a3fba84546f6085918",
+      "size_bytes": 2014
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_material_applicability_request.json",
+      "sha256": "666625887b099505a56fc9393a5eaf31d7741af19525dacf3b50198bbe054533",
+      "size_bytes": 2331
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_missing_inputs_request.json",
+      "sha256": "006e05f2ec4a5be49f3f111e554ce439f6f330b42a79ce1e7e46551ca9ef4f59",
+      "size_bytes": 2316
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_out_of_domain_request.json",
+      "sha256": "1ae3d2bc18c81106ce1ae6ff7da876ad2601ccf45bbf64b7e18765b7661d5b8e",
+      "size_bytes": 1539
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_pressure_equation_request.json",
+      "sha256": "42a7514e7ec24fcb11b5c24b7f2cbaadd02e9107420e96766843ce36ab5dca1f",
+      "size_bytes": 2606
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_required_inputs_request.json",
+      "sha256": "ecd007fbe7de1aa740cbaf09b419700bde6a288398d5afa8b9c14c37ef4c8f8f",
+      "size_bytes": 2046
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/requests/real_mode_temperature_applicability_request.json",
+      "sha256": "9ca8cddcf06f37a35481b2e3f53b007b4e45d9219023a617d4cae4c700fa0aab",
+      "size_bytes": 2921
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_compare_models_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_heat_source_model_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_implementation_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_incompatible_material_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_insufficient_evidence_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_invalidity_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_material_applicability_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_missing_inputs_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_out_of_domain_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_pressure_equation_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_required_inputs_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_review_report.md",
+      "sha256": "c948db4ad72bdbc81ab60f7ee86cdaad59830f5f03fc981f89ff9db6e4a3106b",
+      "size_bytes": 12056
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/real_mode_temperature_applicability_answer.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/review_reports/synthetic_mode_review_report.md",
+      "sha256": "44cdb118e3ce80427bd2c09684045f62ff6f5f932766d101930616a90506454a",
+      "size_bytes": 79868
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/streamlit_sessions/answers/engr_answer_1fa63a2b37d4_how_is_recoil_pressure_modeled.json",
+      "sha256": "b8d6d6ff9efde052cbdd7b04daced2986eb1d5f305dcca772477144ac0e8c9e0",
+      "size_bytes": 1805
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/streamlit_sessions/requests/engr_answer_request_a4514f00b3da_how_is_recoil_pressure_modeled.json",
+      "sha256": "1ae62b1f8ca5381e04f0d3a255cc898329ae3be57e9a7de817812a1b5dd98ef3",
+      "size_bytes": 2072
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/streamlit_sessions/review_reports/engr_answer_1fa63a2b37d4_how_is_recoil_pressure_modeled.md",
+      "sha256": "070ddaa728624b08374273747e913a4b85b393ce79c0939987a23740da1e45ea",
+      "size_bytes": 423
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_compare_models_answer.json",
+      "sha256": "ad42405b78cc7116c0ed7be42c00464391ae351552c1fb06175e14b3c70b26c8",
+      "size_bytes": 419835
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_heat_source_model_answer.json",
+      "sha256": "91a3d6fd2d5c919b54eba8f4899c3f86ef2ecc23cfb9e88cbc809b9c9cdc82b0",
+      "size_bytes": 240477
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_implementation_answer.json",
+      "sha256": "2b3ba8b7ed885853b560b8e2c44ec509c773427cc0d1c549c69a604df3b56cfb",
+      "size_bytes": 278899
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_incompatible_material_answer.json",
+      "sha256": "832aa2dd79a32ffa38e76b7649dcb0d8268745eef2f4bc533b2803e097027042",
+      "size_bytes": 1867
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_insufficient_evidence_answer.json",
+      "sha256": "ba1be9852e1b9fde2f2e4f79da04a212ec1725a37d808614cc491491c5cc977e",
+      "size_bytes": 262356
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_invalidity_answer.json",
+      "sha256": "9ec16acd301d29388c70e8801fab606aacef3334492c0a2bc1845418690815cf",
+      "size_bytes": 262407
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_material_applicability_answer.json",
+      "sha256": "aaf93ebe165c0db0e32433558035871ba997ffe502338ff54911977a6b0d7f58",
+      "size_bytes": 261743
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_missing_inputs_answer.json",
+      "sha256": "e303be2db2728ea042b4ac7f42c78e82e1b88c0e14ffd67ed4df13f1da7d1904",
+      "size_bytes": 262463
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_out_of_domain_answer.json",
+      "sha256": "c310a0b60578a5a3b9dc6cf5d62faeaf107373009ccb8ef4205fcce660029bec",
+      "size_bytes": 1882
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_pressure_equation_answer.json",
+      "sha256": "64bf19240a6832c47ee81d58010d576a93fbaf7aa1387034fd654d139b7cdd8a",
+      "size_bytes": 420199
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_required_inputs_answer.json",
+      "sha256": "83f854966fd6fa2d41c8b2057fc7a74efb75b09521bc10922e50d5fdf9684c28",
+      "size_bytes": 419863
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/answers/synthetic_mode_temperature_applicability_answer.json",
+      "sha256": "3923835205e334e314c9c30aa5282bf5b881cdae016745c6bf2a1503060f9087",
+      "size_bytes": 426445
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_compare_models_comparison.json",
+      "sha256": "683ff05c8c884e5a9e25abc584844596162266a69db8cb06626d8c1d4d574e14",
+      "size_bytes": 10162
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_heat_source_model_comparison.json",
+      "sha256": "6eaed3242c516c55252453e126a1ba20997c3ca7f2d788836fa4328c8490c30e",
+      "size_bytes": 10193
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_implementation_comparison.json",
+      "sha256": "c58022b760791c29617091754d90e9c4bd1807c484bfd6f82f4c2af5b103cae7",
+      "size_bytes": 5282
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_incompatible_material_comparison.json",
+      "sha256": "13beeb23872fbfb032af164f00b8dfc2572109a201e7ea34d8400101ec3feb29",
+      "size_bytes": 22321
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_insufficient_evidence_comparison.json",
+      "sha256": "1ffc1dda3764f6feedcb0c2fab463d685f06e1af9beb4d972790e777f08b39bf",
+      "size_bytes": 5277
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_invalidity_comparison.json",
+      "sha256": "c3f9bd6e804691f7802be925276bbf9c1d1299a6443a64ca2ad48237840c42ce",
+      "size_bytes": 5271
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_material_applicability_comparison.json",
+      "sha256": "3efc0ea4b252a1cb80cbaff27b51600c6a172d8b80cde3894ca914887a9afd9d",
+      "size_bytes": 5275
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_missing_inputs_comparison.json",
+      "sha256": "385757197764795677dea04ce57e42f01739b7d7191fdea1e9871b23707eb760",
+      "size_bytes": 5268
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_out_of_domain_comparison.json",
+      "sha256": "1f42de5421e8d50904e0ced1233d745068ea2e221d088ef68014224253857026",
+      "size_bytes": 21675
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_pressure_equation_comparison.json",
+      "sha256": "837aa73f1e466a1a82d773ebe6fc38d23672db7bc07c3fd6e23320e2e46f4de8",
+      "size_bytes": 5274
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_required_inputs_comparison.json",
+      "sha256": "6503b7868007b2451e60fc174a0db40ff9626a2a345af9878285a3e1f1051b0f",
+      "size_bytes": 10172
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/comparisons/synthetic_mode_temperature_applicability_comparison.json",
+      "sha256": "27ac8cabe6d5528a5559b20aff1dea3654ac64969fea2a3f346d355cd26e050a",
+      "size_bytes": 5281
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_compare_models_request.json",
+      "sha256": "938c327c7ca0280c3954cb95d9cb0ae594e15717e12b5437af87fa6acae7b1e5",
+      "size_bytes": 2009
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_heat_source_model_request.json",
+      "sha256": "164864e0423790abd5862ca8ee32ab2f904aeb403c37dd767a060f29f0f45126",
+      "size_bytes": 2685
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_implementation_request.json",
+      "sha256": "aabd1bac620374b5a76c9e2b5705be06f8928cf0bfe448c563ee847326f4bec3",
+      "size_bytes": 2060
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_incompatible_material_request.json",
+      "sha256": "39efb12791393ea7fa319c7e38bbca6828d0a3d0eb1a6ce070a35dd6eff497d8",
+      "size_bytes": 2029
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_insufficient_evidence_request.json",
+      "sha256": "5c669579f69f44632fc4c178af9596558008d09dfddf74e1d1bb82b5cc803b63",
+      "size_bytes": 2634
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_invalidity_request.json",
+      "sha256": "4c6af74969e13d795e734f0b8c389f9674a414e4f3e81d7458fad9047f765733",
+      "size_bytes": 2026
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_material_applicability_request.json",
+      "sha256": "059fc3495d5e0e7d7d1ee8539bb9e1f4b612ebeaa7740c5bb075499adfa2ddb7",
+      "size_bytes": 2343
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_missing_inputs_request.json",
+      "sha256": "b9418871eb686dae75c6719fa790d7b3598b32978d316a64c872795ac8c9b8cb",
+      "size_bytes": 2328
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_out_of_domain_request.json",
+      "sha256": "ee0f58c491da7da8f0fcaba8e5cb22f267d8e698498ba470f07551e6011a01d2",
+      "size_bytes": 1551
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_pressure_equation_request.json",
+      "sha256": "58423a59a23e515852afab2c61221f45cc3d9641e852b460320f7eaf449864d4",
+      "size_bytes": 2618
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_required_inputs_request.json",
+      "sha256": "5490ae2ba437095bce8b1a5d45c2c612f930ed176e56d8c7f5992b717fd083d7",
+      "size_bytes": 2058
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/requests/synthetic_mode_temperature_applicability_request.json",
+      "sha256": "9b268d079f89c46ced7b5dd82fe26c6a59ae3d874d3d5df7d801b9580473658c",
+      "size_bytes": 2933
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_compare_models_answer.md",
+      "sha256": "0d815d4371f2529aea381e1e5b242943711b785ea0fb551aed32af148dbdafd2",
+      "size_bytes": 6712
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_heat_source_model_answer.md",
+      "sha256": "f19b09176ff988ce11cfc644a3f45c991c8a2fd1c4fc4362b51e6cd652ca90be",
+      "size_bytes": 6528
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_implementation_answer.md",
+      "sha256": "48412056158a94d44aeb7622104e7b61504f411eb917ece8936959d22db32935",
+      "size_bytes": 7588
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_incompatible_material_answer.md",
+      "sha256": "49c5584f0ed19a6669231a99da04fd03932ca3ad90231b858745bffd825ca445",
+      "size_bytes": 489
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_insufficient_evidence_answer.md",
+      "sha256": "4c116d68c9a5453e21c5049d80c84a65f44a027f33337c2f210842185fe75866",
+      "size_bytes": 7289
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_invalidity_answer.md",
+      "sha256": "ff544b20ef2ef3ea3a79ea4233777fa54bf77af2520c30a4be81711674626945",
+      "size_bytes": 7279
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_material_applicability_answer.md",
+      "sha256": "a64a31274afcef8f7a39b223fae1046ae4b250f15021f563ddb888992daddfaa",
+      "size_bytes": 7142
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_missing_inputs_answer.md",
+      "sha256": "ff544b20ef2ef3ea3a79ea4233777fa54bf77af2520c30a4be81711674626945",
+      "size_bytes": 7279
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_out_of_domain_answer.md",
+      "sha256": "49c5584f0ed19a6669231a99da04fd03932ca3ad90231b858745bffd825ca445",
+      "size_bytes": 489
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_pressure_equation_answer.md",
+      "sha256": "73174c3097f2551dd75997e866e05d1d8b843933bc6b8fc71d1aea80c5f86f31",
+      "size_bytes": 6722
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_required_inputs_answer.md",
+      "sha256": "0d815d4371f2529aea381e1e5b242943711b785ea0fb551aed32af148dbdafd2",
+      "size_bytes": 6712
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/grounded_engineering_answer/synthetic_evaluation/review_reports/synthetic_mode_temperature_applicability_answer.md",
+      "sha256": "99304e9564168836a967b9008e175b516438278a09f2c2bdf2f5c765d8934a51",
+      "size_bytes": 7345
+    }
+  ],
+  "phase3b3_streamlit_files": [
+    {
+      "path": "app/streamlit_app.py",
+      "sha256": "3000609baeeafc63df4d4263e4a2375ecc2b29f487f0083e682c01a29bbd350f",
+      "size_bytes": 23672
+    },
+    {
+      "path": "app/streamlit_engineering.py",
+      "sha256": "2949f39fdd19863eb4636805bf96933d9a8a93f7730451875d0ac8aace45f1e6",
+      "size_bytes": 15732
+    },
+    {
+      "path": "app/streamlit_components/__init__.py",
+      "sha256": "8fcf6202644e8b8409cbf9970e7001f0ae379d66b1392729f117c19c54cf3220",
+      "size_bytes": 960
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/__init__.cpython-314.pyc",
+      "sha256": "bfffb352234ef76b2a7e490b0ea9f82b3b2326a16f7f4f1e95130092b78559bc",
+      "size_bytes": 935
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/engineering_answer_view.cpython-314.pyc",
+      "sha256": "2172690bbd142a025c2ef488250493fce246b19ebaff1ee617ae752f2e5a32c3",
+      "size_bytes": 4448
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/engineering_query_form.cpython-314.pyc",
+      "sha256": "8ebb573bc4667105b00ba1a939321bbd505161f1f8e01961fa6b9a5c20f8a528",
+      "size_bytes": 2162
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/mode_selector.cpython-314.pyc",
+      "sha256": "48f40436aa5aecf7fd85f757b1c1d987486fa2f491a2dee81b53fd3a6a2a23b4",
+      "size_bytes": 1689
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/provenance_view.cpython-314.pyc",
+      "sha256": "e26f96e0e785066a35a262694bbba8887637a9d27f7f8a8acb3a0504025f1f1e",
+      "size_bytes": 2428
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/status_view.cpython-314.pyc",
+      "sha256": "1bbacd04dabea3fc21b9e5013c67ca7571d38aaf9225ba0cfe628b9aeab062a4",
+      "size_bytes": 2614
+    },
+    {
+      "path": "app/streamlit_components/__pycache__/support_bundle_view.cpython-314.pyc",
+      "sha256": "ae8059a2ba2332f6ef99bdaf51674ea31f1f8e83d13d32abca292c36fb018582",
+      "size_bytes": 3506
+    },
+    {
+      "path": "app/streamlit_components/engineering_answer_view.py",
+      "sha256": "4a29c02cb2d0ad3dc0fb83299caa6ab9ac36c7814dc7125024d2fb105d28c4f4",
+      "size_bytes": 2818
+    },
+    {
+      "path": "app/streamlit_components/engineering_query_form.py",
+      "sha256": "19cf00613d4bae78de49d80ae32be9e1a9bebfa403f2241bc8fcda6aade315eb",
+      "size_bytes": 1299
+    },
+    {
+      "path": "app/streamlit_components/mode_selector.py",
+      "sha256": "5373e1f397d9bcb570ab66480c1287922b5e7aa9ab3187c0b49999413b3ba73e",
+      "size_bytes": 870
+    },
+    {
+      "path": "app/streamlit_components/provenance_view.py",
+      "sha256": "be28e8e4722f5f1caba4d78dd47e5a966cf19e4d76cf8284b7096ea5d3839b09",
+      "size_bytes": 1255
+    },
+    {
+      "path": "app/streamlit_components/status_view.py",
+      "sha256": "8815b55bb7c028f605e60e09fec3d0313295045175724d69f3dfb526d4bf34c0",
+      "size_bytes": 2665
+    },
+    {
+      "path": "app/streamlit_components/support_bundle_view.py",
+      "sha256": "91ab614c32a258bfb77bf9f888267dcdf7b18f70ced7983c87190342c520e942",
+      "size_bytes": 2233
+    }
+  ],
+  "verifier_outputs": [
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/diagnostics/prompt_manifest.json",
+      "sha256": "5da3d81ff663efcf02bdd8ff8c2b57d302105c76a0bd5c6ed5695825a5f4f79c",
+      "size_bytes": 12737
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/diagnostics/summary.json",
+      "sha256": "3018e6c574804c9761cb8df26454f05cb8e6e78da21cf84135b529ca0f2e534d",
+      "size_bytes": 2390
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/diagnostics/summary.md",
+      "sha256": "5c7cb27edbe0d776f93ad525e5e792e990bb6f1ee95663d9678e6b34d1ab8aa6",
+      "size_bytes": 426
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/diagnostics/synthetic_negative_case_results.json",
+      "sha256": "eeaeed6c84924277cdd3a9c558da9791d174d73093a7895eea5629912460bfc4",
+      "size_bytes": 1740
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_158860fd14d0.json",
+      "sha256": "82ce63ec2053f600ab6c97d6e9e69be93a6e8a03cbd2870d4aeae8e4a7ad09d7",
+      "size_bytes": 38346
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_2f4f5410bf23.json",
+      "sha256": "038a366921754ac7252322c72f3652a7dbd786aa757f5d2b65c8ede3631e7b84",
+      "size_bytes": 73688
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_4a230def6577.json",
+      "sha256": "9bbc4e3ef6e78c49d7ee5cc4b113e18470d65e28ae5d443422d8120cfd1bf852",
+      "size_bytes": 60576
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_7d260de937e5.json",
+      "sha256": "ac494eb65b650e709368aee353e83c7faa4e9264b167f6640005a292d59d5078",
+      "size_bytes": 71596
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_8d9081ebf9c6.json",
+      "sha256": "d32972dacc8d5d61f98935abd941fc797d98bd5da9dae434dae4a3db96c2d123",
+      "size_bytes": 57082
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_9866d074ecf4.json",
+      "sha256": "c2f4061c43e98593b135b0b0cb84cabfe2d6b83e882d18f2f19e9079727581ed",
+      "size_bytes": 67661
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_a5d26a882ab4.json",
+      "sha256": "140f664b43ba76399b817e0d9ef460e0dbcb2a0b5a4534b4895bb97c71a2218b",
+      "size_bytes": 40289
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_ad9da079ed0f.json",
+      "sha256": "d75e9f62286880a7069ef12caf7cc42472b2735338f1fcdd4ba2e4243a4ac0d5",
+      "size_bytes": 60652
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_b34b7b9d6027.json",
+      "sha256": "360693b81cf3d0bcad1960a54f3eebcc9c14fe3657cf84bc2bca36ca517cb4fa",
+      "size_bytes": 43447
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_b444a5117f14.json",
+      "sha256": "409a15254be0dd1c1cf68733a927f3fb094974f250350824e050212404fd5caa",
+      "size_bytes": 39405
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_ca196cdcc252.json",
+      "sha256": "92b2a8a7c8461ef46f7e140d03c99d5488c82c608b3d4ee979c0ae4a6b7cf15b",
+      "size_bytes": 59355
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/packets/verifier_packet_d5103068bab4.json",
+      "sha256": "55d275828608fb232995c6543dd9fd710f17c90daee73387f20c4e91119b93f4",
+      "size_bytes": 72194
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_158860fd14d0.json",
+      "sha256": "cb7a3b30dba2db4e18244c0763434c34206fbff24fd107e985dfadd1e166c235",
+      "size_bytes": 14570
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_2f4f5410bf23.json",
+      "sha256": "554e6c475b8fdbb0f9ac3371923a777fb2cb7cb16ab7974403e4002cdf887fbf",
+      "size_bytes": 14604
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_4a230def6577.json",
+      "sha256": "4ed6e3192a13d0af811f0e40a10a5311a3283658a99d61bc5a19e6c5dab72f2c",
+      "size_bytes": 14783
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_7d260de937e5.json",
+      "sha256": "0849e67255af68aafd127473a3ce37b54b96e08e6c6ba2c323e52b2d38463858",
+      "size_bytes": 14875
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_8d9081ebf9c6.json",
+      "sha256": "d42e84dfefae1c919d5e026b1b2b0698d915d78ba6dd4be2a9452ed4ad85fea4",
+      "size_bytes": 14864
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_9866d074ecf4.json",
+      "sha256": "e1cee6a7ac1999f144ad5608a08bc21904c6d11820d8d899fba316a0d76b6ca4",
+      "size_bytes": 14640
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_a5d26a882ab4.json",
+      "sha256": "bfb9ce8812b69afe9a0ad24314988fbc28e2d89cfd507b3a956f7ba211ffed87",
+      "size_bytes": 14577
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_ad9da079ed0f.json",
+      "sha256": "5ffc49eacde823c2090f3c1c2b56b6e3a33893113081d01baf2a5531ebd284d7",
+      "size_bytes": 14692
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_b34b7b9d6027.json",
+      "sha256": "8e0be25707fbe22ca98a8aca792566d311a3481f92d1f53dda51c22ac678068e",
+      "size_bytes": 14895
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_b444a5117f14.json",
+      "sha256": "a363f38e6a494c68a68bc9802f13d56c4f869186384d8730892040e99a2c65aa",
+      "size_bytes": 14368
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_ca196cdcc252.json",
+      "sha256": "e70cd4291ad22c59695fb3354f7bff5ac83e34e677318082ef0a02e88ed4a7dd",
+      "size_bytes": 14740
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/raw_outputs/verifier_packet_d5103068bab4.json",
+      "sha256": "ddf7950dcd0c9e96ccc786d40845dd184367348ea0154318d529290609519f41",
+      "size_bytes": 14947
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/review_reports/pilot_review_report.md",
+      "sha256": "c278ab7d9854e69386646cec187b9d7a953c313b63ddcf31c85806ebe8733304",
+      "size_bytes": 22272
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/review_reports/synthetic_negative_case_report.md",
+      "sha256": "1fefe065fbf19750ad380d8b9c32fa4421255d1f3fd18a2f8f4ff3b7288fdec6",
+      "size_bytes": 668
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_1fb5f45e554a.json",
+      "sha256": "896cc8efd411a4ce4fe38e6ab9cb2a2664ef0b4071104dc6521c7829cbbce83b",
+      "size_bytes": 33039
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_2a261a824012.json",
+      "sha256": "3a39c6848b4c411f0d25d908093079f8f258c25f3df168e97ee21c0f867f78ac",
+      "size_bytes": 36147
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_3125a9dca892.json",
+      "sha256": "adf7cb5c5aee6cb9b330135a05056dbea5e251ebbfbe69e303b74901ed7b945e",
+      "size_bytes": 23598
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_49a3ea82c3c1.json",
+      "sha256": "ddebcb5e053e332e0c644c443c310de2f09174d056bd22f065aeb35d31ab9db4",
+      "size_bytes": 19778
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_57bf0a1335ad.json",
+      "sha256": "f979f623a241a11006f8d14c68b1c9696935638bcd9de58cbd21aa3292de38d6",
+      "size_bytes": 39383
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_82fbf94e426a.json",
+      "sha256": "561df4279da68b71a38c7260a08d150a18b34cd43b44dcd52b464f1f769d7956",
+      "size_bytes": 20428
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_83a44718c5ce.json",
+      "sha256": "9d502138a889a46d06ffdef5080977061fb8ab1e56f6898ef19a739cf6960663",
+      "size_bytes": 32103
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_956b3c02ad2e.json",
+      "sha256": "04d4f78ff83f2b1180d30e33d6915f1542a835240ab207ce4cff9082e50df218",
+      "size_bytes": 39221
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_adf0bec59894.json",
+      "sha256": "fac2de92e426031b69d3e1dddbfbd94ceee75b7f57ec0478922f545c24aed8fc",
+      "size_bytes": 39516
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_bca82bb1ebfb.json",
+      "sha256": "94d4d77c61aca00aaf25ddc873ae4eeddbb13815d4ae4af5fb6c8b5261d6c740",
+      "size_bytes": 31453
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_eff71903b2ab.json",
+      "sha256": "ef585f8a3610846778e66488604e2c1fdeb42a509f7d1d7ae06227cefc1cff76",
+      "size_bytes": 31751
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/reviewed_proposals/proposal_f0356f71665c.json",
+      "sha256": "8dd4850d6b6d3c6e578bf9f425e02179c82ecb2d64609e91ce09a4d2f07e2c4b",
+      "size_bytes": 22022
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_0d210b23e7f3.json",
+      "sha256": "b69671d0b3e42a29384f84dc61e8c874edce9922554a805dc877313b761879b0",
+      "size_bytes": 13763
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_470a8383d82b.json",
+      "sha256": "f29d14dc8ceb086d39943b57acdf7db07781eb7d4f6fde9324d65304a4852605",
+      "size_bytes": 13597
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_566e1caf4972.json",
+      "sha256": "ee6fc68226d71ac1fd4f7f773e8eb51bd20644054c126be8522c2b485c88d0a5",
+      "size_bytes": 13511
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_6e21d17cf49a.json",
+      "sha256": "162ee64b5bd91cfec31256d058551b2e6fc16fc7f8d4d56bde0f8bc4c6456c30",
+      "size_bytes": 13838
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_756200dbd181.json",
+      "sha256": "29939f53363592c8529e61214f6fa8ad1b73ca1c42ba6a8f5573a7e4ceb7de17",
+      "size_bytes": 13686
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_abffe3d625e8.json",
+      "sha256": "b80e6797f6603ee140b7e5382f0048785597b0970d6be9cf7c806d86a23147b9",
+      "size_bytes": 13479
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_cecab6b6492b.json",
+      "sha256": "882020d834ffbd5163d3976ebdfff404797517ff4e7ebbae29cafe1a86fae875",
+      "size_bytes": 13486
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_d3e7f5001186.json",
+      "sha256": "4d801d455d882353f92c459c432b78decccfc669f46d41e03402e19119955313",
+      "size_bytes": 13637
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_d40fa01e5264.json",
+      "sha256": "a06e5869cd5e0efddce3d87bb2ddf95985f78e03c74f3c1d0e7178b0d35591b2",
+      "size_bytes": 13287
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_d5763c79191a.json",
+      "sha256": "d4ae636d1b3b0044d01ff92977d7766d6a4db8a3be8cc55aa41af162349077ba",
+      "size_bytes": 13774
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_e2dc11fd1c15.json",
+      "sha256": "708734487b6788a71164bdeb3f8356c2f749412fed0e48ea86d4b6bf57ddd53a",
+      "size_bytes": 13553
+    },
+    {
+      "path": "C:/Users/pjfam/agentic_mkg_project/outputs/engineering_knowledge_verifier_prototype/verification_results/ver_e457a45de70a.json",
+      "sha256": "0e5fe9ae0a2529ca83f52511a944614f58fcb5344695892c2f757fe34c05f9cb",
+      "size_bytes": 13788
+    }
+  ]
+}

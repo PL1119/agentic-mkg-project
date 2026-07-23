@@ -1,0 +1,53 @@
+{
+  "queries": [
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "How is recoil pressure modeled?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "What equation predicts recoil pressure?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "What inputs are required for the recoil-pressure model?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "How is a moving heat source represented?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "What assumptions apply to the heat-source model?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "When should the selected equation not be used?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "Is the model applicable to titanium?"
+    },
+    {
+      "eligible_candidate_count": 0,
+      "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+      "legacy_match_count": 5,
+      "query_text": "Find a corrosion fatigue crack propagation model for titanium."
+    }
+  ],
+  "query_count": 8
+}

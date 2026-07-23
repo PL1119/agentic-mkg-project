@@ -1,0 +1,943 @@
+{
+  "acceptance_consequences": {
+    "graph_population": "If approved, this record can become eligible for governed retrieval and grounded engineering answers.",
+    "limitations_must_propagate": true
+  },
+  "applicability": {
+    "materials": [],
+    "regimes": [
+      "Source-scoped context involving extrapolation confidence decay"
+    ]
+  },
+  "assumptions": [
+    {
+      "condition_type": "assumption",
+      "description": "training bounds define extrapolation distance",
+      "directly_extracted": true,
+      "evidence": [
+        "ev_9c95d7b6917e"
+      ],
+      "structured_range": null
+    }
+  ],
+  "blocking_gaps": [
+    {
+      "affects_fields": [
+        "variables"
+      ],
+      "blocking": true,
+      "category": "MISSING_VARIABLE_DEFINITION",
+      "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VARIABLE_DEFINITION"
+    },
+    {
+      "affects_fields": [
+        "evidence"
+      ],
+      "blocking": true,
+      "category": "INSUFFICIENT_EVIDENCE",
+      "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.EVIDENCE"
+    }
+  ],
+  "builder_annotations": [
+    {
+      "confidence": "moderate",
+      "field_path": "purpose",
+      "label": "inferred",
+      "rationale": "Purpose is inferred from the equation name and packet evidence.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "implementation_procedure",
+      "label": "inferred",
+      "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "invalidity_conditions",
+      "label": "unknown",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "physical_meaning",
+      "label": "inferred",
+      "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    },
+    {
+      "confidence": null,
+      "field_path": "assumptions",
+      "label": "direct",
+      "rationale": null,
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e"
+      ],
+      "warning": null
+    },
+    {
+      "confidence": "moderate",
+      "field_path": "applicable_regimes",
+      "label": "inferred",
+      "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+      "supporting_evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "warning": "Inferred Builder field. Non-authoritative until later review."
+    }
+  ],
+  "controller_decision": {
+    "action": "HOLD_FOR_MORE_EVIDENCE",
+    "reasoning_details": [
+      "Verifier left important scientific questions unresolved, so the proposal should wait for stronger evidence.",
+      "UNIT: No explicit unit text is available in the Builder record.",
+      "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+      "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+      "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder.",
+      "VALIDITY_RANGE: No explicit validity range is documented by the Builder."
+    ],
+    "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Document known unsupported regimes or state that they remain unknown."
+    ]
+  },
+  "equation_or_model": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+  "evidence_excerpts": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "ev_9c95d7b6917e",
+      "evidence_strength": "moderate",
+      "evidence_text": "The normalized extrapolation distance was mapped to a confidence score using Sdist = exp(-alpha_d dnorm).",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "section_name": "2.7 Confidence scoring framework",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_6ebed70870f7",
+      "evidence_strength": "moderate",
+      "evidence_text": "- 20 -\nthe training domain, and the consistency with domain knowledge encoded in the graph. \nConfidence analysis is performed on experimentally acquired data, extrapolation evaluation \npoints, and analytically fitted models that are calibrated using nonlinear least-squares \noptimization (Vugrin et al., 2007). The final confidence score integrates extrapolation distance, \nstatistical evidence, and physics-based consistency into a quantitative indicator. \n2.7.1 Extrapolation distance and distance-based confidence \nExtrapolation distance quantifies the extent to which an evaluation point lies outside the \ntraining domain (Chen, 2015). For variable 𝑥 with training [𝑥𝑚𝑖𝑛, 𝑥𝑚𝑎𝑥] , the extrapolation \ndistance is defined as follows: \n \n𝑑(𝑥) = {\n𝑥− 𝑥𝑚𝑎𝑥 ,\n𝑥𝑚𝑖𝑛−𝑥 ,\n0\n𝑥> 𝑥𝑚𝑎𝑥\n𝑥< 𝑥𝑚𝑖𝑛\n𝑜𝑡ℎ𝑒𝑟𝑤𝑖𝑠𝑒.\n \n(9) \n \nFor multivariate extrapolation, the extrapolation distances computed for the individual \nvariables were normalized by their respective training ranges and combined using a Euclidean \nformulation to obtain a single normalized extrapolation distance. \n \n𝑑𝑛𝑜𝑟𝑚= √∑(\n𝑑(𝑥𝑖)\n𝑥𝑚𝑎𝑥,𝑖− 𝑥𝑚𝑖𝑛,𝑖\n)\n2\n𝑖\n \n(10) \n \nThe normalized extrapolation distance was then mapped to a confidence score using an \nexponential decay function. \n \n𝑆𝑑𝑖𝑠𝑡= exp (−𝛼𝑑 ∙ 𝑑𝑛𝑜𝑟𝑚) \n(11) \n \nwhere 𝛼𝑑 is a parameter that controls the rate at which confidence decreases as the \nextrapolation distance increases. This formulation ensures that predictions within the training \ndomain incur no penalty, whereas confidence decreases smoothly and monotonically in the \nextrapolation regions.",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "section_name": "2.7 Confidence scoring framework",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_7db7a7329adb",
+      "evidence_strength": "strong",
+      "evidence_text": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 20,
+      "paper_id": "paper_01",
+      "section_id": "paper_01_section_confidence",
+      "section_name": "2.7 Confidence scoring framework",
+      "source_file": "paper_01_cha.pdf",
+      "verification_agent": null
+    }
+  ],
+  "human_review_checklist": [
+    "Confirm the equation/model identity is preserved exactly.",
+    "Confirm no unsupported scientific enrichment has been added.",
+    "Confirm limitations are acceptable for user-facing governed retrieval.",
+    "Confirm evidence and provenance support every accepted claim."
+  ],
+  "implementation_guidance": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Distance-based confidence.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "alpha_d",
+        "d_norm",
+        "training bounds define extrapolation distance"
+      ],
+      "supporting_evidence": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Distance-based confidence"
+      ],
+      "required_inputs": [
+        "alpha_d",
+        "d_norm",
+        "training bounds define extrapolation distance"
+      ],
+      "supporting_evidence": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "inputs_and_outputs": {
+    "inputs": [],
+    "outputs": [
+      {
+        "description": null,
+        "name": "Distance-based confidence",
+        "role": "output",
+        "source_evidence": [
+          "ev_9c95d7b6917e"
+        ],
+        "symbol": null,
+        "unit": null,
+        "value": null
+      }
+    ],
+    "parameters": [],
+    "variables": [
+      {
+        "description": "normalized extrapolation distance",
+        "name": "normalized extrapolation distance",
+        "role": "variable",
+        "source_evidence": [
+          "ev_9c95d7b6917e"
+        ],
+        "symbol": "d_norm",
+        "unit": null,
+        "value": null
+      },
+      {
+        "description": "confidence decay-rate parameter",
+        "name": "confidence decay-rate parameter",
+        "role": "variable",
+        "source_evidence": [
+          "ev_9c95d7b6917e"
+        ],
+        "symbol": "alpha_d",
+        "unit": null,
+        "value": null
+      }
+    ]
+  },
+  "non_blocking_limitations": [
+    {
+      "affects_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_UNITS",
+      "detail": "No explicit unit text is available in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.UNIT"
+    },
+    {
+      "affects_fields": [
+        "unit"
+      ],
+      "blocking": false,
+      "category": "DIMENSIONAL_UNCERTAINTY",
+      "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.DIMENSIONAL"
+    },
+    {
+      "affects_fields": [
+        "initial_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No initial conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INITIAL_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "boundary_conditions"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No boundary conditions information is documented in the Builder record.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.BOUNDARY_CONDITION"
+    },
+    {
+      "affects_fields": [
+        "applicable_materials"
+      ],
+      "blocking": false,
+      "category": "MISSING_APPLICABILITY_EVIDENCE",
+      "detail": "No material applicability claim is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "Regime applicability claim is traceable to packet evidence.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.REGIME_APPLICABILITY"
+    },
+    {
+      "affects_fields": [
+        "validity_ranges"
+      ],
+      "blocking": false,
+      "category": "MISSING_VALIDITY_RANGE",
+      "detail": "No explicit validity range is documented by the Builder.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.VALIDITY_RANGE"
+    },
+    {
+      "affects_fields": [
+        "invalidity_conditions"
+      ],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INVALIDITY"
+    },
+    {
+      "affects_fields": [
+        "implementation_procedure"
+      ],
+      "blocking": false,
+      "category": "MISSING_IMPLEMENTATION_DETAIL",
+      "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.IMPLEMENTATION"
+    },
+    {
+      "affects_fields": [
+        "numerical_considerations",
+        "calibration_requirements"
+      ],
+      "blocking": false,
+      "category": "OTHER",
+      "detail": "No explicit numerical concerns or calibration requirements are documented.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.NUMERICAL"
+    },
+    {
+      "affects_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "blocking": false,
+      "category": "INFERRED_FIELD_TOO_STRONG",
+      "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "verification_result.category_results.INFERENCE"
+    },
+    {
+      "affects_fields": [],
+      "blocking": false,
+      "category": "MISSING_INVALIDITY_INFORMATION",
+      "detail": "Document known unsupported regimes or state that they remain unknown.",
+      "policy_gap": false,
+      "present_but_unlinked": false,
+      "schema_version": "phase3b4.evidence_gap.v1",
+      "source": "controller_decision.requested_revisions"
+    }
+  ],
+  "promotion_readiness": {
+    "applicability_status": "insufficient_information/supported_with_limitations",
+    "assumption_status": "supported",
+    "blocking_gaps": [
+      {
+        "affects_fields": [
+          "variables"
+        ],
+        "blocking": true,
+        "category": "MISSING_VARIABLE_DEFINITION",
+        "detail": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.VARIABLE_DEFINITION"
+      },
+      {
+        "affects_fields": [
+          "evidence"
+        ],
+        "blocking": true,
+        "category": "INSUFFICIENT_EVIDENCE",
+        "detail": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.EVIDENCE"
+      }
+    ],
+    "dimensional_status": "not_checked",
+    "evidence_completeness": "complete",
+    "governance_status": "HOLD_FOR_MORE_EVIDENCE",
+    "implementation_status": "supported_with_limitations",
+    "invalidity_status": "insufficient_information",
+    "non_blocking_limitations": [
+      {
+        "affects_fields": [
+          "variables",
+          "inputs",
+          "outputs",
+          "validity_ranges"
+        ],
+        "blocking": false,
+        "category": "MISSING_UNITS",
+        "detail": "No explicit unit text is available in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.UNIT"
+      },
+      {
+        "affects_fields": [
+          "unit"
+        ],
+        "blocking": false,
+        "category": "DIMENSIONAL_UNCERTAINTY",
+        "detail": "Dimensional consistency was not checked because explicit units are largely absent.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.DIMENSIONAL"
+      },
+      {
+        "affects_fields": [
+          "initial_conditions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No initial conditions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INITIAL_CONDITION"
+      },
+      {
+        "affects_fields": [
+          "boundary_conditions"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No boundary conditions information is documented in the Builder record.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.BOUNDARY_CONDITION"
+      },
+      {
+        "affects_fields": [
+          "applicable_materials"
+        ],
+        "blocking": false,
+        "category": "MISSING_APPLICABILITY_EVIDENCE",
+        "detail": "No material applicability claim is documented by the Builder.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.MATERIAL_APPLICABILITY"
+      },
+      {
+        "affects_fields": [
+          "applicable_regimes"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "Regime applicability claim is traceable to packet evidence.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.REGIME_APPLICABILITY"
+      },
+      {
+        "affects_fields": [
+          "validity_ranges"
+        ],
+        "blocking": false,
+        "category": "MISSING_VALIDITY_RANGE",
+        "detail": "No explicit validity range is documented by the Builder.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.VALIDITY_RANGE"
+      },
+      {
+        "affects_fields": [
+          "invalidity_conditions"
+        ],
+        "blocking": false,
+        "category": "MISSING_INVALIDITY_INFORMATION",
+        "detail": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INVALIDITY"
+      },
+      {
+        "affects_fields": [
+          "implementation_procedure"
+        ],
+        "blocking": false,
+        "category": "MISSING_IMPLEMENTATION_DETAIL",
+        "detail": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.IMPLEMENTATION"
+      },
+      {
+        "affects_fields": [
+          "numerical_considerations",
+          "calibration_requirements"
+        ],
+        "blocking": false,
+        "category": "OTHER",
+        "detail": "No explicit numerical concerns or calibration requirements are documented.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.NUMERICAL"
+      },
+      {
+        "affects_fields": [
+          "purpose",
+          "implementation_procedure",
+          "physical_meaning",
+          "applicable_regimes"
+        ],
+        "blocking": false,
+        "category": "INFERRED_FIELD_TOO_STRONG",
+        "detail": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "verification_result.category_results.INFERENCE"
+      },
+      {
+        "affects_fields": [],
+        "blocking": false,
+        "category": "MISSING_INVALIDITY_INFORMATION",
+        "detail": "Document known unsupported regimes or state that they remain unknown.",
+        "policy_gap": false,
+        "present_but_unlinked": false,
+        "schema_version": "phase3b4.evidence_gap.v1",
+        "source": "controller_decision.requested_revisions"
+      }
+    ],
+    "proposal_id": "proposal_ca8943b8acd4",
+    "provenance_completeness": "complete",
+    "readiness_class": "MORE_EVIDENCE_REQUIRED",
+    "readiness_score": 12,
+    "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+    "record_id": "ekr_eq_46280fde433f",
+    "requires_human_review": true,
+    "schema_version": "phase3b4.readiness_assessment.v1",
+    "scientific_completeness": "incomplete",
+    "score_breakdown": {
+      "applicability": 5,
+      "assumptions": 5,
+      "controller_traceability": 5,
+      "evidence": 20,
+      "identity": 20,
+      "implementation": 10,
+      "invalidity": 0,
+      "provenance": 15,
+      "validity": 0,
+      "variables": 10
+    },
+    "transcription_status": "supported",
+    "unit_status": "insufficient_information",
+    "validity_status": "insufficient_information",
+    "variable_definition_status": "supported_with_limitations",
+    "verification_status": "unverified"
+  },
+  "proposal_id": "proposal_ca8943b8acd4",
+  "proposed_final_status": "HOLD_FOR_MORE_EVIDENCE",
+  "recommended_action": "HOLD_FOR_MORE_EVIDENCE",
+  "record_id": "ekr_eq_46280fde433f",
+  "record_identity": {
+    "equation_text": "S_{dist}=\\exp(-\\alpha_d d_{norm})",
+    "name": "Distance-based confidence",
+    "record_type": "equation"
+  },
+  "review_packet_id": "promotion_review_a0105c6ddf0a",
+  "source_provenance": {
+    "chunk_id": null,
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 20,
+    "paper_id": "paper_01",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_01_section_confidence",
+    "section_name": "2.7 Confidence scoring framework",
+    "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+    "source_file": "paper_01_cha.pdf"
+  },
+  "validity_and_invalidity": {
+    "invalidity_conditions": [],
+    "validity_conditions": [],
+    "validity_ranges": []
+  },
+  "verifier_findings_by_category": [
+    {
+      "affected_fields": [
+        "original_equation",
+        "normalized_equation"
+      ],
+      "category": "TRANSCRIPTION",
+      "confidence": "high",
+      "evidence_ids": [
+        "ev_7db7a7329adb"
+      ],
+      "findings": [
+        "Direct equation evidence is available for the record text."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Original equation text is present and directly anchored to equation evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables"
+      ],
+      "category": "VARIABLE_DEFINITION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "findings": [
+        "2 variable definitions were found."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "variables",
+        "inputs",
+        "outputs",
+        "validity_ranges"
+      ],
+      "category": "UNIT",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit unit text is available in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "unit"
+      ],
+      "category": "DIMENSIONAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "not_checked",
+      "summary": "Dimensional consistency was not checked because explicit units are largely absent.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "assumptions"
+      ],
+      "category": "ASSUMPTION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_9c95d7b6917e"
+      ],
+      "findings": [
+        "training bounds define extrapolation distance"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "informational",
+      "status": "supported",
+      "summary": "Assumptions entries are present with evidence references.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "initial_conditions"
+      ],
+      "category": "INITIAL_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No initial conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "boundary_conditions"
+      ],
+      "category": "BOUNDARY_CONDITION",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No boundary conditions information is documented in the Builder record.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_materials"
+      ],
+      "category": "MATERIAL_APPLICABILITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No material applicability claim is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "applicable_regimes"
+      ],
+      "category": "REGIME_APPLICABILITY",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "findings": [
+        "Source-scoped context involving extrapolation confidence decay"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Regime applicability claim is traceable to packet evidence.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "validity_ranges"
+      ],
+      "category": "VALIDITY_RANGE",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit validity range is documented by the Builder.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "invalidity_conditions"
+      ],
+      "category": "INVALIDITY",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [
+        "Document known unsupported regimes or state that they remain unknown."
+      ],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "implementation_procedure"
+      ],
+      "category": "IMPLEMENTATION",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb",
+        "ev_9c95d7b6917e"
+      ],
+      "findings": [
+        "Collect the source-scoped inputs and parameters needed to evaluate Distance-based confidence.",
+        "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "numerical_considerations",
+        "calibration_requirements"
+      ],
+      "category": "NUMERICAL",
+      "confidence": "low",
+      "evidence_ids": [],
+      "findings": [],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "insufficient_information",
+      "summary": "No explicit numerical concerns or calibration requirements are documented.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "evidence"
+      ],
+      "category": "EVIDENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "findings": [
+        "purpose is linked to 3 evidence item(s)",
+        "physical_meaning is linked to 3 evidence item(s)"
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "verifier_notes": []
+    },
+    {
+      "affected_fields": [
+        "purpose",
+        "implementation_procedure",
+        "physical_meaning",
+        "applicable_regimes"
+      ],
+      "category": "INFERENCE",
+      "confidence": "moderate",
+      "evidence_ids": [
+        "ev_9c95d7b6917e",
+        "ev_6ebed70870f7",
+        "ev_7db7a7329adb"
+      ],
+      "findings": [
+        "purpose inference includes rationale and evidence.",
+        "implementation_procedure inference includes rationale and evidence.",
+        "physical_meaning inference includes rationale and evidence.",
+        "applicable_regimes inference includes rationale and evidence."
+      ],
+      "required_follow_up": [],
+      "review_mode": "deterministic_offline_prototype",
+      "severity": "minor",
+      "status": "supported_with_limitations",
+      "summary": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+      "verifier_notes": []
+    }
+  ],
+  "what_it_represents": "Represents the source-scoped behavior associated with extrapolation confidence decay.",
+  "why_it_matters": "Computes or represents distance-based confidence."
+}
