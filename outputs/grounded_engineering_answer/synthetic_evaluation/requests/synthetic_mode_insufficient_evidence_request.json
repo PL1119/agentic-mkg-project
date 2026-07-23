@@ -1,0 +1,76 @@
+{
+  "request_id": "engr_answer_request_b7413da294a5",
+  "original_user_query": "Determine whether the recoil pressure model is valid at 3000 K.",
+  "engineering_query": {
+    "evidence_requirement": "preferred",
+    "implementation_requested": false,
+    "known_inputs": [],
+    "known_materials": [],
+    "known_operating_conditions": [
+      {
+        "kind": "numeric_condition",
+        "quantity": "temperature",
+        "raw_text": "3000 k",
+        "unit": "K",
+        "value": 3000.0
+      }
+    ],
+    "known_regimes": [],
+    "maximum_candidates": 5,
+    "maximum_support_nodes": 18,
+    "natural_language_query": "Determine whether the recoil pressure model is valid at 3000 K.",
+    "parsed_constraints": [
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "recoil pressure",
+        "source_phrase": "recoil pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "pressure",
+        "source_phrase": "pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 0.95,
+        "constraint_type": "operating_condition",
+        "method": "numeric_pattern",
+        "normalized_value": {
+          "kind": "numeric_condition",
+          "quantity": "temperature",
+          "raw_text": "3000 k",
+          "unit": "K",
+          "value": 3000.0
+        },
+        "source_phrase": "3000 k",
+        "user_supplied": true
+      }
+    ],
+    "query_id": "engr_query_1be53df52e6a",
+    "requested_output": "recoil pressure",
+    "requested_target_quantities": [
+      "recoil pressure",
+      "pressure"
+    ],
+    "requested_task_type": "find_equation",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.engineering_query.v1",
+    "unresolved_query_requirements": []
+  },
+  "retrieval_result_id": "engr_result_13f49e8a77b0",
+  "retrieval_result_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_graph_retrieval\\results\\synthetic_mode_insufficient_evidence.json",
+  "requested_answer_type": "engineering_answer",
+  "requested_detail_level": "standard",
+  "implementation_requested": false,
+  "comparison_requested": true,
+  "evidence_requirement": "preferred",
+  "maximum_models_to_discuss": 2,
+  "allow_pending_information_display": false,
+  "execution_mode": "SYNTHETIC_EVALUATION",
+  "schema_version": "phase3b2.engineering_answer_request.v1"
+}

@@ -1,0 +1,53 @@
+{
+  "alternative_models": [],
+  "answer_id": "engr_answer_24ac8f863b2a",
+  "answer_summary": "No Controller-approved engineering knowledge is currently available for this question.",
+  "applicability_summary": {
+    "disqualifying_conditions": [],
+    "missing_information": [],
+    "overall_applicability": "insufficient_information",
+    "warnings": []
+  },
+  "assumptions": [],
+  "boundary_conditions": [],
+  "created_at": "2026-07-23T05:25:45Z",
+  "deterministic_run_signature": "b01347ad28ac3900c4d17572c843a60b6189ff95ddc84130b750eb8682dde40e",
+  "equation": null,
+  "evidence": [],
+  "governance_summary": {},
+  "graph_version": null,
+  "grounded_claims": [],
+  "implementation_plan": null,
+  "initial_conditions": [],
+  "invalidity_conditions": [],
+  "known_inputs": [],
+  "limitations": [
+    "This answer uses only retrieved governed engineering support bundles.",
+    "No numerical prediction has been executed."
+  ],
+  "missing_information": [],
+  "numerical_considerations": [],
+  "original_user_query": "Determine whether the recoil pressure model is valid at 3000 K.",
+  "outcome": "NO_APPROVED_KNOWLEDGE",
+  "parameters": [],
+  "physical_meaning": null,
+  "provenance": {},
+  "request_id": "engr_answer_request_53054d2702ba",
+  "required_inputs": [],
+  "retrieval_result_id": "engr_result_5cd4dc5c7f44",
+  "schema_version": "phase3b2.grounded_engineering_answer.v1",
+  "selected_model": null,
+  "source_bundles": [],
+  "support_bundle_ids": [],
+  "synthetic_evaluation": false,
+  "traceability": {},
+  "units": [],
+  "validity_conditions": [],
+  "variables": [],
+  "verification_summary": {},
+  "warnings": [
+    "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+  ],
+  "what_it_predicts": null,
+  "why_it_is_relevant": null
+}

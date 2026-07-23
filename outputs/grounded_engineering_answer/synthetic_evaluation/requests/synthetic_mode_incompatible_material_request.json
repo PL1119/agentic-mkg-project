@@ -1,0 +1,55 @@
+{
+  "request_id": "engr_answer_request_1c5720e98e07",
+  "original_user_query": "Find a heat source model for SYNTHETIC_ALLOY_Z.",
+  "engineering_query": {
+    "evidence_requirement": "preferred",
+    "implementation_requested": false,
+    "known_inputs": [],
+    "known_materials": [
+      "SYNTHETIC_ALLOY_Z"
+    ],
+    "known_operating_conditions": [],
+    "known_regimes": [],
+    "maximum_candidates": 5,
+    "maximum_support_nodes": 18,
+    "natural_language_query": "Find a heat source model for SYNTHETIC_ALLOY_Z.",
+    "parsed_constraints": [
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "heat source",
+        "source_phrase": "heat source",
+        "user_supplied": true
+      },
+      {
+        "confidence": 0.9,
+        "constraint_type": "material",
+        "method": "material_pattern",
+        "normalized_value": "SYNTHETIC_ALLOY_Z",
+        "source_phrase": "SYNTHETIC_ALLOY_Z",
+        "user_supplied": true
+      }
+    ],
+    "query_id": "engr_query_e21f5562fb96",
+    "requested_output": "heat source",
+    "requested_target_quantities": [
+      "heat source"
+    ],
+    "requested_task_type": "find_equation",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.engineering_query.v1",
+    "unresolved_query_requirements": []
+  },
+  "retrieval_result_id": "engr_result_2d8d7ed6c32a",
+  "retrieval_result_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_graph_retrieval\\results\\synthetic_mode_incompatible_material.json",
+  "requested_answer_type": "engineering_answer",
+  "requested_detail_level": "standard",
+  "implementation_requested": false,
+  "comparison_requested": true,
+  "evidence_requirement": "preferred",
+  "maximum_models_to_discuss": 2,
+  "allow_pending_information_display": false,
+  "execution_mode": "SYNTHETIC_EVALUATION",
+  "schema_version": "phase3b2.engineering_answer_request.v1"
+}

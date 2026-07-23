@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EngineeringAnswerRequest",
+  "type": "object",
+  "required": [
+    "request_id",
+    "original_user_query",
+    "engineering_query",
+    "retrieval_result_id",
+    "requested_answer_type",
+    "requested_detail_level",
+    "implementation_requested",
+    "comparison_requested",
+    "evidence_requirement",
+    "maximum_models_to_discuss",
+    "allow_pending_information_display",
+    "execution_mode",
+    "schema_version"
+  ],
+  "properties": {
+    "request_id": { "type": "string" },
+    "original_user_query": { "type": "string" },
+    "engineering_query": { "type": "object" },
+    "retrieval_result_id": { "type": "string" },
+    "retrieval_result_path": {},
+    "retrieval_result": {},
+    "requested_answer_type": { "type": "string" },
+    "requested_detail_level": { "type": "string" },
+    "implementation_requested": { "type": "boolean" },
+    "comparison_requested": { "type": "boolean" },
+    "evidence_requirement": { "type": "string" },
+    "maximum_models_to_discuss": { "type": "integer", "minimum": 1 },
+    "allow_pending_information_display": { "type": "boolean" },
+    "execution_mode": { "type": "string" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

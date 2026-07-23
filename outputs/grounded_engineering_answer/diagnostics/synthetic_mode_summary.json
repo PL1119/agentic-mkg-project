@@ -1,0 +1,29 @@
+{
+  "run_label": "synthetic_mode",
+  "answer_requests": 12,
+  "answers_generated": 12,
+  "answer_outcomes": {
+    "SYNTHETIC_EVALUATION_ONLY": 12
+  },
+  "models_recommended": 10,
+  "abstentions": 0,
+  "no_approved_knowledge_responses": 0,
+  "no_applicable_model_responses": 0,
+  "partial_answers": 0,
+  "missing_information_items": 25,
+  "blocking_missing_inputs": 4,
+  "implementation_plans_generated": 1,
+  "grounded_claims": 34,
+  "directly_supported_claims": 24,
+  "supported_with_limitations_claims": 0,
+  "inferred_claims": 10,
+  "insufficient_information_claims": 0,
+  "invalid_claim_references": 0,
+  "evidence_coverage": 10,
+  "provenance_completeness": 10,
+  "traceability_completeness": 10,
+  "verification_visibility": 10,
+  "governance_visibility": 10,
+  "deterministic_repeatability": true,
+  "comparison_with_legacy_answers": 12
+}

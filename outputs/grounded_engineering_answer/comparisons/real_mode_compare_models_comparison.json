@@ -1,0 +1,267 @@
+{
+  "request_id": "engr_answer_request_aa2c1353b085",
+  "legacy_answer_status": "grounded",
+  "engineering_outcome": "NO_APPROVED_KNOWLEDGE",
+  "legacy_equation_visible": true,
+  "engineering_model_selected": false,
+  "legacy_missing_input_visibility": false,
+  "engineering_missing_input_visibility": false,
+  "legacy_provenance_count": 3,
+  "engineering_provenance_visible": false,
+  "legacy_verification_visibility": false,
+  "engineering_verification_visibility": false,
+  "legacy_governance_visibility": false,
+  "engineering_governance_visibility": false,
+  "legacy_answer_length": 906,
+  "engineering_answer_length": 86,
+  "legacy_answer": {
+    "query": "Compare the available pressure and heat source models.",
+    "answer_status": "grounded",
+    "direct_answer": "paper_04_eq_003 (Gaussian laser heat source) outputs laser heat source from retrieved inputs laser power, laser absorptance, beam radius, radial distance, supported by retrieved graph facts paper_04_eq_003 has_output laser heat source; paper_02_eq_001 models_same_phenomenon paper_04_eq_003, under retrieved assumptions Gaussian beam profile. paper_02_eq_001 (Effective absorptivity model) outputs effective laser absorptivity from retrieved inputs laser power, scanning speed, minimum absorptivity, thermal properties, supported by retrieved graph facts paper_02_eq_001 models_same_phenomenon paper_04_eq_003, under retrieved assumptions empirical transition/keyhole scaling law. paper_05_eq_001 (Porosity response surface) outputs porosity from retrieved inputs scanning speed, laser power, hatch distance, under retrieved assumptions second-order polynomial response surface, ordinary least-squares fit.",
+    "relevant_equations": [
+      {
+        "node_id": "paper_04_eq_003",
+        "name": "Gaussian laser heat source",
+        "equation": "q=2AP/(\\pi R^2)\\exp(-2r^2/R^2)",
+        "explanation": "Retrieved metadata says this model outputs laser heat source. It is associated with laser absorption. Retrieved assumptions include Gaussian beam profile.",
+        "inputs": [
+          "laser power",
+          "laser absorptance",
+          "beam radius",
+          "radial distance"
+        ],
+        "outputs": [
+          "laser heat source"
+        ],
+        "assumptions": [
+          "Gaussian beam profile"
+        ],
+        "phenomena": [
+          "laser absorption"
+        ],
+        "evidence": [
+          "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution."
+        ],
+        "paper_id": "paper_04",
+        "page": "45",
+        "section": "7.4 Modelling of laser energy"
+      },
+      {
+        "node_id": "paper_02_eq_001",
+        "name": "Effective absorptivity model",
+        "equation": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+        "explanation": "Retrieved metadata says this model outputs effective laser absorptivity. It is associated with laser absorption. Retrieved assumptions include empirical transition/keyhole scaling law.",
+        "inputs": [
+          "laser power",
+          "scanning speed",
+          "minimum absorptivity",
+          "thermal properties"
+        ],
+        "outputs": [
+          "effective laser absorptivity"
+        ],
+        "assumptions": [
+          "empirical transition/keyhole scaling law"
+        ],
+        "phenomena": [
+          "laser absorption"
+        ],
+        "evidence": [
+          "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes."
+        ],
+        "paper_id": "paper_02",
+        "page": "3",
+        "section": "2. Analytical Modeling"
+      },
+      {
+        "node_id": "paper_05_eq_001",
+        "name": "Porosity response surface",
+        "equation": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+        "explanation": "Retrieved metadata says this model outputs porosity. It is associated with LPBF densification. Retrieved assumptions include second-order polynomial response surface, ordinary least-squares fit.",
+        "inputs": [
+          "scanning speed",
+          "laser power",
+          "hatch distance"
+        ],
+        "outputs": [
+          "porosity"
+        ],
+        "assumptions": [
+          "second-order polynomial response surface",
+          "ordinary least-squares fit"
+        ],
+        "phenomena": [
+          "LPBF densification"
+        ],
+        "evidence": [
+          "A second-order polynomial function was used to describe the influence of three process parameters on porosity."
+        ],
+        "paper_id": "paper_05",
+        "page": "3",
+        "section": "2.1 Process parameter optimization"
+      }
+    ],
+    "variables": [
+      {
+        "node_id": "laser heat source",
+        "name": "laser heat source",
+        "role": "has_output",
+        "node_type": "Variable",
+        "description": "Heat input q",
+        "paper_id": "paper_04",
+        "page": "45",
+        "section": ""
+      },
+      {
+        "node_id": "laser power",
+        "name": "laser power",
+        "role": "has_input",
+        "node_type": "ProcessParameter",
+        "description": "Laser power P",
+        "paper_id": "paper_02",
+        "page": "3",
+        "section": ""
+      },
+      {
+        "node_id": "laser absorptance",
+        "name": "laser absorptance",
+        "role": "has_input",
+        "node_type": "MaterialProperty",
+        "description": "Absorptance A",
+        "paper_id": "paper_04",
+        "page": "45",
+        "section": ""
+      },
+      {
+        "node_id": "Gaussian beam profile",
+        "name": "Gaussian beam profile",
+        "role": "requires_assumption",
+        "node_type": "Assumption",
+        "description": "Laser intensity follows Gaussian distribution",
+        "paper_id": "paper_04",
+        "page": "45",
+        "section": ""
+      }
+    ],
+    "supporting_graph_facts": [
+      {
+        "source": "paper_04_eq_003",
+        "relation": "has_output",
+        "target": "laser heat source",
+        "evidence": "q is the Gaussian laser heat input."
+      },
+      {
+        "source": "paper_02_eq_001",
+        "relation": "models_same_phenomenon",
+        "target": "paper_04_eq_003",
+        "evidence": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power."
+      },
+      {
+        "source": "paper_04_eq_003",
+        "relation": "has_input",
+        "target": "laser power",
+        "evidence": "P is laser power."
+      },
+      {
+        "source": "paper_04_eq_003",
+        "relation": "has_input",
+        "target": "laser absorptance",
+        "evidence": "A is laser energy absorptance."
+      },
+      {
+        "source": "paper_04_eq_003",
+        "relation": "requires_assumption",
+        "target": "Gaussian beam profile",
+        "evidence": "Laser energy is modeled according to Gaussian distribution."
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "node",
+        "node_id": "paper_04_eq_003",
+        "text": "Laser intensity is maximum at the center and is generally modeled by a Gaussian distribution.",
+        "paper_id": "paper_04",
+        "page": "45",
+        "section": "7.4 Modelling of laser energy"
+      },
+      {
+        "kind": "node",
+        "node_id": "paper_02_eq_001",
+        "text": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.",
+        "paper_id": "paper_02",
+        "page": "3",
+        "section": "2. Analytical Modeling"
+      },
+      {
+        "kind": "node",
+        "node_id": "paper_05_eq_001",
+        "text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+        "paper_id": "paper_05",
+        "page": "3",
+        "section": "2.1 Process parameter optimization"
+      },
+      {
+        "kind": "edge",
+        "source": "paper_04_eq_003",
+        "relation": "has_output",
+        "target": "laser heat source",
+        "text": "q is the Gaussian laser heat input."
+      },
+      {
+        "kind": "edge",
+        "source": "paper_02_eq_001",
+        "relation": "models_same_phenomenon",
+        "target": "paper_04_eq_003",
+        "text": "Effective absorptivity model (paper_02) and Gaussian laser heat source (paper_04) shared phenomenon: laser absorption; shared variables/parameters: laser power."
+      },
+      {
+        "kind": "edge",
+        "source": "paper_04_eq_003",
+        "relation": "has_input",
+        "target": "laser power",
+        "text": "P is laser power."
+      },
+      {
+        "kind": "edge",
+        "source": "paper_04_eq_003",
+        "relation": "has_input",
+        "target": "laser absorptance",
+        "text": "A is laser energy absorptance."
+      },
+      {
+        "kind": "edge",
+        "source": "paper_04_eq_003",
+        "relation": "requires_assumption",
+        "target": "Gaussian beam profile",
+        "text": "Laser energy is modeled according to Gaussian distribution."
+      }
+    ],
+    "provenance": [
+      {
+        "node_id": "paper_04_eq_003",
+        "paper_id": "paper_04",
+        "page": "45",
+        "section": "7.4 Modelling of laser energy"
+      },
+      {
+        "node_id": "paper_02_eq_001",
+        "paper_id": "paper_02",
+        "page": "3",
+        "section": "2. Analytical Modeling"
+      },
+      {
+        "node_id": "paper_05_eq_001",
+        "paper_id": "paper_05",
+        "page": "3",
+        "section": "2.1 Process parameter optimization"
+      }
+    ],
+    "limitations": [
+      "This answer is a deterministic summary of retrieved graph content only.",
+      "Confidence reflects retrieval support only, not scientific truth.",
+      "Claims without retrieved node, edge, equation, evidence, or provenance support are excluded."
+    ],
+    "confidence": 0.8106
+  },
+  "deterministic_repeatability": true
+}

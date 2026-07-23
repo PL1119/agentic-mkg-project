@@ -1,0 +1,301 @@
+# Grounded Engineering Answer Review Report: real_mode
+
+## Question: Compare the available pressure and heat source models.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_7ae142e3a222
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Select a heat source model for SYNTHETIC_ALLOY_B with laser power and effective beam radius.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_23d6abcfa73a
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Retrieve the implementation procedure for the recoil pressure model.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_2e1aaf41ac41
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Find a heat source model for SYNTHETIC_ALLOY_Z.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_475495ad506a
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Determine whether the recoil pressure model is valid at 3000 K.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_5cd4dc5c7f44
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Show invalidity conditions for the recoil pressure model.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_242707e886f2
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Is the recoil pressure model applicable to SYNTHETIC_ALLOY_A?
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_2e8f59658166
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Identify missing inputs for the recoil pressure model.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_d9524f0c7b3d
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Find a corrosion fatigue crack propagation model for titanium.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_8da121d6fb71
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Find a pressure equation for SYNTHETIC_ALLOY_A at 1200 K.
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_fa5061bd8105
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: What inputs are required to evaluate the Gaussian laser heat source model?
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_d1bfa3bb4311
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes
+
+## Question: Is the recoil pressure model valid at 1800 K for SYNTHETIC_ALLOY_A?
+- Outcome: NO_APPROVED_KNOWLEDGE
+- Retrieval result: engr_result_e34612c9f37c
+- Selected model: None
+- Selection rationale: No governed model selected.
+- Summary: No Controller-approved engineering knowledge is currently available for this question.
+- Equation: None
+- Applicability: insufficient_information
+- Required inputs: None
+- Missing information count: 0
+- Implementation plan: not available
+- Invalidity conditions: 0
+- Limitations: 2
+  - This answer uses only retrieved governed engineering support bundles.
+  - No numerical prediction has been executed.
+- Warnings: 1
+  - No Controller-accepted engineering knowledge is currently materialized in the real graph.
+- Evidence citations: 0
+- Provenance: None
+- Verification status: None
+- Governance status: None
+- Grounded claim count: 0
+- Legacy comparison: engineering=NO_APPROVED_KNOWLEDGE legacy=grounded
+- Human review required: yes

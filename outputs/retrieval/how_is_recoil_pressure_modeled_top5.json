@@ -1,5 +1,5 @@
 {
-  "query": "how is recoil pressure  modeled?",
+  "query": "how is recoil pressure modeled?",
   "top_k": 5,
   "retrieval_method": "tfidf_cosine",
   "matches": [

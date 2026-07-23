@@ -1,0 +1,53 @@
+{
+  "alternative_models": [],
+  "answer_id": "engr_answer_9d6ca8b8b448",
+  "answer_summary": "No Controller-approved engineering knowledge is currently available for this question.",
+  "applicability_summary": {
+    "disqualifying_conditions": [],
+    "missing_information": [],
+    "overall_applicability": "insufficient_information",
+    "warnings": []
+  },
+  "assumptions": [],
+  "boundary_conditions": [],
+  "created_at": "2026-07-23T05:25:45Z",
+  "deterministic_run_signature": "12aed339f0f4a43ad1ae05cf463495ea86eb88600614dcb3c4849c449c189e10",
+  "equation": null,
+  "evidence": [],
+  "governance_summary": {},
+  "graph_version": null,
+  "grounded_claims": [],
+  "implementation_plan": null,
+  "initial_conditions": [],
+  "invalidity_conditions": [],
+  "known_inputs": [],
+  "limitations": [
+    "This answer uses only retrieved governed engineering support bundles.",
+    "No numerical prediction has been executed."
+  ],
+  "missing_information": [],
+  "numerical_considerations": [],
+  "original_user_query": "Show invalidity conditions for the recoil pressure model.",
+  "outcome": "NO_APPROVED_KNOWLEDGE",
+  "parameters": [],
+  "physical_meaning": null,
+  "provenance": {},
+  "request_id": "engr_answer_request_b7a8877299e0",
+  "required_inputs": [],
+  "retrieval_result_id": "engr_result_242707e886f2",
+  "schema_version": "phase3b2.grounded_engineering_answer.v1",
+  "selected_model": null,
+  "source_bundles": [],
+  "support_bundle_ids": [],
+  "synthetic_evaluation": false,
+  "traceability": {},
+  "units": [],
+  "validity_conditions": [],
+  "variables": [],
+  "verification_summary": {},
+  "warnings": [
+    "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+  ],
+  "what_it_predicts": null,
+  "why_it_is_relevant": null
+}

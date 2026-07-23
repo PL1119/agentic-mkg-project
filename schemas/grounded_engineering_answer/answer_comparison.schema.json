@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AnswerComparison",
+  "type": "object",
+  "required": [
+    "request_id",
+    "legacy_answer_status",
+    "engineering_outcome",
+    "legacy_equation_visible",
+    "engineering_model_selected",
+    "legacy_missing_input_visibility",
+    "engineering_missing_input_visibility",
+    "legacy_provenance_count",
+    "engineering_provenance_visible",
+    "legacy_verification_visibility",
+    "engineering_verification_visibility",
+    "legacy_governance_visibility",
+    "engineering_governance_visibility",
+    "legacy_answer_length",
+    "engineering_answer_length",
+    "deterministic_repeatability"
+  ],
+  "properties": {
+    "request_id": { "type": "string" },
+    "legacy_answer_status": { "type": "string" },
+    "engineering_outcome": { "type": "string" },
+    "legacy_equation_visible": { "type": "boolean" },
+    "engineering_model_selected": { "type": "boolean" },
+    "legacy_missing_input_visibility": { "type": "boolean" },
+    "engineering_missing_input_visibility": { "type": "boolean" },
+    "legacy_provenance_count": { "type": "integer" },
+    "engineering_provenance_visible": { "type": "boolean" },
+    "legacy_verification_visibility": { "type": "boolean" },
+    "engineering_verification_visibility": { "type": "boolean" },
+    "legacy_governance_visibility": { "type": "boolean" },
+    "engineering_governance_visibility": { "type": "boolean" },
+    "legacy_answer_length": { "type": "integer" },
+    "engineering_answer_length": { "type": "integer" },
+    "legacy_answer": { "type": "object" },
+    "deterministic_repeatability": { "type": "boolean" }
+  },
+  "additionalProperties": true
+}

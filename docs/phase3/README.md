@@ -19,6 +19,7 @@ Recommended reading order:
 13. `PHASE3A4_IMPLEMENTATION.md`
 14. `PHASE3A5_IMPLEMENTATION.md`
 15. `PHASE3B1_IMPLEMENTATION.md`
+16. `PHASE3B2_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -37,6 +38,7 @@ Document summary:
 - `PHASE3A4_IMPLEMENTATION.md`: The isolated implementation details for the offline Controller prototype, including reviewed-proposal packet generation, deterministic graph-action recommendations, diagnostics, and rollback boundaries.
 - `PHASE3A5_IMPLEMENTATION.md`: The isolated implementation details for governed engineering-knowledge graph materialization, including change plans, versioned snapshots, audit stores, traceability, and the read-only future-consumer API.
 - `PHASE3B1_IMPLEMENTATION.md`: The isolated implementation details for governed engineering graph retrieval, including query parsing, ruled scoring, applicability, connected support bundles, diagnostics, and legacy-comparison boundaries.
+- `PHASE3B2_IMPLEMENTATION.md`: The isolated implementation details for grounded engineering answer generation, including request and answer contracts, grounded-claim validation, conservative recommendation behavior, diagnostics, and legacy-answer comparison.
 
 Scope guardrails followed in this design package:
 
