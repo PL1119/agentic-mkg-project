@@ -1,0 +1,31 @@
+{
+  "active_accepted_equation_count": 2,
+  "applicability_classifications": {
+    "applicable": 3,
+    "insufficient_information": 18
+  },
+  "average_eligible_candidates": 1.75,
+  "comparison_count": 12,
+  "deterministic_repeatability": true,
+  "evidence_coverage": 21,
+  "governance_visibility": 21,
+  "graph_version": "engineering_graph_v0001",
+  "indexed_field_count": 28,
+  "indexed_node_count": 33,
+  "insufficient_information_count": 18,
+  "material_mismatch_detections": 0,
+  "missing_input_detections": 0,
+  "pending_matches": 0,
+  "provenance_completeness": 21,
+  "queries_with_results": 11,
+  "queries_without_results": 1,
+  "query_count": 12,
+  "range_incompatibility_detections": 0,
+  "regime_mismatch_detections": 0,
+  "run_label": "synthetic_mode",
+  "support_bundle_count_average": 1.75,
+  "support_bundle_edge_average": 19.476190476190474,
+  "support_bundle_node_average": 17,
+  "traceability_completeness": 21,
+  "verification_visibility": 21
+}

@@ -1,0 +1,23 @@
+# Retrieval Diagnostics: real_mode
+
+- Graph version: None
+- Active accepted EquationModel count: 0
+- Indexed node count: 0
+- Indexed field count: 0
+- Query count: 12
+- Queries with results: 0
+- Queries without results: 12
+- Average eligible candidates: 0
+- Average support bundles per query: 0
+- Average support-bundle nodes: 0.0
+- Average support-bundle edges: 0.0
+- Material mismatch detections: 0
+- Regime mismatch detections: 0
+- Range incompatibility detections: 0
+- Missing-input detections: 0
+- Pending matches: 0
+- Evidence coverage: 0
+- Provenance completeness: 0
+- Traceability completeness: 0
+- Verification visibility: 0
+- Governance visibility: 0

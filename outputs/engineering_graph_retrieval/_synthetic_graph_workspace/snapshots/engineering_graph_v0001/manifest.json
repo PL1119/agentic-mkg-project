@@ -1,0 +1,21 @@
+{
+  "active_edge_count": 39,
+  "active_node_count": 33,
+  "applied_change_plan_ids": [
+    "change_plan_c3a1ca0fae4d",
+    "change_plan_e297f839841a",
+    "change_plan_e5137b2c31a6",
+    "change_plan_ea45a6a4b71a"
+  ],
+  "content_checksum": "cb8e5f2791eaf165c621bf216666c9c75086e55a2a196d3c70b62daf72bc1bbf",
+  "created_at": "2026-07-23T04:50:19Z",
+  "created_by": "phase3a5_engineering_graph_materializer",
+  "edge_count": 39,
+  "graph_version": "engineering_graph_v0001",
+  "node_count": 33,
+  "parent_version": null,
+  "pending_count": 2,
+  "rejected_count": 2,
+  "schema_version": "phase3a5.version_manifest.v1",
+  "snapshot_id": "engineering_graph_v0001_snapshot"
+}

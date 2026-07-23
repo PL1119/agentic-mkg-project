@@ -1,0 +1,4 @@
+{
+  "query": "Select a heat source model for SYNTHETIC_ALLOY_B with laser power and effective beam radius.",
+  "slug": "heat_source_model"
+}

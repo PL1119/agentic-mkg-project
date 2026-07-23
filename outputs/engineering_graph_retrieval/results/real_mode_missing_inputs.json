@@ -1,0 +1,68 @@
+{
+  "candidates": [],
+  "deterministic_run_signature": "fa7fd6e4898119af97fb7e6cc9fa75a52774e3ee6fa55dc6cd4570c707d2e85f",
+  "eligible_candidate_count": 0,
+  "global_warnings": [
+    "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+  ],
+  "graph_version": null,
+  "pending_matches": [],
+  "query": {
+    "evidence_requirement": "preferred",
+    "implementation_requested": false,
+    "known_inputs": [
+      "identify missing"
+    ],
+    "known_materials": [],
+    "known_operating_conditions": [],
+    "known_regimes": [],
+    "maximum_candidates": 5,
+    "maximum_support_nodes": 18,
+    "natural_language_query": "Identify missing inputs for the recoil pressure model.",
+    "parsed_constraints": [
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "recoil pressure",
+        "source_phrase": "recoil pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "pressure",
+        "source_phrase": "pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 0.75,
+        "constraint_type": "input_quantity",
+        "method": "input_phrase",
+        "normalized_value": "identify missing",
+        "source_phrase": "Identify missing inputs",
+        "user_supplied": true
+      }
+    ],
+    "query_id": "engr_query_732e49f5efaf",
+    "requested_output": "recoil pressure",
+    "requested_target_quantities": [
+      "recoil pressure",
+      "pressure"
+    ],
+    "requested_task_type": "identify_missing_inputs",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.engineering_query.v1",
+    "unresolved_query_requirements": []
+  },
+  "result_id": "engr_result_d9524f0c7b3d",
+  "retrieval_explanation": "No eligible governed engineering candidates were available for the query under current governance constraints.",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+  "schema_version": "phase3b1.retrieval_result.v1",
+  "support_bundles": [],
+  "timing": {
+    "elapsed_seconds": 0.00245
+  },
+  "unresolved_query_requirements": []
+}

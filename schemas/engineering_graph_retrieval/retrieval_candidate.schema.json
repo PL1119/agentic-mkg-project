@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RetrievalCandidate",
+  "type": "object",
+  "required": [
+    "candidate_id",
+    "candidate_node_id",
+    "candidate_record_id",
+    "candidate_name",
+    "total_score",
+    "component_scores",
+    "matched_fields",
+    "unmatched_query_constraints",
+    "disqualifying_conditions",
+    "warnings",
+    "ranking_explanation",
+    "governance_summary",
+    "verification_summary",
+    "applicability_classification",
+    "schema_version"
+  ],
+  "properties": {
+    "candidate_id": { "type": "string" },
+    "candidate_node_id": { "type": "string" },
+    "candidate_record_id": { "type": "string" },
+    "candidate_name": { "type": "string" },
+    "total_score": { "type": "number" },
+    "component_scores": { "type": "object" },
+    "matched_fields": { "type": "object" },
+    "unmatched_query_constraints": { "type": "array", "items": { "type": "string" } },
+    "disqualifying_conditions": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "ranking_explanation": { "type": "string" },
+    "governance_summary": { "type": "object" },
+    "verification_summary": { "type": "object" },
+    "applicability_classification": { "type": "string" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

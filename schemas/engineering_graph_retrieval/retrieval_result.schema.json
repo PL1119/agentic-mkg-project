@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EngineeringRetrievalResult",
+  "type": "object",
+  "required": [
+    "result_id",
+    "query",
+    "graph_version",
+    "retrieval_mode",
+    "eligible_candidate_count",
+    "candidates",
+    "support_bundles",
+    "pending_matches",
+    "unresolved_query_requirements",
+    "global_warnings",
+    "retrieval_explanation",
+    "timing",
+    "deterministic_run_signature",
+    "schema_version"
+  ],
+  "properties": {
+    "result_id": { "type": "string" },
+    "query": { "type": "object" },
+    "graph_version": { "type": ["string", "null"] },
+    "retrieval_mode": { "type": "string" },
+    "eligible_candidate_count": { "type": "integer", "minimum": 0 },
+    "candidates": { "type": "array", "items": { "type": "object" } },
+    "support_bundles": { "type": "array", "items": { "type": "object" } },
+    "pending_matches": { "type": "array", "items": { "type": "object" } },
+    "unresolved_query_requirements": { "type": "array", "items": { "type": "string" } },
+    "global_warnings": { "type": "array", "items": { "type": "string" } },
+    "retrieval_explanation": { "type": "string" },
+    "timing": { "type": "object" },
+    "deterministic_run_signature": { "type": "string" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

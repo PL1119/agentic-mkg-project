@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ComparisonResult",
+  "type": "object",
+  "required": [
+    "comparison_id",
+    "query_id",
+    "graph_version",
+    "retrieval_mode",
+    "engineering_summary",
+    "legacy_summary",
+    "comparison_metrics",
+    "schema_version"
+  ],
+  "properties": {
+    "comparison_id": { "type": "string" },
+    "query_id": { "type": "string" },
+    "graph_version": { "type": ["string", "null"] },
+    "retrieval_mode": { "type": "string" },
+    "engineering_summary": { "type": "object" },
+    "legacy_summary": { "type": "object" },
+    "comparison_metrics": { "type": "object" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

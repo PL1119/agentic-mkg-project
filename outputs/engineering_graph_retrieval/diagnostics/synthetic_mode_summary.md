@@ -1,0 +1,23 @@
+# Retrieval Diagnostics: synthetic_mode
+
+- Graph version: engineering_graph_v0001
+- Active accepted EquationModel count: 2
+- Indexed node count: 33
+- Indexed field count: 28
+- Query count: 12
+- Queries with results: 11
+- Queries without results: 1
+- Average eligible candidates: 1.75
+- Average support bundles per query: 1.75
+- Average support-bundle nodes: 17
+- Average support-bundle edges: 19.476190476190474
+- Material mismatch detections: 0
+- Regime mismatch detections: 0
+- Range incompatibility detections: 0
+- Missing-input detections: 0
+- Pending matches: 0
+- Evidence coverage: 21
+- Provenance completeness: 21
+- Traceability completeness: 21
+- Verification visibility: 21
+- Governance visibility: 21

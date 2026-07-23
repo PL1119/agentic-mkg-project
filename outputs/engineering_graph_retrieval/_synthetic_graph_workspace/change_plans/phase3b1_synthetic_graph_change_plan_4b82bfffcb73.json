@@ -1,0 +1,56 @@
+{
+  "base_graph_version": null,
+  "change_plan_id": "change_plan_4b82bfffcb73",
+  "conflicts": [
+    "no active graph elements found for DEPRECATE_RECORD"
+  ],
+  "controller_decision_id": "synthetic_deprecate_record",
+  "created_at": "2026-07-23T04:50:19Z",
+  "duplicate_candidates": [],
+  "edges_to_add": [],
+  "edges_to_deprecate": [],
+  "edges_to_update": [],
+  "eligible_for_apply": false,
+  "nodes_to_add": [],
+  "nodes_to_deprecate": [],
+  "nodes_to_update": [],
+  "operation": "DEPRECATE_RECORD",
+  "proposal_id": "proposal_adf0bec59894",
+  "schema_version": "phase3a5.graph_change_plan.v1",
+  "source_record_id": "ekr_model_0b5075dd641f",
+  "traceability": {
+    "authoritative": false,
+    "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+    "controller_packet_id": "controller_packet_433e5bbee4ce",
+    "decision_id": "controller_decision_0ca038e192b4",
+    "evidence_references": [
+      "ev_198ff0c9a5fe",
+      "ev_456eaaef04cc",
+      "ev_67424758c2dd",
+      "ev_edf47b8724ed"
+    ],
+    "original_builder_proposal_id": "proposal_150a84885fbe",
+    "page": 3,
+    "paper_id": "paper_03",
+    "provenance": {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+    },
+    "reviewed_proposal_id": "proposal_adf0bec59894",
+    "section_id": "paper_03_section_model",
+    "section_name": "2. Numerical method",
+    "source_builder_packet_id": "builder_packet_03f7aac3861d",
+    "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+    "subject_record_id": "ekr_model_0b5075dd641f",
+    "verification_result_id": "ver_6e21d17cf49a"
+  },
+  "validation_warnings": []
+}

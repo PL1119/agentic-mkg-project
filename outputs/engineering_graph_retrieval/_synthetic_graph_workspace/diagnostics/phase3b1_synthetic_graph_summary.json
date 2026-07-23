@@ -1,0 +1,37 @@
+{
+  "accepted": 6,
+  "conflicts_detected": 2,
+  "controller_decisions_processed": 10,
+  "edges_materialized": 39,
+  "edges_proposed": 76,
+  "eligible_change_plans": 4,
+  "evidence_completeness": {
+    "complete": 10,
+    "incomplete": 0
+  },
+  "exact_duplicates_suppressed": 0,
+  "graph_versions_created": [
+    "engineering_graph_v0001"
+  ],
+  "held": 1,
+  "idempotency_result": "applied_changes",
+  "ineligible_change_plans": 6,
+  "invalid": 1,
+  "nodes_materialized": 33,
+  "nodes_proposed": 65,
+  "pending_items": 2,
+  "potential_duplicates_flagged": 0,
+  "provenance_completeness": {
+    "complete": 9,
+    "incomplete": 1
+  },
+  "rejected": 1,
+  "rejected_items": 2,
+  "revision_requested": 1,
+  "run_label": "phase3b1_synthetic_graph",
+  "snapshot_checksum_result": "valid",
+  "traceability_completeness": {
+    "complete": 10,
+    "incomplete": 0
+  }
+}

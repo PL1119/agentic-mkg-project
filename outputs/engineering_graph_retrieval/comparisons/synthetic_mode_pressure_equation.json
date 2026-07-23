@@ -1,0 +1,51 @@
+{
+  "comparison_id": "engr_compare_b1dfc01038cc",
+  "comparison_metrics": {
+    "eligible_candidate_count": {
+      "engineering": 2,
+      "legacy": 5
+    },
+    "governance_visibility": {
+      "engineering": true,
+      "legacy": false
+    },
+    "implementation_visibility": {
+      "engineering": true,
+      "legacy": false
+    },
+    "provenance_completeness": {
+      "engineering": 2,
+      "legacy": 5
+    },
+    "top_candidate": {
+      "engineering": "Gaussian laser heat source",
+      "legacy": "Temperature-dependent recoil pressure"
+    },
+    "verification_visibility": {
+      "engineering": true,
+      "legacy": false
+    }
+  },
+  "engineering_summary": {
+    "eligible_candidate_count": 2,
+    "support_bundle_count": 2,
+    "warnings": [
+      "Synthetic evaluation mode is active. Results are not production knowledge."
+    ]
+  },
+  "graph_version": "engineering_graph_v0001",
+  "legacy_summary": {
+    "match_count": 5,
+    "retrieval_method": "tfidf_cosine",
+    "top_match_ids": [
+      "paper_03_eq_002",
+      "ambient pressure",
+      "recoil pressure",
+      "paper_01_eq_001",
+      "paper_04_eq_001"
+    ]
+  },
+  "query_id": "engr_query_5dcd8b7f4fb9",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+  "schema_version": "phase3b1.comparison_result.v1"
+}

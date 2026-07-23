@@ -1,0 +1,51 @@
+{
+  "comparison_id": "engr_compare_475495ad506a",
+  "comparison_metrics": {
+    "eligible_candidate_count": {
+      "engineering": 0,
+      "legacy": 5
+    },
+    "governance_visibility": {
+      "engineering": false,
+      "legacy": false
+    },
+    "implementation_visibility": {
+      "engineering": false,
+      "legacy": false
+    },
+    "provenance_completeness": {
+      "engineering": 0,
+      "legacy": 5
+    },
+    "top_candidate": {
+      "engineering": null,
+      "legacy": "Point moving heat source model"
+    },
+    "verification_visibility": {
+      "engineering": false,
+      "legacy": false
+    }
+  },
+  "engineering_summary": {
+    "eligible_candidate_count": 0,
+    "support_bundle_count": 0,
+    "warnings": [
+      "No Controller-accepted engineering knowledge is currently materialized in the real graph."
+    ]
+  },
+  "graph_version": null,
+  "legacy_summary": {
+    "match_count": 5,
+    "retrieval_method": "tfidf_cosine",
+    "top_match_ids": [
+      "paper_02_eq_002",
+      "paper_04_eq_003",
+      "laser heat source",
+      "heat source velocity",
+      "melt pool formation"
+    ]
+  },
+  "query_id": "engr_query_e21f5562fb96",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+  "schema_version": "phase3b1.comparison_result.v1"
+}

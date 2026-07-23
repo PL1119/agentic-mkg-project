@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EngineeringQuery",
+  "type": "object",
+  "required": [
+    "query_id",
+    "natural_language_query",
+    "requested_target_quantities",
+    "known_inputs",
+    "known_materials",
+    "known_operating_conditions",
+    "known_regimes",
+    "requested_task_type",
+    "implementation_requested",
+    "evidence_requirement",
+    "maximum_candidates",
+    "maximum_support_nodes",
+    "retrieval_mode",
+    "schema_version"
+  ],
+  "properties": {
+    "query_id": { "type": "string" },
+    "natural_language_query": { "type": "string" },
+    "requested_target_quantities": { "type": "array", "items": { "type": "string" } },
+    "known_inputs": { "type": "array", "items": { "type": "string" } },
+    "known_materials": { "type": "array", "items": { "type": "string" } },
+    "known_operating_conditions": { "type": "array", "items": { "type": "object" } },
+    "known_regimes": { "type": "array", "items": { "type": "string" } },
+    "requested_output": { "type": ["string", "null"] },
+    "requested_task_type": { "type": "string" },
+    "implementation_requested": { "type": "boolean" },
+    "evidence_requirement": { "type": "string" },
+    "maximum_candidates": { "type": "integer", "minimum": 1 },
+    "maximum_support_nodes": { "type": "integer", "minimum": 1 },
+    "retrieval_mode": { "type": "string" },
+    "parsed_constraints": { "type": "array", "items": { "type": "object" } },
+    "unresolved_query_requirements": { "type": "array", "items": { "type": "string" } },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

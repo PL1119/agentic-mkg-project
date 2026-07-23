@@ -1,0 +1,51 @@
+{
+  "comparison_id": "engr_compare_5fa56f22ad92",
+  "comparison_metrics": {
+    "eligible_candidate_count": {
+      "engineering": 1,
+      "legacy": 5
+    },
+    "governance_visibility": {
+      "engineering": true,
+      "legacy": false
+    },
+    "implementation_visibility": {
+      "engineering": true,
+      "legacy": false
+    },
+    "provenance_completeness": {
+      "engineering": 1,
+      "legacy": 5
+    },
+    "top_candidate": {
+      "engineering": "Gaussian laser heat source",
+      "legacy": "Gaussian laser heat source"
+    },
+    "verification_visibility": {
+      "engineering": true,
+      "legacy": false
+    }
+  },
+  "engineering_summary": {
+    "eligible_candidate_count": 1,
+    "support_bundle_count": 1,
+    "warnings": [
+      "Synthetic evaluation mode is active. Results are not production knowledge."
+    ]
+  },
+  "graph_version": "engineering_graph_v0001",
+  "legacy_summary": {
+    "match_count": 5,
+    "retrieval_method": "tfidf_cosine",
+    "top_match_ids": [
+      "paper_04_eq_003",
+      "beam radius",
+      "paper_02_eq_002",
+      "laser power",
+      "laser heat source"
+    ]
+  },
+  "query_id": "engr_query_7ece3e5e3d19",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+  "schema_version": "phase3b1.comparison_result.v1"
+}

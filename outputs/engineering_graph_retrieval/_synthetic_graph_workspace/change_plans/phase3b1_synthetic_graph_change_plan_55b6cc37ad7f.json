@@ -1,0 +1,55 @@
+{
+  "base_graph_version": null,
+  "change_plan_id": "change_plan_55b6cc37ad7f",
+  "conflicts": [],
+  "controller_decision_id": "synthetic_reject_case",
+  "created_at": "2026-07-23T04:50:19Z",
+  "duplicate_candidates": [],
+  "edges_to_add": [],
+  "edges_to_deprecate": [],
+  "edges_to_update": [],
+  "eligible_for_apply": false,
+  "nodes_to_add": [],
+  "nodes_to_deprecate": [],
+  "nodes_to_update": [],
+  "operation": "ADD_RECORD",
+  "proposal_id": "proposal_1fb5f45e554a",
+  "schema_version": "phase3a5.graph_change_plan.v1",
+  "source_record_id": "ekr_model_d0658de95faa",
+  "traceability": {
+    "authoritative": false,
+    "chunk_id": null,
+    "controller_packet_id": "controller_packet_9508aae5c250",
+    "decision_id": "controller_decision_a28e0cccb158",
+    "evidence_references": [
+      "ev_36c674723786",
+      "ev_b329ac8bd3ff",
+      "ev_ec181d3c5827"
+    ],
+    "original_builder_proposal_id": "proposal_1e2ebd3e30ec",
+    "page": 45,
+    "paper_id": "paper_04",
+    "provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+      "source_file": "paper_04_lpbf_review.pdf"
+    },
+    "reviewed_proposal_id": "proposal_1fb5f45e554a",
+    "section_id": "paper_04_section_laser",
+    "section_name": "7.4 Modelling of laser energy",
+    "source_builder_packet_id": "builder_packet_8d862c637a8b",
+    "source_file": "paper_04_lpbf_review.pdf",
+    "subject_record_id": "ekr_model_d0658de95faa",
+    "verification_result_id": "ver_470a8383d82b"
+  },
+  "validation_warnings": [
+    "controller gating blocked apply because action is REJECT"
+  ]
+}
