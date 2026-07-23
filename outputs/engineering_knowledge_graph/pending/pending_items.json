@@ -1,0 +1,386 @@
+[
+  {
+    "builder_proposal_id": "proposal_9d2fba56ac59",
+    "controller_decision_id": "controller_decision_2b4f98fc0293",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_901a72e374f7",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_093bf67d30ee",
+      "ev_54c603730766",
+      "ev_73e38f56be61",
+      "ev_97cb955c1017"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 28,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_case",
+      "section_name": "3.3 Equation-based extrapolation",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "source_record_id": "ekr_model_65c59913a0bc",
+    "verifier_result_id": "ver_e457a45de70a"
+  },
+  {
+    "builder_proposal_id": "proposal_d108cf5b356a",
+    "controller_decision_id": "controller_decision_45929d9e3d80",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_ce185962f7e3",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_1cbcbb8afde4",
+      "ev_4aebb8c2053d",
+      "ev_5a4fe1764109",
+      "ev_8af7d36150f1"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 14,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_clustering",
+      "section_name": "2.4 Hierarchical MKG construction",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "source_record_id": "ekr_model_f343c96b4ffa",
+    "verifier_result_id": "ver_d40fa01e5264"
+  },
+  {
+    "builder_proposal_id": "proposal_150a84885fbe",
+    "controller_decision_id": "controller_decision_0ca038e192b4",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_46e528937f78",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_198ff0c9a5fe",
+      "ev_456eaaef04cc",
+      "ev_67424758c2dd",
+      "ev_edf47b8724ed"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+    },
+    "source_record_id": "ekr_model_0b5075dd641f",
+    "verifier_result_id": "ver_6e21d17cf49a"
+  },
+  {
+    "builder_proposal_id": "proposal_309b0cafcad4",
+    "controller_decision_id": "controller_decision_53c689eda550",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_b94b6b4992a1",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_40b103253c82",
+      "ev_870b7acdd7ff",
+      "ev_ebb0fa7f4806"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_05",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_05_section_optimization",
+      "section_name": "2.1 Process parameter optimization",
+      "source_artifact": "outputs/codex_verified/paper_05_verified.json",
+      "source_file": "paper_05_titanium_optimization.pdf"
+    },
+    "source_record_id": "ekr_model_e9d8ea42bf35",
+    "verifier_result_id": "ver_566e1caf4972"
+  },
+  {
+    "builder_proposal_id": "proposal_5179c5e04037",
+    "controller_decision_id": "controller_decision_2c7a1dc21830",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_f897bed9c812",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_0a73385e428b",
+      "ev_831307e922f5",
+      "ev_a4969e8ea104",
+      "ev_ff30b536d197"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_02",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_artifact": "outputs/codex_verified/paper_02_verified.json",
+      "source_file": "paper_02_analytical_molten_pool.pdf"
+    },
+    "source_record_id": "ekr_model_da243e9d3b62",
+    "verifier_result_id": "ver_d3e7f5001186"
+  },
+  {
+    "builder_proposal_id": "proposal_e8914564f612",
+    "controller_decision_id": "controller_decision_11a78b30d1b7",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_364098ffbb55",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_64183e39535a",
+      "ev_6822007744b5",
+      "ev_e38cbbac4686"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 22,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_confidence",
+      "section_name": "2.7 Confidence scoring framework",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "source_record_id": "ekr_model_b1d26e515722",
+    "verifier_result_id": "ver_abffe3d625e8"
+  },
+  {
+    "builder_proposal_id": "proposal_ed8924b8a84b",
+    "controller_decision_id": "controller_decision_3d6a64b97c60",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_84ca4ceebf18",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_01c2797800a3",
+      "ev_4bc93ace546b",
+      "ev_fa5a2d5b5bb9"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_04_section_fluid",
+      "section_name": "7.3 Governing equation for thermo fluid analysis",
+      "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+      "source_file": "paper_04_lpbf_review.pdf"
+    },
+    "source_record_id": "ekr_eq_5192251b4127",
+    "verifier_result_id": "ver_756200dbd181"
+  },
+  {
+    "builder_proposal_id": "proposal_1e2ebd3e30ec",
+    "controller_decision_id": "controller_decision_a28e0cccb158",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_508c4bf7401d",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_36c674723786",
+      "ev_b329ac8bd3ff",
+      "ev_ec181d3c5827"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+      "source_file": "paper_04_lpbf_review.pdf"
+    },
+    "source_record_id": "ekr_model_d0658de95faa",
+    "verifier_result_id": "ver_470a8383d82b"
+  },
+  {
+    "builder_proposal_id": "proposal_5abded670850",
+    "controller_decision_id": "controller_decision_c1b26f556993",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_69613c93b7cd",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_733cac9e039c",
+      "ev_bdc67afe54f9",
+      "ev_e264b6df4514"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 44,
+      "paper_id": "paper_04",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_04_section_thermal",
+      "section_name": "7.1 Governing equation for heat transfer analysis",
+      "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+      "source_file": "paper_04_lpbf_review.pdf"
+    },
+    "source_record_id": "ekr_eq_65d26d873326",
+    "verifier_result_id": "ver_e2dc11fd1c15"
+  },
+  {
+    "builder_proposal_id": "proposal_ce8e51829fcb",
+    "controller_decision_id": "controller_decision_4822381760fc",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_502f185477df",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_1c13ca2498bd",
+      "ev_9843285d83a8",
+      "ev_b1e5c4ba78c4"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 4,
+      "paper_id": "paper_02",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_artifact": "outputs/codex_verified/paper_02_verified.json",
+      "source_file": "paper_02_analytical_molten_pool.pdf"
+    },
+    "source_record_id": "ekr_model_27b8e1ad77f2",
+    "verifier_result_id": "ver_0d210b23e7f3"
+  },
+  {
+    "builder_proposal_id": "proposal_ca8943b8acd4",
+    "controller_decision_id": "controller_decision_187497eb1e20",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_051a9bbf7602",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_6ebed70870f7",
+      "ev_7db7a7329adb",
+      "ev_9c95d7b6917e"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 20,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_confidence",
+      "section_name": "2.7 Confidence scoring framework",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "source_record_id": "ekr_eq_46280fde433f",
+    "verifier_result_id": "ver_cecab6b6492b"
+  },
+  {
+    "builder_proposal_id": "proposal_4a55d1e7f01b",
+    "controller_decision_id": "controller_decision_84ed859d872a",
+    "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+    "item_id": "pending_b80d2f129615",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "required_evidence": [
+      "ev_11f4afc97513",
+      "ev_77cabdba0b6f",
+      "ev_ca904062101d",
+      "ev_f44043f627b9"
+    ],
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+    },
+    "source_record_id": "ekr_eq_d7bc51d39e69",
+    "verifier_result_id": "ver_d5763c79191a"
+  }
+]

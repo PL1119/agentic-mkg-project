@@ -1,0 +1,32 @@
+{
+  "builder_proposal_id": "proposal_ce8e51829fcb",
+  "controller_decision_id": "controller_decision_4822381760fc",
+  "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+  "item_id": "pending_502f185477df",
+  "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+  "reason": "Hold the proposal for more evidence before any graph action is considered.",
+  "requested_revisions": [
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "required_evidence": [
+    "ev_1c13ca2498bd",
+    "ev_9843285d83a8",
+    "ev_b1e5c4ba78c4"
+  ],
+  "schema_version": "phase3a5.pending_item.v1",
+  "source_provenance": {
+    "chunk_id": null,
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 4,
+    "paper_id": "paper_02",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_02_section_model",
+    "section_name": "2. Analytical Modeling",
+    "source_artifact": "outputs/codex_verified/paper_02_verified.json",
+    "source_file": "paper_02_analytical_molten_pool.pdf"
+  },
+  "source_record_id": "ekr_model_27b8e1ad77f2",
+  "verifier_result_id": "ver_0d210b23e7f3"
+}

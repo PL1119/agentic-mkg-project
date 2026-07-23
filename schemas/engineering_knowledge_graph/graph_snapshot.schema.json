@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "graph_version",
+    "parent_version",
+    "snapshot_id",
+    "nodes",
+    "edges",
+    "traceability_index",
+    "applied_change_plan_ids",
+    "created_at",
+    "created_by",
+    "schema_version"
+  ],
+  "properties": {
+    "graph_version": { "type": ["string", "null"] },
+    "parent_version": { "type": ["string", "null"] },
+    "snapshot_id": { "type": "string", "minLength": 1 },
+    "nodes": { "type": "array", "items": { "type": "object" } },
+    "edges": { "type": "array", "items": { "type": "object" } },
+    "traceability_index": { "type": "object" },
+    "applied_change_plan_ids": { "type": "array", "items": { "type": "string" } },
+    "created_at": { "type": "string" },
+    "created_by": { "type": "string" },
+    "schema_version": { "type": "string", "enum": ["phase3a5.graph_snapshot.v1"] }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "required": [
+    "node_id",
+    "node_type",
+    "label",
+    "attributes",
+    "source_record_ids",
+    "evidence_ids",
+    "provenance",
+    "verification_status",
+    "lifecycle_status",
+    "active",
+    "schema_version",
+    "created_at",
+    "created_by"
+  ],
+  "properties": {
+    "node_id": { "type": "string", "minLength": 1 },
+    "node_type": { "type": "string", "enum": ["Paper", "Section", "Evidence", "EquationModel", "Quantity", "Condition", "Material", "ImplementationProcedure", "VerificationResult"] },
+    "label": { "type": "string", "minLength": 1 },
+    "attributes": { "type": "object" },
+    "source_record_ids": { "type": "array", "items": { "type": "string" } },
+    "evidence_ids": { "type": "array", "items": { "type": "string" } },
+    "provenance": { "type": "object" },
+    "verification_status": { "type": "string" },
+    "lifecycle_status": { "type": "string" },
+    "active": { "type": "boolean" },
+    "schema_version": { "type": "string", "enum": ["phase3a5.graph_node.v1"] },
+    "introduced_in_version": { "type": ["string", "null"] },
+    "deprecated_in_version": { "type": ["string", "null"] },
+    "created_at": { "type": "string" },
+    "created_by": { "type": "string" }
+  }
+}

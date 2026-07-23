@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": [
+    "item_id",
+    "decision_action",
+    "reason",
+    "last_reviewed_timestamp",
+    "schema_version"
+  ],
+  "properties": {
+    "item_id": { "type": "string", "minLength": 1 },
+    "decision_action": { "type": "string" },
+    "reason": { "type": "string", "minLength": 1 },
+    "required_evidence": { "type": "array", "items": { "type": "string" } },
+    "requested_revisions": { "type": "array", "items": { "type": "string" } },
+    "builder_proposal_id": { "type": ["string", "null"] },
+    "verifier_result_id": { "type": ["string", "null"] },
+    "controller_decision_id": { "type": ["string", "null"] },
+    "source_record_id": { "type": ["string", "null"] },
+    "source_provenance": { "type": "object" },
+    "last_reviewed_timestamp": { "type": "string" },
+    "schema_version": { "type": "string", "enum": ["phase3a5.pending_item.v1"] }
+  }
+}

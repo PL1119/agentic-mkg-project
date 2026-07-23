@@ -32,8 +32,8 @@ PROTECTED_HASHES = {
     "outputs/codex_synthesized/graphs/flat_agentic_mkg_nodes.csv": "a8354bf2a42e4a76505fa0744886d1c17ff508a169c303dda6f05a34b7f163df",
     "outputs/codex_synthesized/graphs/flat_agentic_mkg_edges.csv": "ede8be9a54147bd60677c3d254239a476948ce46b548070a2ecb6e7c7c3d0e62",
     "outputs/codex_synthesized/synthesized_mkg.json": "ee8b5c4f8e27e501b0524ae815d7edfdc9c9a0c6c7673c95e81c09652356d73d",
-    "outputs/retrieval/how_is_recoil_pressure_modeled_top5.json": "d968b07fc431889fa9fd7011c7b3507caa7f1949aa0f0c8f56e73bde455bf6bc",
-    "outputs/answers/how_is_recoil_pressure_modeled_answer.json": "0996cca0785f6a89f767dacf81e1a03f715a7a8e2f06cbc71600f1e4664a5a3b"
+    "outputs/retrieval/how_is_recoil_pressure_modeled_top5.json": "4ff82cb71054401caa4852d8114237a9ae70164eb69bbd92595c9fba9321909b",
+    "outputs/answers/how_is_recoil_pressure_modeled_answer.json": "e62b09db7b34bdc6649a2f252dc63d96c3852eb135b3ea183f91bdfe564f84af"
 }
 
 

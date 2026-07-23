@@ -17,6 +17,7 @@ Recommended reading order:
 11. `PHASE3A2_IMPLEMENTATION.md`
 12. `PHASE3A3_IMPLEMENTATION.md`
 13. `PHASE3A4_IMPLEMENTATION.md`
+14. `PHASE3A5_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -33,6 +34,7 @@ Document summary:
 - `PHASE3A2_IMPLEMENTATION.md`: The isolated implementation details for the offline Builder prototype, including packet generation, parsing, proposal conversion, diagnostics, and rollback boundaries.
 - `PHASE3A3_IMPLEMENTATION.md`: The isolated implementation details for the offline Verifier prototype, including proposal-anchored packet generation, category review, lifecycle recommendations, diagnostics, and rollback boundaries.
 - `PHASE3A4_IMPLEMENTATION.md`: The isolated implementation details for the offline Controller prototype, including reviewed-proposal packet generation, deterministic graph-action recommendations, diagnostics, and rollback boundaries.
+- `PHASE3A5_IMPLEMENTATION.md`: The isolated implementation details for governed engineering-knowledge graph materialization, including change plans, versioned snapshots, audit stores, traceability, and the read-only future-consumer API.
 
 Scope guardrails followed in this design package:
 

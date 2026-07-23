@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "required": [
+    "edge_id",
+    "source_node_id",
+    "target_node_id",
+    "relation",
+    "attributes",
+    "source_record_ids",
+    "evidence_ids",
+    "provenance",
+    "verification_status",
+    "active",
+    "schema_version",
+    "created_at",
+    "created_by"
+  ],
+  "properties": {
+    "edge_id": { "type": "string", "minLength": 1 },
+    "source_node_id": { "type": "string", "minLength": 1 },
+    "target_node_id": { "type": "string", "minLength": 1 },
+    "relation": { "type": "string", "enum": ["DERIVED_FROM", "LOCATED_IN", "HAS_INPUT", "HAS_OUTPUT", "APPLIES_TO_MATERIAL", "REQUIRES_CONDITION", "INVALID_WHEN", "HAS_PROCEDURE", "VERIFIED_BY", "ALTERNATIVE_TO"] },
+    "attributes": { "type": "object" },
+    "source_record_ids": { "type": "array", "items": { "type": "string" } },
+    "evidence_ids": { "type": "array", "items": { "type": "string" } },
+    "provenance": { "type": "object" },
+    "verification_status": { "type": "string" },
+    "active": { "type": "boolean" },
+    "schema_version": { "type": "string", "enum": ["phase3a5.graph_edge.v1"] },
+    "introduced_in_version": { "type": ["string", "null"] },
+    "deprecated_in_version": { "type": ["string", "null"] },
+    "created_at": { "type": "string" },
+    "created_by": { "type": "string" }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "accepted": 0,
+  "conflicts_detected": 0,
+  "controller_decisions_processed": 12,
+  "edges_materialized": 0,
+  "edges_proposed": 0,
+  "eligible_change_plans": 0,
+  "evidence_completeness": {
+    "complete": 12,
+    "incomplete": 0
+  },
+  "exact_duplicates_suppressed": 0,
+  "graph_versions_created": [],
+  "held": 12,
+  "idempotency_result": "not_applied",
+  "ineligible_change_plans": 12,
+  "invalid": 0,
+  "nodes_materialized": 0,
+  "nodes_proposed": 0,
+  "pending_items": 12,
+  "potential_duplicates_flagged": 0,
+  "provenance_completeness": {
+    "complete": 12,
+    "incomplete": 0
+  },
+  "rejected": 0,
+  "rejected_items": 0,
+  "revision_requested": 0,
+  "run_label": "real_controller_run",
+  "snapshot_checksum_result": "not_applicable",
+  "traceability_completeness": {
+    "complete": 12,
+    "incomplete": 0
+  }
+}

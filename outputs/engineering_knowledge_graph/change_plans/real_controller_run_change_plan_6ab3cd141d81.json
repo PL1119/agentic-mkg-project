@@ -1,0 +1,55 @@
+{
+  "base_graph_version": null,
+  "change_plan_id": "change_plan_6ab3cd141d81",
+  "conflicts": [],
+  "controller_decision_id": "controller_decision_11a78b30d1b7",
+  "created_at": "2026-07-23T03:53:21Z",
+  "duplicate_candidates": [],
+  "edges_to_add": [],
+  "edges_to_deprecate": [],
+  "edges_to_update": [],
+  "eligible_for_apply": false,
+  "nodes_to_add": [],
+  "nodes_to_deprecate": [],
+  "nodes_to_update": [],
+  "operation": "ADD_RECORD",
+  "proposal_id": "proposal_49a3ea82c3c1",
+  "schema_version": "phase3a5.graph_change_plan.v1",
+  "source_record_id": "ekr_model_b1d26e515722",
+  "traceability": {
+    "authoritative": false,
+    "chunk_id": null,
+    "controller_packet_id": "controller_packet_6abdeda2d912",
+    "decision_id": "controller_decision_11a78b30d1b7",
+    "evidence_references": [
+      "ev_64183e39535a",
+      "ev_6822007744b5",
+      "ev_e38cbbac4686"
+    ],
+    "original_builder_proposal_id": "proposal_e8914564f612",
+    "page": 22,
+    "paper_id": "paper_01",
+    "provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 22,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_confidence",
+      "section_name": "2.7 Confidence scoring framework",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "reviewed_proposal_id": "proposal_49a3ea82c3c1",
+    "section_id": "paper_01_section_confidence",
+    "section_name": "2.7 Confidence scoring framework",
+    "source_builder_packet_id": "builder_packet_d128fd72890e",
+    "source_file": "paper_01_cha.pdf",
+    "subject_record_id": "ekr_model_b1d26e515722",
+    "verification_result_id": "ver_abffe3d625e8"
+  },
+  "validation_warnings": [
+    "controller gating blocked apply because action is HOLD_FOR_MORE_EVIDENCE"
+  ]
+}

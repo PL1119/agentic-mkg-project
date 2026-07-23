@@ -1,0 +1,59 @@
+[
+  {
+    "builder_proposal_id": "proposal_1e2ebd3e30ec",
+    "controller_decision_id": "synthetic_reject_case",
+    "decision_action": "REJECT",
+    "evidence_references": [
+      "ev_36c674723786",
+      "ev_b329ac8bd3ff",
+      "ev_ec181d3c5827"
+    ],
+    "item_id": "rejected_eda27babcc77",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Synthetic rejection.",
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 45,
+      "paper_id": "paper_04",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_04_section_laser",
+      "section_name": "7.4 Modelling of laser energy",
+      "source_artifact": "outputs/codex_verified/paper_04_verified.json",
+      "source_file": "paper_04_lpbf_review.pdf"
+    },
+    "source_record_id": "ekr_model_d0658de95faa",
+    "verifier_result_id": "ver_470a8383d82b"
+  },
+  {
+    "builder_proposal_id": "proposal_150a84885fbe",
+    "controller_decision_id": "synthetic_malformed_decision",
+    "decision_action": "INVALID",
+    "evidence_references": [
+      "ev_198ff0c9a5fe",
+      "ev_456eaaef04cc",
+      "ev_67424758c2dd",
+      "ev_edf47b8724ed"
+    ],
+    "item_id": "rejected_6d794a4bd533",
+    "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+    "reason": "Hold the proposal for more evidence before any graph action is considered.",
+    "schema_version": "phase3a5.pending_item.v1",
+    "source_provenance": {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+    },
+    "source_record_id": "ekr_model_0b5075dd641f",
+    "verifier_result_id": "ver_6e21d17cf49a"
+  }
+]

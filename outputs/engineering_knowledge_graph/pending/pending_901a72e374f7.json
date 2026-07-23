@@ -1,0 +1,33 @@
+{
+  "builder_proposal_id": "proposal_9d2fba56ac59",
+  "controller_decision_id": "controller_decision_2b4f98fc0293",
+  "decision_action": "HOLD_FOR_MORE_EVIDENCE",
+  "item_id": "pending_901a72e374f7",
+  "last_reviewed_timestamp": "2026-07-23T03:53:21Z",
+  "reason": "Hold the proposal for more evidence before any graph action is considered.",
+  "requested_revisions": [
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "required_evidence": [
+    "ev_093bf67d30ee",
+    "ev_54c603730766",
+    "ev_73e38f56be61",
+    "ev_97cb955c1017"
+  ],
+  "schema_version": "phase3a5.pending_item.v1",
+  "source_provenance": {
+    "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+    "created_at": "2026-07-21T23:29:22Z",
+    "extracting_actor": "phase3a2.builder_prototype.v1",
+    "page": 28,
+    "paper_id": "paper_01",
+    "schema_version": "phase3a1.v1",
+    "section_id": "paper_01_section_case",
+    "section_name": "3.3 Equation-based extrapolation",
+    "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+    "source_file": "paper_01_cha.pdf"
+  },
+  "source_record_id": "ekr_model_65c59913a0bc",
+  "verifier_result_id": "ver_e457a45de70a"
+}

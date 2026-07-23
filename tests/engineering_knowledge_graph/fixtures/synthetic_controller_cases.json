@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "clean_accept",
+    "label": "SYNTHETIC CLEAN ACCEPT",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": "accept_clean",
+    "mutations": []
+  },
+  {
+    "case_id": "multi_node_accept",
+    "label": "SYNTHETIC MULTI NODE ACCEPT",
+    "base_record_id": "ekr_model_d0658de95faa",
+    "profile": "accept_multi_node",
+    "mutations": []
+  },
+  {
+    "case_id": "duplicate_accept",
+    "label": "SYNTHETIC DUPLICATE ACCEPT",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": "accept_clean",
+    "mutations": []
+  },
+  {
+    "case_id": "request_revision",
+    "label": "SYNTHETIC REQUEST REVISION",
+    "base_record_id": "ekr_model_d0658de95faa",
+    "profile": "request_revision",
+    "mutations": []
+  },
+  {
+    "case_id": "hold_more_evidence",
+    "label": "SYNTHETIC HOLD FOR MORE EVIDENCE",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": null,
+    "mutations": []
+  },
+  {
+    "case_id": "reject_case",
+    "label": "SYNTHETIC REJECT",
+    "base_record_id": "ekr_model_d0658de95faa",
+    "profile": "reject",
+    "mutations": []
+  },
+  {
+    "case_id": "malformed_decision",
+    "label": "SYNTHETIC MALFORMED DECISION",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": "malformed",
+    "mutations": []
+  },
+  {
+    "case_id": "broken_traceability",
+    "label": "SYNTHETIC BROKEN TRACEABILITY",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": "broken_traceability",
+    "mutations": []
+  },
+  {
+    "case_id": "conflicting_update",
+    "label": "SYNTHETIC CONFLICTING UPDATE",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": "conflicting_update",
+    "mutations": []
+  },
+  {
+    "case_id": "deprecate_record",
+    "label": "SYNTHETIC DEPRECATE RECORD",
+    "base_record_id": "ekr_model_0b5075dd641f",
+    "profile": "deprecate_record",
+    "mutations": []
+  }
+]
