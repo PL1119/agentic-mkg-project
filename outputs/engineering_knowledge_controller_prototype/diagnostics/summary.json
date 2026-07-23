@@ -1,0 +1,33 @@
+{
+  "accepted": 0,
+  "common_rejection_reasons": {},
+  "common_revision_reasons": {},
+  "decision_distribution": {
+    "HOLD_FOR_MORE_EVIDENCE": 12
+  },
+  "held": 12,
+  "input_source_selection": {
+    "artifact_counts": {
+      "reviewed_proposals": 12,
+      "verification_results": 12
+    },
+    "selected_input_unit": "reviewed_proposal_plus_verification_result",
+    "selection_rationale": [
+      "Reviewed proposals are the authoritative Phase 3A4 entry point because they preserve Builder intent plus Verifier recommendation metadata.",
+      "Linked verification results are joined by verification_result_id to recover category-level findings without reading any production graph artifact.",
+      "Embedded Builder payloads preserve paper, page, section, chunk, evidence, and provenance traceability in one deterministic packet."
+    ]
+  },
+  "invalid_packets": [],
+  "provenance_completeness": {
+    "complete": 12,
+    "incomplete": 0
+  },
+  "rejected": 0,
+  "requiring_revision": 0,
+  "reviewed_proposals": 12,
+  "traceability_completeness": {
+    "complete": 12,
+    "incomplete": 0
+  }
+}

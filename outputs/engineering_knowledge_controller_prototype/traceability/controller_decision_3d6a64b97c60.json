@@ -1,0 +1,20 @@
+{
+  "authoritative": false,
+  "chunk_id": null,
+  "controller_packet_id": "controller_packet_82f3e656ea38",
+  "decision_id": "controller_decision_3d6a64b97c60",
+  "evidence_references": [
+    "ev_01c2797800a3",
+    "ev_4bc93ace546b",
+    "ev_fa5a2d5b5bb9"
+  ],
+  "original_builder_proposal_id": "proposal_ed8924b8a84b",
+  "page": 45,
+  "paper_id": "paper_04",
+  "reviewed_proposal_id": "proposal_83a44718c5ce",
+  "section_id": "paper_04_section_fluid",
+  "section_name": "7.3 Governing equation for thermo fluid analysis",
+  "source_file": "paper_04_lpbf_review.pdf",
+  "subject_record_id": "ekr_eq_5192251b4127",
+  "verification_result_id": "ver_756200dbd181"
+}

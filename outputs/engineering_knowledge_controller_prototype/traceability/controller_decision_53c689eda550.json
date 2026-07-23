@@ -1,0 +1,20 @@
+{
+  "authoritative": false,
+  "chunk_id": null,
+  "controller_packet_id": "controller_packet_43b206e89df4",
+  "decision_id": "controller_decision_53c689eda550",
+  "evidence_references": [
+    "ev_40b103253c82",
+    "ev_870b7acdd7ff",
+    "ev_ebb0fa7f4806"
+  ],
+  "original_builder_proposal_id": "proposal_309b0cafcad4",
+  "page": 3,
+  "paper_id": "paper_05",
+  "reviewed_proposal_id": "proposal_57bf0a1335ad",
+  "section_id": "paper_05_section_optimization",
+  "section_name": "2.1 Process parameter optimization",
+  "source_file": "paper_05_titanium_optimization.pdf",
+  "subject_record_id": "ekr_model_e9d8ea42bf35",
+  "verification_result_id": "ver_566e1caf4972"
+}

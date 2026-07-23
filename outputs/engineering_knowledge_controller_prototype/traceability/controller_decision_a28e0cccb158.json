@@ -1,0 +1,20 @@
+{
+  "authoritative": false,
+  "chunk_id": null,
+  "controller_packet_id": "controller_packet_9508aae5c250",
+  "decision_id": "controller_decision_a28e0cccb158",
+  "evidence_references": [
+    "ev_36c674723786",
+    "ev_b329ac8bd3ff",
+    "ev_ec181d3c5827"
+  ],
+  "original_builder_proposal_id": "proposal_1e2ebd3e30ec",
+  "page": 45,
+  "paper_id": "paper_04",
+  "reviewed_proposal_id": "proposal_1fb5f45e554a",
+  "section_id": "paper_04_section_laser",
+  "section_name": "7.4 Modelling of laser energy",
+  "source_file": "paper_04_lpbf_review.pdf",
+  "subject_record_id": "ekr_model_d0658de95faa",
+  "verification_result_id": "ver_470a8383d82b"
+}

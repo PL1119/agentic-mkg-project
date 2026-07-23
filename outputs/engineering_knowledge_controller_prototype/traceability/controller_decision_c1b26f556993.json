@@ -1,0 +1,20 @@
+{
+  "authoritative": false,
+  "chunk_id": null,
+  "controller_packet_id": "controller_packet_9e089abce157",
+  "decision_id": "controller_decision_c1b26f556993",
+  "evidence_references": [
+    "ev_733cac9e039c",
+    "ev_bdc67afe54f9",
+    "ev_e264b6df4514"
+  ],
+  "original_builder_proposal_id": "proposal_5abded670850",
+  "page": 44,
+  "paper_id": "paper_04",
+  "reviewed_proposal_id": "proposal_2a261a824012",
+  "section_id": "paper_04_section_thermal",
+  "section_name": "7.1 Governing equation for heat transfer analysis",
+  "source_file": "paper_04_lpbf_review.pdf",
+  "subject_record_id": "ekr_eq_65d26d873326",
+  "verification_result_id": "ver_e2dc11fd1c15"
+}

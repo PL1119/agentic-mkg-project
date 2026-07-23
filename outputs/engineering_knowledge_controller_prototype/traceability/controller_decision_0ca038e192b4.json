@@ -1,0 +1,21 @@
+{
+  "authoritative": false,
+  "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+  "controller_packet_id": "controller_packet_433e5bbee4ce",
+  "decision_id": "controller_decision_0ca038e192b4",
+  "evidence_references": [
+    "ev_198ff0c9a5fe",
+    "ev_456eaaef04cc",
+    "ev_67424758c2dd",
+    "ev_edf47b8724ed"
+  ],
+  "original_builder_proposal_id": "proposal_150a84885fbe",
+  "page": 3,
+  "paper_id": "paper_03",
+  "reviewed_proposal_id": "proposal_adf0bec59894",
+  "section_id": "paper_03_section_model",
+  "section_name": "2. Numerical method",
+  "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+  "subject_record_id": "ekr_model_0b5075dd641f",
+  "verification_result_id": "ver_6e21d17cf49a"
+}

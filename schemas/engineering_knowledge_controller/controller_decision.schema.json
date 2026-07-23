@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "required": [
+    "decision_id",
+    "controller_packet_id",
+    "reviewed_proposal_id",
+    "original_builder_proposal_id",
+    "verification_result_id",
+    "subject_record_id",
+    "action",
+    "reasoning_summary",
+    "controller_identity",
+    "controller_version",
+    "authoritative",
+    "schema_version",
+    "traceability",
+    "severity"
+  ],
+  "properties": {
+    "decision_id": { "type": "string", "minLength": 1 },
+    "controller_packet_id": { "type": "string", "minLength": 1 },
+    "reviewed_proposal_id": { "type": "string", "minLength": 1 },
+    "original_builder_proposal_id": { "type": "string", "minLength": 1 },
+    "verification_result_id": { "type": "string", "minLength": 1 },
+    "subject_record_id": { "type": "string", "minLength": 1 },
+    "action": { "type": "string", "enum": ["ACCEPT", "REQUEST_REVISION", "HOLD_FOR_MORE_EVIDENCE", "REJECT"] },
+    "reasoning_summary": { "type": "string", "minLength": 1 },
+    "reasoning_details": { "type": "array", "items": { "type": "string" } },
+    "blocking_issues": { "type": "array", "items": { "type": "string" } },
+    "requested_revisions": { "type": "array", "items": { "type": "string" } },
+    "supporting_evidence": { "type": "array", "items": { "type": "string" } },
+    "controller_identity": { "type": "string", "minLength": 1 },
+    "controller_version": { "type": "string", "minLength": 1 },
+    "authoritative": { "type": "boolean", "enum": [false] },
+    "schema_version": { "type": "string", "enum": ["phase3a4.controller_output.v1"] },
+    "severity": { "type": "string", "enum": ["informational", "minor", "major", "critical"] },
+    "traceability": {
+      "type": ["object", "null"],
+      "properties": {
+        "paper_id": { "type": "string" },
+        "source_file": { "type": ["string", "null"] },
+        "page": { "type": ["integer", "null"] },
+        "section_id": { "type": ["string", "null"] },
+        "section_name": { "type": ["string", "null"] },
+        "chunk_id": { "type": ["string", "null"] },
+        "source_builder_packet_id": { "type": ["string", "null"] },
+        "original_builder_proposal_id": { "type": ["string", "null"] },
+        "reviewed_proposal_id": { "type": ["string", "null"] },
+        "verification_result_id": { "type": ["string", "null"] },
+        "subject_record_id": { "type": ["string", "null"] },
+        "provenance": { "type": "object" }
+      }
+    }
+  }
+}

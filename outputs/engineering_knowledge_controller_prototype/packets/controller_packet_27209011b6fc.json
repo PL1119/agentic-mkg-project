@@ -1,0 +1,891 @@
+{
+  "builder_limitations": [],
+  "controller_packet_id": "controller_packet_27209011b6fc",
+  "evidence_references": [
+    "ev_093bf67d30ee",
+    "ev_54c603730766",
+    "ev_73e38f56be61",
+    "ev_97cb955c1017"
+  ],
+  "original_builder_proposal_id": "proposal_9d2fba56ac59",
+  "requested_revisions": [
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "reviewed_proposal": {
+    "authoritative": false,
+    "evidence_references": [
+      "ev_093bf67d30ee",
+      "ev_54c603730766",
+      "ev_73e38f56be61",
+      "ev_97cb955c1017"
+    ],
+    "limitations": [
+      "invalidity_conditions left absent when the packet does not provide explicit support",
+      "units left unknown when the packet does not provide explicit support"
+    ],
+    "original_proposal": {
+      "created_at": "2026-07-21T23:29:22Z",
+      "evidence": [
+        "ev_54c603730766",
+        "ev_73e38f56be61",
+        "ev_093bf67d30ee",
+        "ev_97cb955c1017"
+      ],
+      "operation": "ADD_RECORD",
+      "proposal_id": "proposal_9d2fba56ac59",
+      "proposed_payload": {
+        "authoritative": false,
+        "builder_identity": "phase3a2.builder_prototype.v1",
+        "field_support_annotations": [
+          {
+            "confidence": "moderate",
+            "field_path": "purpose",
+            "label": "inferred",
+            "rationale": "Purpose is inferred from the equation name and packet evidence.",
+            "supporting_evidence_ids": [
+              "ev_54c603730766",
+              "ev_73e38f56be61",
+              "ev_093bf67d30ee",
+              "ev_97cb955c1017"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          },
+          {
+            "confidence": "moderate",
+            "field_path": "implementation_procedure",
+            "label": "inferred",
+            "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+            "supporting_evidence_ids": [
+              "ev_54c603730766",
+              "ev_73e38f56be61",
+              "ev_093bf67d30ee",
+              "ev_97cb955c1017"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          },
+          {
+            "confidence": null,
+            "field_path": "invalidity_conditions",
+            "label": "unknown",
+            "rationale": null,
+            "supporting_evidence_ids": [
+              "ev_54c603730766"
+            ],
+            "warning": null
+          },
+          {
+            "confidence": "moderate",
+            "field_path": "physical_meaning",
+            "label": "inferred",
+            "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+            "supporting_evidence_ids": [
+              "ev_54c603730766",
+              "ev_73e38f56be61",
+              "ev_093bf67d30ee",
+              "ev_97cb955c1017"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          },
+          {
+            "confidence": null,
+            "field_path": "assumptions",
+            "label": "direct",
+            "rationale": null,
+            "supporting_evidence_ids": [
+              "ev_54c603730766"
+            ],
+            "warning": null
+          },
+          {
+            "confidence": "moderate",
+            "field_path": "applicable_regimes",
+            "label": "inferred",
+            "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+            "supporting_evidence_ids": [
+              "ev_54c603730766",
+              "ev_73e38f56be61",
+              "ev_093bf67d30ee",
+              "ev_97cb955c1017"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          }
+        ],
+        "record": {
+          "alternatives": [],
+          "applicable_materials": [],
+          "applicable_regimes": [
+            "Source-scoped context involving photopolymerization curing"
+          ],
+          "assumptions": [
+            {
+              "condition_type": "assumption",
+              "description": "vat photopolymerization working-curve regime",
+              "directly_extracted": true,
+              "evidence": [
+                "ev_54c603730766"
+              ],
+              "structured_range": null
+            }
+          ],
+          "boundary_conditions": [],
+          "calibration_requirements": [],
+          "canonical_equation_key": null,
+          "created_at": "2026-07-21T23:29:22Z",
+          "created_by": "phase3a2.builder_prototype.v1",
+          "evidence": [
+            {
+              "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+              "direct_quotation": false,
+              "evidence_id": "ev_54c603730766",
+              "evidence_strength": "moderate",
+              "evidence_text": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure.",
+              "evidence_type": "paraphrase",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "section_name": "3.3 Equation-based extrapolation",
+              "source_file": "paper_01_cha.pdf",
+              "verification_agent": null
+            },
+            {
+              "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+              "direct_quotation": true,
+              "evidence_id": "ev_73e38f56be61",
+              "evidence_strength": "moderate",
+              "evidence_text": "- 28 -\nFor clarity, the equations generated by LLM under MKG-based subgraph guidance in Figure \n5 are summarized as follows: \n(1) Jacobian working curve: 𝐶𝑑= 𝐾1 ln (\n𝐸\n𝐾2) ; \n(2) Ration form, 𝐶𝑑= 𝐾1 \n𝐸\n(𝐾2+𝐸) ; \n(3) Exponential form, 𝐶𝑑= 𝐾1 exp (−\n𝐾2\n𝐸), \nwhere 𝐶𝑑 denotes the cure depth and 𝐸 represents the radiant exposure. \nFigure 5 presents the equations generated by LLM for modeling the resin cure depth as a \nfunction of radiant exposure using MKG-based subgraph guidance. The query subgraph \nexplicitly includes the Jacobian working curve as a canonical physical model for vat \nphotopolymerization. Therefore, the LLM reproduces the Jacobs equation and generates \nalternative equations that exhibit equivalent physical behavior. \nAs shown in Figure 5, all generated equations achieve comparable fitting performance within \nthe training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form \n(logarithmic, rational, and exponential), the equations consistently preserved the monotonic \nsaturation behavior with increasing exposure. This indicates that the generated equations share \na common underlying physical structure rather than representing arbitrary curve fitting. \nThe extrapolation results at 300 mJ/cm² further illustrated this consistency. Although the \nequations differ mathematically, their predictions remain within a physically plausible range \nand follow trends consistent with those of established photopolymerization models. These \nresults show that MKG-based subgraph guidance enables the generation of multiple \nstructurally distinct yet physically consistent equations, supporting stable and physically \nplausible extrapolations beyond the training domain. \n \n3.4 Prediction uncertainty in the extrapolation regime",
+              "evidence_type": "text",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "section_name": "3.3 Equation-based extrapolation",
+              "source_file": "paper_01_cha.pdf",
+              "verification_agent": null
+            },
+            {
+              "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+              "direct_quotation": true,
+              "evidence_id": "ev_093bf67d30ee",
+              "evidence_strength": "moderate",
+              "evidence_text": "the training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form",
+              "evidence_type": "text",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "section_name": "3.3 Equation-based extrapolation",
+              "source_file": "paper_01_cha.pdf",
+              "verification_agent": null
+            },
+            {
+              "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+              "direct_quotation": true,
+              "evidence_id": "ev_97cb955c1017",
+              "evidence_strength": "strong",
+              "evidence_text": "C_d=K_1\\ln(E/K_2)",
+              "evidence_type": "equation",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "section_name": "3.3 Equation-based extrapolation",
+              "source_file": "paper_01_cha.pdf",
+              "verification_agent": null
+            }
+          ],
+          "evidence_strength": "moderate",
+          "extraction_status": "proposed",
+          "implementation_procedure": [
+            {
+              "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Jacobs working curve.",
+              "order": 1,
+              "produced_outputs": [],
+              "required_inputs": [
+                "C_d",
+                "E",
+                "vat photopolymerization working-curve regime"
+              ],
+              "supporting_evidence": [
+                "ev_54c603730766",
+                "ev_73e38f56be61",
+                "ev_093bf67d30ee",
+                "ev_97cb955c1017"
+              ],
+              "unit_notes": [],
+              "warnings": [
+                "This step is inferred from the source packet and is not yet authoritative."
+              ]
+            },
+            {
+              "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+              "order": 2,
+              "produced_outputs": [
+                "Jacobs working curve"
+              ],
+              "required_inputs": [
+                "C_d",
+                "E",
+                "vat photopolymerization working-curve regime"
+              ],
+              "supporting_evidence": [
+                "ev_54c603730766",
+                "ev_73e38f56be61",
+                "ev_093bf67d30ee",
+                "ev_97cb955c1017"
+              ],
+              "unit_notes": [],
+              "warnings": [
+                "Do not assume unsupported units, calibration constants, or validity ranges."
+              ]
+            }
+          ],
+          "initial_conditions": [],
+          "inputs": [],
+          "invalidity_conditions": [],
+          "limitations": [],
+          "model_family": null,
+          "name": "Jacobs working curve",
+          "normalized_equation": "C_d=K_1\\ln(E/K_2)",
+          "notes": [
+            "Source packet builder_packet_7ad362ee47ce was generated under phase3a2.builder_input.v1."
+          ],
+          "numerical_considerations": [],
+          "original_equation": "C_d=K_1\\ln(E/K_2)",
+          "outputs": [
+            {
+              "description": null,
+              "name": "Jacobs working curve",
+              "role": "output",
+              "source_evidence": [
+                "ev_54c603730766"
+              ],
+              "symbol": null,
+              "unit": null,
+              "value": null
+            }
+          ],
+          "parameters": [],
+          "physical_meaning": "Represents the source-scoped behavior associated with photopolymerization curing.",
+          "provenance": {
+            "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+            "created_at": "2026-07-21T23:29:22Z",
+            "extracting_actor": "phase3a2.builder_prototype.v1",
+            "page": 28,
+            "paper_id": "paper_01",
+            "schema_version": "phase3a1.v1",
+            "section_id": "paper_01_section_case",
+            "section_name": "3.3 Equation-based extrapolation",
+            "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+            "source_file": "paper_01_cha.pdf"
+          },
+          "purpose": "Computes or represents jacobs working curve.",
+          "record_id": "ekr_model_65c59913a0bc",
+          "record_type": "model",
+          "schema_version": "phase3a1.v1",
+          "source_scope": {
+            "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+            "page": 28,
+            "paper_id": "paper_01",
+            "section_id": "paper_01_section_case",
+            "section_name": "3.3 Equation-based extrapolation",
+            "source_file": "paper_01_cha.pdf"
+          },
+          "status_rationale": null,
+          "target_quantities": [],
+          "transition_history": [],
+          "validity_conditions": [],
+          "validity_ranges": [],
+          "variables": [
+            {
+              "description": "cure depth",
+              "name": "cure depth",
+              "role": "variable",
+              "source_evidence": [
+                "ev_54c603730766"
+              ],
+              "symbol": "C_d",
+              "unit": null,
+              "value": null
+            },
+            {
+              "description": "radiant exposure",
+              "name": "radiant exposure",
+              "role": "variable",
+              "source_evidence": [
+                "ev_54c603730766"
+              ],
+              "symbol": "E",
+              "unit": null,
+              "value": null
+            }
+          ],
+          "verification_status": "unverified"
+        },
+        "source_packet": {
+          "assumptions": [
+            "vat photopolymerization working-curve regime"
+          ],
+          "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+          "equation_id": "paper_01_eq_004",
+          "equation_kind": "Model",
+          "equation_name": "Jacobs working curve",
+          "equation_text": "C_d=K_1\\ln(E/K_2)",
+          "evidence": [
+            {
+              "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+              "direct_quotation": false,
+              "evidence_id": "paper_01_eq_004_evidence_statement",
+              "evidence_kind": "verified_equation_evidence",
+              "evidence_text": "Page 28 summarizes the Jacobian working curve Cd = K1 ln(E/K2), where Cd is cure depth and E is radiant exposure.",
+              "page": 28,
+              "section_id": "paper_01_section_case",
+              "source_artifact_path": "outputs/codex_verified/paper_01_verified.json"
+            },
+            {
+              "chunk_id": null,
+              "direct_quotation": true,
+              "evidence_id": "paper_01_eq_004_page_text",
+              "evidence_kind": "page_text",
+              "evidence_text": "- 28 -\nFor clarity, the equations generated by LLM under MKG-based subgraph guidance in Figure \n5 are summarized as follows: \n(1) Jacobian working curve: 𝐶𝑑= 𝐾1 ln (\n𝐸\n𝐾2) ; \n(2) Ration form, 𝐶𝑑= 𝐾1 \n𝐸\n(𝐾2+𝐸) ; \n(3) Exponential form, 𝐶𝑑= 𝐾1 exp (−\n𝐾2\n𝐸), \nwhere 𝐶𝑑 denotes the cure depth and 𝐸 represents the radiant exposure. \nFigure 5 presents the equations generated by LLM for modeling the resin cure depth as a \nfunction of radiant exposure using MKG-based subgraph guidance. The query subgraph \nexplicitly includes the Jacobian working curve as a canonical physical model for vat \nphotopolymerization. Therefore, the LLM reproduces the Jacobs equation and generates \nalternative equations that exhibit equivalent physical behavior. \nAs shown in Figure 5, all generated equations achieve comparable fitting performance within \nthe training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form \n(logarithmic, rational, and exponential), the equations consistently preserved the monotonic \nsaturation behavior with increasing exposure. This indicates that the generated equations share \na common underlying physical structure rather than representing arbitrary curve fitting. \nThe extrapolation results at 300 mJ/cm² further illustrated this consistency. Although the \nequations differ mathematically, their predictions remain within a physically plausible range \nand follow trends consistent with those of established photopolymerization models. These \nresults show that MKG-based subgraph guidance enables the generation of multiple \nstructurally distinct yet physically consistent equations, supporting stable and physically \nplausible extrapolations beyond the training domain. \n \n3.4 Prediction uncertainty in the extrapolation regime",
+              "page": 28,
+              "section_id": "paper_01_section_case",
+              "source_artifact_path": "outputs/codex_packets/page_mode/paper_01_extractor_packet.json"
+            },
+            {
+              "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+              "direct_quotation": true,
+              "evidence_id": "paper_01_eq_004_math_chunk",
+              "evidence_kind": "math_chunk_context",
+              "evidence_text": "the training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form",
+              "page": 28,
+              "section_id": "paper_01_section_case",
+              "source_artifact_path": "outputs/codex_packets/math_mode/paper_01_extractor_packet.json"
+            }
+          ],
+          "existing_extracted_entities": [
+            {
+              "description": "Cure-depth working curve",
+              "name": "paper_01_eq_004",
+              "node_name": "Jacobs working curve",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "type": "Model"
+            },
+            {
+              "description": "Incident exposure E",
+              "name": "radiant exposure",
+              "node_name": "radiant exposure",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "type": "ProcessParameter"
+            },
+            {
+              "description": "Photopolymerized resin depth",
+              "name": "cure depth",
+              "node_name": "cure depth",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "type": "PerformanceMetric"
+            },
+            {
+              "description": "Exposure-driven resin curing",
+              "name": "photopolymerization curing",
+              "node_name": "photopolymerization curing",
+              "page": 28,
+              "paper_id": "paper_01",
+              "section_id": "paper_01_section_case",
+              "type": "Phenomenon"
+            }
+          ],
+          "existing_extracted_relations": [
+            {
+              "evidence": "E represents radiant exposure.",
+              "page": 28,
+              "paper_id": "paper_01",
+              "relation": "has_input",
+              "section_id": "paper_01_section_case",
+              "source": "paper_01_eq_004",
+              "source_type": "Model",
+              "target": "radiant exposure",
+              "target_type": "ProcessParameter"
+            },
+            {
+              "evidence": "Cd denotes cure depth.",
+              "page": 28,
+              "paper_id": "paper_01",
+              "relation": "has_output",
+              "section_id": "paper_01_section_case",
+              "source": "paper_01_eq_004",
+              "source_type": "Model",
+              "target": "cure depth",
+              "target_type": "PerformanceMetric"
+            },
+            {
+              "evidence": "The query subgraph includes the working curve as a canonical physical model for vat photopolymerization.",
+              "page": 28,
+              "paper_id": "paper_01",
+              "relation": "related_to",
+              "section_id": "paper_01_section_case",
+              "source": "paper_01_eq_004",
+              "source_type": "Model",
+              "target": "photopolymerization curing",
+              "target_type": "Phenomenon"
+            }
+          ],
+          "packet_id": "builder_packet_7ad362ee47ce",
+          "page": 28,
+          "page_image_reference": "outputs/page_images/paper_01/page_028.png",
+          "paper_id": "paper_01",
+          "phenomena": [
+            "photopolymerization curing"
+          ],
+          "raw_source_text": "- 28 -\nFor clarity, the equations generated by LLM under MKG-based subgraph guidance in Figure \n5 are summarized as follows: \n(1) Jacobian working curve: 𝐶𝑑= 𝐾1 ln (\n𝐸\n𝐾2) ; \n(2) Ration form, 𝐶𝑑= 𝐾1 \n𝐸\n(𝐾2+𝐸) ; \n(3) Exponential form, 𝐶𝑑= 𝐾1 exp (−\n𝐾2\n𝐸), \nwhere 𝐶𝑑 denotes the cure depth and 𝐸 represents the radiant exposure. \nFigure 5 presents the equations generated by LLM for modeling the resin cure depth as a \nfunction of radiant exposure using MKG-based subgraph guidance. The query subgraph \nexplicitly includes the Jacobian working curve as a canonical physical model for vat \nphotopolymerization. Therefore, the LLM reproduces the Jacobs equation and generates \nalternative equations that exhibit equivalent physical behavior. \nAs shown in Figure 5, all generated equations achieve comparable fitting performance within \nthe training range (radiant exposure ≤ 250 mJ/cm²). Despite the differences in functional form \n(logarithmic, rational, and exponential), the equations consistently preserved the monotonic \nsaturation behavior with increasing exposure. This indicates that the generated equations share \na common underlying physical structure rather than representing arbitrary curve fitting. \nThe extrapolation results at 300 mJ/cm² further illustrated this consistency. Although the \nequations differ mathematically, their predictions remain within a physically plausible range \nand follow trends consistent with those of established photopolymerization models. These \nresults show that MKG-based subgraph guidance enables the generation of multiple \nstructurally distinct yet physically consistent equations, supporting stable and physically \nplausible extrapolations beyond the training domain. \n \n3.4 Prediction uncertainty in the extrapolation regime",
+          "schema_version": "phase3a2.builder_input.v1",
+          "section_id": "paper_01_section_case",
+          "section_name": "3.3 Equation-based extrapolation",
+          "source_artifact_path": "outputs/codex_verified/paper_01_verified.json",
+          "source_file": "paper_01_cha.pdf",
+          "variable_definitions": [
+            {
+              "meaning": "cure depth",
+              "symbol": "C_d",
+              "type": "Variable"
+            },
+            {
+              "meaning": "radiant exposure",
+              "symbol": "E",
+              "type": "Variable"
+            }
+          ]
+        }
+      },
+      "proposer": "phase3a2.builder_prototype.v1",
+      "rationale": "Add non-authoritative EngineeringKnowledgeRecord proposed from packet builder_packet_7ad362ee47ce for later review.",
+      "schema_version": "phase3a1.v1",
+      "status": "draft",
+      "target_record_id": null,
+      "target_relation": null
+    },
+    "original_proposal_id": "proposal_9d2fba56ac59",
+    "proposal_id": "proposal_3125a9dca892",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "review_status": "reviewed_non_authoritative",
+    "source_builder_packet_id": "builder_packet_7ad362ee47ce",
+    "subject_record_id": "ekr_model_65c59913a0bc",
+    "verification_result_id": "ver_e457a45de70a",
+    "verifier_recommendation": "under_review"
+  },
+  "reviewed_proposal_id": "proposal_3125a9dca892",
+  "schema_version": "phase3a4.controller_input.v1",
+  "source_builder_packet_id": "builder_packet_7ad362ee47ce",
+  "subject_record_id": "ekr_model_65c59913a0bc",
+  "traceability": {
+    "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+    "original_builder_proposal_id": "proposal_9d2fba56ac59",
+    "page": 28,
+    "paper_id": "paper_01",
+    "provenance": {
+      "chunk_id": "paper_01_p028_displayed_equation_dfe715e229",
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 28,
+      "paper_id": "paper_01",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_01_section_case",
+      "section_name": "3.3 Equation-based extrapolation",
+      "source_artifact": "outputs/codex_verified/paper_01_verified.json",
+      "source_file": "paper_01_cha.pdf"
+    },
+    "reviewed_proposal_id": "proposal_3125a9dca892",
+    "section_id": "paper_01_section_case",
+    "section_name": "3.3 Equation-based extrapolation",
+    "source_builder_packet_id": "builder_packet_7ad362ee47ce",
+    "source_file": "paper_01_cha.pdf",
+    "subject_record_id": "ekr_model_65c59913a0bc",
+    "verification_result_id": "ver_e457a45de70a"
+  },
+  "verification_result": {
+    "assessment_mode": "deterministic_offline_prototype",
+    "authoritative": false,
+    "category_results": [
+      {
+        "affected_fields": [
+          "original_equation",
+          "normalized_equation"
+        ],
+        "category": "TRANSCRIPTION",
+        "confidence": "high",
+        "evidence_ids": [
+          "ev_97cb955c1017"
+        ],
+        "findings": [
+          "Direct equation evidence is available for the record text."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "informational",
+        "status": "supported",
+        "summary": "Original equation text is present and directly anchored to equation evidence.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "variables"
+        ],
+        "category": "VARIABLE_DEFINITION",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_54c603730766",
+          "ev_73e38f56be61",
+          "ev_093bf67d30ee",
+          "ev_97cb955c1017"
+        ],
+        "findings": [
+          "2 variable definitions were found."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "variables",
+          "inputs",
+          "outputs",
+          "validity_ranges"
+        ],
+        "category": "UNIT",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No explicit unit text is available in the Builder record.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "unit"
+        ],
+        "category": "DIMENSIONAL",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "informational",
+        "status": "not_checked",
+        "summary": "Dimensional consistency was not checked because explicit units are largely absent.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "assumptions"
+        ],
+        "category": "ASSUMPTION",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_54c603730766"
+        ],
+        "findings": [
+          "vat photopolymerization working-curve regime"
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "informational",
+        "status": "supported",
+        "summary": "Assumptions entries are present with evidence references.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "initial_conditions"
+        ],
+        "category": "INITIAL_CONDITION",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No initial conditions information is documented in the Builder record.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "boundary_conditions"
+        ],
+        "category": "BOUNDARY_CONDITION",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No boundary conditions information is documented in the Builder record.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "applicable_materials"
+        ],
+        "category": "MATERIAL_APPLICABILITY",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No material applicability claim is documented by the Builder.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "applicable_regimes"
+        ],
+        "category": "REGIME_APPLICABILITY",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_54c603730766",
+          "ev_73e38f56be61",
+          "ev_093bf67d30ee",
+          "ev_97cb955c1017"
+        ],
+        "findings": [
+          "Source-scoped context involving photopolymerization curing"
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Regime applicability claim is traceable to packet evidence.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "validity_ranges"
+        ],
+        "category": "VALIDITY_RANGE",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No explicit validity range is documented by the Builder.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "invalidity_conditions"
+        ],
+        "category": "INVALIDITY",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [
+          "Document known unsupported regimes or state that they remain unknown."
+        ],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "implementation_procedure"
+        ],
+        "category": "IMPLEMENTATION",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_093bf67d30ee",
+          "ev_54c603730766",
+          "ev_73e38f56be61",
+          "ev_97cb955c1017"
+        ],
+        "findings": [
+          "Collect the source-scoped inputs and parameters needed to evaluate Jacobs working curve.",
+          "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "numerical_considerations"
+        ],
+        "category": "NUMERICAL",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [
+          "Add numerical stability or singularity notes if relevant."
+        ],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "The equation contains division-like structure, but no numerical caveats are documented.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "evidence"
+        ],
+        "category": "EVIDENCE",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_54c603730766",
+          "ev_73e38f56be61",
+          "ev_093bf67d30ee",
+          "ev_97cb955c1017"
+        ],
+        "findings": [
+          "purpose is linked to 4 evidence item(s)",
+          "physical_meaning is linked to 4 evidence item(s)"
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "purpose",
+          "implementation_procedure",
+          "physical_meaning",
+          "applicable_regimes"
+        ],
+        "category": "INFERENCE",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_54c603730766",
+          "ev_73e38f56be61",
+          "ev_093bf67d30ee",
+          "ev_97cb955c1017"
+        ],
+        "findings": [
+          "purpose inference includes rationale and evidence.",
+          "implementation_procedure inference includes rationale and evidence.",
+          "physical_meaning inference includes rationale and evidence.",
+          "applicable_regimes inference includes rationale and evidence."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+        "verifier_notes": []
+      }
+    ],
+    "contradicted_claims": [],
+    "evidence": [
+      "ev_093bf67d30ee",
+      "ev_54c603730766",
+      "ev_73e38f56be61",
+      "ev_97cb955c1017"
+    ],
+    "findings": [
+      "Original equation text is present and directly anchored to equation evidence.",
+      "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "No explicit unit text is available in the Builder record.",
+      "Dimensional consistency was not checked because explicit units are largely absent.",
+      "Assumptions entries are present with evidence references.",
+      "No initial conditions information is documented in the Builder record.",
+      "No boundary conditions information is documented in the Builder record.",
+      "No material applicability claim is documented by the Builder.",
+      "Regime applicability claim is traceable to packet evidence.",
+      "No explicit validity range is documented by the Builder.",
+      "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "The equation contains division-like structure, but no numerical caveats are documented.",
+      "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "Inferred claims are explicitly labeled and justified, but still require cautious downstream use."
+    ],
+    "limitations": [
+      "invalidity_conditions left absent when the packet does not provide explicit support",
+      "units left unknown when the packet does not provide explicit support"
+    ],
+    "missing_information": [
+      "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+      "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+      "INVALIDITY: The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder.",
+      "NUMERICAL: The equation contains division-like structure, but no numerical caveats are documented.",
+      "UNIT: No explicit unit text is available in the Builder record.",
+      "VALIDITY_RANGE: No explicit validity range is documented by the Builder."
+    ],
+    "overall_status": "unverified",
+    "overall_summary": "Important scientific information remains incomplete; under_review is recommended.",
+    "rationale": "Deterministic offline verifier prototype output. Scientific judgment remains conservative and non-authoritative.",
+    "recommended_lifecycle_status": "under_review",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "schema_version": "phase3a3.verifier_output.v1",
+    "source_proposal_id": "proposal_9d2fba56ac59",
+    "subject_record_id": "ekr_model_65c59913a0bc",
+    "supported_claims": [
+      "TRANSCRIPTION: Original equation text is present and directly anchored to equation evidence.",
+      "VARIABLE_DEFINITION: Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "ASSUMPTION: Assumptions entries are present with evidence references.",
+      "REGIME_APPLICABILITY: Regime applicability claim is traceable to packet evidence.",
+      "IMPLEMENTATION: Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "EVIDENCE: Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "INFERENCE: Inferred claims are explicitly labeled and justified, but still require cautious downstream use."
+    ],
+    "timestamp": "2026-07-22T15:53:44Z",
+    "unsupported_claims": [],
+    "verification_categories": [
+      "TRANSCRIPTION",
+      "VARIABLE_DEFINITION",
+      "UNIT",
+      "DIMENSIONAL",
+      "ASSUMPTION",
+      "INITIAL_CONDITION",
+      "BOUNDARY_CONDITION",
+      "MATERIAL_APPLICABILITY",
+      "REGIME_APPLICABILITY",
+      "VALIDITY_RANGE",
+      "INVALIDITY",
+      "IMPLEMENTATION",
+      "NUMERICAL",
+      "EVIDENCE",
+      "INFERENCE"
+    ],
+    "verification_id": "ver_e457a45de70a",
+    "verifier": "phase3a3_offline_verifier",
+    "verifier_identity": "phase3a3_offline_verifier",
+    "verifier_packet_id": "verifier_packet_b34b7b9d6027",
+    "verifier_version": "phase3a3.verifier_prototype.v1"
+  },
+  "verification_result_id": "ver_e457a45de70a",
+  "verifier_limitations": [
+    "invalidity_conditions left absent when the packet does not provide explicit support",
+    "units left unknown when the packet does not provide explicit support"
+  ]
+}

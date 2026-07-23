@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "required": [
+    "controller_packet_id",
+    "reviewed_proposal_id",
+    "original_builder_proposal_id",
+    "source_builder_packet_id",
+    "verification_result_id",
+    "subject_record_id",
+    "reviewed_proposal",
+    "verification_result",
+    "traceability",
+    "schema_version"
+  ],
+  "properties": {
+    "controller_packet_id": { "type": "string", "minLength": 1 },
+    "reviewed_proposal_id": { "type": "string", "minLength": 1 },
+    "original_builder_proposal_id": { "type": "string", "minLength": 1 },
+    "source_builder_packet_id": { "type": "string", "minLength": 1 },
+    "verification_result_id": { "type": "string", "minLength": 1 },
+    "subject_record_id": { "type": "string", "minLength": 1 },
+    "reviewed_proposal": { "type": "object" },
+    "verification_result": { "type": "object" },
+    "traceability": {
+      "type": "object",
+      "required": ["paper_id", "reviewed_proposal_id", "verification_result_id", "subject_record_id", "provenance"],
+      "properties": {
+        "paper_id": { "type": "string", "minLength": 1 },
+        "source_file": { "type": ["string", "null"] },
+        "page": { "type": ["integer", "null"] },
+        "section_id": { "type": ["string", "null"] },
+        "section_name": { "type": ["string", "null"] },
+        "chunk_id": { "type": ["string", "null"] },
+        "source_builder_packet_id": { "type": ["string", "null"] },
+        "original_builder_proposal_id": { "type": ["string", "null"] },
+        "reviewed_proposal_id": { "type": ["string", "null"] },
+        "verification_result_id": { "type": ["string", "null"] },
+        "subject_record_id": { "type": ["string", "null"] },
+        "provenance": { "type": "object" }
+      }
+    },
+    "builder_limitations": { "type": "array", "items": { "type": "string" } },
+    "verifier_limitations": { "type": "array", "items": { "type": "string" } },
+    "requested_revisions": { "type": "array", "items": { "type": "string" } },
+    "evidence_references": { "type": "array", "items": { "type": "string" } },
+    "schema_version": { "type": "string", "enum": ["phase3a4.controller_input.v1"] }
+  }
+}

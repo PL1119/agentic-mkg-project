@@ -1,0 +1,21 @@
+{
+  "authoritative": false,
+  "chunk_id": "paper_01_p014_displayed_equation_c83ebffa90",
+  "controller_packet_id": "controller_packet_39707c3c2207",
+  "decision_id": "controller_decision_45929d9e3d80",
+  "evidence_references": [
+    "ev_1cbcbb8afde4",
+    "ev_4aebb8c2053d",
+    "ev_5a4fe1764109",
+    "ev_8af7d36150f1"
+  ],
+  "original_builder_proposal_id": "proposal_d108cf5b356a",
+  "page": 14,
+  "paper_id": "paper_01",
+  "reviewed_proposal_id": "proposal_82fbf94e426a",
+  "section_id": "paper_01_section_clustering",
+  "section_name": "2.4 Hierarchical MKG construction",
+  "source_file": "paper_01_cha.pdf",
+  "subject_record_id": "ekr_model_f343c96b4ffa",
+  "verification_result_id": "ver_d40fa01e5264"
+}

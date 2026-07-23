@@ -1,0 +1,20 @@
+{
+  "authoritative": false,
+  "chunk_id": null,
+  "controller_packet_id": "controller_packet_6abdeda2d912",
+  "decision_id": "controller_decision_11a78b30d1b7",
+  "evidence_references": [
+    "ev_64183e39535a",
+    "ev_6822007744b5",
+    "ev_e38cbbac4686"
+  ],
+  "original_builder_proposal_id": "proposal_e8914564f612",
+  "page": 22,
+  "paper_id": "paper_01",
+  "reviewed_proposal_id": "proposal_49a3ea82c3c1",
+  "section_id": "paper_01_section_confidence",
+  "section_name": "2.7 Confidence scoring framework",
+  "source_file": "paper_01_cha.pdf",
+  "subject_record_id": "ekr_model_b1d26e515722",
+  "verification_result_id": "ver_abffe3d625e8"
+}

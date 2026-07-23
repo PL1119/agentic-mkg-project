@@ -16,6 +16,7 @@ Recommended reading order:
 10. `PHASE3A1_IMPLEMENTATION.md`
 11. `PHASE3A2_IMPLEMENTATION.md`
 12. `PHASE3A3_IMPLEMENTATION.md`
+13. `PHASE3A4_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -31,6 +32,7 @@ Document summary:
 - `PHASE3A1_IMPLEMENTATION.md`: The isolated implementation details for the first approved milestone, including data contracts, lifecycle rules, validation, and rollback boundaries.
 - `PHASE3A2_IMPLEMENTATION.md`: The isolated implementation details for the offline Builder prototype, including packet generation, parsing, proposal conversion, diagnostics, and rollback boundaries.
 - `PHASE3A3_IMPLEMENTATION.md`: The isolated implementation details for the offline Verifier prototype, including proposal-anchored packet generation, category review, lifecycle recommendations, diagnostics, and rollback boundaries.
+- `PHASE3A4_IMPLEMENTATION.md`: The isolated implementation details for the offline Controller prototype, including reviewed-proposal packet generation, deterministic graph-action recommendations, diagnostics, and rollback boundaries.
 
 Scope guardrails followed in this design package:
 

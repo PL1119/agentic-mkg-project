@@ -1,0 +1,21 @@
+{
+  "authoritative": false,
+  "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+  "controller_packet_id": "controller_packet_57157c208f4c",
+  "decision_id": "controller_decision_2c7a1dc21830",
+  "evidence_references": [
+    "ev_0a73385e428b",
+    "ev_831307e922f5",
+    "ev_a4969e8ea104",
+    "ev_ff30b536d197"
+  ],
+  "original_builder_proposal_id": "proposal_5179c5e04037",
+  "page": 3,
+  "paper_id": "paper_02",
+  "reviewed_proposal_id": "proposal_bca82bb1ebfb",
+  "section_id": "paper_02_section_model",
+  "section_name": "2. Analytical Modeling",
+  "source_file": "paper_02_analytical_molten_pool.pdf",
+  "subject_record_id": "ekr_model_da243e9d3b62",
+  "verification_result_id": "ver_d3e7f5001186"
+}

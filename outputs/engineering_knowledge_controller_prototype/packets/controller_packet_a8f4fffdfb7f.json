@@ -1,0 +1,949 @@
+{
+  "builder_limitations": [],
+  "controller_packet_id": "controller_packet_a8f4fffdfb7f",
+  "evidence_references": [
+    "ev_1c13ca2498bd",
+    "ev_9843285d83a8",
+    "ev_b1e5c4ba78c4"
+  ],
+  "original_builder_proposal_id": "proposal_ce8e51829fcb",
+  "requested_revisions": [
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "reviewed_proposal": {
+    "authoritative": false,
+    "evidence_references": [
+      "ev_1c13ca2498bd",
+      "ev_9843285d83a8",
+      "ev_b1e5c4ba78c4"
+    ],
+    "limitations": [
+      "invalidity_conditions left absent when the packet does not provide explicit support",
+      "units left unknown when the packet does not provide explicit support"
+    ],
+    "original_proposal": {
+      "created_at": "2026-07-21T23:29:22Z",
+      "evidence": [
+        "ev_b1e5c4ba78c4",
+        "ev_9843285d83a8",
+        "ev_1c13ca2498bd"
+      ],
+      "operation": "ADD_RECORD",
+      "proposal_id": "proposal_ce8e51829fcb",
+      "proposed_payload": {
+        "authoritative": false,
+        "builder_identity": "phase3a2.builder_prototype.v1",
+        "field_support_annotations": [
+          {
+            "confidence": "moderate",
+            "field_path": "purpose",
+            "label": "inferred",
+            "rationale": "Purpose is inferred from the equation name and packet evidence.",
+            "supporting_evidence_ids": [
+              "ev_b1e5c4ba78c4",
+              "ev_9843285d83a8",
+              "ev_1c13ca2498bd"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          },
+          {
+            "confidence": "moderate",
+            "field_path": "implementation_procedure",
+            "label": "inferred",
+            "rationale": "Implementation steps are derived from the equation text and explicit packet inputs without adding unsupported scientific claims.",
+            "supporting_evidence_ids": [
+              "ev_b1e5c4ba78c4",
+              "ev_9843285d83a8",
+              "ev_1c13ca2498bd"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          },
+          {
+            "confidence": null,
+            "field_path": "invalidity_conditions",
+            "label": "unknown",
+            "rationale": null,
+            "supporting_evidence_ids": [
+              "ev_b1e5c4ba78c4"
+            ],
+            "warning": null
+          },
+          {
+            "confidence": "moderate",
+            "field_path": "physical_meaning",
+            "label": "inferred",
+            "rationale": "Physical meaning is inferred cautiously from the explicitly listed phenomena in the packet.",
+            "supporting_evidence_ids": [
+              "ev_b1e5c4ba78c4",
+              "ev_9843285d83a8",
+              "ev_1c13ca2498bd"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          },
+          {
+            "confidence": null,
+            "field_path": "assumptions",
+            "label": "direct",
+            "rationale": null,
+            "supporting_evidence_ids": [
+              "ev_b1e5c4ba78c4"
+            ],
+            "warning": null
+          },
+          {
+            "confidence": "moderate",
+            "field_path": "applicable_regimes",
+            "label": "inferred",
+            "rationale": "Applicability is limited to the source-scoped phenomena named in the packet; no broader material or regime range is introduced.",
+            "supporting_evidence_ids": [
+              "ev_b1e5c4ba78c4",
+              "ev_9843285d83a8",
+              "ev_1c13ca2498bd"
+            ],
+            "warning": "Inferred Builder field. Non-authoritative until later review."
+          }
+        ],
+        "record": {
+          "alternatives": [],
+          "applicable_materials": [],
+          "applicable_regimes": [
+            "Source-scoped context involving thermal conduction",
+            "Source-scoped context involving melt pool formation"
+          ],
+          "assumptions": [
+            {
+              "condition_type": "assumption",
+              "description": "semi-infinite medium",
+              "directly_extracted": true,
+              "evidence": [
+                "ev_b1e5c4ba78c4"
+              ],
+              "structured_range": null
+            },
+            {
+              "condition_type": "assumption",
+              "description": "temperature-independent material properties",
+              "directly_extracted": true,
+              "evidence": [
+                "ev_b1e5c4ba78c4"
+              ],
+              "structured_range": null
+            },
+            {
+              "condition_type": "assumption",
+              "description": "boundary heat loss neglected",
+              "directly_extracted": true,
+              "evidence": [
+                "ev_b1e5c4ba78c4"
+              ],
+              "structured_range": null
+            }
+          ],
+          "boundary_conditions": [],
+          "calibration_requirements": [],
+          "canonical_equation_key": null,
+          "created_at": "2026-07-21T23:29:22Z",
+          "created_by": "phase3a2.builder_prototype.v1",
+          "evidence": [
+            {
+              "chunk_id": null,
+              "direct_quotation": false,
+              "evidence_id": "ev_b1e5c4ba78c4",
+              "evidence_strength": "moderate",
+              "evidence_text": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered.",
+              "evidence_type": "paraphrase",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "section_name": "2. Analytical Modeling",
+              "source_file": "paper_02_analytical_molten_pool.pdf",
+              "verification_agent": null
+            },
+            {
+              "chunk_id": null,
+              "direct_quotation": true,
+              "evidence_id": "ev_9843285d83a8",
+              "evidence_strength": "moderate",
+              "evidence_text": "Appl. Sci. 2022, 12, 11926\n4 of 10\nr, c Tm are the material properties, density, speciﬁc heat capacity and melting temperature,\nrespectively. L⇤\nth =\n#p\nDa/u\n$\n/a represents the normalized thermal diffusion length [20].\nThe analytical thermal model to calculate the temperature distribution is a point\nmoving heat source model, which was derived by Carslaw et al. in [41] based on the\nassumptions of semi-inﬁnite medium, thermal conduction, and temperature-independent\nmaterial properties. It should be noted that there will be heat loss at part boundaries in\nLPBF through thermal conduction, convection, and radiation [42]. In this thermal model,\nthe boundary heat loss is not considered. The thermal model can be expressed as:\nqlaser(x, y, z) =\nPA\n2pkR(Tm −T0)exp\n✓−u(R + x)\n2k\n◆\n(2)\nIn this equation, qlaser =\nT−T0\nTm−T0 is the dimensionless temperature, T0 and Tm denote the\nmelting temperature and initial temperature (room temperature or preheating temperature),\nrespectively. P and u represent the laser power and moving speed. A represents the laser\nabsorptivity of the material. k = k\nrc is the thermal diffusivity obtained from thermal conduc-\ntivity k, density r and heat capacity c. R =\np\nx2 + y2 + z2 is the distance of the calculated\npoint from the heat source, (x, y, z) represent the coordinate in the calculation domain.\n3. Experimental Validation and Discussion\nIn this research, an analytical modeling strategy was developed for the molten pool\ngeometries prediction in LPBF. The process conditions-dependent laser absorptivity was\ncalculated by an empirical model. The molten pool shapes were determined by comparing\nmelting temperature with the temperature ﬁeld predicted by a closed-form point moving\nheat source model. Ti6Al4V was employed as the material to validate the prediction\naccuracy of the presented analytical method. The experimental measurements of the\nmolten pool size of Ti6Al4V in single-track experiments were used for validation, and were\nreported in [22]. The process conditions and experimental data of molten pool size are\nshown in Table 1. It should be noted that the molten pool dimensions were measured\nthrough image analysis of the optical micrographs of the molten pool cross-sections.\nTable 1. Comparison between experimental [22] and predicted molten pool size of Ti6Al4V.\nCase\nNumber\nPower\n(W)\nScanning\nSpeed\n(mm/s)\nNormalized\nEnthalpy\nCalculated\nAbsorptivity\nMeasured Results\nPredicted Results\nDepth\n(µm)\nWidth\n(µm)\nDepth\n(µm)\nWidth\n(µm)\nLength\n(µm)\n1\n100\n500\n4.6\n0.57\n43.6\n117.9\n54.5\n105.5\n180.9\n2\n100\n750\n3.7\n0.48\n31.9\n98.0\n42.4\n85.4\n145.7\n3\n150\n500\n6.9\n0.65\n100.9\n145.0\n72.7\n145.7\n291.5\n4\n150\n750\n5.6\n0.57\n72.0\n134.4\n58.6\n115.6\n251.3\n5\n150\n1000\n4.9\n0.51\n52.7\n115.3\n46.5\n95.5\n216.1\n6\n150\n1200\n4.4\n0.46\n49.2\n108.1\n42.4\n85.4\n201.0\n7\n195\n500\n8.9\n0.68\n174.9\n192.8\n86.9\n175.9\n386.9\n8\n195\n750\n7.3\n0.62\n110.5\n160.6\n68.7\n135.7\n351.8\n9\n195\n1000\n6.3\n0.57\n81.1\n129.7\n58.6\n115.6\n316.6\n10\n195\n1200\n5.8\n0.53\n63.9\n122.5\n50.5\n95.5\n286.4\nTo calculate the absorptivity under different process conditions, the material properties\nof Ti6Al4V are needed as inputs, which are shown in Table 2. These material properties\nare assumed to be temperature-independent, which are chosen as the values at melting\ntemperature (Tm) of Ti6Al4V. The minimal absorptivity (Am) of Ti6Al4V in the transition\nregime from conduction mode to keyhole mode was measured as 0.45 [43]. The laser beam\nradius is 50 µm [22]. The calculated absorptivity under various process conditions is also\nshown in Table 1. It should be noted that the initial temperature for the LPBF process in",
+              "evidence_type": "text",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "section_name": "2. Analytical Modeling",
+              "source_file": "paper_02_analytical_molten_pool.pdf",
+              "verification_agent": null
+            },
+            {
+              "chunk_id": null,
+              "direct_quotation": true,
+              "evidence_id": "ev_1c13ca2498bd",
+              "evidence_strength": "strong",
+              "evidence_text": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+              "evidence_type": "equation",
+              "extraction_agent": "phase3a2.builder_prototype.v1",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "section_name": "2. Analytical Modeling",
+              "source_file": "paper_02_analytical_molten_pool.pdf",
+              "verification_agent": null
+            }
+          ],
+          "evidence_strength": "moderate",
+          "extraction_status": "proposed",
+          "implementation_procedure": [
+            {
+              "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Point moving heat source model.",
+              "order": 1,
+              "produced_outputs": [],
+              "required_inputs": [
+                "R",
+                "boundary heat loss neglected",
+                "semi-infinite medium",
+                "temperature-independent material properties",
+                "theta"
+              ],
+              "supporting_evidence": [
+                "ev_b1e5c4ba78c4",
+                "ev_9843285d83a8",
+                "ev_1c13ca2498bd"
+              ],
+              "unit_notes": [],
+              "warnings": [
+                "This step is inferred from the source packet and is not yet authoritative."
+              ]
+            },
+            {
+              "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+              "order": 2,
+              "produced_outputs": [
+                "Point moving heat source model"
+              ],
+              "required_inputs": [
+                "R",
+                "boundary heat loss neglected",
+                "semi-infinite medium",
+                "temperature-independent material properties",
+                "theta"
+              ],
+              "supporting_evidence": [
+                "ev_b1e5c4ba78c4",
+                "ev_9843285d83a8",
+                "ev_1c13ca2498bd"
+              ],
+              "unit_notes": [],
+              "warnings": [
+                "Do not assume unsupported units, calibration constants, or validity ranges."
+              ]
+            }
+          ],
+          "initial_conditions": [],
+          "inputs": [],
+          "invalidity_conditions": [],
+          "limitations": [],
+          "model_family": null,
+          "name": "Point moving heat source model",
+          "normalized_equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+          "notes": [
+            "Source packet builder_packet_d40ec8d79505 was generated under phase3a2.builder_input.v1."
+          ],
+          "numerical_considerations": [],
+          "original_equation": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+          "outputs": [
+            {
+              "description": null,
+              "name": "Point moving heat source model",
+              "role": "output",
+              "source_evidence": [
+                "ev_b1e5c4ba78c4"
+              ],
+              "symbol": null,
+              "unit": null,
+              "value": null
+            }
+          ],
+          "parameters": [],
+          "physical_meaning": "Represents the source-scoped behavior associated with thermal conduction, melt pool formation.",
+          "provenance": {
+            "chunk_id": null,
+            "created_at": "2026-07-21T23:29:22Z",
+            "extracting_actor": "phase3a2.builder_prototype.v1",
+            "page": 4,
+            "paper_id": "paper_02",
+            "schema_version": "phase3a1.v1",
+            "section_id": "paper_02_section_model",
+            "section_name": "2. Analytical Modeling",
+            "source_artifact": "outputs/codex_verified/paper_02_verified.json",
+            "source_file": "paper_02_analytical_molten_pool.pdf"
+          },
+          "purpose": "Computes or represents point moving heat source model.",
+          "record_id": "ekr_model_27b8e1ad77f2",
+          "record_type": "model",
+          "schema_version": "phase3a1.v1",
+          "source_scope": {
+            "chunk_id": null,
+            "page": 4,
+            "paper_id": "paper_02",
+            "section_id": "paper_02_section_model",
+            "section_name": "2. Analytical Modeling",
+            "source_file": "paper_02_analytical_molten_pool.pdf"
+          },
+          "status_rationale": null,
+          "target_quantities": [],
+          "transition_history": [],
+          "validity_conditions": [],
+          "validity_ranges": [],
+          "variables": [
+            {
+              "description": "dimensionless temperature",
+              "name": "dimensionless temperature",
+              "role": "variable",
+              "source_evidence": [
+                "ev_b1e5c4ba78c4"
+              ],
+              "symbol": "theta",
+              "unit": null,
+              "value": null
+            },
+            {
+              "description": "distance from heat source",
+              "name": "distance from heat source",
+              "role": "variable",
+              "source_evidence": [
+                "ev_b1e5c4ba78c4"
+              ],
+              "symbol": "R",
+              "unit": null,
+              "value": null
+            }
+          ],
+          "verification_status": "unverified"
+        },
+        "source_packet": {
+          "assumptions": [
+            "semi-infinite medium",
+            "temperature-independent material properties",
+            "boundary heat loss neglected"
+          ],
+          "chunk_id": null,
+          "equation_id": "paper_02_eq_002",
+          "equation_kind": "Model",
+          "equation_name": "Point moving heat source model",
+          "equation_text": "\\theta(x,y,z)=\\frac{PA_e}{2\\pi kR(T_m-T_0)}\\exp[-u(R+x)/(2\\alpha)]",
+          "evidence": [
+            {
+              "chunk_id": null,
+              "direct_quotation": false,
+              "evidence_id": "paper_02_eq_002_evidence_statement",
+              "evidence_kind": "verified_equation_evidence",
+              "evidence_text": "The model is based on a semi-infinite medium, thermal conduction, and temperature-independent properties; boundary heat loss is not considered.",
+              "page": 4,
+              "section_id": "paper_02_section_model",
+              "source_artifact_path": "outputs/codex_verified/paper_02_verified.json"
+            },
+            {
+              "chunk_id": null,
+              "direct_quotation": true,
+              "evidence_id": "paper_02_eq_002_page_text",
+              "evidence_kind": "page_text",
+              "evidence_text": "Appl. Sci. 2022, 12, 11926\n4 of 10\nr, c Tm are the material properties, density, speciﬁc heat capacity and melting temperature,\nrespectively. L⇤\nth =\n#p\nDa/u\n$\n/a represents the normalized thermal diffusion length [20].\nThe analytical thermal model to calculate the temperature distribution is a point\nmoving heat source model, which was derived by Carslaw et al. in [41] based on the\nassumptions of semi-inﬁnite medium, thermal conduction, and temperature-independent\nmaterial properties. It should be noted that there will be heat loss at part boundaries in\nLPBF through thermal conduction, convection, and radiation [42]. In this thermal model,\nthe boundary heat loss is not considered. The thermal model can be expressed as:\nqlaser(x, y, z) =\nPA\n2pkR(Tm −T0)exp\n✓−u(R + x)\n2k\n◆\n(2)\nIn this equation, qlaser =\nT−T0\nTm−T0 is the dimensionless temperature, T0 and Tm denote the\nmelting temperature and initial temperature (room temperature or preheating temperature),\nrespectively. P and u represent the laser power and moving speed. A represents the laser\nabsorptivity of the material. k = k\nrc is the thermal diffusivity obtained from thermal conduc-\ntivity k, density r and heat capacity c. R =\np\nx2 + y2 + z2 is the distance of the calculated\npoint from the heat source, (x, y, z) represent the coordinate in the calculation domain.\n3. Experimental Validation and Discussion\nIn this research, an analytical modeling strategy was developed for the molten pool\ngeometries prediction in LPBF. The process conditions-dependent laser absorptivity was\ncalculated by an empirical model. The molten pool shapes were determined by comparing\nmelting temperature with the temperature ﬁeld predicted by a closed-form point moving\nheat source model. Ti6Al4V was employed as the material to validate the prediction\naccuracy of the presented analytical method. The experimental measurements of the\nmolten pool size of Ti6Al4V in single-track experiments were used for validation, and were\nreported in [22]. The process conditions and experimental data of molten pool size are\nshown in Table 1. It should be noted that the molten pool dimensions were measured\nthrough image analysis of the optical micrographs of the molten pool cross-sections.\nTable 1. Comparison between experimental [22] and predicted molten pool size of Ti6Al4V.\nCase\nNumber\nPower\n(W)\nScanning\nSpeed\n(mm/s)\nNormalized\nEnthalpy\nCalculated\nAbsorptivity\nMeasured Results\nPredicted Results\nDepth\n(µm)\nWidth\n(µm)\nDepth\n(µm)\nWidth\n(µm)\nLength\n(µm)\n1\n100\n500\n4.6\n0.57\n43.6\n117.9\n54.5\n105.5\n180.9\n2\n100\n750\n3.7\n0.48\n31.9\n98.0\n42.4\n85.4\n145.7\n3\n150\n500\n6.9\n0.65\n100.9\n145.0\n72.7\n145.7\n291.5\n4\n150\n750\n5.6\n0.57\n72.0\n134.4\n58.6\n115.6\n251.3\n5\n150\n1000\n4.9\n0.51\n52.7\n115.3\n46.5\n95.5\n216.1\n6\n150\n1200\n4.4\n0.46\n49.2\n108.1\n42.4\n85.4\n201.0\n7\n195\n500\n8.9\n0.68\n174.9\n192.8\n86.9\n175.9\n386.9\n8\n195\n750\n7.3\n0.62\n110.5\n160.6\n68.7\n135.7\n351.8\n9\n195\n1000\n6.3\n0.57\n81.1\n129.7\n58.6\n115.6\n316.6\n10\n195\n1200\n5.8\n0.53\n63.9\n122.5\n50.5\n95.5\n286.4\nTo calculate the absorptivity under different process conditions, the material properties\nof Ti6Al4V are needed as inputs, which are shown in Table 2. These material properties\nare assumed to be temperature-independent, which are chosen as the values at melting\ntemperature (Tm) of Ti6Al4V. The minimal absorptivity (Am) of Ti6Al4V in the transition\nregime from conduction mode to keyhole mode was measured as 0.45 [43]. The laser beam\nradius is 50 µm [22]. The calculated absorptivity under various process conditions is also\nshown in Table 1. It should be noted that the initial temperature for the LPBF process in",
+              "page": 4,
+              "section_id": "paper_02_section_model",
+              "source_artifact_path": "outputs/codex_packets/page_mode/paper_02_extractor_packet.json"
+            }
+          ],
+          "existing_extracted_entities": [
+            {
+              "description": "Closed-form LPBF thermal model",
+              "name": "paper_02_eq_002",
+              "node_name": "Point moving heat source model",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "Model"
+            },
+            {
+              "description": "Conductivity, density and heat capacity",
+              "name": "thermal properties",
+              "node_name": "thermal properties",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "MaterialProperty"
+            },
+            {
+              "description": "Room or preheating temperature",
+              "name": "initial temperature",
+              "node_name": "initial temperature",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "BoundaryCondition"
+            },
+            {
+              "description": "Predicted temperature distribution",
+              "name": "temperature field",
+              "node_name": "temperature field",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "PerformanceMetric"
+            },
+            {
+              "description": "Geometric thermal-domain assumption",
+              "name": "semi-infinite medium",
+              "node_name": "semi-infinite medium",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "Assumption"
+            },
+            {
+              "description": "Properties fixed at melting-temperature values",
+              "name": "temperature-independent material properties",
+              "node_name": "temperature-independent material properties",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "Assumption"
+            },
+            {
+              "description": "No part-boundary loss",
+              "name": "boundary heat loss neglected",
+              "node_name": "boundary heat loss neglected",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "Assumption"
+            },
+            {
+              "description": "Conductive heat transfer",
+              "name": "thermal conduction",
+              "node_name": "thermal conduction",
+              "page": 4,
+              "paper_id": "paper_02",
+              "section_id": "paper_02_section_model",
+              "type": "Phenomenon"
+            }
+          ],
+          "existing_extracted_relations": [
+            {
+              "evidence": "Absorptivity is an input for the analytical thermal model.",
+              "page": 4,
+              "paper_id": "paper_02",
+              "relation": "has_input",
+              "section_id": "paper_02_section_model",
+              "source": "paper_02_eq_002",
+              "source_type": "Model",
+              "target": "effective laser absorptivity",
+              "target_type": "MaterialProperty"
+            },
+            {
+              "evidence": "The point moving heat source computes the temperature distribution.",
+              "page": 4,
+              "paper_id": "paper_02",
+              "relation": "has_output",
+              "section_id": "paper_02_section_model",
+              "source": "paper_02_eq_002",
+              "source_type": "Model",
+              "target": "temperature field",
+              "target_type": "PerformanceMetric"
+            },
+            {
+              "evidence": "Derived based on the assumption of a semi-infinite medium.",
+              "page": 4,
+              "paper_id": "paper_02",
+              "relation": "requires_assumption",
+              "section_id": "paper_02_section_model",
+              "source": "paper_02_eq_002",
+              "source_type": "Model",
+              "target": "semi-infinite medium",
+              "target_type": "Assumption"
+            },
+            {
+              "evidence": "Material properties are assumed temperature-independent.",
+              "page": 4,
+              "paper_id": "paper_02",
+              "relation": "requires_assumption",
+              "section_id": "paper_02_section_model",
+              "source": "paper_02_eq_002",
+              "source_type": "Model",
+              "target": "temperature-independent material properties",
+              "target_type": "Assumption"
+            },
+            {
+              "evidence": "Boundary heat loss is not considered.",
+              "page": 4,
+              "paper_id": "paper_02",
+              "relation": "requires_assumption",
+              "section_id": "paper_02_section_model",
+              "source": "paper_02_eq_002",
+              "source_type": "Model",
+              "target": "boundary heat loss neglected",
+              "target_type": "Assumption"
+            },
+            {
+              "evidence": "The point heat-source model considers thermal conduction.",
+              "page": 4,
+              "paper_id": "paper_02",
+              "relation": "related_to",
+              "section_id": "paper_02_section_model",
+              "source": "paper_02_eq_002",
+              "source_type": "Model",
+              "target": "thermal conduction",
+              "target_type": "Phenomenon"
+            }
+          ],
+          "packet_id": "builder_packet_d40ec8d79505",
+          "page": 4,
+          "page_image_reference": "outputs/page_images/paper_02/page_004.png",
+          "paper_id": "paper_02",
+          "phenomena": [
+            "thermal conduction",
+            "melt pool formation"
+          ],
+          "raw_source_text": "Appl. Sci. 2022, 12, 11926\n4 of 10\nr, c Tm are the material properties, density, speciﬁc heat capacity and melting temperature,\nrespectively. L⇤\nth =\n#p\nDa/u\n$\n/a represents the normalized thermal diffusion length [20].\nThe analytical thermal model to calculate the temperature distribution is a point\nmoving heat source model, which was derived by Carslaw et al. in [41] based on the\nassumptions of semi-inﬁnite medium, thermal conduction, and temperature-independent\nmaterial properties. It should be noted that there will be heat loss at part boundaries in\nLPBF through thermal conduction, convection, and radiation [42]. In this thermal model,\nthe boundary heat loss is not considered. The thermal model can be expressed as:\nqlaser(x, y, z) =\nPA\n2pkR(Tm −T0)exp\n✓−u(R + x)\n2k\n◆\n(2)\nIn this equation, qlaser =\nT−T0\nTm−T0 is the dimensionless temperature, T0 and Tm denote the\nmelting temperature and initial temperature (room temperature or preheating temperature),\nrespectively. P and u represent the laser power and moving speed. A represents the laser\nabsorptivity of the material. k = k\nrc is the thermal diffusivity obtained from thermal conduc-\ntivity k, density r and heat capacity c. R =\np\nx2 + y2 + z2 is the distance of the calculated\npoint from the heat source, (x, y, z) represent the coordinate in the calculation domain.\n3. Experimental Validation and Discussion\nIn this research, an analytical modeling strategy was developed for the molten pool\ngeometries prediction in LPBF. The process conditions-dependent laser absorptivity was\ncalculated by an empirical model. The molten pool shapes were determined by comparing\nmelting temperature with the temperature ﬁeld predicted by a closed-form point moving\nheat source model. Ti6Al4V was employed as the material to validate the prediction\naccuracy of the presented analytical method. The experimental measurements of the\nmolten pool size of Ti6Al4V in single-track experiments were used for validation, and were\nreported in [22]. The process conditions and experimental data of molten pool size are\nshown in Table 1. It should be noted that the molten pool dimensions were measured\nthrough image analysis of the optical micrographs of the molten pool cross-sections.\nTable 1. Comparison between experimental [22] and predicted molten pool size of Ti6Al4V.\nCase\nNumber\nPower\n(W)\nScanning\nSpeed\n(mm/s)\nNormalized\nEnthalpy\nCalculated\nAbsorptivity\nMeasured Results\nPredicted Results\nDepth\n(µm)\nWidth\n(µm)\nDepth\n(µm)\nWidth\n(µm)\nLength\n(µm)\n1\n100\n500\n4.6\n0.57\n43.6\n117.9\n54.5\n105.5\n180.9\n2\n100\n750\n3.7\n0.48\n31.9\n98.0\n42.4\n85.4\n145.7\n3\n150\n500\n6.9\n0.65\n100.9\n145.0\n72.7\n145.7\n291.5\n4\n150\n750\n5.6\n0.57\n72.0\n134.4\n58.6\n115.6\n251.3\n5\n150\n1000\n4.9\n0.51\n52.7\n115.3\n46.5\n95.5\n216.1\n6\n150\n1200\n4.4\n0.46\n49.2\n108.1\n42.4\n85.4\n201.0\n7\n195\n500\n8.9\n0.68\n174.9\n192.8\n86.9\n175.9\n386.9\n8\n195\n750\n7.3\n0.62\n110.5\n160.6\n68.7\n135.7\n351.8\n9\n195\n1000\n6.3\n0.57\n81.1\n129.7\n58.6\n115.6\n316.6\n10\n195\n1200\n5.8\n0.53\n63.9\n122.5\n50.5\n95.5\n286.4\nTo calculate the absorptivity under different process conditions, the material properties\nof Ti6Al4V are needed as inputs, which are shown in Table 2. These material properties\nare assumed to be temperature-independent, which are chosen as the values at melting\ntemperature (Tm) of Ti6Al4V. The minimal absorptivity (Am) of Ti6Al4V in the transition\nregime from conduction mode to keyhole mode was measured as 0.45 [43]. The laser beam\nradius is 50 µm [22]. The calculated absorptivity under various process conditions is also\nshown in Table 1. It should be noted that the initial temperature for the LPBF process in",
+          "schema_version": "phase3a2.builder_input.v1",
+          "section_id": "paper_02_section_model",
+          "section_name": "2. Analytical Modeling",
+          "source_artifact_path": "outputs/codex_verified/paper_02_verified.json",
+          "source_file": "paper_02_analytical_molten_pool.pdf",
+          "variable_definitions": [
+            {
+              "meaning": "dimensionless temperature",
+              "symbol": "theta",
+              "type": "Variable"
+            },
+            {
+              "meaning": "distance from heat source",
+              "symbol": "R",
+              "type": "Variable"
+            }
+          ]
+        }
+      },
+      "proposer": "phase3a2.builder_prototype.v1",
+      "rationale": "Add non-authoritative EngineeringKnowledgeRecord proposed from packet builder_packet_d40ec8d79505 for later review.",
+      "schema_version": "phase3a1.v1",
+      "status": "draft",
+      "target_record_id": null,
+      "target_relation": null
+    },
+    "original_proposal_id": "proposal_ce8e51829fcb",
+    "proposal_id": "proposal_eff71903b2ab",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "review_status": "reviewed_non_authoritative",
+    "source_builder_packet_id": "builder_packet_d40ec8d79505",
+    "subject_record_id": "ekr_model_27b8e1ad77f2",
+    "verification_result_id": "ver_0d210b23e7f3",
+    "verifier_recommendation": "under_review"
+  },
+  "reviewed_proposal_id": "proposal_eff71903b2ab",
+  "schema_version": "phase3a4.controller_input.v1",
+  "source_builder_packet_id": "builder_packet_d40ec8d79505",
+  "subject_record_id": "ekr_model_27b8e1ad77f2",
+  "traceability": {
+    "chunk_id": null,
+    "original_builder_proposal_id": "proposal_ce8e51829fcb",
+    "page": 4,
+    "paper_id": "paper_02",
+    "provenance": {
+      "chunk_id": null,
+      "created_at": "2026-07-21T23:29:22Z",
+      "extracting_actor": "phase3a2.builder_prototype.v1",
+      "page": 4,
+      "paper_id": "paper_02",
+      "schema_version": "phase3a1.v1",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_artifact": "outputs/codex_verified/paper_02_verified.json",
+      "source_file": "paper_02_analytical_molten_pool.pdf"
+    },
+    "reviewed_proposal_id": "proposal_eff71903b2ab",
+    "section_id": "paper_02_section_model",
+    "section_name": "2. Analytical Modeling",
+    "source_builder_packet_id": "builder_packet_d40ec8d79505",
+    "source_file": "paper_02_analytical_molten_pool.pdf",
+    "subject_record_id": "ekr_model_27b8e1ad77f2",
+    "verification_result_id": "ver_0d210b23e7f3"
+  },
+  "verification_result": {
+    "assessment_mode": "deterministic_offline_prototype",
+    "authoritative": false,
+    "category_results": [
+      {
+        "affected_fields": [
+          "original_equation",
+          "normalized_equation"
+        ],
+        "category": "TRANSCRIPTION",
+        "confidence": "high",
+        "evidence_ids": [
+          "ev_1c13ca2498bd"
+        ],
+        "findings": [
+          "Direct equation evidence is available for the record text."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "informational",
+        "status": "supported",
+        "summary": "Original equation text is present and directly anchored to equation evidence.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "variables"
+        ],
+        "category": "VARIABLE_DEFINITION",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_b1e5c4ba78c4",
+          "ev_9843285d83a8",
+          "ev_1c13ca2498bd"
+        ],
+        "findings": [
+          "2 variable definitions were found."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Structured variables are present, but semantic definitions still depend on source interpretation.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "variables",
+          "inputs",
+          "outputs",
+          "validity_ranges"
+        ],
+        "category": "UNIT",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No explicit unit text is available in the Builder record.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "unit"
+        ],
+        "category": "DIMENSIONAL",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "informational",
+        "status": "not_checked",
+        "summary": "Dimensional consistency was not checked because explicit units are largely absent.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "assumptions"
+        ],
+        "category": "ASSUMPTION",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_b1e5c4ba78c4"
+        ],
+        "findings": [
+          "semi-infinite medium",
+          "temperature-independent material properties",
+          "boundary heat loss neglected"
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "informational",
+        "status": "supported",
+        "summary": "Assumptions entries are present with evidence references.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "initial_conditions"
+        ],
+        "category": "INITIAL_CONDITION",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No initial conditions information is documented in the Builder record.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "boundary_conditions"
+        ],
+        "category": "BOUNDARY_CONDITION",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No boundary conditions information is documented in the Builder record.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "applicable_materials"
+        ],
+        "category": "MATERIAL_APPLICABILITY",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No material applicability claim is documented by the Builder.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "applicable_regimes"
+        ],
+        "category": "REGIME_APPLICABILITY",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_b1e5c4ba78c4",
+          "ev_9843285d83a8",
+          "ev_1c13ca2498bd"
+        ],
+        "findings": [
+          "Source-scoped context involving thermal conduction",
+          "Source-scoped context involving melt pool formation"
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Regime applicability claim is traceable to packet evidence.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "validity_ranges"
+        ],
+        "category": "VALIDITY_RANGE",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "No explicit validity range is documented by the Builder.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "invalidity_conditions"
+        ],
+        "category": "INVALIDITY",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [
+          "Document known unsupported regimes or state that they remain unknown."
+        ],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "The Builder record does not identify unsupported regimes or invalidity conditions.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "implementation_procedure"
+        ],
+        "category": "IMPLEMENTATION",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_1c13ca2498bd",
+          "ev_9843285d83a8",
+          "ev_b1e5c4ba78c4"
+        ],
+        "findings": [
+          "Collect the source-scoped inputs and parameters needed to evaluate Point moving heat source model.",
+          "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "numerical_considerations"
+        ],
+        "category": "NUMERICAL",
+        "confidence": "low",
+        "evidence_ids": [],
+        "findings": [],
+        "required_follow_up": [
+          "Add numerical stability or singularity notes if relevant."
+        ],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "insufficient_information",
+        "summary": "The equation contains division-like structure, but no numerical caveats are documented.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "evidence"
+        ],
+        "category": "EVIDENCE",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_b1e5c4ba78c4",
+          "ev_9843285d83a8",
+          "ev_1c13ca2498bd"
+        ],
+        "findings": [
+          "purpose is linked to 3 evidence item(s)",
+          "physical_meaning is linked to 3 evidence item(s)"
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+        "verifier_notes": []
+      },
+      {
+        "affected_fields": [
+          "purpose",
+          "implementation_procedure",
+          "physical_meaning",
+          "applicable_regimes"
+        ],
+        "category": "INFERENCE",
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_b1e5c4ba78c4",
+          "ev_9843285d83a8",
+          "ev_1c13ca2498bd"
+        ],
+        "findings": [
+          "purpose inference includes rationale and evidence.",
+          "implementation_procedure inference includes rationale and evidence.",
+          "physical_meaning inference includes rationale and evidence.",
+          "applicable_regimes inference includes rationale and evidence."
+        ],
+        "required_follow_up": [],
+        "review_mode": "deterministic_offline_prototype",
+        "severity": "minor",
+        "status": "supported_with_limitations",
+        "summary": "Inferred claims are explicitly labeled and justified, but still require cautious downstream use.",
+        "verifier_notes": []
+      }
+    ],
+    "contradicted_claims": [],
+    "evidence": [
+      "ev_1c13ca2498bd",
+      "ev_9843285d83a8",
+      "ev_b1e5c4ba78c4"
+    ],
+    "findings": [
+      "Original equation text is present and directly anchored to equation evidence.",
+      "Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "No explicit unit text is available in the Builder record.",
+      "Dimensional consistency was not checked because explicit units are largely absent.",
+      "Assumptions entries are present with evidence references.",
+      "No initial conditions information is documented in the Builder record.",
+      "No boundary conditions information is documented in the Builder record.",
+      "No material applicability claim is documented by the Builder.",
+      "Regime applicability claim is traceable to packet evidence.",
+      "No explicit validity range is documented by the Builder.",
+      "The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "The equation contains division-like structure, but no numerical caveats are documented.",
+      "Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "Inferred claims are explicitly labeled and justified, but still require cautious downstream use."
+    ],
+    "limitations": [
+      "invalidity_conditions left absent when the packet does not provide explicit support",
+      "units left unknown when the packet does not provide explicit support"
+    ],
+    "missing_information": [
+      "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+      "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+      "INVALIDITY: The Builder record does not identify unsupported regimes or invalidity conditions.",
+      "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder.",
+      "NUMERICAL: The equation contains division-like structure, but no numerical caveats are documented.",
+      "UNIT: No explicit unit text is available in the Builder record.",
+      "VALIDITY_RANGE: No explicit validity range is documented by the Builder."
+    ],
+    "overall_status": "unverified",
+    "overall_summary": "Important scientific information remains incomplete; under_review is recommended.",
+    "rationale": "Deterministic offline verifier prototype output. Scientific judgment remains conservative and non-authoritative.",
+    "recommended_lifecycle_status": "under_review",
+    "requested_revisions": [
+      "Add numerical stability or singularity notes if relevant.",
+      "Document known unsupported regimes or state that they remain unknown."
+    ],
+    "schema_version": "phase3a3.verifier_output.v1",
+    "source_proposal_id": "proposal_ce8e51829fcb",
+    "subject_record_id": "ekr_model_27b8e1ad77f2",
+    "supported_claims": [
+      "TRANSCRIPTION: Original equation text is present and directly anchored to equation evidence.",
+      "VARIABLE_DEFINITION: Structured variables are present, but semantic definitions still depend on source interpretation.",
+      "ASSUMPTION: Assumptions entries are present with evidence references.",
+      "REGIME_APPLICABILITY: Regime applicability claim is traceable to packet evidence.",
+      "IMPLEMENTATION: Implementation guidance is structured and ordered, but remains non-authoritative and partly inferred.",
+      "EVIDENCE: Major reviewed claims are traceable to evidence, but completeness remains limited.",
+      "INFERENCE: Inferred claims are explicitly labeled and justified, but still require cautious downstream use."
+    ],
+    "timestamp": "2026-07-22T15:53:44Z",
+    "unsupported_claims": [],
+    "verification_categories": [
+      "TRANSCRIPTION",
+      "VARIABLE_DEFINITION",
+      "UNIT",
+      "DIMENSIONAL",
+      "ASSUMPTION",
+      "INITIAL_CONDITION",
+      "BOUNDARY_CONDITION",
+      "MATERIAL_APPLICABILITY",
+      "REGIME_APPLICABILITY",
+      "VALIDITY_RANGE",
+      "INVALIDITY",
+      "IMPLEMENTATION",
+      "NUMERICAL",
+      "EVIDENCE",
+      "INFERENCE"
+    ],
+    "verification_id": "ver_0d210b23e7f3",
+    "verifier": "phase3a3_offline_verifier",
+    "verifier_identity": "phase3a3_offline_verifier",
+    "verifier_packet_id": "verifier_packet_8d9081ebf9c6",
+    "verifier_version": "phase3a3.verifier_prototype.v1"
+  },
+  "verification_result_id": "ver_0d210b23e7f3",
+  "verifier_limitations": [
+    "invalidity_conditions left absent when the packet does not provide explicit support",
+    "units left unknown when the packet does not provide explicit support"
+  ]
+}
