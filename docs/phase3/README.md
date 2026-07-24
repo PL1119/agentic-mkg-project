@@ -23,6 +23,7 @@ Recommended reading order:
 17. `PHASE3B3_IMPLEMENTATION.md`
 18. `PHASE3B4_IMPLEMENTATION.md`
 19. `PHASE3B5_IMPLEMENTATION.md`
+20. `PHASE3C1_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -45,6 +46,7 @@ Document summary:
 - `PHASE3B3_IMPLEMENTATION.md`: The isolated implementation details for dual-mode Streamlit integration, including governed-mode routing, empty-graph behavior, answer rendering, session-state isolation, and UI regression boundaries.
 - `PHASE3B4_IMPLEMENTATION.md`: The isolated implementation details for real engineering-knowledge review and governed promotion, including proposal audits, PI review packets, explicit-approval policy, immutable promotion planning, checksum protection, and abstention-first validation.
 - `PHASE3B5_IMPLEMENTATION.md`: The isolated implementation details for evidence repair and human approval preparation, including trusted-source replay, support labeling, non-authoritative repaired records, review packets, approval templates, and rollback boundaries.
+- `PHASE3C1_IMPLEMENTATION.md`: The isolated implementation details for the Agent-Implementer layer, including intent analysis, governed-model gating, implementation proposals, manual orchestration packets, synthetic evaluation, and rollback boundaries.
 
 Scope guardrails followed in this design package:
 

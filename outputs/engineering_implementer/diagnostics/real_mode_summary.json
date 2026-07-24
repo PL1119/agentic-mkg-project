@@ -1,0 +1,16 @@
+{
+  "intent_distribution": {
+    "applicability_assessment": 1,
+    "explanation": 6,
+    "implementation": 1,
+    "model_comparison": 1,
+    "prediction": 1,
+    "required_input_identification": 2
+  },
+  "proposal_count": 12,
+  "recommendation_distribution": {
+    "NO_APPROVED_MODEL": 12
+  },
+  "run_label": "real_mode",
+  "synthetic_evaluation": false
+}

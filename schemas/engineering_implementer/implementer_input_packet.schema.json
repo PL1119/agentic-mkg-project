@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EngineeringImplementerInputPacket",
+  "type": "object",
+  "required": [
+    "packet_id",
+    "actor",
+    "request",
+    "interpreted_intent",
+    "approved_support_bundles",
+    "global_warnings",
+    "pending_matches",
+    "governed_graph_version",
+    "instructions",
+    "schema_version"
+  ],
+  "properties": {
+    "packet_id": { "type": "string" },
+    "actor": { "type": "string" },
+    "request": { "type": "object" },
+    "interpreted_intent": { "type": "object" },
+    "approved_support_bundles": { "type": "array", "items": { "type": "object" } },
+    "global_warnings": { "type": "array", "items": { "type": "string" } },
+    "pending_matches": { "type": "array", "items": { "type": "object" } },
+    "governed_graph_version": {},
+    "instructions": { "type": "array", "items": { "type": "string" } },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": false
+}

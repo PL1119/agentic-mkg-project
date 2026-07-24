@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EngineeringImplementerRequest",
+  "type": "object",
+  "required": [
+    "request_id",
+    "original_query",
+    "engineering_query",
+    "retrieval_result_id",
+    "requested_detail_level",
+    "allow_pending_information_display",
+    "maximum_models_to_discuss",
+    "execution_mode",
+    "schema_version"
+  ],
+  "properties": {
+    "request_id": { "type": "string" },
+    "original_query": { "type": "string" },
+    "engineering_query": { "type": "object" },
+    "retrieval_result_id": { "type": "string" },
+    "retrieval_result_path": {},
+    "retrieval_result": {},
+    "requested_detail_level": { "type": "string" },
+    "allow_pending_information_display": { "type": "boolean" },
+    "maximum_models_to_discuss": { "type": "integer", "minimum": 1 },
+    "execution_mode": { "type": "string" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": false
+}
