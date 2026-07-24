@@ -27,8 +27,14 @@ from app.streamlit_components import (
     build_evidence_rows,
     build_missing_information_rows,
 )
+from app.streamlit_components.pending_candidate_view import (
+    build_pending_candidate_card,
+    build_pending_candidate_summary,
+)
+from app.streamlit_components.workflow_trace_view import build_workflow_trace_rows
 from app.streamlit_engineering import (
     GovernedQueryExecutionError,
+    describe_governed_graph_status,
     ensure_phase3_session_state,
     execute_governed_query,
 )
@@ -407,12 +413,93 @@ def _render_pending_matches(execution: dict) -> None:
             st.write(f"- {item.get('record_name') or item.get('source_record_id')}: {item.get('reason', item.get('decision_action', 'pending'))}")
 
 
+def _render_pending_candidate_section(execution: dict) -> None:
+    candidates = execution.get("pending_candidates", [])
+    transparency = execution.get("transparency") or {}
+    graph_status = execution.get("graph_status") or {}
+    if graph_status.get("accepted_model_count", 0) != 0 or not candidates:
+        return
+    st.subheader("Pending Engineering Candidates")
+    total_candidates = int(transparency.get("total_candidate_count", len(candidates)))
+    for line in build_pending_candidate_summary(
+        total_candidates=total_candidates,
+        shown_candidates=len(candidates),
+        approved_count=int(graph_status.get("accepted_model_count", 0)),
+    ):
+        st.write(line)
+    for index, candidate in enumerate(candidates, start=1):
+        card = build_pending_candidate_card(candidate, ordinal=index)
+        st.markdown(f"**{card['heading']}**")
+        st.write("Proposal")
+        st.write(card["proposal_title"])
+        st.write("Paper")
+        st.write(card["paper_title"])
+        st.write("Equation")
+        st.write(card["equation_label"])
+        st.write("Status")
+        st.write(card["review_status"])
+        st.write("Reason")
+        st.write(card["reason_not_approved"])
+        st.write("Known Inputs")
+        _render_simple_list(card["known_inputs"])
+        st.write("Predicted Outputs")
+        _render_simple_list(card["predicted_outputs"])
+        st.write("Evidence")
+        st.write(f"{card['supporting_evidence_count']} supporting passages")
+        st.write("Provenance")
+        st.write(f"Page {card['page_label']}")
+        st.write(f"Section {card['section_title']}")
+        st.write("Implementation Notes")
+        _render_simple_list(card["implementation_notes"])
+        st.write("Completeness")
+        st.write(f"Provenance completeness: {card['provenance_completeness']}")
+        st.write(f"Evidence completeness: {card['evidence_completeness']}")
+        if candidate.get("equation_or_model_text"):
+            with st.expander("Equation or model text", expanded=False):
+                st.code(str(candidate["equation_or_model_text"]), language=None)
+        with st.expander("Why this candidate is pending", expanded=False):
+            st.write(f"Exact lifecycle status: `{candidate.get('lifecycle_status', 'unknown')}`")
+            st.write(f"Controller recommendation: `{candidate.get('controller_decision', 'unknown')}`")
+            if candidate.get("controller_reasoning"):
+                st.write(f"Controller reasoning: {candidate['controller_reasoning']}")
+            for item in candidate.get("missing_information", []):
+                st.write(f"- Missing information: {item}")
+            for item in candidate.get("blocking_issues", []):
+                st.write(f"- Blocking issue: {item}")
+            for item in candidate.get("requested_revisions", []):
+                st.write(f"- Requested revision: {item}")
+            if candidate.get("approval_status"):
+                st.write(f"- Human approval status: {candidate['approval_status']}")
+        with st.expander("Workflow trace", expanded=False):
+            for row in build_workflow_trace_rows(candidate):
+                st.write(f"- {row['stage']}: `{row['status']}`")
+                if row["detail"]:
+                    st.write(f"  {row['detail']}")
+        with st.expander("Developer Details", expanded=False):
+            for label, value in card["developer_details"]:
+                st.write(f"{label}: `{value}`")
+        if candidate.get("recommended_next_steps"):
+            st.write("Suggested next steps:")
+            for step in candidate["recommended_next_steps"]:
+                st.write(f"- {step}")
+        if candidate.get("ranking_explanation"):
+            with st.expander("Ranking explanation", expanded=False):
+                for item in candidate["ranking_explanation"]:
+                    st.write(f"- {item}")
+
+
 def _render_governed_diagnostics(execution: dict) -> None:
     with st.expander("Developer diagnostics", expanded=False):
         st.json(execution.get("developer_diagnostics", {}))
 
 
 def _render_governed_view(state: dict) -> None:
+    current_graph_status = state.get("graph_status")
+    if not current_graph_status:
+        try:
+            current_graph_status = describe_governed_graph_status()
+        except Exception:
+            current_graph_status = {"accepted_model_count": 0}
     with st.form("governed_engineering_form"):
         question = st.text_input(
             "Engineering question",
@@ -452,7 +539,21 @@ def _render_governed_view(state: dict) -> None:
         )
         show_pending_knowledge = st.checkbox(
             "Show pending knowledge as informational leads",
-            value=state.get("form_inputs", {}).get("show_pending_knowledge", False),
+            value=state.get("form_inputs", {}).get("show_pending_knowledge", current_graph_status.get("accepted_model_count", 0) == 0),
+        )
+        maximum_pending_candidates = st.slider(
+            "Maximum pending candidates to display",
+            min_value=1,
+            max_value=5,
+            value=int(state.get("form_inputs", {}).get("maximum_pending_candidates", 3)),
+            step=1,
+        )
+        pending_status_filter = st.selectbox(
+            "Optional pending-status filter",
+            options=["all", "hold_for_more_evidence", "request_revision", "partially_repaired"],
+            index=["all", "hold_for_more_evidence", "request_revision", "partially_repaired"].index(
+                str(state.get("form_inputs", {}).get("pending_status_filter", "all"))
+            ),
         )
         submitted = st.form_submit_button("Run Governed Engineering Query", type="primary")
 
@@ -467,6 +568,8 @@ def _render_governed_view(state: dict) -> None:
             "comparison_requested": comparison_requested,
             "maximum_models": maximum_models,
             "show_pending_knowledge": show_pending_knowledge,
+            "maximum_pending_candidates": maximum_pending_candidates,
+            "pending_status_filter": pending_status_filter,
         }
         state["form_inputs"] = form_state
         state["latest_query"] = question
@@ -514,6 +617,7 @@ def _render_governed_view(state: dict) -> None:
     st.caption("Governed artifacts are written to isolated Phase 3 output folders, not to legacy output paths.")
     _render_saved_paths(list(execution["artifact_paths"].values()))
     _render_answer_sections(execution["answer"])
+    _render_pending_candidate_section(execution)
     _render_pending_matches(execution)
     _render_comparison_table(execution)
     _render_governed_diagnostics(execution)

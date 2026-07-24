@@ -10,6 +10,8 @@ from typing import Any
 from src.engineering_graph_retrieval import compare_with_legacy_retrieval, parse_engineering_query, retrieve_engineering_knowledge
 from src.engineering_graph_retrieval.constants import DATA_MODE_REAL, DATA_MODE_SYNTHETIC, DEFAULT_RETRIEVAL_MODE
 from src.engineering_graph_retrieval.serialization import write_retrieval_json
+from src.governed_transparency import load_pending_candidates, rank_pending_candidates
+from src.governed_transparency.serialization import write_json_document as write_transparency_json
 from src.engineering_knowledge import model_to_dict, write_json_file
 from src.engineering_knowledge_graph.constants import GRAPH_OUTPUT_ROOT
 from src.engineering_knowledge_graph.serialization import load_current_engineering_graph
@@ -39,6 +41,7 @@ from .streamlit_components.mode_selector import DEFAULT_MODE, GOVERNED_ENGINEERI
 LOGGER = logging.getLogger(__name__)
 UI_RETRIEVAL_OUTPUT_ROOT = Path("outputs") / "engineering_graph_retrieval" / "streamlit_sessions"
 UI_ANSWER_OUTPUT_ROOT = Path("outputs") / "grounded_engineering_answer" / "streamlit_sessions"
+UI_TRANSPARENCY_OUTPUT_ROOT = Path("outputs") / "governed_transparency" / "streamlit_sessions"
 
 REQUESTED_ANSWER_TYPE_BY_TASK = {
     "general_engineering_answer": ANSWER_TYPE_ENGINEERING_ANSWER,
@@ -154,8 +157,10 @@ def _write_governed_artifacts(
     request_document: dict[str, Any],
     answer_document: dict[str, Any],
     comparison_document: dict[str, Any] | None,
+    transparency_document: dict[str, Any] | None,
     retrieval_output_root: Path,
     answer_output_root: Path,
+    transparency_output_root: Path,
 ) -> dict[str, str]:
     slug = _slugify(original_user_query)
     retrieval_paths = {
@@ -187,7 +192,97 @@ def _write_governed_artifacts(
         comparison_path = answer_output_root / "comparisons" / f"{request_document['request_id']}_{slug}.json"
         write_json_file(comparison_document, comparison_path)
         answer_paths["comparison_path"] = str(comparison_path)
+    if transparency_document is not None:
+        transparency_paths = {
+            "transparency_summary_path": transparency_output_root / "summaries" / f"{retrieval_result['query']['query_id']}_{slug}.json",
+            "transparency_candidates_path": transparency_output_root / "candidates" / f"{retrieval_result['query']['query_id']}_{slug}.json",
+        }
+        write_transparency_json(
+            {
+                "query_id": retrieval_result["query"]["query_id"],
+                "original_user_query": original_user_query,
+                "enriched_query_text": enriched_query_text,
+                "selected_candidate_ids": transparency_document.get("selected_candidate_ids", []),
+                "source_hierarchy": transparency_document.get("source_hierarchy", []),
+                "ranking_explanations": transparency_document.get("ranking_explanations", {}),
+                "status_and_provenance_summary": transparency_document.get("status_and_provenance_summary", []),
+                "source_artifact_paths": transparency_document.get("source_artifact_paths", {}),
+            },
+            transparency_paths["transparency_summary_path"],
+        )
+        write_transparency_json(transparency_document, transparency_paths["transparency_candidates_path"])
+        answer_paths.update({key: str(value) for key, value in transparency_paths.items()})
     return {key: str(value) for key, value in {**retrieval_paths, **answer_paths}.items()}
+
+
+def _normalized_pending_status(value: str) -> str:
+    normalized = str(value or "").strip().lower()
+    return normalized.replace(" ", "_")
+
+
+def _select_pending_candidates(
+    *,
+    query_text: str,
+    graph_output_root: Path,
+    state: dict[str, Any],
+    graph_status: dict[str, Any],
+    data_mode: str,
+) -> dict[str, Any] | None:
+    if data_mode != DATA_MODE_REAL:
+        return None
+    if graph_status.get("accepted_model_count", 0) != 0:
+        return None
+    if not state.get("show_pending_knowledge", False):
+        return None
+    candidates = load_pending_candidates(graph_output_root=graph_output_root, data_mode="REAL")
+    if not candidates:
+        return None
+    status_filter = _normalized_pending_status(state.get("pending_status_filter", "all"))
+    if status_filter != "all":
+        filtered = []
+        for item in candidates:
+            statuses = {
+                _normalized_pending_status(item.get("lifecycle_status", "")),
+                _normalized_pending_status(item.get("controller_decision", "")),
+                _normalized_pending_status(item.get("repair_status", "")),
+                _normalized_pending_status(item.get("approval_status", "")),
+            }
+            if status_filter in statuses:
+                filtered.append(item)
+        candidates = filtered
+    total_candidate_count = len(candidates)
+    ranked = rank_pending_candidates(candidates, query_text)
+    maximum = max(1, int(state.get("maximum_pending_candidates", 3)))
+    selected = ranked[:maximum]
+    if not selected:
+        return None
+    return {
+        "total_candidate_count": total_candidate_count,
+        "selected_candidate_ids": [item["candidate_id"] for item in selected],
+        "selected_candidates": selected,
+        "ranking_explanations": {item["candidate_id"]: list(item.get("ranking_explanation", [])) for item in selected},
+        "status_and_provenance_summary": [
+            {
+                "candidate_id": item["candidate_id"],
+                "candidate_name": item["candidate_name"],
+                "lifecycle_status": item.get("lifecycle_status"),
+                "controller_decision": item.get("controller_decision"),
+                "verification_status": item.get("verification_status"),
+                "paper_id": item.get("paper_id"),
+                "page": item.get("page"),
+                "section_name": item.get("section_name"),
+                "chunk_id": item.get("chunk_id"),
+            }
+            for item in selected
+        ],
+        "source_artifact_paths": {item["candidate_id"]: list(item.get("source_artifacts", [])) for item in selected},
+        "source_hierarchy": [
+            "phase3c3_approval_packet",
+            "phase3b5_repair_review_packet",
+            "phase3b4_promotion_audit",
+            "phase3a5_pending_item",
+        ],
+    }
 
 
 def execute_governed_query(
@@ -196,6 +291,7 @@ def execute_governed_query(
     graph_output_root: Path = GRAPH_OUTPUT_ROOT,
     retrieval_output_root: Path = UI_RETRIEVAL_OUTPUT_ROOT,
     answer_output_root: Path = UI_ANSWER_OUTPUT_ROOT,
+    transparency_output_root: Path = UI_TRANSPARENCY_OUTPUT_ROOT,
     data_mode: str = DATA_MODE_REAL,
     developer_allow_synthetic: bool = False,
 ) -> dict[str, Any]:
@@ -281,6 +377,14 @@ def execute_governed_query(
             )
         )
 
+    transparency_document = _select_pending_candidates(
+        query_text=enriched_query_text,
+        graph_output_root=graph_output_root,
+        state=state,
+        graph_status=graph_status,
+        data_mode=data_mode,
+    )
+
     artifact_paths = _write_governed_artifacts(
         original_user_query=question,
         enriched_query_text=enriched_query_text,
@@ -289,8 +393,10 @@ def execute_governed_query(
         request_document=request_document,
         answer_document=answer_document,
         comparison_document=comparison_document,
+        transparency_document=transparency_document,
         retrieval_output_root=retrieval_output_root,
         answer_output_root=answer_output_root,
+        transparency_output_root=transparency_output_root,
     )
     selected_model = answer_document.get("selected_model")
     return {
@@ -298,6 +404,8 @@ def execute_governed_query(
         "retrieval_result": retrieval_result,
         "answer": answer_document,
         "comparison": comparison_document,
+        "pending_candidates": transparency_document["selected_candidates"] if transparency_document else [],
+        "transparency": transparency_document,
         "legacy_retrieval_comparison": legacy_retrieval_comparison,
         "selected_model": selected_model,
         "artifact_paths": artifact_paths,
@@ -309,6 +417,7 @@ def execute_governed_query(
             "answer_id": answer_document.get("answer_id"),
             "candidate_count": retrieval_result.get("eligible_candidate_count"),
             "support_bundle_count": len(retrieval_result.get("support_bundles", [])),
+            "pending_candidate_count": len(transparency_document["selected_candidates"]) if transparency_document else 0,
             "deterministic_signature": answer_document.get("deterministic_run_signature"),
             "timing": retrieval_result.get("timing", {}),
             "output_paths": artifact_paths,

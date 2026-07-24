@@ -26,6 +26,7 @@ Recommended reading order:
 20. `PHASE3C1_IMPLEMENTATION.md`
 21. `PHASE3C2_IMPLEMENTATION.md`
 22. `PHASE3C3_IMPLEMENTATION.md`
+23. `PHASE3C4_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -51,6 +52,7 @@ Document summary:
 - `PHASE3C1_IMPLEMENTATION.md`: The isolated implementation details for the Agent-Implementer layer, including intent analysis, governed-model gating, implementation proposals, manual orchestration packets, synthetic evaluation, and rollback boundaries.
 - `PHASE3C2_IMPLEMENTATION.md`: The isolated implementation details for the Engineering Implementation Verifier, including packet construction, implementation-level scientific checks, revision-request artifacts, checksum auditing, and rollback boundaries.
 - `PHASE3C3_IMPLEMENTATION.md`: The isolated implementation details for explicit human approval and governed engineering-knowledge promotion, including real approval packets, blank decision templates, synthetic approval-path validation, immutable graph promotion, and rollback boundaries.
+- `PHASE3C4_IMPLEMENTATION.md`: The isolated implementation details for governed pending-candidate transparency, including real-artifact source hierarchy, deterministic ranking, read-only Streamlit display, isolated transparency artifacts, checksum validation, and rollback boundaries.
 
 Scope guardrails followed in this design package:
 

@@ -1,0 +1,102 @@
+{
+  "enriched_query_text": "How can I predict pressure for material X at temperature Y? Requested task: general_engineering_answer.",
+  "original_user_query": "How can I predict pressure for material X at temperature Y?",
+  "query_id": "engr_query_d0389d75e9c6",
+  "ranking_explanations": {
+    "ekr_eq_d7bc51d39e69": [
+      "query token 'material' matched candidate content",
+      "query token 'temperature' matched candidate content",
+      "real human-approval packet exists",
+      "evidence-repair packet exists",
+      "promotion-readiness assessment exists",
+      "4 evidence IDs are available",
+      "paper/page provenance is complete enough for display"
+    ],
+    "ekr_model_da243e9d3b62": [
+      "query token 'material' matched candidate content",
+      "evidence-repair packet exists",
+      "promotion-readiness assessment exists",
+      "4 evidence IDs are available",
+      "paper/page provenance is complete enough for display"
+    ],
+    "ekr_model_e9d8ea42bf35": [
+      "query token 'material' matched candidate content",
+      "evidence-repair packet exists",
+      "promotion-readiness assessment exists",
+      "3 evidence IDs are available",
+      "paper/page provenance is complete enough for display"
+    ]
+  },
+  "selected_candidate_ids": [
+    "ekr_eq_d7bc51d39e69",
+    "ekr_model_da243e9d3b62",
+    "ekr_model_e9d8ea42bf35"
+  ],
+  "source_artifact_paths": {
+    "ekr_eq_d7bc51d39e69": [
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\packets\\temperature_dependent_recoil_pressure_approval_packet.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\review_packets\\ekr_eq_d7bc51d39e69.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\repaired_records\\ekr_eq_d7bc51d39e69.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\readiness\\ekr_eq_d7bc51d39e69.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_promotion\\audits\\proposal_4a55d1e7f01b.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_promotion\\candidate_decisions\\proposal_4a55d1e7f01b_candidate_decision.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\decision_templates\\temperature_dependent_recoil_pressure_blank_decision.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_implementation_verifier\\real_evaluation\\verification_results\\real_mode_pressure_equation_verification.json"
+    ],
+    "ekr_model_da243e9d3b62": [
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\review_packets\\ekr_model_da243e9d3b62.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\repaired_records\\ekr_model_da243e9d3b62.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\readiness\\ekr_model_da243e9d3b62.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_promotion\\audits\\proposal_5179c5e04037.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_promotion\\candidate_decisions\\proposal_5179c5e04037_candidate_decision.json"
+    ],
+    "ekr_model_e9d8ea42bf35": [
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\review_packets\\ekr_model_e9d8ea42bf35.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\repaired_records\\ekr_model_e9d8ea42bf35.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_repair\\readiness\\ekr_model_e9d8ea42bf35.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_promotion\\audits\\proposal_309b0cafcad4.json",
+      "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_promotion\\candidate_decisions\\proposal_309b0cafcad4_candidate_decision.json"
+    ]
+  },
+  "source_hierarchy": [
+    "phase3c3_approval_packet",
+    "phase3b5_repair_review_packet",
+    "phase3b4_promotion_audit",
+    "phase3a5_pending_item"
+  ],
+  "status_and_provenance_summary": [
+    {
+      "candidate_id": "ekr_eq_d7bc51d39e69",
+      "candidate_name": "Temperature-dependent recoil pressure",
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "controller_decision": "HOLD_FOR_MORE_EVIDENCE",
+      "lifecycle_status": "HOLD_FOR_MORE_EVIDENCE",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_name": "2. Numerical method",
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "ekr_model_da243e9d3b62",
+      "candidate_name": "Effective absorptivity model",
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "controller_decision": "HOLD_FOR_MORE_EVIDENCE",
+      "lifecycle_status": "HOLD_FOR_MORE_EVIDENCE",
+      "page": 3,
+      "paper_id": "paper_02",
+      "section_name": "2. Analytical Modeling",
+      "verification_status": "unverified"
+    },
+    {
+      "candidate_id": "ekr_model_e9d8ea42bf35",
+      "candidate_name": "Porosity response surface",
+      "chunk_id": null,
+      "controller_decision": "HOLD_FOR_MORE_EVIDENCE",
+      "lifecycle_status": "HOLD_FOR_MORE_EVIDENCE",
+      "page": 3,
+      "paper_id": "paper_05",
+      "section_name": "2.1 Process parameter optimization",
+      "verification_status": "unverified"
+    }
+  ]
+}

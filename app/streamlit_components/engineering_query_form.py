@@ -21,7 +21,9 @@ DEFAULT_GOVERNED_FORM_STATE = {
     "implementation_requested": False,
     "comparison_requested": False,
     "maximum_models": 2,
-    "show_pending_knowledge": False,
+    "show_pending_knowledge": True,
+    "maximum_pending_candidates": 3,
+    "pending_status_filter": "all",
 }
 
 
