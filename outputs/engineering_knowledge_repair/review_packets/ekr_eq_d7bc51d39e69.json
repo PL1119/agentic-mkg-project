@@ -1,0 +1,172 @@
+{
+  "candidate_name": "Temperature-dependent recoil pressure",
+  "candidate_record_id": "ekr_eq_d7bc51d39e69",
+  "markdown": "# Evidence Repair Review: Temperature-dependent recoil pressure\n\n## 1. Candidate identity\n- Candidate record ID: `ekr_eq_d7bc51d39e69`\n- Source proposal ID: `proposal_4a55d1e7f01b`\n- Source verification result ID: `ver_d5763c79191a`\n- Source controller decision ID: `controller_decision_84ed859d872a`\n- Review-only promotion packet: `outputs/engineering_knowledge_promotion/review_packets/proposal_4a55d1e7f01b.json`\n\n## 2. Equation/model\n\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]\n\n## 3. Scientific purpose\nCompute the temperature-dependent recoil-pressure term used in the LPBF SPH simulation.\n\n## 4. Why it matters\nRepresents recoil pressure induced by evaporation at the melt-pool surface.\n\n## 5. Required inputs\n- T: Surface-particle temperature\n- T_v: Material boiling temperature\n- P_a: Ambient pressure\n- H_v: Enthalpy of evaporation\n- M_m: Molar weight\n- R: Molar gas constant\n\n## 6. Produced outputs\n- Temperature-dependent recoil pressure: UNKNOWN\n\n## 7. Variables and parameters\n- T: Surface-particle temperature; unit=UNKNOWN\n- T_v: Material boiling temperature; unit=UNKNOWN\n- P_a: Ambient pressure; unit=UNKNOWN\n- H_v: Enthalpy of evaporation; unit=UNKNOWN\n- M_m: Molar weight; unit=UNKNOWN\n- R: Molar gas constant; unit=UNKNOWN\n\n## 8. Units\n- Units readiness: `UNKNOWN`\n\n## 9. How to apply it\n- Step 1: Collect T and source-scoped constants P_a, H_v, M_m, R, and T_v.\n- Step 2: Evaluate the exponential recoil-pressure expression exactly as written.\n- Step 3: Apply the resulting recoil-pressure term on melt-pool surface SPH particles.\n\n## 10. Assumptions\n- The term acts on SPH particles located on the melt-pool surface.\n- The recoil pressure is induced by evaporation occurring at the melt-pool surface.\n\n## 11. Initial and boundary conditions\n- Initial conditions: `UNKNOWN`\n- Boundary conditions: `UNKNOWN`\n\n## 12. Applicable materials and regimes\n- Material context: Inconel 718 test case context on page 3\n- Regime context: Source-scoped context involving metal evaporation\n- Regime context: Source-scoped context involving recoil pressure\n\n## 13. Validity conditions\n- Validity-range status: `UNKNOWN`\n\n## 14. Invalidity and failure conditions\n- UNKNOWN\n\n## 15. Numerical and implementation considerations\n- No explicit units are stated on the cited source page; preserve source-scoped usage only.\n\n## 16. Evidence table with paper/page/section/chunk/evidence IDs\n- `paper_03` p.3 sec `paper_03_section_model` chunk `paper_03_p003_displayed_equation_2b62e107e5` ev `None`: The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.\n- `paper_03` p.3 sec `paper_03_section_model` chunk `paper_03_p003_displayed_equation_2b62e107e5` ev `None`: where Pa is the ambient pressure, Hv the enthalpy of evaporation, Mm the molar weight, R the molar gas constant, and Tv the boiling temperature.\n- `paper_03` p.3 sec `paper_03_section_model` chunk `paper_03_p003_displayed_equation_2b62e107e5` ev `None`: This term acts on the SPH particle located on the melt pool surface.\n- `paper_03` p.3 sec `paper_03_section_model` chunk `paper_03_p003_displayed_equation_2b62e107e5` ev `None`: This term acts on the SPH particle located on the melt pool surface.\n\n## 17. Direct versus inferred field table\n- `applicable_materials` -> `DIRECT`: The test case studied here pertains to a single-track laser powder bed fusion of Inconel 718.\n- `assumptions` -> `DIRECT`: This term acts on the SPH particle located on the melt pool surface.\n- `implementation_procedure` -> `INFERRED`: The paper states where the term acts and names the required constants; the ordered application steps are assembled conservatively from those statements.\n- `physical_meaning` -> `PARAPHRASED`: The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.\n- `purpose` -> `PARAPHRASED`: The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.\n- `variables` -> `DIRECT`: where Pa is the ambient pressure, Hv the enthalpy of evaporation, Mm the molar weight, R the molar gas constant, and Tv the boiling temperature.\n\n## 18. Remaining blocking gaps\n- units\n- validity_ranges\n- invalidity_conditions\n- boundary_conditions\n- initial_conditions\n\n## 19. Reviewer checklist\n- Confirm all DIRECT and PARAPHRASED fields are backed by the cited source text.\n- Confirm INFERRED fields are acceptable for human review but not treated as authoritative.\n- Confirm no units, ranges, or applicability claims were invented.\n- Confirm the repaired record should remain non-authoritative until explicit human approval.\n\n## 20. Available human decisions\n- `APPROVE_FOR_PROMOTION`\n- `APPROVE_WITH_LIMITATIONS`\n- `REQUEST_REVISION`\n- `HOLD_FOR_MORE_EVIDENCE`\n- `REJECT_AS_ENGINEERING_MODEL`\n- `OUT_OF_SCOPE`",
+  "packet": {
+    "allowed_human_decisions": [
+      "APPROVE_FOR_PROMOTION",
+      "APPROVE_WITH_LIMITATIONS",
+      "REQUEST_REVISION",
+      "HOLD_FOR_MORE_EVIDENCE",
+      "REJECT_AS_ENGINEERING_MODEL",
+      "OUT_OF_SCOPE"
+    ],
+    "authoritative": false,
+    "blocking_gaps": [
+      "units",
+      "validity_ranges",
+      "invalidity_conditions",
+      "boundary_conditions",
+      "initial_conditions"
+    ],
+    "candidate_name": "Temperature-dependent recoil pressure",
+    "candidate_record_id": "ekr_eq_d7bc51d39e69",
+    "evidence_table": [
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_03",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_type": "original_paper_text",
+        "text": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing."
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_03",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_type": "original_paper_text",
+        "text": "where Pa is the ambient pressure, Hv the enthalpy of evaporation, Mm the molar weight, R the molar gas constant, and Tv the boiling temperature."
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_03",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_type": "original_paper_text",
+        "text": "This term acts on the SPH particle located on the melt pool surface."
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_03",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_type": "original_paper_text",
+        "text": "This term acts on the SPH particle located on the melt pool surface."
+      }
+    ],
+    "human_review_required": true,
+    "readiness_outcome": "PARTIALLY_REPAIRED",
+    "repair_status": "PARTIALLY_REPAIRED",
+    "review_packet_id": "repair_review_caba8212b7cb",
+    "support_table": [
+      {
+        "bounded_excerpt": "The test case studied here pertains to a single-track laser powder bed fusion of Inconel 718.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "applicable_materials",
+        "label": "DIRECT",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "supporting_text": "The test case studied here pertains to a single-track laser powder bed fusion of Inconel 718.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "This term acts on the SPH particle located on the melt pool surface.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "assumptions",
+        "label": "DIRECT",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "supporting_text": "This term acts on the SPH particle located on the melt pool surface.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": null,
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_f44043f627b9",
+          "ev_11f4afc97513"
+        ],
+        "field_path": "implementation_procedure",
+        "label": "INFERRED",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": "The paper states where the term acts and names the required constants; the ordered application steps are assembled conservatively from those statements.",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "supporting_text": null,
+        "warning": "Implementation sequence is inferred from adjacent direct statements and requires human confirmation."
+      },
+      {
+        "bounded_excerpt": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "physical_meaning",
+        "label": "PARAPHRASED",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "supporting_text": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "purpose",
+        "label": "PARAPHRASED",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "supporting_text": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "where Pa is the ambient pressure, Hv the enthalpy of evaporation, Mm the molar weight, R the molar gas constant, and Tv the boiling temperature.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "variables",
+        "label": "DIRECT",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_03_verified.json",
+        "supporting_text": "where Pa is the ambient pressure, Hv the enthalpy of evaporation, Mm the molar weight, R the molar gas constant, and Tv the boiling temperature.",
+        "warning": null
+      }
+    ]
+  },
+  "review_packet_id": "repair_review_caba8212b7cb",
+  "schema_version": "phase3b5.review_packet.v1"
+}

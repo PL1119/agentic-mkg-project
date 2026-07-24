@@ -1,0 +1,39 @@
+{
+  "assumptions": "DIRECT",
+  "blocking_gaps_after": [
+    "boundary_conditions",
+    "initial_conditions",
+    "explicit coefficient units",
+    "full validity_ranges"
+  ],
+  "blocking_gaps_before": [
+    "Verifier left important scientific questions unresolved, so the proposal should wait for stronger evidence.",
+    "UNIT: No explicit unit text is available in the Builder record.",
+    "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+    "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+    "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder.",
+    "VALIDITY_RANGE: No explicit validity range is documented by the Builder."
+  ],
+  "boundary_conditions": "UNKNOWN",
+  "candidate_name": "Effective absorptivity model",
+  "candidate_record_id": "ekr_model_da243e9d3b62",
+  "equation_transcription": "DIRECT",
+  "evidence_completeness": "PARAPHRASED",
+  "implementation_procedure": "INFERRED",
+  "initial_conditions": "UNKNOWN",
+  "inputs_outputs": "DIRECT",
+  "invalidity_conditions": "PARAPHRASED",
+  "material_applicability": "DIRECT",
+  "non_blocking_gaps_after": [
+    "Did not infer beam-radius units because the cited equation page does not state them explicitly.",
+    "Did not convert keyhole-threshold discussion into a universal validity bound for the absorptivity model itself."
+  ],
+  "process_regime_applicability": "DIRECT",
+  "provenance_completeness": "DIRECT",
+  "readiness_outcome": "PARTIALLY_REPAIRED",
+  "schema_version": "phase3b5.readiness.v1",
+  "units": "PARAPHRASED",
+  "validity_ranges": "UNKNOWN",
+  "variable_definitions": "DIRECT",
+  "verification_completeness": "DIRECT"
+}

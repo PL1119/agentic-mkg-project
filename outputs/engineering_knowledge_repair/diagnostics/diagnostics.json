@@ -1,0 +1,15 @@
+{
+  "blocking_gaps_after_repair": 13,
+  "blocking_gaps_before_repair": 18,
+  "candidates_processed": 3,
+  "directly_supported_fields": 10,
+  "fields_repaired": 20,
+  "inferred_fields": 3,
+  "paraphrased_fields": 7,
+  "provenance_completeness": "complete_candidate_traceability_preserved",
+  "readiness_outcomes": {
+    "PARTIALLY_REPAIRED": 3
+  },
+  "rejected_inferences": 6,
+  "unknown_fields": 13
+}

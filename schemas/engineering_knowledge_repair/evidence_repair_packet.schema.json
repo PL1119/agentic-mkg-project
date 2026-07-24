@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidenceRepairPacket",
+  "type": "object",
+  "required": [
+    "repair_packet_id",
+    "candidate_record_id",
+    "candidate_name",
+    "source_record_id",
+    "source_proposal_id",
+    "source_verification_result_id",
+    "source_controller_decision_id",
+    "source_review_packet",
+    "paper_id",
+    "source_file",
+    "pages",
+    "section_ids",
+    "section_names",
+    "current_record",
+    "source_evidence",
+    "schema_version"
+  ]
+}

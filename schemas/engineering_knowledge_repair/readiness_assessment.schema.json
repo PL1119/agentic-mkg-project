@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CandidateReadinessAssessment",
+  "type": "object",
+  "required": [
+    "candidate_record_id",
+    "candidate_name",
+    "equation_transcription",
+    "variable_definitions",
+    "units",
+    "inputs_outputs",
+    "assumptions",
+    "initial_conditions",
+    "boundary_conditions",
+    "material_applicability",
+    "process_regime_applicability",
+    "validity_ranges",
+    "invalidity_conditions",
+    "implementation_procedure",
+    "evidence_completeness",
+    "provenance_completeness",
+    "verification_completeness",
+    "readiness_outcome",
+    "schema_version"
+  ]
+}

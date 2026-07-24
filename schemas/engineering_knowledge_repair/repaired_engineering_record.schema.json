@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RepairedEngineeringKnowledgeRecord",
+  "type": "object",
+  "required": [
+    "repaired_record_id",
+    "source_record_id",
+    "repair_packet_id",
+    "repair_status",
+    "repaired_record",
+    "current_record",
+    "repaired_fields",
+    "unchanged_fields",
+    "unresolved_fields",
+    "human_review_required",
+    "authoritative",
+    "schema_version"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "assumptions": "DIRECT",
+  "blocking_gaps_after": [
+    "units",
+    "validity_ranges",
+    "invalidity_conditions",
+    "boundary_conditions",
+    "initial_conditions"
+  ],
+  "blocking_gaps_before": [
+    "Verifier left important scientific questions unresolved, so the proposal should wait for stronger evidence.",
+    "UNIT: No explicit unit text is available in the Builder record.",
+    "ASSUMPTION: No assumptions information is documented in the Builder record.",
+    "INITIAL_CONDITION: No initial conditions information is documented in the Builder record.",
+    "BOUNDARY_CONDITION: No boundary conditions information is documented in the Builder record.",
+    "MATERIAL_APPLICABILITY: No material applicability claim is documented by the Builder."
+  ],
+  "boundary_conditions": "UNKNOWN",
+  "candidate_name": "Temperature-dependent recoil pressure",
+  "candidate_record_id": "ekr_eq_d7bc51d39e69",
+  "equation_transcription": "DIRECT",
+  "evidence_completeness": "PARAPHRASED",
+  "implementation_procedure": "INFERRED",
+  "initial_conditions": "UNKNOWN",
+  "inputs_outputs": "DIRECT",
+  "invalidity_conditions": "UNKNOWN",
+  "material_applicability": "DIRECT",
+  "non_blocking_gaps_after": [
+    "Did not infer operating temperature range from the exponential form alone.",
+    "Did not assign units absent direct source support on the cited page."
+  ],
+  "process_regime_applicability": "PARAPHRASED",
+  "provenance_completeness": "DIRECT",
+  "readiness_outcome": "PARTIALLY_REPAIRED",
+  "schema_version": "phase3b5.readiness.v1",
+  "units": "UNKNOWN",
+  "validity_ranges": "UNKNOWN",
+  "variable_definitions": "DIRECT",
+  "verification_completeness": "DIRECT"
+}

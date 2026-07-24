@@ -782,8 +782,9 @@ def build_change_plan_for_input(
     base_snapshot: GraphSnapshot,
     base_graph_version: str | None = None,
     planned_graph_version: str | None = None,
+    created_at_override: str | None = None,
 ) -> GraphChangePlan:
-    created_at = _now_timestamp()
+    created_at = created_at_override or _now_timestamp()
     decision = item["controller_decision"]
     reviewed = item["reviewed_proposal"]
     operation = reviewed["original_proposal"].get("operation", "ADD_RECORD")

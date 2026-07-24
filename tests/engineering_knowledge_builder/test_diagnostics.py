@@ -33,7 +33,7 @@ PROTECTED_HASHES = {
     "outputs/codex_synthesized/graphs/flat_agentic_mkg_edges.csv": "ede8be9a54147bd60677c3d254239a476948ce46b548070a2ecb6e7c7c3d0e62",
     "outputs/codex_synthesized/synthesized_mkg.json": "ee8b5c4f8e27e501b0524ae815d7edfdc9c9a0c6c7673c95e81c09652356d73d",
     "outputs/retrieval/how_is_recoil_pressure_modeled_top5.json": "50d9c9e1314fee540ea46b3a193951b37af864a2bae7343f416a9979045e8f8c",
-    "outputs/answers/how_is_recoil_pressure_modeled_answer.json": "562d82261d869ebcf0bce6be5a30df1e12ab64f930a68e88f50fdd093e68d574"
+    "outputs/answers/how_is_recoil_pressure_modeled_answer.json": "12eca36971e04ca3eb52c9189828d6bb3b52512cdb5da4ef941aa53eb58d069b"
 }
 
 

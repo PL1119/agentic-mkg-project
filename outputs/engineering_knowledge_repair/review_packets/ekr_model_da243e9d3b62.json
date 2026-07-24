@@ -1,0 +1,197 @@
+{
+  "candidate_name": "Effective absorptivity model",
+  "candidate_record_id": "ekr_model_da243e9d3b62",
+  "markdown": "# Evidence Repair Review: Effective absorptivity model\n\n## 1. Candidate identity\n- Candidate record ID: `ekr_model_da243e9d3b62`\n- Source proposal ID: `proposal_5179c5e04037`\n- Source verification result ID: `ver_d3e7f5001186`\n- Source controller decision ID: `controller_decision_2c7a1dc21830`\n- Review-only promotion packet: `outputs/engineering_knowledge_promotion/review_packets/proposal_5179c5e04037.json`\n\n## 2. Equation/model\nA_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})\n\n## 3. Scientific purpose\nCompute process-conditions-dependent effective laser absorptivity for the analytical LPBF thermal model.\n\n## 4. Why it matters\nRepresents the change of laser absorptivity across transition-mode and keyhole melting regimes.\n\n## 5. Required inputs\n- A_e: Effective absorptivity used as the thermal-model input absorptivity.\n- A_m: Minimum absorptivity measured in the transition regime.\n- \\tilde{h}_{A_m}: Normalized enthalpy when absorptivity equals A_m.\n- L^*_{th}: Normalized thermal diffusion length.\n- P: Laser power.\n- u: Scanning speed.\n\n## 6. Produced outputs\n- Effective absorptivity model: UNKNOWN\n\n## 7. Variables and parameters\n- A_e: Effective absorptivity used as the thermal-model input absorptivity.; unit=UNKNOWN\n- A_m: Minimum absorptivity measured in the transition regime.; unit=UNKNOWN\n- \\tilde{h}_{A_m}: Normalized enthalpy when absorptivity equals A_m.; unit=UNKNOWN\n- L^*_{th}: Normalized thermal diffusion length.; unit=UNKNOWN\n- P: Laser power.; unit=W\n- u: Scanning speed.; unit=mm/s\n\n## 8. Units\n- Units readiness: `PARAPHRASED`\n\n## 9. How to apply it\n- Step 1: Collect process conditions and the source-scoped material properties required to evaluate \\tilde{h}_{A_m} and L^*_{th}.\n- Step 2: Evaluate the absorptivity expression exactly as written to obtain A_e.\n- Step 3: Use A_e as the input absorptivity for the analytical thermal model.\n\n## 10. Assumptions\n- Scaling-law empirical absorptivity relation derived from prior measurements and curve fitting.\n- This paper focuses on transition-mode and keyhole-mode applicability.\n\n## 11. Initial and boundary conditions\n- Initial conditions: `UNKNOWN`\n- Boundary conditions: `UNKNOWN`\n\n## 12. Applicable materials and regimes\n- Material context: Ti6Al4V validation material\n- Material context: Model provenance cites measurements from Ti6Al4V, 316L stainless steel, and Inconel 625\n- Regime context: transition-mode LPBF\n- Regime context: keyhole-mode LPBF\n\n## 13. Validity conditions\n- Validity-range status: `UNKNOWN`\n\n## 14. Invalidity and failure conditions\n- The downstream thermal-model depth predictions degrade in the keyhole regime because the point moving heat source model omits thermal convection.\n\n## 15. Numerical and implementation considerations\n\n## 16. Evidence table with paper/page/section/chunk/evidence IDs\n- `paper_02` p.3 sec `paper_02_section_model` chunk `paper_02_p003_displayed_equation_b29ffaa233` ev `None`: Laser absorptivity has a significant influence on the energy input to the material in LPBF.\n- `paper_02` p.3 sec `paper_02_section_model` chunk `paper_02_p003_displayed_equation_b29ffaa233` ev `None`: Ae = 0.70 (1 - e^-0.66 bAm L*th)\n- `paper_02` p.3 sec `paper_02_section_model` chunk `paper_02_p003_displayed_equation_b29ffaa233` ev `None`: The absorptivity, thermal properties of the material, and process conditions were the inputs for the analytical thermal model.\n- `paper_02` p.3 sec `paper_02_section_model` chunk `paper_02_p003_displayed_equation_b29ffaa233` ev `None`: When the process conditions enter the keyhole-mode melting regime, the predictions of molten pool depth cannot capture the variation of experimental results very well.\n- `paper_02` p.3 sec `paper_02_section_model` chunk `paper_02_p003_displayed_equation_b29ffaa233` ev `None`: The absorptivity, thermal properties of the material, and process conditions were the inputs for the analytical thermal model.\n\n## 17. Direct versus inferred field table\n- `applicable_materials` -> `DIRECT`: including Ti6Al4V, 316L stainless steel, and Inconel 625\n- `applicable_regimes` -> `DIRECT`: This paper focuses on the laser absorptivity in the transition mode and keyhole mode.\n- `implementation_procedure` -> `INFERRED`: The paper explicitly states that A_e is computed first and then supplied to the thermal model; the ordered steps only make that dependency explicit.\n- `invalidity_conditions` -> `PARAPHRASED`: When the process conditions enter the keyhole-mode melting regime, the predictions of molten pool depth cannot capture the variation of experimental results very well.\n- `physical_meaning` -> `DIRECT`: This model captures the change of laser absorptivity in the transition-mode regime and keyhole melting regime [20].\n- `purpose` -> `PARAPHRASED`: where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model.\n- `variables` -> `DIRECT`: where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model. ... P is the laser power, u is the scanning speed\n\n## 18. Remaining blocking gaps\n- boundary_conditions\n- initial_conditions\n- explicit coefficient units\n- full validity_ranges\n\n## 19. Reviewer checklist\n- Confirm all DIRECT and PARAPHRASED fields are backed by the cited source text.\n- Confirm INFERRED fields are acceptable for human review but not treated as authoritative.\n- Confirm no units, ranges, or applicability claims were invented.\n- Confirm the repaired record should remain non-authoritative until explicit human approval.\n\n## 20. Available human decisions\n- `APPROVE_FOR_PROMOTION`\n- `APPROVE_WITH_LIMITATIONS`\n- `REQUEST_REVISION`\n- `HOLD_FOR_MORE_EVIDENCE`\n- `REJECT_AS_ENGINEERING_MODEL`\n- `OUT_OF_SCOPE`",
+  "packet": {
+    "allowed_human_decisions": [
+      "APPROVE_FOR_PROMOTION",
+      "APPROVE_WITH_LIMITATIONS",
+      "REQUEST_REVISION",
+      "HOLD_FOR_MORE_EVIDENCE",
+      "REJECT_AS_ENGINEERING_MODEL",
+      "OUT_OF_SCOPE"
+    ],
+    "authoritative": false,
+    "blocking_gaps": [
+      "boundary_conditions",
+      "initial_conditions",
+      "explicit coefficient units",
+      "full validity_ranges"
+    ],
+    "candidate_name": "Effective absorptivity model",
+    "candidate_record_id": "ekr_model_da243e9d3b62",
+    "evidence_table": [
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_02",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_type": "original_paper_text",
+        "text": "Laser absorptivity has a significant influence on the energy input to the material in LPBF."
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_02",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_type": "original_paper_text",
+        "text": "Ae = 0.70 (1 - e^-0.66 bAm L*th)"
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_02",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_type": "original_paper_text",
+        "text": "The absorptivity, thermal properties of the material, and process conditions were the inputs for the analytical thermal model."
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_02",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_type": "original_paper_text",
+        "text": "When the process conditions enter the keyhole-mode melting regime, the predictions of molten pool depth cannot capture the variation of experimental results very well."
+      },
+      {
+        "artifact_path": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+        "evidence_id": null,
+        "page": 3,
+        "paper_id": "paper_02",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_type": "original_paper_text",
+        "text": "The absorptivity, thermal properties of the material, and process conditions were the inputs for the analytical thermal model."
+      }
+    ],
+    "human_review_required": true,
+    "readiness_outcome": "PARTIALLY_REPAIRED",
+    "repair_status": "PARTIALLY_REPAIRED",
+    "review_packet_id": "repair_review_c0ac11463099",
+    "support_table": [
+      {
+        "bounded_excerpt": "including Ti6Al4V, 316L stainless steel, and Inconel 625",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "applicable_materials",
+        "label": "DIRECT",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": "including Ti6Al4V, 316L stainless steel, and Inconel 625",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "This paper focuses on the laser absorptivity in the transition mode and keyhole mode.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "applicable_regimes",
+        "label": "DIRECT",
+        "page": 2,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": "This paper focuses on the laser absorptivity in the transition mode and keyhole mode.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": null,
+        "confidence": "moderate",
+        "evidence_ids": [
+          "ev_a4969e8ea104",
+          "ev_831307e922f5"
+        ],
+        "field_path": "implementation_procedure",
+        "label": "INFERRED",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": "The paper explicitly states that A_e is computed first and then supplied to the thermal model; the ordered steps only make that dependency explicit.",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": null,
+        "warning": "Implementation sequence is inferred from direct dependencies and requires human confirmation."
+      },
+      {
+        "bounded_excerpt": "When the process conditions enter the keyhole-mode melting regime, the predictions of molten pool depth cannot capture the variation of experimental results very well.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "invalidity_conditions",
+        "label": "PARAPHRASED",
+        "page": 5,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": "When the process conditions enter the keyhole-mode melting regime, the predictions of molten pool depth cannot capture the variation of experimental results very well.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "This model captures the change of laser absorptivity in the transition-mode regime and keyhole melting regime [20].",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "physical_meaning",
+        "label": "DIRECT",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": "This model captures the change of laser absorptivity in the transition-mode regime and keyhole melting regime [20].",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model.",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "purpose",
+        "label": "PARAPHRASED",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": "where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model.",
+        "warning": null
+      },
+      {
+        "bounded_excerpt": "where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model. ... P is the laser power, u is the scanning speed",
+        "confidence": null,
+        "evidence_ids": [],
+        "field_path": "variables",
+        "label": "DIRECT",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "source_artifact": "C:/Users/pjfam/agentic_mkg_project/outputs/codex_verified/paper_02_verified.json",
+        "supporting_text": "where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model. ... P is the laser power, u is the scanning speed",
+        "warning": null
+      }
+    ]
+  },
+  "review_packet_id": "repair_review_c0ac11463099",
+  "schema_version": "phase3b5.review_packet.v1"
+}

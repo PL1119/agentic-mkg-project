@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HumanApprovalDecisionTemplate",
+  "type": "object",
+  "required": [
+    "reviewer_identity",
+    "candidate_record_id",
+    "decision",
+    "rationale",
+    "reviewed_evidence_ids",
+    "approved_fields",
+    "rejected_fields",
+    "required_limitations",
+    "required_warnings",
+    "unresolved_gaps",
+    "timestamp",
+    "schema_version",
+    "human_confirmation"
+  ]
+}

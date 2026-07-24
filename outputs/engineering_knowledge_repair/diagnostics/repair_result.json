@@ -1,0 +1,47 @@
+{
+  "approval_templates": [
+    "outputs/engineering_knowledge_repair/approval_templates/ekr_eq_d7bc51d39e69.json",
+    "outputs/engineering_knowledge_repair/approval_templates/ekr_model_da243e9d3b62.json",
+    "outputs/engineering_knowledge_repair/approval_templates/ekr_model_e9d8ea42bf35.json"
+  ],
+  "approved_or_promoted_records": [],
+  "authoritative": false,
+  "candidates_processed": 3,
+  "diagnostics": {
+    "blocking_gaps_after_repair": 13,
+    "blocking_gaps_before_repair": 18,
+    "candidates_processed": 3,
+    "directly_supported_fields": 10,
+    "fields_repaired": 20,
+    "inferred_fields": 3,
+    "paraphrased_fields": 7,
+    "provenance_completeness": "complete_candidate_traceability_preserved",
+    "readiness_outcomes": {
+      "PARTIALLY_REPAIRED": 3
+    },
+    "rejected_inferences": 6,
+    "unknown_fields": 13
+  },
+  "graph_version_created": null,
+  "protected_checksums_after": {
+    "outputs/answers/how_is_recoil_pressure_modeled_answer.json": "27388e3a4b63157c5bf9b4fc75ca77f928c6e63dc073e38f9b78e3b4539f2dd2",
+    "outputs/engineering_knowledge_promotion/review_packets/proposal_4a55d1e7f01b.json": "04134320fbeaaaa864dfbb20e6de859c8a6479aa63364e3b63000efe41bdb1f8",
+    "outputs/retrieval/how_is_recoil_pressure_modeled_top5.json": "a42ccf73dee86201144d05f45ea329d72bd1ba8b75d2e78b2f49025d3025c43f"
+  },
+  "protected_checksums_before": {
+    "outputs/answers/how_is_recoil_pressure_modeled_answer.json": "27388e3a4b63157c5bf9b4fc75ca77f928c6e63dc073e38f9b78e3b4539f2dd2",
+    "outputs/engineering_knowledge_promotion/review_packets/proposal_4a55d1e7f01b.json": "04134320fbeaaaa864dfbb20e6de859c8a6479aa63364e3b63000efe41bdb1f8",
+    "outputs/retrieval/how_is_recoil_pressure_modeled_top5.json": "a42ccf73dee86201144d05f45ea329d72bd1ba8b75d2e78b2f49025d3025c43f"
+  },
+  "protected_files_unchanged": true,
+  "repair_packets": [
+    "ekr_eq_d7bc51d39e69",
+    "ekr_model_da243e9d3b62",
+    "ekr_model_e9d8ea42bf35"
+  ],
+  "review_packets": [
+    "outputs/engineering_knowledge_repair/review_packets/ekr_eq_d7bc51d39e69.md",
+    "outputs/engineering_knowledge_repair/review_packets/ekr_model_da243e9d3b62.md",
+    "outputs/engineering_knowledge_repair/review_packets/ekr_model_e9d8ea42bf35.md"
+  ]
+}

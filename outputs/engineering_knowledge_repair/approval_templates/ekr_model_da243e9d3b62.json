@@ -1,0 +1,15 @@
+{
+  "approved_fields": [],
+  "candidate_record_id": "ekr_model_da243e9d3b62",
+  "decision": "HOLD_FOR_MORE_EVIDENCE",
+  "human_confirmation": true,
+  "rationale": "REQUIRED",
+  "rejected_fields": [],
+  "required_limitations": [],
+  "required_warnings": [],
+  "reviewed_evidence_ids": [],
+  "reviewer_identity": "REQUIRED_REVIEWER_ID",
+  "schema_version": "phase3b5.human_approval_decision.v1",
+  "timestamp": "REQUIRED_ISO8601_TIMESTAMP",
+  "unresolved_gaps": []
+}

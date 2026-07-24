@@ -69,6 +69,7 @@ def build_graph_promotion_plan(
         base_snapshot=base_snapshot,
         base_graph_version=base_snapshot.graph_version,
         planned_graph_version=planned_version,
+        created_at_override=decision.get("timestamp"),
     )
     plan = GraphPromotionPlan(
         promotion_plan_id=f"promotion_plan_{_stable_hash([bundle['proposal_id'], decision['promotion_decision_id']])[:12]}",
