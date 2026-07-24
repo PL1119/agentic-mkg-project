@@ -1,0 +1,64 @@
+{
+  "allow_pending_information_display": false,
+  "comparison_requested": true,
+  "engineering_query": {
+    "evidence_requirement": "preferred",
+    "implementation_requested": false,
+    "known_inputs": [],
+    "known_materials": [
+      "SYNTHETIC_ALLOY_A"
+    ],
+    "known_operating_conditions": [],
+    "known_regimes": [],
+    "maximum_candidates": 5,
+    "maximum_support_nodes": 18,
+    "natural_language_query": "How is recoil pressure modeled? Material: SYNTHETIC_ALLOY_A. Requested task: general_engineering_answer.",
+    "parsed_constraints": [
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "recoil pressure",
+        "source_phrase": "recoil pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 1.0,
+        "constraint_type": "target_quantity",
+        "method": "keyword_match",
+        "normalized_value": "pressure",
+        "source_phrase": "pressure",
+        "user_supplied": true
+      },
+      {
+        "confidence": 0.9,
+        "constraint_type": "material",
+        "method": "material_pattern",
+        "normalized_value": "SYNTHETIC_ALLOY_A",
+        "source_phrase": "SYNTHETIC_ALLOY_A",
+        "user_supplied": true
+      }
+    ],
+    "query_id": "engr_query_5db3e9fc10aa",
+    "requested_output": "recoil pressure",
+    "requested_target_quantities": [
+      "recoil pressure",
+      "pressure"
+    ],
+    "requested_task_type": "general_engineering_answer",
+    "retrieval_mode": "ENGINEERING_HYBRID_RULED",
+    "schema_version": "phase3b1.engineering_query.v1",
+    "unresolved_query_requirements": []
+  },
+  "evidence_requirement": "preferred",
+  "execution_mode": "SYNTHETIC_EVALUATION",
+  "implementation_requested": false,
+  "maximum_models_to_discuss": 2,
+  "original_user_query": "How is recoil pressure modeled?",
+  "request_id": "engr_answer_request_bd3e20e78288",
+  "requested_answer_type": "engineering_answer",
+  "requested_detail_level": "standard",
+  "retrieval_result_id": "engr_result_45d769317998",
+  "retrieval_result_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\synthetic_evaluation\\downstream\\streamlit_retrieval\\results\\engr_result_45d769317998_how_is_recoil_pressure_modeled.json",
+  "schema_version": "phase3b2.engineering_answer_request.v1"
+}

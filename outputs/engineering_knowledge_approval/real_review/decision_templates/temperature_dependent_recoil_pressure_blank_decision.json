@@ -1,0 +1,36 @@
+{
+  "approval_packet_id": "approval_packet_a9695538f27f",
+  "approved_applicability": {
+    "materials": [],
+    "operating_conditions": [],
+    "regimes": []
+  },
+  "approved_fields": [],
+  "approved_limitations": [],
+  "authoritative": false,
+  "blocking_items": [
+    "units",
+    "validity_ranges",
+    "invalidity_conditions",
+    "boundary_conditions",
+    "initial_conditions"
+  ],
+  "candidate_record_id": "ekr_eq_d7bc51d39e69",
+  "decision": "HOLD_FOR_MORE_EVIDENCE",
+  "decision_id": "REQUIRED_DECISION_ID",
+  "decision_timestamp": "REQUIRED_ISO8601_TIMESTAMP",
+  "excluded_fields": [],
+  "explicit_confirmation": "REQUIRED_EXPLICIT_CONFIRMATION",
+  "packet_signature": "e6a7d260aa3663c36e2bbbb96dfa4877181edbde888a6deca814315d59c3eca8",
+  "rationale": "REQUIRED",
+  "required_warnings": [
+    "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "review_date": null,
+  "reviewer_name": "REQUIRED_REVIEWER_NAME",
+  "reviewer_role": "REQUIRED_REVIEWER_ROLE",
+  "schema_version": "phase3c3.human_approval_decision.v1",
+  "unresolved_nonblocking_items": []
+}

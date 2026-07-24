@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HumanApprovalDecision",
+  "type": "object",
+  "required": [
+    "decision_id",
+    "approval_packet_id",
+    "candidate_record_id",
+    "decision",
+    "reviewer_name",
+    "reviewer_role",
+    "decision_timestamp",
+    "rationale",
+    "approved_fields",
+    "excluded_fields",
+    "approved_applicability",
+    "approved_limitations",
+    "required_warnings",
+    "unresolved_nonblocking_items",
+    "blocking_items",
+    "explicit_confirmation",
+    "packet_signature",
+    "schema_version",
+    "authoritative"
+  ],
+  "properties": {
+    "decision_id": { "type": "string" },
+    "approval_packet_id": { "type": "string" },
+    "candidate_record_id": { "type": "string" },
+    "decision": {
+      "type": "string",
+      "enum": ["APPROVE", "APPROVE_WITH_LIMITATIONS", "REQUEST_REVISION", "HOLD_FOR_MORE_EVIDENCE", "REJECT"]
+    },
+    "reviewer_name": { "type": "string" },
+    "reviewer_role": { "type": "string" },
+    "decision_timestamp": { "type": "string" },
+    "rationale": { "type": "string" },
+    "approved_fields": { "type": "array", "items": { "type": "string" } },
+    "excluded_fields": { "type": "array", "items": { "type": "string" } },
+    "approved_applicability": { "type": "object" },
+    "approved_limitations": { "type": "array", "items": { "type": "string" } },
+    "required_warnings": { "type": "array", "items": { "type": "string" } },
+    "unresolved_nonblocking_items": { "type": "array", "items": { "type": "string" } },
+    "blocking_items": { "type": "array", "items": { "type": "string" } },
+    "review_date": { "type": ["string", "null"] },
+    "explicit_confirmation": { "type": "string" },
+    "packet_signature": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "authoritative": { "type": "boolean" }
+  },
+  "additionalProperties": true
+}

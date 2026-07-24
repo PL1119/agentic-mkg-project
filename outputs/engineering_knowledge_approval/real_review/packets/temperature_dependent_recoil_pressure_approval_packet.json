@@ -1,0 +1,565 @@
+{
+  "allowed_applicability": {
+    "materials": [],
+    "operating_conditions": [],
+    "regimes": [
+      "Source-scoped context involving metal evaporation",
+      "Source-scoped context involving recoil pressure"
+    ]
+  },
+  "applicable_materials": [],
+  "applicable_regimes": [
+    "Source-scoped context involving metal evaporation",
+    "Source-scoped context involving recoil pressure"
+  ],
+  "approval_packet_id": "approval_packet_a9695538f27f",
+  "assumptions": [],
+  "authoritative": false,
+  "blocking_issues": [
+    {
+      "field": "units",
+      "reason": "Units are still unresolved and should not be inferred.",
+      "severity": "blocking"
+    },
+    {
+      "field": "validity_ranges",
+      "reason": "Validity ranges remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "invalidity_conditions",
+      "reason": "Invalidity conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "boundary_conditions",
+      "reason": "Boundary conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "initial_conditions",
+      "reason": "Initial conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
+      "severity": "warning"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Add numerical stability or singularity notes if relevant.",
+      "severity": "warning"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Document known unsupported regimes or state that they remain unknown.",
+      "severity": "warning"
+    }
+  ],
+  "boundary_conditions": [],
+  "builder_proposal_reference": {
+    "builder_packet_id": "builder_packet_40cdd4e0e1cd",
+    "proposal_id": "proposal_4a55d1e7f01b"
+  },
+  "calibration_requirements": [],
+  "candidate_name": "Temperature-dependent recoil pressure",
+  "candidate_record_id": "ekr_eq_d7bc51d39e69",
+  "candidate_record_type": "equation",
+  "content_support": {
+    "buckets": {
+      "direct": [
+        "applicable_materials",
+        "assumptions",
+        "variables"
+      ],
+      "inferred": [
+        "implementation_procedure"
+      ],
+      "paraphrased": [
+        "physical_meaning",
+        "purpose"
+      ],
+      "unresolved": [
+        "units",
+        "validity_ranges",
+        "invalidity_conditions",
+        "boundary_conditions",
+        "initial_conditions"
+      ],
+      "unsupported": []
+    },
+    "rows": [
+      {
+        "field_path": "applicable_materials",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "support_label": "DIRECT",
+        "supporting_text": "The test case studied here pertains to a single-track laser powder bed fusion of Inconel 718.",
+        "warning": null
+      },
+      {
+        "field_path": "assumptions",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "support_label": "DIRECT",
+        "supporting_text": "This term acts on the SPH particle located on the melt pool surface.",
+        "warning": null
+      },
+      {
+        "field_path": "implementation_procedure",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": "The paper states where the term acts and names the required constants; the ordered application steps are assembled conservatively from those statements.",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "support_label": "INFERRED",
+        "supporting_text": null,
+        "warning": "Implementation sequence is inferred from adjacent direct statements and requires human confirmation."
+      },
+      {
+        "field_path": "physical_meaning",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.",
+        "warning": null
+      },
+      {
+        "field_path": "purpose",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "The recoil pressure induced by the evaporation process occurring at the surface of a melt pool is the main mechanism of keyhole generation during laser-metal processing.",
+        "warning": null
+      },
+      {
+        "field_path": "variables",
+        "page": 3,
+        "paper_id": "paper_03",
+        "rationale": null,
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "support_label": "DIRECT",
+        "supporting_text": "where Pa is the ambient pressure, Hv the enthalpy of evaporation, Mm the molar weight, R the molar gas constant, and Tv the boiling temperature.",
+        "warning": null
+      }
+    ]
+  },
+  "data_mode": "REAL",
+  "equation_text": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+  "evidence_references": [
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": false,
+      "evidence_id": "ev_77cabdba0b6f",
+      "evidence_strength": "moderate",
+      "evidence_text": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": true,
+      "evidence_id": "ev_ca904062101d",
+      "evidence_strength": "moderate",
+      "evidence_text": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378–384\n! ˙ρi\n\" ≈ρi\n#\nj\n⎛⎜⎜⎜⎜⎜⎝vi j + 2δ h c0\n¯ρij rij\n|ri −r j|2 + η2\n⎞⎟⎟⎟⎟⎟⎠· ∇Wij Vj\n(5)\n! ˙vi\n\" ≈\n#\nj\n−1\nρi\n* p j\nΓi\n+ pi\nΓ j\n+\n∇Wij V j +\n(6)\n#\nj\n1\nρi\n* 2µiµj\nµi + µ j\n+\nπij∇Wij Vj + g + 1\nρi\nbi\n! ˙Ti\n\" ≈\n#\nj\n1\ncp ρi\n* µiµj\nµi + µ j\n+ mi\nρ j\nπij vji · ∇Wij +\n(7)\n#\nj\n1\ncp ρi\n* 4kik j\nki + k j\n+ mi\nρj\nTij\nrij\n|ri −r j|2 + η2 · ∇Wij\nin which πi j = 2(nD + 2) (vij · rij) / |r j −ri|2 with nD be-\ning the dimension factor and •ij = •i −• j for abbreviation,\nΓi = ,\nj V jWi j is a renormalization coeﬃcient broadly used in\nSPH free surface problems, and δ = 0.0001 a smoothing param-\neter for the δ–SPH scheme of Antuono et al. [10]. The SPH ker-\nnel W is considered to be a Wendland quintic kernel [23] with\nthe smoothing length h. In Eq. (7), a small parameter η = 0.1h\nis inserted in the denominator to prevent the fraction from sin-\ngularity. Please note that an adaptation of Cleary’s multi-phase\nSPH scheme [24] has been used for discretizing the Laplace\noperator in the heat transfer equation.\nSurface tension and thermo-capillary forces play a pivotal\nrole in modeling LPBF processes as they signiﬁcantly aﬀect the\ngeometry of the melt pool. See in [25] for the experimental evi-\ndence. In this work, the surface tension model follows the con-\ntinuum surface force (CSF) formulation of Brackbill et al. [26],\ncombined with a tangential term expressing the Marangoni ef-\nfect suggested by Tong and Browne [27]. Previous studies such\nas [18] and [22] have already demonstrated the successful adop-\ntion of this approach in an SPH framework to simulate LPBF\nprocesses.\nThe recoil pressure induced by the evaporation process oc-\ncurring at the surface of a melt pool is the main mechanism\nof keyhole generation during laser during laser-metal process-\ning. Semak and Matsunawa [28] demonstrated this behavior by\nperforming a theoretical analysis. In order to account for this\ncrucial eﬀect within the present simulation framework, an ad-\nditional force per unit mass associated with the recoil pressure,\nˆp, is included in the momentum equation of particle i as:\nFevap\ni\n= −1\nmi\nˆpi(T) Ai ni\n(8)\nwherein Ai is the surface area of particle i, ni its surface nor-\nmal, and the temperature-dependent recoil pressure term ˆp(T)\nis similar to what [25] and [19] used in LPBF simulations, cal-\nculated from:\nˆpi(T) = 0.54 Pa exp\n-\n−HvMm\nR\n* 1\nT −1\nTv\n./\ni\n(9)\nwhere Pa is the ambient pressure, Hv the enthalpy of evapora-\ntion, Mm the molar weight, R the molar gas constant, and Tv the\nboiling temperature. This term acts on the SPH particle located\non the melt pool surface.\n3. Results and discussion\nThe test case studied here pertains to a single-track laser\npowder bed fusion of Inconel® 718, with the material data from\n[19] (see Tab. 1). A three-dimensional SPH model of this pro-\ncess was built by taking one powder layer of uniformly-spaced\nmaterial grains with a diameter of 30 µm deposited on a ﬁxed\n390×210×50 mm solid substrate. The resulting initial packing\ndensity of the homogeneous powder bed is roughly 52%. Fig. 2\nshows the geometry and initial conﬁguration of this problem.\n𝐿𝐿𝐿𝐿𝑥𝑥𝑥𝑥= 390 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\n𝐿𝐿𝐿𝐿𝑦𝑦𝑦𝑦= 210 µm\n𝐿𝐿𝐿𝐿𝑧𝑧𝑧𝑧= 50 µm\n2 𝑟𝑟𝑟𝑟𝐿𝐿𝐿𝐿\nLaser\nFig. 2. Initial conﬁguration of the 3D LPBF simulation.\nA total of approx. 76k SPH particles were used to discretize\nthe entire computational domain, leading to medium resolution\nwith a regular particle spacing of 4.38 µm. As mentioned in\nthe previous section, we consider a Wendland quintic function\nwith a smoothing length of h = 1.2dx for the SPH kernel in all\nsimulations. Due to numerical stability reasons, h has a larger\nmagnitude of 1.8dx for surface and molten particles. Please also\nnote that the validation of the present SPH code has been carried\nout by several analytical and experimental benchmark tests in\nour previous publications [17, 22, 29, 30, 31], hence will not be\nrepeated in this short manuscript.\n3.1. Eﬀect of recoil pressure\nAs explained in Sec. 2, the recoil pressure induced by the\nevaporation process has a signiﬁcant impact on the melt pool\ndynamics. Two LPBF simulations, i.e., with and without recoil\npressure, were carried out to demonstrate this eﬀect. Both test\ncases consider a laser power of P = 200 W with a scan speed\nof v = 1.5 m/s.\nFig. 3 shows the melt pool shape and vertical velocity com-\nponents of these two cases simulated by the present SPH code.\nAccording to the experimental evidence (e.g., see in [32, 25]),\nthe recoil pressure deforms the liquid surface by pushing the\nliquid sidewards and leads to deeper penetration of the vapor-\nliquid interface. Comparing the predicted melt pool shapes in\nFig. 3 conﬁrms this procedure. On the top row, the magnitude\nand distribution of the vertical velocity component illustrate\nhow the material ﬂow in the melt pool can vary signiﬁcantly\nwhen the recoil pressure is taken into account. Vapor-induced\nvelocities dominate the process dynamics, heavily pushing the\nﬂow downwards at the front of the melt pool. It can also be seen\nthat the inclusion of recoil pressure in this SPH model produces\nThis is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": true,
+      "evidence_id": "ev_11f4afc97513",
+      "evidence_strength": "moderate",
+      "evidence_text": "SPH free surface problems, and δ = 0.0001 a smoothing parameter for the δ-SPH scheme of Antuono et al. [10]. The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "direct_quotation": true,
+      "evidence_id": "ev_f44043f627b9",
+      "evidence_strength": "strong",
+      "evidence_text": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+      "verification_agent": null
+    }
+  ],
+  "evidence_repair_reference": {
+    "repaired_record_id": "ekr_eq_d7bc51d39e69",
+    "review_packet_id": "repair_review_caba8212b7cb"
+  },
+  "expected_units": [],
+  "implementation_procedure": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Temperature-dependent recoil pressure.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "T",
+        "T_v",
+        "The SPH kernel W is considered to be a Wendland quintic kernel [23] with"
+      ],
+      "supporting_evidence": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Temperature-dependent recoil pressure"
+      ],
+      "required_inputs": [
+        "T",
+        "T_v",
+        "The SPH kernel W is considered to be a Wendland quintic kernel [23] with"
+      ],
+      "supporting_evidence": [
+        "ev_77cabdba0b6f",
+        "ev_ca904062101d",
+        "ev_11f4afc97513",
+        "ev_f44043f627b9"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "implementation_verification_reference": {
+    "assumptions_status": "INSUFFICIENT_INFORMATION",
+    "authoritative": false,
+    "blocking_issues": [
+      {
+        "category": "equation_identity",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No selected governed support bundle is available for equation verification."
+      },
+      {
+        "category": "governance_availability",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No Controller-approved active engineering model is available for real governed implementation verification."
+      }
+    ],
+    "boundary_condition_status": "INSUFFICIENT_INFORMATION",
+    "condition_status": "INSUFFICIENT_INFORMATION",
+    "contradicted_claims": [],
+    "created_at": "2026-07-24T03:04:26Z",
+    "deterministic_signature": "8b33bf9217439377970bbf45c834a84b4af98ad3d9e4fc6f5e8764e37061d70b",
+    "dimensional_status": "INSUFFICIENT_INFORMATION",
+    "engineering_request_id": "engr_impl_request_10c223aa3c0e",
+    "equation_identity_status": "INSUFFICIENT_INFORMATION",
+    "evidence_references": [],
+    "evidence_status": "INSUFFICIENT_INFORMATION",
+    "executable": false,
+    "governed_graph_version": null,
+    "graph_references": [],
+    "implementation_proposal_id": "engr_impl_2f0b936024cf",
+    "implementation_readiness": "NOT_IMPLEMENTABLE_FROM_AVAILABLE_EVIDENCE",
+    "implementation_step_status": "INSUFFICIENT_INFORMATION",
+    "insufficient_information_claims": [
+      {
+        "category": "equation_identity",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No selected governed support bundle is available for equation verification."
+      },
+      {
+        "category": "output_quantity",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "The requested quantity or model output is missing, so quantity compatibility cannot be verified."
+      },
+      {
+        "category": "variable_definitions",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No variable or parameter definitions were provided for verification."
+      },
+      {
+        "category": "material_applicability",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No grounded material applicability metadata is available."
+      },
+      {
+        "category": "operating_conditions",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No explicit operating-condition applicability metadata is available."
+      },
+      {
+        "category": "required_inputs",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "The proposal does not document a grounded required-input set."
+      },
+      {
+        "category": "provenance",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "Paper/page provenance is incomplete in the verification packet."
+      },
+      {
+        "category": "evidence",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No evidence references are available in the verification packet."
+      },
+      {
+        "category": "validation_plan",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No grounded validation plan is available for the proposed implementation."
+      }
+    ],
+    "invalidity_conditions": [],
+    "material_applicability_status": "INSUFFICIENT_INFORMATION",
+    "missing_information": [
+      "No selected governed support bundle is available for equation verification.",
+      "The requested quantity or model output is missing, so quantity compatibility cannot be verified.",
+      "No variable or parameter definitions were provided for verification.",
+      "No grounded material applicability metadata is available.",
+      "No explicit operating-condition applicability metadata is available.",
+      "The proposal does not document a grounded required-input set.",
+      "Paper/page provenance is incomplete in the verification packet.",
+      "No evidence references are available in the verification packet.",
+      "No grounded validation plan is available for the proposed implementation."
+    ],
+    "nonblocking_warnings": [
+      "No Controller-approved active engineering model is available for real governed verification."
+    ],
+    "numerical_method_status": "INSUFFICIENT_INFORMATION",
+    "output_quantity_status": "INSUFFICIENT_INFORMATION",
+    "overall_status": "INSUFFICIENT_EVIDENCE",
+    "provenance_status": "INSUFFICIENT_INFORMATION",
+    "regime_applicability_status": "INSUFFICIENT_INFORMATION",
+    "requested_revisions": [
+      "Wait for Controller-approved active knowledge before implementation verification can proceed meaningfully."
+    ],
+    "required_input_status": "INSUFFICIENT_INFORMATION",
+    "required_user_follow_up": [
+      "Should this request wait for PI approval of pending governed engineering knowledge?"
+    ],
+    "retrieval_result_id": "engr_result_fa5061bd8105",
+    "schema_version": "phase3c2.implementation_verification_result.v1",
+    "suitability_conditions": [],
+    "suitability_status": "INSUFFICIENT_INFORMATION",
+    "support_bundle_ids": [],
+    "supported_claims": [],
+    "supported_with_limitations_claims": [],
+    "synthetic_evaluation": false,
+    "traceability": {},
+    "unit_status": "INSUFFICIENT_INFORMATION",
+    "unsupported_claims": [],
+    "validation_plan_status": "INSUFFICIENT_INFORMATION",
+    "variable_definition_status": "INSUFFICIENT_INFORMATION",
+    "verification_packet_id": "engr_impl_verify_packet_4de128f354f8",
+    "verification_result_id": "engr_impl_verify_9449888bdc1b",
+    "verifier_identity": "phase3c2_engineering_implementation_verifier",
+    "verifier_version": "v1"
+  },
+  "initial_conditions": [],
+  "intended_engineering_purpose": "Computes or represents temperature-dependent recoil pressure.",
+  "invalidity_conditions": [],
+  "limitations": [],
+  "normalized_equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+  "numerical_considerations": [],
+  "operating_conditions": [],
+  "outputs": [
+    {
+      "description": null,
+      "name": "Temperature-dependent recoil pressure",
+      "role": "output",
+      "source_evidence": [
+        "ev_77cabdba0b6f"
+      ],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "packet_signature": "e6a7d260aa3663c36e2bbbb96dfa4877181edbde888a6deca814315d59c3eca8",
+  "parameters": [],
+  "physical_meaning": "Represents the source-scoped behavior associated with metal evaporation, recoil pressure.",
+  "predicted_or_modeled_quantity": "Temperature-dependent recoil pressure",
+  "prior_controller_decision_reference": {
+    "action": "HOLD_FOR_MORE_EVIDENCE",
+    "controller_decision_id": "controller_decision_84ed859d872a",
+    "controller_packet_id": "controller_packet_c1bbb202d4d3",
+    "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered."
+  },
+  "recommended_decision_options": [
+    "REQUEST_REVISION",
+    "HOLD_FOR_MORE_EVIDENCE",
+    "REJECT"
+  ],
+  "required_confirmation_text": "I explicitly approve only the scoped engineering knowledge and limitations stated in this decision.",
+  "required_inputs": [
+    "surface temperature",
+    "boiling temperature",
+    "The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+    "T",
+    "T_v"
+  ],
+  "required_warning_candidates": [
+    "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "schema_version": "phase3c3.human_approval_packet.v1",
+  "scientifically_defensible_approve_with_limitations_options": [
+    {
+      "approved_limitations": [
+        "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+        "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+        "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed."
+      ],
+      "option_id": "qualitative_source_scoped_only",
+      "promotion_eligible_now": false,
+      "required_warnings": [
+        "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
+        "Add numerical stability or singularity notes if relevant.",
+        "Document known unsupported regimes or state that they remain unknown.",
+        "Human approval cannot remove unresolved scientific gaps."
+      ],
+      "still_blocked_by": [
+        "units",
+        "validity_ranges",
+        "invalidity_conditions",
+        "boundary_conditions",
+        "initial_conditions"
+      ],
+      "title": "Qualitative source-scoped approval only"
+    },
+    {
+      "approved_limitations": [
+        "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+        "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+        "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed.",
+        "Treat the relation as a pending candidate until the missing engineering constraints are resolved."
+      ],
+      "option_id": "implementation_waiting_for_evidence_completion",
+      "promotion_eligible_now": false,
+      "required_warnings": [
+        "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
+        "Add numerical stability or singularity notes if relevant.",
+        "Document known unsupported regimes or state that they remain unknown.",
+        "This model is not yet ready for governed numerical use."
+      ],
+      "still_blocked_by": [
+        "units",
+        "validity_ranges",
+        "invalidity_conditions",
+        "boundary_conditions",
+        "initial_conditions"
+      ],
+      "title": "Prepare downstream display only after evidence completion"
+    }
+  ],
+  "source_references": [
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model",
+      "section_name": "2. Numerical method",
+      "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+    }
+  ],
+  "unresolved_fields": [
+    "units",
+    "validity_ranges",
+    "invalidity_conditions",
+    "boundary_conditions",
+    "initial_conditions"
+  ],
+  "validation_requirements": [],
+  "validity_ranges": [],
+  "variables": [
+    {
+      "description": "surface temperature",
+      "name": "surface temperature",
+      "role": "variable",
+      "source_evidence": [
+        "ev_77cabdba0b6f"
+      ],
+      "symbol": "T",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "boiling temperature",
+      "name": "boiling temperature",
+      "role": "variable",
+      "source_evidence": [
+        "ev_77cabdba0b6f"
+      ],
+      "symbol": "T_v",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "name": "The SPH kernel W is considered to be a Wendland quintic kernel [23] with",
+      "role": "contextdefinition",
+      "source_evidence": [
+        "ev_77cabdba0b6f"
+      ],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "verifier_result_reference": {
+    "reviewed_proposal_id": "proposal_956b3c02ad2e",
+    "verification_result_id": "ver_d5763c79191a"
+  }
+}

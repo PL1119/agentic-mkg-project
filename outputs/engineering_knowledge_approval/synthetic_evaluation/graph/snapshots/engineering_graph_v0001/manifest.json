@@ -1,0 +1,18 @@
+{
+  "active_edge_count": 26,
+  "active_node_count": 23,
+  "applied_change_plan_ids": [
+    "change_plan_f029596c3af5"
+  ],
+  "content_checksum": "3e706dbb67abcb85de6f70f0ee61d7cd0959c4c19fd2bacb72fd6c2b79847b5f",
+  "created_at": "",
+  "created_by": "",
+  "edge_count": 26,
+  "graph_version": "engineering_graph_v0001",
+  "node_count": 23,
+  "parent_version": null,
+  "pending_count": 0,
+  "rejected_count": 0,
+  "schema_version": "phase3a5.version_manifest.v1",
+  "snapshot_id": "engineering_graph_empty"
+}

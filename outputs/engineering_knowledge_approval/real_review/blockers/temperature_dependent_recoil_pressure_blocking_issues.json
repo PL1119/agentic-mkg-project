@@ -1,0 +1,42 @@
+[
+  {
+    "field": "units",
+    "reason": "Units are still unresolved and should not be inferred.",
+    "severity": "blocking"
+  },
+  {
+    "field": "validity_ranges",
+    "reason": "Validity ranges remain incomplete.",
+    "severity": "blocking"
+  },
+  {
+    "field": "invalidity_conditions",
+    "reason": "Invalidity conditions remain incomplete.",
+    "severity": "blocking"
+  },
+  {
+    "field": "boundary_conditions",
+    "reason": "Boundary conditions remain incomplete.",
+    "severity": "blocking"
+  },
+  {
+    "field": "initial_conditions",
+    "reason": "Initial conditions remain incomplete.",
+    "severity": "blocking"
+  },
+  {
+    "field": "required_warning",
+    "reason": "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
+    "severity": "warning"
+  },
+  {
+    "field": "required_warning",
+    "reason": "Add numerical stability or singularity notes if relevant.",
+    "severity": "warning"
+  },
+  {
+    "field": "required_warning",
+    "reason": "Document known unsupported regimes or state that they remain unknown.",
+    "severity": "warning"
+  }
+]

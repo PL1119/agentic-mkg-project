@@ -256,6 +256,12 @@ def build_engineering_retrieval_index(
             "promotion_decision_id": document.get("attributes", {}).get("promotion_decision_id"),
             "promotion_reviewer": document.get("attributes", {}).get("promotion_reviewer"),
             "promotion_reviewer_role": document.get("attributes", {}).get("promotion_reviewer_role"),
+            "approval_packet_id": document.get("attributes", {}).get("approval_packet_id"),
+            "approval_decision_id": document.get("attributes", {}).get("approval_decision_id"),
+            "approval_decision": document.get("attributes", {}).get("approval_decision"),
+            "approval_reviewer_name": document.get("attributes", {}).get("approval_reviewer_name"),
+            "approval_reviewer_role": document.get("attributes", {}).get("approval_reviewer_role"),
+            "approval_decision_timestamp": document.get("attributes", {}).get("approval_decision_timestamp"),
         }
         traceability = deepcopy(snapshot.traceability_index.get(document["node_id"], document.get("provenance", {})))
         provenance = deepcopy(document.get("provenance", {}))

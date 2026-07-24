@@ -1,0 +1,18 @@
+{
+  "data_mode": "REAL",
+  "enriched_query_text": "How is recoil pressure modeled? Material: SYNTHETIC_ALLOY_A. Requested task: general_engineering_answer.",
+  "form_state": {
+    "comparison_requested": true,
+    "implementation_requested": false,
+    "known_inputs": [],
+    "known_inputs_text": "",
+    "material": "SYNTHETIC_ALLOY_A",
+    "maximum_models": 2,
+    "operating_condition": "",
+    "question": "How is recoil pressure modeled?",
+    "show_pending_knowledge": false,
+    "task_type": "general_engineering_answer"
+  },
+  "original_user_query": "How is recoil pressure modeled?",
+  "retrieval_mode": "ENGINEERING_HYBRID_RULED"
+}

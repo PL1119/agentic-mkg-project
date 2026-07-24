@@ -1,0 +1,148 @@
+{
+  "deterministic_repeatability": true,
+  "engineering_answer_length": 57,
+  "engineering_governance_visibility": true,
+  "engineering_missing_input_visibility": true,
+  "engineering_model_selected": true,
+  "engineering_outcome": "SYNTHETIC_EVALUATION_ONLY",
+  "engineering_provenance_visible": true,
+  "engineering_verification_visibility": true,
+  "legacy_answer": {
+    "answer_status": "grounded",
+    "confidence": 1.0,
+    "direct_answer": "paper_03_eq_002 (Temperature-dependent recoil pressure) outputs recoil pressure from retrieved inputs surface temperature, boiling temperature, enthalpy of evaporation, ambient pressure, supported by retrieved graph facts paper_03_eq_002 has_input surface temperature; paper_03_eq_002 has_input boiling temperature.",
+    "evidence": [
+      {
+        "kind": "node",
+        "node_id": "paper_03_eq_002",
+        "page": "3",
+        "paper_id": "paper_03",
+        "section": "2. Numerical method",
+        "text": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+      },
+      {
+        "kind": "edge",
+        "relation": "has_input",
+        "source": "paper_03_eq_002",
+        "target": "surface temperature",
+        "text": "The recoil pressure is calculated as a function of T."
+      },
+      {
+        "kind": "edge",
+        "relation": "has_input",
+        "source": "paper_03_eq_002",
+        "target": "boiling temperature",
+        "text": "Tv is the boiling temperature."
+      },
+      {
+        "kind": "edge",
+        "relation": "has_output",
+        "source": "paper_03_eq_002",
+        "target": "recoil pressure",
+        "text": "The equation calculates the temperature-dependent recoil pressure term."
+      }
+    ],
+    "limitations": [
+      "This answer is a deterministic summary of retrieved graph content only.",
+      "Confidence reflects retrieval support only, not scientific truth.",
+      "Claims without retrieved node, edge, equation, evidence, or provenance support are excluded."
+    ],
+    "provenance": [
+      {
+        "node_id": "paper_03_eq_002",
+        "page": "3",
+        "paper_id": "paper_03",
+        "section": "2. Numerical method"
+      }
+    ],
+    "query": "How is recoil pressure modeled?",
+    "relevant_equations": [
+      {
+        "assumptions": [],
+        "equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
+        "evidence": [
+          "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles."
+        ],
+        "explanation": "Retrieved metadata says this equation outputs recoil pressure. It is associated with metal evaporation, recoil pressure.",
+        "inputs": [
+          "surface temperature",
+          "boiling temperature",
+          "enthalpy of evaporation",
+          "ambient pressure"
+        ],
+        "name": "Temperature-dependent recoil pressure",
+        "node_id": "paper_03_eq_002",
+        "outputs": [
+          "recoil pressure"
+        ],
+        "page": "3",
+        "paper_id": "paper_03",
+        "phenomena": [
+          "metal evaporation",
+          "recoil pressure"
+        ],
+        "section": "2. Numerical method"
+      }
+    ],
+    "supporting_graph_facts": [
+      {
+        "evidence": "The recoil pressure is calculated as a function of T.",
+        "relation": "has_input",
+        "source": "paper_03_eq_002",
+        "target": "surface temperature"
+      },
+      {
+        "evidence": "Tv is the boiling temperature.",
+        "relation": "has_input",
+        "source": "paper_03_eq_002",
+        "target": "boiling temperature"
+      },
+      {
+        "evidence": "The equation calculates the temperature-dependent recoil pressure term.",
+        "relation": "has_output",
+        "source": "paper_03_eq_002",
+        "target": "recoil pressure"
+      }
+    ],
+    "variables": [
+      {
+        "description": "Temperature T at a free-surface particle",
+        "name": "surface temperature",
+        "node_id": "surface temperature",
+        "node_type": "Variable",
+        "page": "3",
+        "paper_id": "paper_03",
+        "role": "has_input",
+        "section": ""
+      },
+      {
+        "description": "Material boiling temperature",
+        "name": "boiling temperature",
+        "node_id": "boiling temperature",
+        "node_type": "MaterialProperty",
+        "page": "3",
+        "paper_id": "paper_03",
+        "role": "has_input",
+        "section": ""
+      },
+      {
+        "description": "Vapor-induced pressure on melt surface",
+        "name": "recoil pressure",
+        "node_id": "recoil pressure",
+        "node_type": "Phenomenon",
+        "page": "3",
+        "paper_id": "paper_03",
+        "role": "has_output",
+        "section": ""
+      }
+    ]
+  },
+  "legacy_answer_length": 315,
+  "legacy_answer_status": "grounded",
+  "legacy_equation_visible": true,
+  "legacy_governance_visibility": false,
+  "legacy_missing_input_visibility": false,
+  "legacy_provenance_count": 1,
+  "legacy_verification_visibility": false,
+  "request_id": "engr_answer_request_bd3e20e78288"
+}

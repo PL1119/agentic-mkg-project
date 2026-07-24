@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ApprovalWorkflowResult",
+  "type": "object",
+  "required": [
+    "real_packet_generated",
+    "real_promotion_eligible",
+    "real_blank_template_rejected",
+    "synthetic_graph_version",
+    "synthetic_retrieval_candidate_count",
+    "synthetic_answer_outcome",
+    "synthetic_implementer_state",
+    "synthetic_verification_status",
+    "protected_paths_unchanged",
+    "changed_protected_paths",
+    "schema_version"
+  ],
+  "properties": {
+    "real_packet_generated": { "type": "boolean" },
+    "real_promotion_eligible": { "type": "boolean" },
+    "real_blank_template_rejected": { "type": "boolean" },
+    "real_blank_template_errors": { "type": "array", "items": { "type": "string" } },
+    "synthetic_graph_version": { "type": ["string", "null"] },
+    "synthetic_retrieval_candidate_count": { "type": "integer" },
+    "synthetic_answer_outcome": { "type": ["string", "null"] },
+    "synthetic_implementer_state": { "type": ["string", "null"] },
+    "synthetic_verification_status": { "type": ["string", "null"] },
+    "synthetic_streamlit_selected_model": { "type": ["string", "null"] },
+    "protected_paths_unchanged": { "type": "boolean" },
+    "changed_protected_paths": { "type": "array", "items": { "type": "string" } },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

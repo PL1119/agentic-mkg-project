@@ -1,0 +1,23 @@
+{
+  "changed_protected_paths": [],
+  "protected_paths_unchanged": true,
+  "real_blank_template_errors": [
+    "decision_id must be completed explicitly by a human reviewer",
+    "reviewer_name must be completed explicitly by a human reviewer",
+    "reviewer_role must be completed explicitly by a human reviewer",
+    "decision_timestamp must be completed explicitly by a human reviewer",
+    "rationale must be completed explicitly by a human reviewer",
+    "explicit_confirmation must match the required confirmation text exactly",
+    "authoritative must be true for a completed human decision"
+  ],
+  "real_blank_template_rejected": true,
+  "real_packet_generated": true,
+  "real_promotion_eligible": false,
+  "schema_version": "phase3c3.approval_result.v1",
+  "synthetic_answer_outcome": "SYNTHETIC_EVALUATION_ONLY",
+  "synthetic_graph_version": "engineering_graph_v0001",
+  "synthetic_implementer_state": "SYNTHETIC_EVALUATION_ONLY",
+  "synthetic_retrieval_candidate_count": 1,
+  "synthetic_streamlit_selected_model": "SYNTHETIC Temperature-dependent recoil pressure",
+  "synthetic_verification_status": "REVISION_REQUIRED"
+}

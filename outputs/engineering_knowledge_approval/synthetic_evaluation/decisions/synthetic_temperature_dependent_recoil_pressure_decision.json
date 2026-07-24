@@ -1,0 +1,44 @@
+{
+  "approval_packet_id": "approval_packet_13f4f5e75570",
+  "approved_applicability": {
+    "materials": [
+      "SYNTHETIC_ALLOY_A"
+    ],
+    "operating_conditions": [
+      "Use only within the synthetic governed LPBF recoil-pressure evaluation scope."
+    ],
+    "regimes": [
+      "Synthetic governed LPBF recoil-pressure evaluation"
+    ]
+  },
+  "approved_fields": [
+    "equation_text",
+    "variables",
+    "parameters",
+    "required_inputs",
+    "implementation_procedure"
+  ],
+  "approved_limitations": [
+    "SYNTHETIC EVALUATION - NOT APPROVED SCIENTIFIC KNOWLEDGE"
+  ],
+  "authoritative": true,
+  "blocking_items": [],
+  "candidate_record_id": "synthetic_ekr_eq_recoil_pressure",
+  "decision": "APPROVE_WITH_LIMITATIONS",
+  "decision_id": "synthetic_approval_decision_recoil_pressure",
+  "decision_timestamp": "2026-07-24T12:00:00Z",
+  "excluded_fields": [],
+  "explicit_confirmation": "I explicitly approve only the scoped engineering knowledge and limitations stated in this decision.",
+  "packet_signature": "a13e6c54c2c20e2ec3cb0207a70bd72823927cf7ffd7af59a78d82b7ce4ce35c",
+  "rationale": "Synthetic evaluation fixture for the explicit approval to governed promotion pipeline.",
+  "required_warnings": [
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown.",
+    "SYNTHETIC EVALUATION - NOT APPROVED SCIENTIFIC KNOWLEDGE"
+  ],
+  "review_date": null,
+  "reviewer_name": "Synthetic PI Reviewer",
+  "reviewer_role": "synthetic_test_only",
+  "schema_version": "phase3c3.human_approval_decision.v1",
+  "unresolved_nonblocking_items": []
+}

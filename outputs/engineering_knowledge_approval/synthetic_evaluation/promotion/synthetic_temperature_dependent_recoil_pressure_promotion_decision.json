@@ -1,0 +1,44 @@
+{
+  "accepted_limitations": [
+    "SYNTHETIC EVALUATION - NOT APPROVED SCIENTIFIC KNOWLEDGE"
+  ],
+  "approval_decision_id": "synthetic_approval_decision_recoil_pressure",
+  "approval_packet_id": "approval_packet_13f4f5e75570",
+  "approved_applicability": {
+    "materials": [
+      "SYNTHETIC_ALLOY_A"
+    ],
+    "operating_conditions": [
+      "Use only within the synthetic governed LPBF recoil-pressure evaluation scope."
+    ],
+    "regimes": [
+      "Synthetic governed LPBF recoil-pressure evaluation"
+    ]
+  },
+  "approved_with_limitations": true,
+  "decision": "APPROVE_WITH_LIMITATIONS",
+  "promotion_decision_id": "promotion_decision_61d0ae529219",
+  "proposal_id": "synthetic_proposal_recoil_pressure",
+  "rationale": "Synthetic evaluation fixture for the explicit approval to governed promotion pipeline.",
+  "record_id": "synthetic_ekr_eq_recoil_pressure",
+  "required_record_corrections": [],
+  "required_warnings": [
+    "Add numerical stability or singularity notes if relevant.",
+    "Document known unsupported regimes or state that they remain unknown.",
+    "SYNTHETIC EVALUATION - NOT APPROVED SCIENTIFIC KNOWLEDGE"
+  ],
+  "reviewer": "Synthetic PI Reviewer",
+  "reviewer_role": "synthetic_test_only",
+  "schema_version": "phase3b4.promotion_decision.v1",
+  "source_controller_decision_id": "synthetic_controller_decision_recoil_pressure",
+  "supporting_evidence_ids": [
+    "ev_77cabdba0b6f",
+    "ev_ca904062101d",
+    "ev_11f4afc97513",
+    "ev_f44043f627b9"
+  ],
+  "supporting_verification_ids": [
+    "synthetic_verification_recoil_pressure"
+  ],
+  "timestamp": "2026-07-24T03:35:05Z"
+}
