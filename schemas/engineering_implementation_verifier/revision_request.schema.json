@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EngineeringImplementationRevisionRequest",
+  "type": "object",
+  "required": [
+    "revision_request_id",
+    "source_verification_result_id",
+    "source_implementation_proposal_id",
+    "blocking_issues",
+    "fields_requiring_revision",
+    "evidence_required",
+    "user_information_required",
+    "suggested_follow_up_questions",
+    "prohibited_unsupported_changes",
+    "verifier_rationale",
+    "authoritative",
+    "schema_version"
+  ],
+  "properties": {
+    "revision_request_id": { "type": "string" },
+    "source_verification_result_id": { "type": "string" },
+    "source_implementation_proposal_id": { "type": "string" },
+    "blocking_issues": { "type": "array", "items": { "type": "object" } },
+    "fields_requiring_revision": { "type": "array", "items": { "type": "string" } },
+    "evidence_required": { "type": "array", "items": { "type": "string" } },
+    "user_information_required": { "type": "array", "items": { "type": "string" } },
+    "suggested_follow_up_questions": { "type": "array", "items": { "type": "string" } },
+    "prohibited_unsupported_changes": { "type": "array", "items": { "type": "string" } },
+    "verifier_rationale": { "type": "array", "items": { "type": "string" } },
+    "authoritative": { "type": "boolean" },
+    "schema_version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

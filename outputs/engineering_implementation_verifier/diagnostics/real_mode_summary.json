@@ -1,0 +1,67 @@
+{
+  "blocking_issue_count": 24,
+  "deterministic_repeatability": true,
+  "evidence_completeness": {
+    "incomplete": 12,
+    "supported": 0
+  },
+  "implementation_readiness_distribution": {
+    "NOT_IMPLEMENTABLE_FROM_AVAILABLE_EVIDENCE": 12
+  },
+  "material_and_regime_findings": {
+    "material_not_applicable": 0,
+    "material_supported": 0,
+    "regime_supported": 0
+  },
+  "missing_input_count": 0,
+  "overall_status_distribution": {
+    "INSUFFICIENT_EVIDENCE": 12
+  },
+  "proposals_reviewed": 12,
+  "protected_file_checksum_audit": {
+    "changed_count": 0,
+    "changed_files": [],
+    "protected_file_count": 268
+  },
+  "provenance_completeness": {
+    "incomplete": 12,
+    "supported": 0
+  },
+  "real_vs_synthetic_separation": "real_only",
+  "representative_examples": [
+    {
+      "overall_status": "INSUFFICIENT_EVIDENCE",
+      "proposal_id": "engr_impl_6e81dc30ad05",
+      "suitability_status": "INSUFFICIENT_INFORMATION"
+    },
+    {
+      "overall_status": "INSUFFICIENT_EVIDENCE",
+      "proposal_id": "engr_impl_93b544ad8c20",
+      "suitability_status": "INSUFFICIENT_INFORMATION"
+    },
+    {
+      "overall_status": "INSUFFICIENT_EVIDENCE",
+      "proposal_id": "engr_impl_8930f155ebd6",
+      "suitability_status": "INSUFFICIENT_INFORMATION"
+    }
+  ],
+  "requested_revision_count": 0,
+  "results_parsed_and_validated": 12,
+  "run_label": "real_mode",
+  "suitability_status_distribution": {
+    "INSUFFICIENT_INFORMATION": 12
+  },
+  "synthetic_detection_rate": 0.0,
+  "unit_and_dimensional_findings": {
+    "dimensional_supported_or_limited": 0,
+    "unit_incomplete": 12,
+    "unit_supported": 0
+  },
+  "unresolved_scientific_policy_questions": [
+    "What minimum unit metadata is required before dimensional verification can be considered sufficient?",
+    "When should missing boundary conditions block review versus remain a limitation for human judgment?",
+    "What evidence threshold should upgrade suitability from potential to suitable in future live verification phases?"
+  ],
+  "unsupported_claim_count": 0,
+  "warning_count": 12
+}

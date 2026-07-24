@@ -24,6 +24,7 @@ Recommended reading order:
 18. `PHASE3B4_IMPLEMENTATION.md`
 19. `PHASE3B5_IMPLEMENTATION.md`
 20. `PHASE3C1_IMPLEMENTATION.md`
+21. `PHASE3C2_IMPLEMENTATION.md`
 
 Document summary:
 
@@ -47,6 +48,7 @@ Document summary:
 - `PHASE3B4_IMPLEMENTATION.md`: The isolated implementation details for real engineering-knowledge review and governed promotion, including proposal audits, PI review packets, explicit-approval policy, immutable promotion planning, checksum protection, and abstention-first validation.
 - `PHASE3B5_IMPLEMENTATION.md`: The isolated implementation details for evidence repair and human approval preparation, including trusted-source replay, support labeling, non-authoritative repaired records, review packets, approval templates, and rollback boundaries.
 - `PHASE3C1_IMPLEMENTATION.md`: The isolated implementation details for the Agent-Implementer layer, including intent analysis, governed-model gating, implementation proposals, manual orchestration packets, synthetic evaluation, and rollback boundaries.
+- `PHASE3C2_IMPLEMENTATION.md`: The isolated implementation details for the Engineering Implementation Verifier, including packet construction, implementation-level scientific checks, revision-request artifacts, checksum auditing, and rollback boundaries.
 
 Scope guardrails followed in this design package:
 

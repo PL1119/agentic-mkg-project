@@ -1,0 +1,42 @@
+{
+  "authoritative": false,
+  "blocking_issues": [
+    {
+      "category": "output_quantity",
+      "evidence_ids": [],
+      "severity": "blocker",
+      "text": "The proposal predicts 'Gaussian laser heat source' instead of the requested quantity 'pressure'."
+    },
+    {
+      "category": "required_inputs",
+      "evidence_ids": [],
+      "severity": "blocker",
+      "text": "Missing required inputs block implementation: synthetic input temperature."
+    }
+  ],
+  "evidence_required": [],
+  "fields_requiring_revision": [
+    "output_quantity",
+    "required_inputs"
+  ],
+  "prohibited_unsupported_changes": [
+    "Do not silently alter the equation text.",
+    "Do not invent units, constants, validity ranges, or measurement procedures.",
+    "Do not strengthen suitability claims beyond the governed evidence."
+  ],
+  "revision_request_id": "engr_impl_revision_21a790ab8250",
+  "schema_version": "phase3c2.implementation_revision_request.v1",
+  "source_implementation_proposal_id": "engr_impl_367ec488de0b",
+  "source_verification_result_id": "engr_impl_verify_8a2f4ab147cd",
+  "suggested_follow_up_questions": [
+    "Can you supply or justify the value for synthetic input temperature?"
+  ],
+  "user_information_required": [
+    "Missing required inputs block implementation: synthetic input temperature."
+  ],
+  "verifier_rationale": [
+    "Resolve output-quantity mismatches before presenting implementation guidance.",
+    "Provide grounded missing inputs, assumptions, or boundary conditions rather than inferring them silently.",
+    "Strengthen unit, dimensional, and numerical evidence before claiming implementation readiness."
+  ]
+}

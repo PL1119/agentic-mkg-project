@@ -1,0 +1,31 @@
+{
+  "authoritative": false,
+  "blocking_issues": [
+    {
+      "category": "output_quantity",
+      "evidence_ids": [],
+      "severity": "blocker",
+      "text": "The proposal predicts 'Evaporation recoil force' instead of the requested quantity 'recoil pressure'."
+    }
+  ],
+  "evidence_required": [],
+  "fields_requiring_revision": [
+    "output_quantity"
+  ],
+  "prohibited_unsupported_changes": [
+    "Do not silently alter the equation text.",
+    "Do not invent units, constants, validity ranges, or measurement procedures.",
+    "Do not strengthen suitability claims beyond the governed evidence."
+  ],
+  "revision_request_id": "engr_impl_revision_1ac8280a9511",
+  "schema_version": "phase3c2.implementation_revision_request.v1",
+  "source_implementation_proposal_id": "engr_impl_d2fd06711fa6",
+  "source_verification_result_id": "engr_impl_verify_66a95bcc01bb",
+  "suggested_follow_up_questions": [],
+  "user_information_required": [],
+  "verifier_rationale": [
+    "Resolve output-quantity mismatches before presenting implementation guidance.",
+    "Provide grounded missing inputs, assumptions, or boundary conditions rather than inferring them silently.",
+    "Strengthen unit, dimensional, and numerical evidence before claiming implementation readiness."
+  ]
+}

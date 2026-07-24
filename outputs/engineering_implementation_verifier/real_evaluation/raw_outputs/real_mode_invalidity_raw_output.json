@@ -1,0 +1,128 @@
+{
+  "verification_result_id": "engr_impl_verify_c6f523e49b61",
+  "verification_packet_id": "engr_impl_verify_packet_95218564df81",
+  "implementation_proposal_id": "engr_impl_5334733d0464",
+  "engineering_request_id": "engr_impl_request_54d93aee866d",
+  "retrieval_result_id": "engr_result_242707e886f2",
+  "support_bundle_ids": [],
+  "governed_graph_version": null,
+  "verifier_identity": "phase3c2_engineering_implementation_verifier",
+  "verifier_version": "v1",
+  "created_at": "2026-07-24T03:04:26Z",
+  "deterministic_signature": "8a863fd8567d35b2bf2bc27b49ac3792a9d801552247aec3db97b2a7abf4138e",
+  "overall_status": "INSUFFICIENT_EVIDENCE",
+  "suitability_status": "INSUFFICIENT_INFORMATION",
+  "implementation_readiness": "NOT_IMPLEMENTABLE_FROM_AVAILABLE_EVIDENCE",
+  "equation_identity_status": "INSUFFICIENT_INFORMATION",
+  "output_quantity_status": "INSUFFICIENT_INFORMATION",
+  "variable_definition_status": "INSUFFICIENT_INFORMATION",
+  "unit_status": "INSUFFICIENT_INFORMATION",
+  "dimensional_status": "INSUFFICIENT_INFORMATION",
+  "material_applicability_status": "INSUFFICIENT_INFORMATION",
+  "regime_applicability_status": "INSUFFICIENT_INFORMATION",
+  "condition_status": "INSUFFICIENT_INFORMATION",
+  "required_input_status": "INSUFFICIENT_INFORMATION",
+  "assumptions_status": "INSUFFICIENT_INFORMATION",
+  "boundary_condition_status": "INSUFFICIENT_INFORMATION",
+  "numerical_method_status": "INSUFFICIENT_INFORMATION",
+  "implementation_step_status": "INSUFFICIENT_INFORMATION",
+  "evidence_status": "INSUFFICIENT_INFORMATION",
+  "provenance_status": "INSUFFICIENT_INFORMATION",
+  "validation_plan_status": "INSUFFICIENT_INFORMATION",
+  "supported_claims": [],
+  "supported_with_limitations_claims": [],
+  "unsupported_claims": [],
+  "contradicted_claims": [],
+  "insufficient_information_claims": [
+    {
+      "category": "equation_identity",
+      "text": "No selected governed support bundle is available for equation verification.",
+      "evidence_ids": [],
+      "severity": "blocker"
+    },
+    {
+      "category": "output_quantity",
+      "text": "The requested quantity or model output is missing, so quantity compatibility cannot be verified.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "variable_definitions",
+      "text": "No variable or parameter definitions were provided for verification.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "operating_conditions",
+      "text": "No explicit operating-condition applicability metadata is available.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "required_inputs",
+      "text": "The proposal does not document a grounded required-input set.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "provenance",
+      "text": "Paper/page provenance is incomplete in the verification packet.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "evidence",
+      "text": "No evidence references are available in the verification packet.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "validation_plan",
+      "text": "No grounded validation plan is available for the proposed implementation.",
+      "evidence_ids": [],
+      "severity": "info"
+    }
+  ],
+  "blocking_issues": [
+    {
+      "category": "equation_identity",
+      "text": "No selected governed support bundle is available for equation verification.",
+      "evidence_ids": [],
+      "severity": "blocker"
+    },
+    {
+      "category": "governance_availability",
+      "text": "No Controller-approved active engineering model is available for real governed implementation verification.",
+      "evidence_ids": [],
+      "severity": "blocker"
+    }
+  ],
+  "nonblocking_warnings": [
+    "No Controller-approved active engineering model is available for real governed verification."
+  ],
+  "missing_information": [
+    "No selected governed support bundle is available for equation verification.",
+    "The requested quantity or model output is missing, so quantity compatibility cannot be verified.",
+    "No variable or parameter definitions were provided for verification.",
+    "No explicit operating-condition applicability metadata is available.",
+    "The proposal does not document a grounded required-input set.",
+    "Paper/page provenance is incomplete in the verification packet.",
+    "No evidence references are available in the verification packet.",
+    "No grounded validation plan is available for the proposed implementation."
+  ],
+  "requested_revisions": [
+    "Wait for Controller-approved active knowledge before implementation verification can proceed meaningfully."
+  ],
+  "suitability_conditions": [],
+  "invalidity_conditions": [],
+  "required_user_follow_up": [
+    "Should this request wait for PI approval of pending governed engineering knowledge?"
+  ],
+  "evidence_references": [],
+  "graph_references": [],
+  "traceability": {},
+  "synthetic_evaluation": false,
+  "authoritative": false,
+  "executable": false,
+  "schema_version": "phase3c2.implementation_verification_result.v1"
+}

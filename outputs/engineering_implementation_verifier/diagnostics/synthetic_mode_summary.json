@@ -1,0 +1,74 @@
+{
+  "blocking_issue_count": 13,
+  "deterministic_repeatability": true,
+  "evidence_completeness": {
+    "incomplete": 1,
+    "supported": 11
+  },
+  "implementation_readiness_distribution": {
+    "MISSING_REQUIRED_INPUTS": 4,
+    "NOT_IMPLEMENTABLE_FROM_AVAILABLE_EVIDENCE": 1,
+    "READY_FOR_HUMAN_REVIEW": 7
+  },
+  "material_and_regime_findings": {
+    "material_not_applicable": 0,
+    "material_supported": 4,
+    "regime_supported": 0
+  },
+  "missing_input_count": 4,
+  "overall_status_distribution": {
+    "INSUFFICIENT_EVIDENCE": 1,
+    "MORE_INFORMATION_REQUIRED": 1,
+    "NOT_SUITABLE": 7,
+    "REVISION_REQUIRED": 3
+  },
+  "proposals_reviewed": 12,
+  "protected_file_checksum_audit": {
+    "changed_count": 0,
+    "changed_files": [],
+    "protected_file_count": 268
+  },
+  "provenance_completeness": {
+    "incomplete": 1,
+    "supported": 11
+  },
+  "real_vs_synthetic_separation": "synthetic_only",
+  "representative_examples": [
+    {
+      "overall_status": "REVISION_REQUIRED",
+      "proposal_id": "engr_impl_063cb3e7112f",
+      "suitability_status": "POTENTIALLY_SUITABLE"
+    },
+    {
+      "overall_status": "REVISION_REQUIRED",
+      "proposal_id": "engr_impl_185b4b28cd6c",
+      "suitability_status": "POTENTIALLY_SUITABLE"
+    },
+    {
+      "overall_status": "NOT_SUITABLE",
+      "proposal_id": "engr_impl_bf9fefe46dd2",
+      "suitability_status": "NOT_SUITABLE"
+    }
+  ],
+  "requested_revision_count": 10,
+  "results_parsed_and_validated": 12,
+  "run_label": "synthetic_mode",
+  "suitability_status_distribution": {
+    "INSUFFICIENT_INFORMATION": 1,
+    "NOT_SUITABLE": 7,
+    "POTENTIALLY_SUITABLE": 4
+  },
+  "synthetic_detection_rate": 1.0,
+  "unit_and_dimensional_findings": {
+    "dimensional_supported_or_limited": 4,
+    "unit_incomplete": 8,
+    "unit_supported": 4
+  },
+  "unresolved_scientific_policy_questions": [
+    "What minimum unit metadata is required before dimensional verification can be considered sufficient?",
+    "When should missing boundary conditions block review versus remain a limitation for human judgment?",
+    "What evidence threshold should upgrade suitability from potential to suitable in future live verification phases?"
+  ],
+  "unsupported_claim_count": 11,
+  "warning_count": 40
+}

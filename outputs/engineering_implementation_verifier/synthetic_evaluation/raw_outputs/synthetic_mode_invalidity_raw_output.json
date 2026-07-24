@@ -1,0 +1,1585 @@
+{
+  "verification_result_id": "engr_impl_verify_66a95bcc01bb",
+  "verification_packet_id": "engr_impl_verify_packet_1f442bd567cc",
+  "implementation_proposal_id": "engr_impl_d2fd06711fa6",
+  "engineering_request_id": "engr_impl_request_ccd26b995187",
+  "retrieval_result_id": "engr_result_23184d620521",
+  "support_bundle_ids": [
+    "engr_bundle_ea9f009b3dce",
+    "engr_bundle_d163ddeee5f9"
+  ],
+  "governed_graph_version": "engineering_graph_v0001",
+  "verifier_identity": "phase3c2_engineering_implementation_verifier",
+  "verifier_version": "v1",
+  "created_at": "2026-07-24T03:04:27Z",
+  "deterministic_signature": "70148f1a70ace34316cd76243f09dbd98df89876167b446ba115357a486352ad",
+  "overall_status": "NOT_SUITABLE",
+  "suitability_status": "NOT_SUITABLE",
+  "implementation_readiness": "READY_FOR_HUMAN_REVIEW",
+  "equation_identity_status": "SUPPORTED",
+  "output_quantity_status": "UNSUPPORTED",
+  "variable_definition_status": "SUPPORTED",
+  "unit_status": "INSUFFICIENT_INFORMATION",
+  "dimensional_status": "INSUFFICIENT_INFORMATION",
+  "material_applicability_status": "INSUFFICIENT_INFORMATION",
+  "regime_applicability_status": "INSUFFICIENT_INFORMATION",
+  "condition_status": "INSUFFICIENT_INFORMATION",
+  "required_input_status": "INSUFFICIENT_INFORMATION",
+  "assumptions_status": "SUPPORTED_WITH_LIMITATIONS",
+  "boundary_condition_status": "SUPPORTED",
+  "numerical_method_status": "SUPPORTED_WITH_LIMITATIONS",
+  "implementation_step_status": "SUPPORTED",
+  "evidence_status": "SUPPORTED_WITH_LIMITATIONS",
+  "provenance_status": "SUPPORTED",
+  "validation_plan_status": "SUPPORTED_WITH_LIMITATIONS",
+  "supported_claims": [
+    {
+      "category": "equation_identity",
+      "text": "The proposal preserves the exact equation text from the governed support bundle.",
+      "evidence_ids": [
+        "egn_evidence_ec1edba53067",
+        "egn_evidence_8a33b824308c",
+        "egn_evidence_b5304394449d",
+        "egn_evidence_e80154f01045"
+      ],
+      "severity": "info"
+    },
+    {
+      "category": "equation_identity",
+      "text": "The proposal equation text matches the governed EquationModel record.",
+      "evidence_ids": [
+        "egn_evidence_ec1edba53067",
+        "egn_evidence_8a33b824308c",
+        "egn_evidence_b5304394449d",
+        "egn_evidence_e80154f01045"
+      ],
+      "severity": "info"
+    },
+    {
+      "category": "equation_identity",
+      "text": "The selected model ID aligns with the selected support bundle.",
+      "evidence_ids": [
+        "egn_evidence_ec1edba53067",
+        "egn_evidence_8a33b824308c",
+        "egn_evidence_b5304394449d",
+        "egn_evidence_e80154f01045"
+      ],
+      "severity": "info"
+    },
+    {
+      "category": "variable_definitions",
+      "text": "p_hat(T) is explicitly defined for implementation review.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "variable_definitions",
+      "text": "A_i is explicitly defined for implementation review.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "variable_definitions",
+      "text": "with a smoothing length of h = 1.2dx for the SPH kernel in all is explicitly defined for implementation review.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "implementation_steps",
+      "text": "Implementation steps are ordered deterministically and can be reviewed sequentially.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "numerical_method",
+      "text": "Numerical considerations are present but not sufficient to claim executable readiness.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "evidence",
+      "text": "Evidence references are attached to the verification packet.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "validation_plan",
+      "text": "The proposal includes explicit validation checks.",
+      "evidence_ids": [],
+      "severity": "info"
+    }
+  ],
+  "supported_with_limitations_claims": [
+    {
+      "category": "numerical_method",
+      "text": "Do not assume unsupported units, calibration constants, or validity ranges.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "numerical_method",
+      "text": "This step is inferred from the source packet and is not yet authoritative.",
+      "evidence_ids": [],
+      "severity": "info"
+    }
+  ],
+  "unsupported_claims": [
+    {
+      "category": "output_quantity",
+      "text": "The proposal predicts 'Evaporation recoil force' instead of the requested quantity 'recoil pressure'.",
+      "evidence_ids": [],
+      "severity": "blocker"
+    }
+  ],
+  "contradicted_claims": [],
+  "insufficient_information_claims": [
+    {
+      "category": "operating_conditions",
+      "text": "No explicit operating-condition applicability metadata is available.",
+      "evidence_ids": [],
+      "severity": "info"
+    },
+    {
+      "category": "required_inputs",
+      "text": "The proposal does not document a grounded required-input set.",
+      "evidence_ids": [],
+      "severity": "info"
+    }
+  ],
+  "blocking_issues": [
+    {
+      "category": "output_quantity",
+      "text": "The proposal predicts 'Evaporation recoil force' instead of the requested quantity 'recoil pressure'.",
+      "evidence_ids": [],
+      "severity": "blocker"
+    }
+  ],
+  "nonblocking_warnings": [
+    "Synthetic evaluation mode is active. Results are not production knowledge.",
+    "Do not assume unsupported units, calibration constants, or validity ranges.",
+    "This step is inferred from the source packet and is not yet authoritative."
+  ],
+  "missing_information": [
+    "No explicit operating-condition applicability metadata is available.",
+    "The proposal does not document a grounded required-input set."
+  ],
+  "requested_revisions": [
+    "Resolve output-quantity mismatches before presenting implementation guidance.",
+    "Provide grounded missing inputs, assumptions, or boundary conditions rather than inferring them silently.",
+    "Strengthen unit, dimensional, and numerical evidence before claiming implementation readiness."
+  ],
+  "suitability_conditions": [],
+  "invalidity_conditions": [],
+  "required_user_follow_up": [],
+  "evidence_references": [
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "direct_quotation": false,
+      "evidence_strength": "moderate",
+      "evidence_text": "An additional force per unit mass associated with recoil pressure is included in the momentum equation.",
+      "evidence_type": "paraphrase",
+      "label": "An additional force per unit mass associated with recoil pressure is included in",
+      "node_id": "egn_evidence_ec1edba53067",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "direct_quotation": true,
+      "evidence_strength": "moderate",
+      "evidence_text": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378\u2013384\n! \u02d9\u03c1i\n\" \u2248\u03c1i\n#\nj\n\u239b\u239c\u239c\u239c\u239c\u239c\u239dvi j + 2\u03b4 h c0\n\u00af\u03c1ij rij\n|ri \u2212r j|2 + \u03b72\n\u239e\u239f\u239f\u239f\u239f\u239f\u23a0\u00b7 \u2207Wij Vj\n(5)\n! \u02d9vi\n\" \u2248\n#\nj\n\u22121\n\u03c1i\n* p j\n\u0393i\n+ pi\n\u0393 j\n+\n\u2207Wij V j +\n(6)\n#\nj\n1\n\u03c1i\n* 2\u00b5i\u00b5j\n\u00b5i + \u00b5 j\n+\n\u03c0ij\u2207Wij Vj + g + 1\n\u03c1i\nbi\n! \u02d9Ti\n\" \u2248\n#\nj\n1\ncp \u03c1i\n* \u00b5i\u00b5j\n\u00b5i + \u00b5 j\n+ mi\n\u03c1 j\n\u03c0ij vji \u00b7 \u2207Wij +\n(7)\n#\nj\n1\ncp \u03c1i\n* 4kik j\nki + k j\n+ mi\n\u03c1j\nTij\nrij\n|ri \u2212r j|2 + \u03b72 \u00b7 \u2207Wij\nin which \u03c0i j = 2(nD + 2) (vij \u00b7 rij) / |r j \u2212ri|2 with nD be-\ning the dimension factor and \u2022ij = \u2022i \u2212\u2022 j for abbreviation,\n\u0393i = ,\nj V jWi j is a renormalization coe\ufb03cient broadly used in\nSPH free surface problems, and \u03b4 = 0.0001 a smoothing param-\neter for the \u03b4\u2013SPH scheme of Antuono et al. [10]. The SPH ker-\nnel W is considered to be a Wendland quintic kernel [23] with\nthe smoothing length h. In Eq. (7), a small parameter \u03b7 = 0.1h\nis inserted in the denominator to prevent the fraction from sin-\ngularity. Please note that an adaptation of Cleary\u2019s multi-phase\nSPH scheme [24] has been used for discretizing the Laplace\noperator in the heat transfer equation.\nSurface tension and thermo-capillary forces play a pivotal\nrole in modeling LPBF processes as they signi\ufb01cantly a\ufb00ect the\ngeometry of the melt pool. See in [25] for the experimental evi-\ndence. In this work, the surface tension model follows the con-\ntinuum surface force (CSF) formulation of Brackbill et al. [26],\ncombined with a tangential term expressing the Marangoni ef-\nfect suggested by Tong and Browne [27]. Previous studies such\nas [18] and [22] have already demonstrated the successful adop-\ntion of this approach in an SPH framework to simulate LPBF\nprocesses.\nThe recoil pressure induced by the evaporation process oc-\ncurring at the surface of a melt pool is the main mechanism\nof keyhole generation during laser during laser-metal process-\ning. Semak and Matsunawa [28] demonstrated this behavior by\nperforming a theoretical analysis. In order to account for this\ncrucial e\ufb00ect within the present simulation framework, an ad-\nditional force per unit mass associated with the recoil pressure,\n\u02c6p, is included in the momentum equation of particle i as:\nFevap\ni\n= \u22121\nmi\n\u02c6pi(T) Ai ni\n(8)\nwherein Ai is the surface area of particle i, ni its surface nor-\nmal, and the temperature-dependent recoil pressure term \u02c6p(T)\nis similar to what [25] and [19] used in LPBF simulations, cal-\nculated from:\n\u02c6pi(T) = 0.54 Pa exp\n-\n\u2212HvMm\nR\n* 1\nT \u22121\nTv\n./\ni\n(9)\nwhere Pa is the ambient pressure, Hv the enthalpy of evapora-\ntion, Mm the molar weight, R the molar gas constant, and Tv the\nboiling temperature. This term acts on the SPH particle located\non the melt pool surface.\n3. Results and discussion\nThe test case studied here pertains to a single-track laser\npowder bed fusion of Inconel\u00ae 718, with the material data from\n[19] (see Tab. 1). A three-dimensional SPH model of this pro-\ncess was built by taking one powder layer of uniformly-spaced\nmaterial grains with a diameter of 30 \u00b5m deposited on a \ufb01xed\n390\u00d7210\u00d750 mm solid substrate. The resulting initial packing\ndensity of the homogeneous powder bed is roughly 52%. Fig. 2\nshows the geometry and initial con\ufb01guration of this problem.\n\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc65\ud835\udc65\ud835\udc65\ud835\udc65= 390 \u00b5m\n2 \ud835\udc5f\ud835\udc5f\ud835\udc5f\ud835\udc5f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\n\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc66\ud835\udc66\ud835\udc66\ud835\udc66= 210 \u00b5m\n\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc67\ud835\udc67\ud835\udc67\ud835\udc67= 50 \u00b5m\n2 \ud835\udc5f\ud835\udc5f\ud835\udc5f\ud835\udc5f\ud835\udc3f\ud835\udc3f\ud835\udc3f\ud835\udc3f\nLaser\nFig. 2. Initial con\ufb01guration of the 3D LPBF simulation.\nA total of approx. 76k SPH particles were used to discretize\nthe entire computational domain, leading to medium resolution\nwith a regular particle spacing of 4.38 \u00b5m. As mentioned in\nthe previous section, we consider a Wendland quintic function\nwith a smoothing length of h = 1.2dx for the SPH kernel in all\nsimulations. Due to numerical stability reasons, h has a larger\nmagnitude of 1.8dx for surface and molten particles. Please also\nnote that the validation of the present SPH code has been carried\nout by several analytical and experimental benchmark tests in\nour previous publications [17, 22, 29, 30, 31], hence will not be\nrepeated in this short manuscript.\n3.1. E\ufb00ect of recoil pressure\nAs explained in Sec. 2, the recoil pressure induced by the\nevaporation process has a signi\ufb01cant impact on the melt pool\ndynamics. Two LPBF simulations, i.e., with and without recoil\npressure, were carried out to demonstrate this e\ufb00ect. Both test\ncases consider a laser power of P = 200 W with a scan speed\nof v = 1.5 m/s.\nFig. 3 shows the melt pool shape and vertical velocity com-\nponents of these two cases simulated by the present SPH code.\nAccording to the experimental evidence (e.g., see in [32, 25]),\nthe recoil pressure deforms the liquid surface by pushing the\nliquid sidewards and leads to deeper penetration of the vapor-\nliquid interface. Comparing the predicted melt pool shapes in\nFig. 3 con\ufb01rms this procedure. On the top row, the magnitude\nand distribution of the vertical velocity component illustrate\nhow the material \ufb02ow in the melt pool can vary signi\ufb01cantly\nwhen the recoil pressure is taken into account. Vapor-induced\nvelocities dominate the process dynamics, heavily pushing the\n\ufb02ow downwards at the front of the melt pool. It can also be seen\nthat the inclusion of recoil pressure in this SPH model produces\nThis is a resupply of March 2023 as the template used in the publication of the original article contained errors. The content of the article has remained unaffected.",
+      "evidence_type": "text",
+      "label": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378\u2013384\n! \u02d9\u03c1i\n\" \u2248\u03c1i\n#\nj\n\u239b\u239c\u239c",
+      "node_id": "egn_evidence_8a33b824308c",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "direct_quotation": true,
+      "evidence_strength": "moderate",
+      "evidence_text": "with a smoothing length of h = 1.2dx for the SPH kernel in all simulations. Due to numerical stability reasons, h has a larger",
+      "evidence_type": "text",
+      "label": "with a smoothing length of h = 1.2dx for the SPH kernel in all simulations. Due ",
+      "node_id": "egn_evidence_b5304394449d",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model"
+    },
+    {
+      "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+      "direct_quotation": true,
+      "evidence_strength": "strong",
+      "evidence_text": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+      "evidence_type": "equation",
+      "label": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i",
+      "node_id": "egn_evidence_e80154f01045",
+      "page": 3,
+      "paper_id": "paper_03",
+      "section_id": "paper_03_section_model"
+    }
+  ],
+  "graph_references": [
+    {
+      "node_id": "egn_condition_0b816f04dce7",
+      "node_type": "Condition",
+      "label": "synthetic initial condition"
+    },
+    {
+      "node_id": "egn_condition_c5d14786c9fc",
+      "node_type": "Condition",
+      "label": "synthetic boundary condition"
+    },
+    {
+      "node_id": "egn_condition_e5e1cdd9096a",
+      "node_type": "Condition",
+      "label": "surface particle exposed to evaporation"
+    },
+    {
+      "node_id": "egn_eqmodel_69bd221f3ab3",
+      "node_type": "EquationModel",
+      "label": "Evaporation recoil force"
+    },
+    {
+      "node_id": "egn_evidence_8a33b824308c",
+      "node_type": "Evidence",
+      "label": "380 \nM. Afrasiabi  et al. / Procedia CIRP 113 (2022) 378\u2013384\n! \u02d9\u03c1i\n\" \u2248\u03c1i\n#\nj\n\u239b\u239c\u239c"
+    },
+    {
+      "node_id": "egn_evidence_b5304394449d",
+      "node_type": "Evidence",
+      "label": "with a smoothing length of h = 1.2dx for the SPH kernel in all simulations. Due "
+    },
+    {
+      "node_id": "egn_evidence_e80154f01045",
+      "node_type": "Evidence",
+      "label": "F_i^{evap}=-(1/m_i)\\hat{p}_i(T)A_i n_i"
+    },
+    {
+      "node_id": "egn_evidence_ec1edba53067",
+      "node_type": "Evidence",
+      "label": "An additional force per unit mass associated with recoil pressure is included in"
+    },
+    {
+      "node_id": "egn_material_2318a070805c",
+      "node_type": "Material",
+      "label": "SYNTHETIC_ALLOY_A"
+    },
+    {
+      "node_id": "egn_paper_4ca8215c37f0",
+      "node_type": "Paper",
+      "label": "paper_03"
+    },
+    {
+      "node_id": "egn_procedure_5cfcdbfd97f7",
+      "node_type": "ImplementationProcedure",
+      "label": "Evaporation recoil force procedure"
+    },
+    {
+      "node_id": "egn_quantity_6529e033d5d5",
+      "node_type": "Quantity",
+      "label": "Evaporation recoil force"
+    },
+    {
+      "node_id": "egn_quantity_819f17b4c079",
+      "node_type": "Quantity",
+      "label": "particle surface area"
+    },
+    {
+      "node_id": "egn_quantity_9cf2c08a706f",
+      "node_type": "Quantity",
+      "label": "with a smoothing length of h = 1.2dx for the SPH kernel in all"
+    },
+    {
+      "node_id": "egn_quantity_b11099900a7c",
+      "node_type": "Quantity",
+      "label": "temperature-dependent recoil pressure"
+    },
+    {
+      "node_id": "egn_section_9e0107f3e021",
+      "node_type": "Section",
+      "label": "2. Numerical method"
+    },
+    {
+      "node_id": "egn_verification_df557599118e",
+      "node_type": "VerificationResult",
+      "label": "verified"
+    },
+    {
+      "edge_id": "ege_9a3f982df2bf",
+      "relation": "HAS_OUTPUT"
+    },
+    {
+      "edge_id": "ege_ad963041a653",
+      "relation": "HAS_INPUT"
+    },
+    {
+      "edge_id": "ege_d35b149ff5c1",
+      "relation": "HAS_INPUT"
+    },
+    {
+      "edge_id": "ege_159b1adafc59",
+      "relation": "HAS_INPUT"
+    },
+    {
+      "edge_id": "ege_7c7e54132c8a",
+      "relation": "APPLIES_TO_MATERIAL"
+    },
+    {
+      "edge_id": "ege_ead063760db8",
+      "relation": "REQUIRES_CONDITION"
+    },
+    {
+      "edge_id": "ege_06e16c1592ae",
+      "relation": "REQUIRES_CONDITION"
+    },
+    {
+      "edge_id": "ege_84f3fab8ea6b",
+      "relation": "REQUIRES_CONDITION"
+    },
+    {
+      "edge_id": "ege_58282fe6597c",
+      "relation": "HAS_PROCEDURE"
+    },
+    {
+      "edge_id": "ege_3f8a8a866f2c",
+      "relation": "VERIFIED_BY"
+    },
+    {
+      "edge_id": "ege_5dbbe1bdbf88",
+      "relation": "DERIVED_FROM"
+    },
+    {
+      "edge_id": "ege_c2355734cedb",
+      "relation": "DERIVED_FROM"
+    },
+    {
+      "edge_id": "ege_4a9eb0aba507",
+      "relation": "DERIVED_FROM"
+    },
+    {
+      "edge_id": "ege_6f3911afbad0",
+      "relation": "DERIVED_FROM"
+    },
+    {
+      "edge_id": "ege_374446d9b6d6",
+      "relation": "LOCATED_IN"
+    },
+    {
+      "edge_id": "ege_35edf3fe9d36",
+      "relation": "LOCATED_IN"
+    },
+    {
+      "edge_id": "ege_bfae93730cb5",
+      "relation": "LOCATED_IN"
+    },
+    {
+      "edge_id": "ege_5f9f60185831",
+      "relation": "LOCATED_IN"
+    },
+    {
+      "edge_id": "ege_1929f3f77f02",
+      "relation": "LOCATED_IN"
+    },
+    {
+      "edge_id": "ege_153d98a63a36",
+      "relation": "LOCATED_IN"
+    }
+  ],
+  "traceability": {
+    "edge_traceability": {
+      "ege_06e16c1592ae": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_153d98a63a36": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_159b1adafc59": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_1929f3f77f02": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_35edf3fe9d36": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_374446d9b6d6": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_3f8a8a866f2c": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_4a9eb0aba507": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_58282fe6597c": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_5dbbe1bdbf88": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_5f9f60185831": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_6f3911afbad0": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_7c7e54132c8a": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_84f3fab8ea6b": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_9a3f982df2bf": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_ad963041a653": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_bfae93730cb5": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_c2355734cedb": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_d35b149ff5c1": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "ege_ead063760db8": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      }
+    },
+    "node_traceability": {
+      "egn_condition_0b816f04dce7": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_condition_c5d14786c9fc": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_condition_e5e1cdd9096a": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_eqmodel_69bd221f3ab3": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_evidence_8a33b824308c": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_evidence_b5304394449d": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_evidence_e80154f01045": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_evidence_ec1edba53067": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_material_2318a070805c": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_paper_4ca8215c37f0": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_procedure_5cfcdbfd97f7": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_quantity_6529e033d5d5": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_quantity_819f17b4c079": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_quantity_9cf2c08a706f": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_quantity_b11099900a7c": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_section_9e0107f3e021": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      },
+      "egn_verification_df557599118e": {
+        "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+        "controller_decision_id": "synthetic_clean_accept",
+        "evidence_ids": [
+          "ev_198ff0c9a5fe",
+          "ev_456eaaef04cc",
+          "ev_67424758c2dd",
+          "ev_edf47b8724ed"
+        ],
+        "original_builder_proposal_id": "proposal_150a84885fbe",
+        "page": 3,
+        "paper_id": "paper_03",
+        "provenance": {
+          "chunk_id": "paper_03_p003_displayed_equation_035e8afa76",
+          "created_at": "2026-07-21T23:29:22Z",
+          "extracting_actor": "phase3a2.builder_prototype.v1",
+          "page": 3,
+          "paper_id": "paper_03",
+          "schema_version": "phase3a1.v1",
+          "section_id": "paper_03_section_model",
+          "section_name": "2. Numerical method",
+          "source_artifact": "outputs/codex_verified/paper_03_verified.json",
+          "source_file": "paper_03_melt_pool_geometry_sph.pdf"
+        },
+        "reviewed_proposal_id": "proposal_adf0bec59894",
+        "section_id": "paper_03_section_model",
+        "section_name": "2. Numerical method",
+        "source_builder_packet_id": "builder_packet_03f7aac3861d",
+        "source_file": "paper_03_melt_pool_geometry_sph.pdf",
+        "source_record_id": "ekr_model_0b5075dd641f",
+        "verification_result_id": "ver_6e21d17cf49a"
+      }
+    }
+  },
+  "synthetic_evaluation": true,
+  "authoritative": false,
+  "executable": false,
+  "schema_version": "phase3c2.implementation_verification_result.v1"
+}
