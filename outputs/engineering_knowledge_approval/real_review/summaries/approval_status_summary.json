@@ -1,0 +1,53 @@
+{
+  "approved_count": 0,
+  "candidates": [
+    {
+      "approval_status": "AWAITING_HUMAN_APPROVAL",
+      "blocking_issue_count": 6,
+      "candidate_name": "Effective absorptivity model",
+      "controller_recommendation": "RECOMMEND_APPROVE_WITH_LIMITATIONS",
+      "human_decision": null,
+      "lifecycle_status": "PENDING",
+      "materialized": false,
+      "packet_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\packets\\effective_absorptivity_model_approval_packet.json",
+      "record_id": "ekr_model_da243e9d3b62",
+      "required_warning_count": 2,
+      "slug": "effective_absorptivity_model",
+      "template_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\decision_templates\\effective_absorptivity_model_blank_decision.json"
+    },
+    {
+      "approval_status": "AWAITING_HUMAN_APPROVAL",
+      "blocking_issue_count": 6,
+      "candidate_name": "Porosity response surface",
+      "controller_recommendation": "RECOMMEND_APPROVE_WITH_LIMITATIONS",
+      "human_decision": null,
+      "lifecycle_status": "PENDING",
+      "materialized": false,
+      "packet_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\packets\\porosity_response_surface_approval_packet.json",
+      "record_id": "ekr_model_e9d8ea42bf35",
+      "required_warning_count": 2,
+      "slug": "porosity_response_surface",
+      "template_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\decision_templates\\porosity_response_surface_blank_decision.json"
+    },
+    {
+      "approval_status": "AWAITING_HUMAN_APPROVAL",
+      "blocking_issue_count": 8,
+      "candidate_name": "Temperature-dependent recoil pressure",
+      "controller_recommendation": "RECOMMEND_APPROVE_WITH_LIMITATIONS",
+      "human_decision": null,
+      "lifecycle_status": "PENDING",
+      "materialized": false,
+      "packet_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\packets\\temperature_dependent_recoil_pressure_approval_packet.json",
+      "record_id": "ekr_eq_d7bc51d39e69",
+      "required_warning_count": 3,
+      "slug": "temperature_dependent_recoil_pressure",
+      "template_path": "C:\\Users\\pjfam\\agentic_mkg_project\\outputs\\engineering_knowledge_approval\\real_review\\decision_templates\\temperature_dependent_recoil_pressure_blank_decision.json"
+    }
+  ],
+  "generated_candidate_count": 3,
+  "materialized_count": 0,
+  "pending_count": 3,
+  "rejected_count": 0,
+  "revision_requested_count": 0,
+  "schema_version": "phase3c3.approval_result.v1"
+}

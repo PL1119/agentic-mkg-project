@@ -1,0 +1,32 @@
+[
+  {
+    "field": "boundary_conditions",
+    "reason": "Boundary conditions remain incomplete.",
+    "severity": "blocking"
+  },
+  {
+    "field": "initial_conditions",
+    "reason": "Initial conditions remain incomplete.",
+    "severity": "blocking"
+  },
+  {
+    "field": "explicit coefficient units",
+    "reason": "This field remains unresolved.",
+    "severity": "blocking"
+  },
+  {
+    "field": "full validity_ranges",
+    "reason": "This field remains unresolved.",
+    "severity": "blocking"
+  },
+  {
+    "field": "required_warning",
+    "reason": "Implementation sequence is inferred from direct dependencies and requires human confirmation.",
+    "severity": "warning"
+  },
+  {
+    "field": "required_warning",
+    "reason": "Document known unsupported regimes or state that they remain unknown.",
+    "severity": "warning"
+  }
+]

@@ -1,0 +1,588 @@
+{
+  "allowed_applicability": {
+    "materials": [],
+    "operating_conditions": [],
+    "regimes": [
+      "Source-scoped context involving LPBF densification"
+    ]
+  },
+  "applicable_materials": [],
+  "applicable_regimes": [
+    "Source-scoped context involving LPBF densification"
+  ],
+  "approval_packet_id": "approval_packet_0c345222a945",
+  "approval_status": "AWAITING_HUMAN_APPROVAL",
+  "assumptions": [
+    {
+      "condition_type": "assumption",
+      "description": "second-order polynomial response surface",
+      "directly_extracted": true,
+      "evidence": [
+        "ev_870b7acdd7ff"
+      ],
+      "structured_range": null
+    },
+    {
+      "condition_type": "assumption",
+      "description": "ordinary least-squares fit",
+      "directly_extracted": true,
+      "evidence": [
+        "ev_870b7acdd7ff"
+      ],
+      "structured_range": null
+    }
+  ],
+  "authoritative": false,
+  "available_human_decisions": [
+    "APPROVE",
+    "APPROVE_WITH_LIMITATIONS",
+    "REQUEST_REVISION",
+    "REJECT"
+  ],
+  "blocking_issues": [
+    {
+      "field": "physical parameter ranges",
+      "reason": "This field remains unresolved.",
+      "severity": "blocking"
+    },
+    {
+      "field": "units for coded variables",
+      "reason": "This field remains unresolved.",
+      "severity": "blocking"
+    },
+    {
+      "field": "boundary_conditions",
+      "reason": "Boundary conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "initial_conditions",
+      "reason": "Initial conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Implementation sequence is inferred from direct source dependencies and requires human confirmation.",
+      "severity": "warning"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Document known unsupported regimes or state that they remain unknown.",
+      "severity": "warning"
+    }
+  ],
+  "boundary_conditions": [],
+  "builder_proposal_reference": {
+    "builder_packet_id": "builder_packet_3846a44095be",
+    "proposal_id": "proposal_309b0cafcad4"
+  },
+  "calibration_requirements": [],
+  "candidate_name": "Porosity response surface",
+  "candidate_record_id": "ekr_model_e9d8ea42bf35",
+  "candidate_record_type": "model",
+  "content_support": {
+    "buckets": {
+      "direct": [
+        "applicable_materials",
+        "physical_meaning",
+        "variables"
+      ],
+      "inferred": [
+        "implementation_procedure"
+      ],
+      "paraphrased": [
+        "applicable_regimes",
+        "invalidity_conditions",
+        "purpose"
+      ],
+      "unresolved": [
+        "physical parameter ranges",
+        "units for coded variables",
+        "boundary_conditions",
+        "initial_conditions"
+      ],
+      "unsupported": []
+    },
+    "rows": [
+      {
+        "field_path": "applicable_materials",
+        "page": 1,
+        "paper_id": "paper_05",
+        "rationale": null,
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "DIRECT",
+        "supporting_text": "LPBF printing of CP titanium grade 1 powder",
+        "warning": null
+      },
+      {
+        "field_path": "applicable_regimes",
+        "page": 17,
+        "paper_id": "paper_05",
+        "rationale": null,
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "validated mainly for small cubical samples",
+        "warning": null
+      },
+      {
+        "field_path": "implementation_procedure",
+        "page": 1,
+        "paper_id": "paper_05",
+        "rationale": "The paper states the coded-variable assignments and OLS basis; the ordered procedure only expresses the necessary execution order.",
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "INFERRED",
+        "supporting_text": null,
+        "warning": "Implementation sequence is inferred from direct source dependencies and requires human confirmation."
+      },
+      {
+        "field_path": "invalidity_conditions",
+        "page": 6,
+        "paper_id": "paper_05",
+        "rationale": null,
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "The paper reports that the response surface does not completely describe very high porosity and is validated mainly for small specimens.",
+        "warning": null
+      },
+      {
+        "field_path": "physical_meaning",
+        "page": 3,
+        "paper_id": "paper_05",
+        "rationale": null,
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "DIRECT",
+        "supporting_text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+        "warning": null
+      },
+      {
+        "field_path": "purpose",
+        "page": 1,
+        "paper_id": "paper_05",
+        "rationale": null,
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "a design of experiments is used in order to establish a process window on laser power, hatch distance, and scanning speed to minimize volume porosity in the as-printed state.",
+        "warning": null
+      },
+      {
+        "field_path": "variables",
+        "page": 3,
+        "paper_id": "paper_05",
+        "rationale": null,
+        "section_id": "paper_05_section_optimization",
+        "section_name": "2.1 Process parameter optimization",
+        "support_label": "DIRECT",
+        "supporting_text": "X1, X2, and X3 are scanning speed, laser power, and hatch distance; coefficients are fitted by ordinary least squares.",
+        "warning": null
+      }
+    ]
+  },
+  "controller_recommendation": "RECOMMEND_APPROVE_WITH_LIMITATIONS",
+  "data_mode": "REAL",
+  "equation_text": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+  "evidence_references": [
+    {
+      "chunk_id": null,
+      "direct_quotation": false,
+      "evidence_id": "ev_870b7acdd7ff",
+      "evidence_strength": "moderate",
+      "evidence_text": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_05",
+      "section_id": "paper_05_section_optimization",
+      "section_name": "2.1 Process parameter optimization",
+      "source_file": "paper_05_titanium_optimization.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_ebb0fa7f4806",
+      "evidence_strength": "moderate",
+      "evidence_text": "Bermingham et al. (2015), Mantri et al. (2017), Xue et al. (2019),\nZhang et al. (2019), Zhang et al. (2020b), Wang et al. (2021), and\nKennedy et al. (2022). Additionally, the possibility of Y2O3 particles\nacting as the nuclei for β-grain formation in titanium is discussed\n(Tian et al., 2006; Xu et al., 2020; Wang et al., 2021; Kennedy et al.,\n2022), among other possible inﬂuences of yttrium or Y2O3, which\nwill be addressed later. Within the present study, the combined\neffects of the described alloying elements are investigated in order to\ndevelop a (more) biocompatible near-α or (α+β) titanium alloy\ntailored to LPBF printing. The effects of yttrium and boron additions\non biocompatibility or potential toxicity were investigated by\nFeyerabend et al. (2010), Ebel et al. (2011), Bahl et al. (2014),\nMálek et al. (2014), and Weng et al. (2020). To conclude, small\namounts of yttrium and boron seem to be acceptable as alloying\nelements.\nTo summarize, in regard to the described limitations and\nchallenges, the present study provides a suitable set of processing\nparameters for LPBF printing of CP titanium grade 1 powder,\nachieving low residual porosity in the as-printed state for small\nsamples and high static mechanical properties of strength and\nductility in the as-printed milled state. Based on this, LPBF\nprinting of small CP titanium components directly usable in\napplications\nwithout\ndynamic\nloads\nmight\nbe\nachievable.\nMoreover, the present study proposes a new titanium alloy for\nmedical implant applications with the alloying elements oxygen,\niron, carbon, silicon, gold, boron, and yttrium as the potential\ncandidate to achieve a lower anisotropy after LPBF processing\nand a suspected higher biocompatibility than conventional (α+β)\ntitanium alloys established for medical applications. Nevertheless,\nfurther investigations are necessary for LPBF processing of this alloy.\nIn\naddition,\nthe\npresent\nknowledge\nand\nunderstanding\nof\nmicrostructure formation of yttrium-alloyed titanium alloys is\ncomplemented, and the current knowledge gaps and frontiers\nrequiring further investigations are highlighted.\n2 Materials and methods\n2.1 LPBF\n2.1.1 CP titanium powder\nSpherical CP titanium powder of two production batches was\nobtained from ECKART TLS GmbH, Germany, with a chemical\ncomposition of Ti-0.174O-0.016C-0.12Fe and Ti-0.15O-0.012C-\n0.19Fe and a D50 value of approximately 31 and 27 µm and\nD90\nvalue\nof\napproximately\n48\nand\n42 μm,\nrespectively,\naccording to the provided inspection certiﬁcate 3.1 (EN 10204).\nConsequently, both chemical compositions correspond to CP\ntitanium grade 1 according to ASTM F67 (0.08% carbon, 0.20%\niron, and 0.18% oxygen maximum) (ASTM International, 2013b) in\nthe as-received state. Powder sieving was performed under a\nprotective argon atmosphere using meshes with mesh widths of\n45 µm and 63 μm.\n2.1.2 Process parameter optimization\nFor volume process parameter optimization, a Doehlert design\n(Doehlert,\n1970)\nwas\nused\nanalogous\nto\nthe\nstudies\nof\nPerevoshchikova et al. (2017), who used this experimental design\nsuccessfully for LPBF printing of a nickel-based superalloy. Within\nthe present study, the effects of the laser power, scanning speed, and\nhatch distance (distance between parallel scan tracks) on the\nporosity was studied using the ﬁrst alloy batch (reused, sieved\npowder). These process parameters varied between 40 and 360 W\n(seven variations in terms of the Doehlert matrix used), 100 and\n2,000 mm/s (ﬁve variations), and 50 and 130 µm (three variations),\nrespectively. The parameter ranges were chosen with respect to\nprocess parameters described in the literature for LPBF printing of\nCP titanium and to a process parameter set provided by the machine\nmanufacturer. In order to provide a comprehensive analysis, all\nthree parameter ranges were chosen to be rather large to cover a wide\nvariety of process parameters. Since it was assumed that the laser\npower has the most signiﬁcant inﬂuence on the porosity, seven\nvariations were used for this parameter within the Doehlert design,\nwhereas ﬁve and three (assumed to have the least inﬂuence) were\napplied for the scanning speed and hatch distance, respectively.\nCubical samples with an edge length of approximately 10 mm\n(excluding printed support structures) were printed using a\nSLM®125\nLPBF\nmachine\nfrom\nSLM\nSolutions\nGroup\nAG,\nGermany.\nA\nnon-rotating\nstripe\npattern\nwith\nstripes\nperpendicular to the gas ﬂow direction, a titanium substrate plate\nheated to 200°C, an argon gas ﬂow velocity of 6 m/s (ﬂow velocity\nmeasured within the piping of the LPBF machine), and a layer\nthickness of 30 µm were used. Regarding the border process\nparameters, which can be set independently, the laser power and\nscanning speed also varied according to the Doehlert design in\nconjunction with the volume process parameters. Two borders were\nprinted after performing the hatching of the volume. These border\nprocess parameters are not of relevance in volume process\nparameter optimization, since the border was excluded during\nporosity measurements (see Section 2.4) but were studied in\norder\nto\nobtain\na\nsuitable\ncombination.\nOther\nparameters\naffecting border and volume processing, but which were not seen\nto be relevant for the present study, were either kept according to the\nvalues provided by the LPBF machine manufacturer or set to values\nthat were assumed to be appropriate for the experiment. Before the\nLPBF process started, the building chamber was ﬂushed several\ntimes with argon of purity 99.999%. The process was started with an\noxygen value of approximately 0.04%, measured by using the\nmachine software. Due to the comparable small amount of\npowder used for printing, the surplus powder of the overﬂow\ncontainer was reused once without prior sieving during the\nprinting of the specimens. The hold time until continuation of\nthe print job is negligible as described later. The resulting porosity\nwas optically determined on metallographic samples as described in\nSection 2.4.\nIn order to calculate the response surface, the procedure of\nPerevoshchikova et al. (2017) was applied. A second order\npolynomial function was used to describe the inﬂuence of the\nthree process parameters on the porosity, P:\nP ! aX1 + bX2 + cX3 + dX2\n1 + eX2\n2 + fX2\n3 + gX1X2 + hX1X3\n+ iX2X3 + j,\n(1)\nwith X1, X2, and X3 being the coded values of the scanning speed,\nlaser power, and hatch distance, respectively (for details on Doehlert\ndesign, see Doehlert, 1970). The coefﬁcients a till j of Eq. 1 were\nFrontiers in Bioengineering and Biotechnology\nfrontiersin.org\n03\nHaase et al.\n10.3389/fbioe.2023.1260925",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_05",
+      "section_id": "paper_05_section_optimization",
+      "section_name": "2.1 Process parameter optimization",
+      "source_file": "paper_05_titanium_optimization.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": null,
+      "direct_quotation": true,
+      "evidence_id": "ev_40b103253c82",
+      "evidence_strength": "strong",
+      "evidence_text": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_05",
+      "section_id": "paper_05_section_optimization",
+      "section_name": "2.1 Process parameter optimization",
+      "source_file": "paper_05_titanium_optimization.pdf",
+      "verification_agent": null
+    }
+  ],
+  "evidence_repair_reference": {
+    "repaired_record_id": "ekr_model_e9d8ea42bf35",
+    "review_packet_id": "repair_review_bd612937d32f"
+  },
+  "expected_units": [],
+  "human_decision_template_fields": [
+    "reviewer_name",
+    "reviewer_role",
+    "review_date",
+    "decision",
+    "rationale",
+    "approved_limitations",
+    "optional_comments"
+  ],
+  "implementation_procedure": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Porosity response surface.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "X1",
+        "X2",
+        "X3",
+        "ordinary least-squares fit",
+        "second-order polynomial response surface"
+      ],
+      "supporting_evidence": [
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806",
+        "ev_40b103253c82"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Porosity response surface"
+      ],
+      "required_inputs": [
+        "X1",
+        "X2",
+        "X3",
+        "ordinary least-squares fit",
+        "second-order polynomial response surface"
+      ],
+      "supporting_evidence": [
+        "ev_870b7acdd7ff",
+        "ev_ebb0fa7f4806",
+        "ev_40b103253c82"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "implementation_verification_reference": {
+    "assumptions_status": "INSUFFICIENT_INFORMATION",
+    "authoritative": false,
+    "blocking_issues": [
+      {
+        "category": "equation_identity",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No selected governed support bundle is available for equation verification."
+      },
+      {
+        "category": "governance_availability",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No Controller-approved active engineering model is available for real governed implementation verification."
+      }
+    ],
+    "boundary_condition_status": "INSUFFICIENT_INFORMATION",
+    "condition_status": "INSUFFICIENT_INFORMATION",
+    "contradicted_claims": [],
+    "created_at": "2026-07-24T03:04:26Z",
+    "deterministic_signature": "8b33bf9217439377970bbf45c834a84b4af98ad3d9e4fc6f5e8764e37061d70b",
+    "dimensional_status": "INSUFFICIENT_INFORMATION",
+    "engineering_request_id": "engr_impl_request_10c223aa3c0e",
+    "equation_identity_status": "INSUFFICIENT_INFORMATION",
+    "evidence_references": [],
+    "evidence_status": "INSUFFICIENT_INFORMATION",
+    "executable": false,
+    "governed_graph_version": null,
+    "graph_references": [],
+    "implementation_proposal_id": "engr_impl_2f0b936024cf",
+    "implementation_readiness": "NOT_IMPLEMENTABLE_FROM_AVAILABLE_EVIDENCE",
+    "implementation_step_status": "INSUFFICIENT_INFORMATION",
+    "insufficient_information_claims": [
+      {
+        "category": "equation_identity",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No selected governed support bundle is available for equation verification."
+      },
+      {
+        "category": "output_quantity",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "The requested quantity or model output is missing, so quantity compatibility cannot be verified."
+      },
+      {
+        "category": "variable_definitions",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No variable or parameter definitions were provided for verification."
+      },
+      {
+        "category": "material_applicability",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No grounded material applicability metadata is available."
+      },
+      {
+        "category": "operating_conditions",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No explicit operating-condition applicability metadata is available."
+      },
+      {
+        "category": "required_inputs",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "The proposal does not document a grounded required-input set."
+      },
+      {
+        "category": "provenance",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "Paper/page provenance is incomplete in the verification packet."
+      },
+      {
+        "category": "evidence",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No evidence references are available in the verification packet."
+      },
+      {
+        "category": "validation_plan",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No grounded validation plan is available for the proposed implementation."
+      }
+    ],
+    "invalidity_conditions": [],
+    "material_applicability_status": "INSUFFICIENT_INFORMATION",
+    "missing_information": [
+      "No selected governed support bundle is available for equation verification.",
+      "The requested quantity or model output is missing, so quantity compatibility cannot be verified.",
+      "No variable or parameter definitions were provided for verification.",
+      "No grounded material applicability metadata is available.",
+      "No explicit operating-condition applicability metadata is available.",
+      "The proposal does not document a grounded required-input set.",
+      "Paper/page provenance is incomplete in the verification packet.",
+      "No evidence references are available in the verification packet.",
+      "No grounded validation plan is available for the proposed implementation."
+    ],
+    "nonblocking_warnings": [
+      "No Controller-approved active engineering model is available for real governed verification."
+    ],
+    "numerical_method_status": "INSUFFICIENT_INFORMATION",
+    "output_quantity_status": "INSUFFICIENT_INFORMATION",
+    "overall_status": "INSUFFICIENT_EVIDENCE",
+    "provenance_status": "INSUFFICIENT_INFORMATION",
+    "regime_applicability_status": "INSUFFICIENT_INFORMATION",
+    "requested_revisions": [
+      "Wait for Controller-approved active knowledge before implementation verification can proceed meaningfully."
+    ],
+    "required_input_status": "INSUFFICIENT_INFORMATION",
+    "required_user_follow_up": [
+      "Should this request wait for PI approval of pending governed engineering knowledge?"
+    ],
+    "retrieval_result_id": "engr_result_fa5061bd8105",
+    "schema_version": "phase3c2.implementation_verification_result.v1",
+    "suitability_conditions": [],
+    "suitability_status": "INSUFFICIENT_INFORMATION",
+    "support_bundle_ids": [],
+    "supported_claims": [],
+    "supported_with_limitations_claims": [],
+    "synthetic_evaluation": false,
+    "traceability": {},
+    "unit_status": "INSUFFICIENT_INFORMATION",
+    "unsupported_claims": [],
+    "validation_plan_status": "INSUFFICIENT_INFORMATION",
+    "variable_definition_status": "INSUFFICIENT_INFORMATION",
+    "verification_packet_id": "engr_impl_verify_packet_4de128f354f8",
+    "verification_result_id": "engr_impl_verify_9449888bdc1b",
+    "verifier_identity": "phase3c2_engineering_implementation_verifier",
+    "verifier_version": "v1"
+  },
+  "initial_conditions": [],
+  "intended_engineering_purpose": "Computes or represents porosity response surface.",
+  "invalidity_conditions": [],
+  "limitations": [],
+  "normalized_equation": "P=aX_1+bX_2+cX_3+dX_1^2+eX_2^2+fX_3^2+gX_1X_2+hX_1X_3+iX_2X_3+j",
+  "numerical_considerations": [],
+  "numerical_use_supported": false,
+  "numerical_use_warning": "Numerical use is not currently supported until units, boundary conditions, initial conditions, and validity ranges are completed.",
+  "operating_conditions": [],
+  "outputs": [
+    {
+      "description": null,
+      "name": "Porosity response surface",
+      "role": "output",
+      "source_evidence": [
+        "ev_870b7acdd7ff"
+      ],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "packet_signature": "1f8091a16ea234d9fa6127bd502cdca9492c150c2f4541558ae8e7394f2c1e36",
+  "parameters": [],
+  "physical_meaning": "Represents the source-scoped behavior associated with LPBF densification.",
+  "predicted_or_modeled_quantity": "Porosity response surface",
+  "prior_controller_decision_reference": {
+    "action": "HOLD_FOR_MORE_EVIDENCE",
+    "controller_decision_id": "controller_decision_53c689eda550",
+    "controller_packet_id": "controller_packet_43b206e89df4",
+    "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered."
+  },
+  "recommended_decision_options": [
+    "APPROVE_WITH_LIMITATIONS",
+    "REQUEST_REVISION",
+    "HOLD_FOR_MORE_EVIDENCE",
+    "REJECT"
+  ],
+  "required_confirmation_text": "I explicitly approve only the scoped engineering knowledge and limitations stated in this decision.",
+  "required_inputs": [
+    "coded scanning speed",
+    "coded laser power",
+    "coded hatch distance",
+    "X1",
+    "X2",
+    "X3",
+    "ordinary least-squares fit",
+    "second-order polynomial response surface"
+  ],
+  "required_warning_candidates": [
+    "Implementation sequence is inferred from direct source dependencies and requires human confirmation.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "schema_version": "phase3c3.human_approval_packet.v1",
+  "scientifically_defensible_approve_with_limitations_options": [
+    {
+      "approved_limitations": [
+        "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+        "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+        "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed."
+      ],
+      "option_id": "qualitative_source_scoped_only",
+      "promotion_eligible_now": true,
+      "required_warnings": [
+        "Implementation sequence is inferred from direct source dependencies and requires human confirmation.",
+        "Document known unsupported regimes or state that they remain unknown.",
+        "Human approval cannot remove unresolved scientific gaps."
+      ],
+      "still_blocked_by": [
+        "physical parameter ranges",
+        "units for coded variables",
+        "boundary_conditions",
+        "initial_conditions"
+      ],
+      "title": "Qualitative source-scoped approval only"
+    },
+    {
+      "approved_limitations": [
+        "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+        "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+        "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed.",
+        "Treat the relation as a pending candidate until the missing engineering constraints are resolved."
+      ],
+      "option_id": "implementation_waiting_for_evidence_completion",
+      "promotion_eligible_now": false,
+      "required_warnings": [
+        "Implementation sequence is inferred from direct source dependencies and requires human confirmation.",
+        "Document known unsupported regimes or state that they remain unknown.",
+        "This model is not yet ready for governed numerical use."
+      ],
+      "still_blocked_by": [
+        "physical parameter ranges",
+        "units for coded variables",
+        "boundary_conditions",
+        "initial_conditions"
+      ],
+      "title": "Prepare downstream display only after evidence completion"
+    }
+  ],
+  "source_passage": "A second-order polynomial function was used to describe the influence of three process parameters on porosity.",
+  "source_references": [
+    {
+      "chunk_id": null,
+      "page": 3,
+      "paper_id": "paper_05",
+      "section_id": "paper_05_section_optimization",
+      "section_name": "2.1 Process parameter optimization",
+      "source_file": "paper_05_titanium_optimization.pdf"
+    }
+  ],
+  "unresolved_fields": [
+    "physical parameter ranges",
+    "units for coded variables",
+    "boundary_conditions",
+    "initial_conditions"
+  ],
+  "validation_requirements": [],
+  "validity_ranges": [],
+  "variables": [
+    {
+      "description": "coded scanning speed",
+      "name": "coded scanning speed",
+      "role": "variable",
+      "source_evidence": [
+        "ev_870b7acdd7ff"
+      ],
+      "symbol": "X1",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "coded laser power",
+      "name": "coded laser power",
+      "role": "variable",
+      "source_evidence": [
+        "ev_870b7acdd7ff"
+      ],
+      "symbol": "X2",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "coded hatch distance",
+      "name": "coded hatch distance",
+      "role": "variable",
+      "source_evidence": [
+        "ev_870b7acdd7ff"
+      ],
+      "symbol": "X3",
+      "unit": null,
+      "value": null
+    }
+  ],
+  "verifier_result_reference": {
+    "reviewed_proposal_id": "proposal_57bf0a1335ad",
+    "verification_result_id": "ver_566e1caf4972"
+  }
+}

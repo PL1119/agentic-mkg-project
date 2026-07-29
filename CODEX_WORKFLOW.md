@@ -281,4 +281,17 @@ Minimal file-based workflow:
 .\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow apply-human-decision --decision-file <path-to-completed-decision-json>
 ```
 
-The current real recoil-pressure model remains pending until that explicit human decision is supplied.
+`generate-real-review` now discovers every real repaired candidate that already has:
+
+- a repaired record
+- a repair review packet
+- a repair approval template
+- a real proposal bundle
+
+In the current repository state on Wednesday, July 29, 2026, that produces three independent pending human-review packet sets:
+
+- `Temperature-dependent recoil pressure`
+- `Effective absorptivity model`
+- `Porosity response surface`
+
+Each candidate remains pending until an explicit human decision artifact is supplied for that record. A rejection or revision request is recorded for that record only and does not materialize graph knowledge.

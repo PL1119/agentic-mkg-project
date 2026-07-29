@@ -42,6 +42,15 @@ def _format_review_status(candidate: dict[str, Any]) -> str:
     controller_decision = str(candidate.get("controller_decision") or "").upper()
     repair_status = str(candidate.get("repair_status") or "").upper()
     readiness = str(candidate.get("readiness_assessment") or "").upper()
+    if approval_status in {"awaiting_human_approval", "approved_human_decision_recorded", "rejected_by_human_reviewer", "revision_requested_by_human_reviewer"}:
+        if approval_status == "awaiting_human_approval":
+            return "Awaiting Human Approval"
+        if approval_status == "approved_human_decision_recorded":
+            return "Approved"
+        if approval_status == "rejected_by_human_reviewer":
+            return "Rejected"
+        if approval_status == "revision_requested_by_human_reviewer":
+            return "Revision Required"
     if approval_status.startswith("approval_packet_generated"):
         return "Awaiting Human Approval"
     if "REQUEST_REVISION" in {lifecycle_status, controller_decision, repair_status}:
@@ -63,6 +72,14 @@ def _reason_not_approved(candidate: dict[str, Any]) -> str:
         return str(candidate["controller_reasoning"])
     if candidate.get("requested_revisions"):
         return f"Requested revision: {candidate['requested_revisions'][0]}"
+    if str(candidate.get("approval_status") or "") in {"awaiting_human_approval", "approved_human_decision_recorded", "rejected_by_human_reviewer", "revision_requested_by_human_reviewer"}:
+        status = str(candidate.get("approval_status") or "")
+        if status == "awaiting_human_approval":
+            return "Explicit human approval has not been completed."
+        if status == "rejected_by_human_reviewer":
+            return "A human reviewer rejected this candidate for governed promotion."
+        if status == "revision_requested_by_human_reviewer":
+            return "A human reviewer requested revision before any governed promotion."
     if str(candidate.get("approval_status") or "").startswith("approval_packet_generated"):
         return "Explicit human approval has not been completed."
     return "Additional scientific review is still required before governed promotion."

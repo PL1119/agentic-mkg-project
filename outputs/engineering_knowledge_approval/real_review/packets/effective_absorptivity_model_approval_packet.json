@@ -1,0 +1,593 @@
+{
+  "allowed_applicability": {
+    "materials": [],
+    "operating_conditions": [],
+    "regimes": [
+      "Source-scoped context involving laser absorption"
+    ]
+  },
+  "applicable_materials": [],
+  "applicable_regimes": [
+    "Source-scoped context involving laser absorption"
+  ],
+  "approval_packet_id": "approval_packet_49c590f96882",
+  "approval_status": "AWAITING_HUMAN_APPROVAL",
+  "assumptions": [
+    {
+      "condition_type": "assumption",
+      "description": "empirical transition/keyhole scaling law",
+      "directly_extracted": true,
+      "evidence": [
+        "ev_831307e922f5"
+      ],
+      "structured_range": null
+    }
+  ],
+  "authoritative": false,
+  "available_human_decisions": [
+    "APPROVE",
+    "APPROVE_WITH_LIMITATIONS",
+    "REQUEST_REVISION",
+    "REJECT"
+  ],
+  "blocking_issues": [
+    {
+      "field": "boundary_conditions",
+      "reason": "Boundary conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "initial_conditions",
+      "reason": "Initial conditions remain incomplete.",
+      "severity": "blocking"
+    },
+    {
+      "field": "explicit coefficient units",
+      "reason": "This field remains unresolved.",
+      "severity": "blocking"
+    },
+    {
+      "field": "full validity_ranges",
+      "reason": "This field remains unresolved.",
+      "severity": "blocking"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Implementation sequence is inferred from direct dependencies and requires human confirmation.",
+      "severity": "warning"
+    },
+    {
+      "field": "required_warning",
+      "reason": "Document known unsupported regimes or state that they remain unknown.",
+      "severity": "warning"
+    }
+  ],
+  "boundary_conditions": [],
+  "builder_proposal_reference": {
+    "builder_packet_id": "builder_packet_632afdf2353c",
+    "proposal_id": "proposal_5179c5e04037"
+  },
+  "calibration_requirements": [],
+  "candidate_name": "Effective absorptivity model",
+  "candidate_record_id": "ekr_model_da243e9d3b62",
+  "candidate_record_type": "model",
+  "content_support": {
+    "buckets": {
+      "direct": [
+        "applicable_materials",
+        "applicable_regimes",
+        "physical_meaning",
+        "variables"
+      ],
+      "inferred": [
+        "implementation_procedure"
+      ],
+      "paraphrased": [
+        "invalidity_conditions",
+        "purpose"
+      ],
+      "unresolved": [
+        "boundary_conditions",
+        "initial_conditions",
+        "explicit coefficient units",
+        "full validity_ranges"
+      ],
+      "unsupported": []
+    },
+    "rows": [
+      {
+        "field_path": "applicable_materials",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "DIRECT",
+        "supporting_text": "including Ti6Al4V, 316L stainless steel, and Inconel 625",
+        "warning": null
+      },
+      {
+        "field_path": "applicable_regimes",
+        "page": 2,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "DIRECT",
+        "supporting_text": "This paper focuses on the laser absorptivity in the transition mode and keyhole mode.",
+        "warning": null
+      },
+      {
+        "field_path": "implementation_procedure",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": "The paper explicitly states that A_e is computed first and then supplied to the thermal model; the ordered steps only make that dependency explicit.",
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "INFERRED",
+        "supporting_text": null,
+        "warning": "Implementation sequence is inferred from direct dependencies and requires human confirmation."
+      },
+      {
+        "field_path": "invalidity_conditions",
+        "page": 5,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "When the process conditions enter the keyhole-mode melting regime, the predictions of molten pool depth cannot capture the variation of experimental results very well.",
+        "warning": null
+      },
+      {
+        "field_path": "physical_meaning",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "DIRECT",
+        "supporting_text": "This model captures the change of laser absorptivity in the transition-mode regime and keyhole melting regime [20].",
+        "warning": null
+      },
+      {
+        "field_path": "purpose",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "PARAPHRASED",
+        "supporting_text": "where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model.",
+        "warning": null
+      },
+      {
+        "field_path": "variables",
+        "page": 3,
+        "paper_id": "paper_02",
+        "rationale": null,
+        "section_id": "paper_02_section_model",
+        "section_name": "2. Analytical Modeling",
+        "support_label": "DIRECT",
+        "supporting_text": "where, Ae represents the effective absorptivity, which will be used as the input absorptivity for the thermal model. ... P is the laser power, u is the scanning speed",
+        "warning": null
+      }
+    ]
+  },
+  "controller_recommendation": "RECOMMEND_APPROVE_WITH_LIMITATIONS",
+  "data_mode": "REAL",
+  "equation_text": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+  "evidence_references": [
+    {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "direct_quotation": false,
+      "evidence_id": "ev_831307e922f5",
+      "evidence_strength": "moderate",
+      "evidence_text": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.",
+      "evidence_type": "paraphrase",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_02",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "direct_quotation": true,
+      "evidence_id": "ev_0a73385e428b",
+      "evidence_strength": "moderate",
+      "evidence_text": "Appl. Sci. 2022, 12, 11926\n3 of 10\nlaser melting process. Ji et al. [33] predicted the grain size characteristics in metal additive\nmanufacturing using an analytical strategy. Ning et al. [34] proposed a complete analytical\nmethod to compute the part porosity in LPBF induced by lack-of-fusion, and the effect of\npowder packing density was considered. Wang et al. [7] developed a simple analytical\nexpression to estimate the surface roughness of parts built by selective laser melting, with\nthe assumption of a circular molten pool cross-section above the substrate. Ning et al. [35]\nproposed an analytical temperature prediction method based on the point-moving heat\nsource model and a heat loss solution. The heat loss through part boundaries was consid-\nered in that model. Tang et al. [36] and Seidel et al. [37] employed the Rosenthal equation\nto predict the temperature proﬁles and molten pool dimensions in LPBF, with absorptivity\nas constant values. Promoppatum et al. [38] also used the Rosenthal equation to obtain the\nmolten pool size. The sensitivity analysis of predicted results to laser absorption was con-\nducted in that paper. However, there is no reported model in the literature which takes into\naccount the relationship between laser absorptivity and process conditions in the prediction\nof temperature distribution and molten pool shapes. The coefﬁcient of laser absorption\nwill signiﬁcantly be affected by the process conditions in the laser powder bed fusion\nprocess [39,40]. The consideration of process conditions-dependent laser absorptivity will\nsimulate the melting behavior in LPBF better and thus increase the predictive accuracy of\nthe computational models for temperature distribution and molten pool geometries.\nIn this research, the molten pool dimensions of Ti6Al4V in powder bed fusion additive\nmanufacturing were predicted by an analytical thermal model, with the consideration\nof the difference in laser absorptivity under different process conditions. A scaling law-\nbased empirical model for absorptivity was employed to compute the different laser\nabsorptivity in LPBF. A point moving heat source model with a closed-form solution\nwas used to compute the temperature proﬁles in single tracks. The absorptivity, thermal\nproperties of the material, and process conditions were the inputs for the analytical thermal\nmodel. By comparing the calculated temperature distribution with the melting temperature,\nthe molten pool shapes were determined. The predicted molten pool dimensions were\ncompared with experimental measurements of Ti6Al4V to validate the presented analytical\nmethod. The computational time was recorded. The sensitivity of molten pool width and\ndepth to normalized enthalpy were studied.\n2. Analytical Modeling\nThis study presents an analytical strategy to predict the temperature proﬁles and\nestimate the molten pool dimensions in the powder bed fusion process, with the consider-\nation of process conditions-dependent absorptivity. An empirical model was employed\nto correlate the process conditions with the laser absorptivity of powder materials. A\nclosed-form heat source model was used to compute the temperature distribution, based\non the information on material properties, process conditions, and absorptivity. The molten\npool geometries were obtained by comparing the melting temperature of the material with\nthe calculated temperature proﬁles.\nThe empirical model for the calculation of absorptivity was proposed by Ye et al.\nin [20], which was obtained by scaling law and curve ﬁtting of plenty of experimental\nmeasurements of absorptivity of various materials, including Ti6Al4V, 316L stainless steel,\nand Inconel 625. This model captures the change of laser absorptivity in the transition-mode\nregime and keyhole melting regime [20]. It can be expressed as:\nAe = 0.70\n⇣\n1 −e\n−0.66bAmL⇤\nth\n⌘\n(1)\nwhere, Ae represents the effective absorptivity, which will be used as the input absorptivity\nfor the thermal model. bAm =\nAmP\nprcTm\np\nDua3 represents the normalized enthalpy when the\nabsorptivity is the minimum of absorptivity (Am) measured in the transition regime. In\nthis equation, P is the laser power, u is the scanning speed, a denotes the laser beam radius,",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_02",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "direct_quotation": true,
+      "evidence_id": "ev_ff30b536d197",
+      "evidence_strength": "moderate",
+      "evidence_text": "regime and keyhole melting regime [20]. It can be expressed as: Ae = 0.70",
+      "evidence_type": "text",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_02",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "verification_agent": null
+    },
+    {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "direct_quotation": true,
+      "evidence_id": "ev_a4969e8ea104",
+      "evidence_strength": "strong",
+      "evidence_text": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+      "evidence_type": "equation",
+      "extraction_agent": "phase3a2.builder_prototype.v1",
+      "page": 3,
+      "paper_id": "paper_02",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_file": "paper_02_analytical_molten_pool.pdf",
+      "verification_agent": null
+    }
+  ],
+  "evidence_repair_reference": {
+    "repaired_record_id": "ekr_model_da243e9d3b62",
+    "review_packet_id": "repair_review_c0ac11463099"
+  },
+  "expected_units": [],
+  "human_decision_template_fields": [
+    "reviewer_name",
+    "reviewer_role",
+    "review_date",
+    "decision",
+    "rationale",
+    "approved_limitations",
+    "optional_comments"
+  ],
+  "implementation_procedure": [
+    {
+      "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Effective absorptivity model.",
+      "order": 1,
+      "produced_outputs": [],
+      "required_inputs": [
+        "A_e",
+        "P",
+        "empirical transition/keyhole scaling law",
+        "u"
+      ],
+      "supporting_evidence": [
+        "ev_831307e922f5",
+        "ev_0a73385e428b",
+        "ev_ff30b536d197",
+        "ev_a4969e8ea104"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "This step is inferred from the source packet and is not yet authoritative."
+      ]
+    },
+    {
+      "instruction": "Evaluate the equation or model exactly as written in the source packet and preserve the cited provenance with the computed result.",
+      "order": 2,
+      "produced_outputs": [
+        "Effective absorptivity model"
+      ],
+      "required_inputs": [
+        "A_e",
+        "P",
+        "empirical transition/keyhole scaling law",
+        "u"
+      ],
+      "supporting_evidence": [
+        "ev_831307e922f5",
+        "ev_0a73385e428b",
+        "ev_ff30b536d197",
+        "ev_a4969e8ea104"
+      ],
+      "unit_notes": [],
+      "warnings": [
+        "Do not assume unsupported units, calibration constants, or validity ranges."
+      ]
+    }
+  ],
+  "implementation_verification_reference": {
+    "assumptions_status": "INSUFFICIENT_INFORMATION",
+    "authoritative": false,
+    "blocking_issues": [
+      {
+        "category": "equation_identity",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No selected governed support bundle is available for equation verification."
+      },
+      {
+        "category": "governance_availability",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No Controller-approved active engineering model is available for real governed implementation verification."
+      }
+    ],
+    "boundary_condition_status": "INSUFFICIENT_INFORMATION",
+    "condition_status": "INSUFFICIENT_INFORMATION",
+    "contradicted_claims": [],
+    "created_at": "2026-07-24T03:04:26Z",
+    "deterministic_signature": "8b33bf9217439377970bbf45c834a84b4af98ad3d9e4fc6f5e8764e37061d70b",
+    "dimensional_status": "INSUFFICIENT_INFORMATION",
+    "engineering_request_id": "engr_impl_request_10c223aa3c0e",
+    "equation_identity_status": "INSUFFICIENT_INFORMATION",
+    "evidence_references": [],
+    "evidence_status": "INSUFFICIENT_INFORMATION",
+    "executable": false,
+    "governed_graph_version": null,
+    "graph_references": [],
+    "implementation_proposal_id": "engr_impl_2f0b936024cf",
+    "implementation_readiness": "NOT_IMPLEMENTABLE_FROM_AVAILABLE_EVIDENCE",
+    "implementation_step_status": "INSUFFICIENT_INFORMATION",
+    "insufficient_information_claims": [
+      {
+        "category": "equation_identity",
+        "evidence_ids": [],
+        "severity": "blocker",
+        "text": "No selected governed support bundle is available for equation verification."
+      },
+      {
+        "category": "output_quantity",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "The requested quantity or model output is missing, so quantity compatibility cannot be verified."
+      },
+      {
+        "category": "variable_definitions",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No variable or parameter definitions were provided for verification."
+      },
+      {
+        "category": "material_applicability",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No grounded material applicability metadata is available."
+      },
+      {
+        "category": "operating_conditions",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No explicit operating-condition applicability metadata is available."
+      },
+      {
+        "category": "required_inputs",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "The proposal does not document a grounded required-input set."
+      },
+      {
+        "category": "provenance",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "Paper/page provenance is incomplete in the verification packet."
+      },
+      {
+        "category": "evidence",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No evidence references are available in the verification packet."
+      },
+      {
+        "category": "validation_plan",
+        "evidence_ids": [],
+        "severity": "info",
+        "text": "No grounded validation plan is available for the proposed implementation."
+      }
+    ],
+    "invalidity_conditions": [],
+    "material_applicability_status": "INSUFFICIENT_INFORMATION",
+    "missing_information": [
+      "No selected governed support bundle is available for equation verification.",
+      "The requested quantity or model output is missing, so quantity compatibility cannot be verified.",
+      "No variable or parameter definitions were provided for verification.",
+      "No grounded material applicability metadata is available.",
+      "No explicit operating-condition applicability metadata is available.",
+      "The proposal does not document a grounded required-input set.",
+      "Paper/page provenance is incomplete in the verification packet.",
+      "No evidence references are available in the verification packet.",
+      "No grounded validation plan is available for the proposed implementation."
+    ],
+    "nonblocking_warnings": [
+      "No Controller-approved active engineering model is available for real governed verification."
+    ],
+    "numerical_method_status": "INSUFFICIENT_INFORMATION",
+    "output_quantity_status": "INSUFFICIENT_INFORMATION",
+    "overall_status": "INSUFFICIENT_EVIDENCE",
+    "provenance_status": "INSUFFICIENT_INFORMATION",
+    "regime_applicability_status": "INSUFFICIENT_INFORMATION",
+    "requested_revisions": [
+      "Wait for Controller-approved active knowledge before implementation verification can proceed meaningfully."
+    ],
+    "required_input_status": "INSUFFICIENT_INFORMATION",
+    "required_user_follow_up": [
+      "Should this request wait for PI approval of pending governed engineering knowledge?"
+    ],
+    "retrieval_result_id": "engr_result_fa5061bd8105",
+    "schema_version": "phase3c2.implementation_verification_result.v1",
+    "suitability_conditions": [],
+    "suitability_status": "INSUFFICIENT_INFORMATION",
+    "support_bundle_ids": [],
+    "supported_claims": [],
+    "supported_with_limitations_claims": [],
+    "synthetic_evaluation": false,
+    "traceability": {},
+    "unit_status": "INSUFFICIENT_INFORMATION",
+    "unsupported_claims": [],
+    "validation_plan_status": "INSUFFICIENT_INFORMATION",
+    "variable_definition_status": "INSUFFICIENT_INFORMATION",
+    "verification_packet_id": "engr_impl_verify_packet_4de128f354f8",
+    "verification_result_id": "engr_impl_verify_9449888bdc1b",
+    "verifier_identity": "phase3c2_engineering_implementation_verifier",
+    "verifier_version": "v1"
+  },
+  "initial_conditions": [],
+  "intended_engineering_purpose": "Computes or represents effective absorptivity model.",
+  "invalidity_conditions": [],
+  "limitations": [],
+  "normalized_equation": "A_e=0.70(1-e^{-0.66\\tilde{h}_{A_m}L^*_{th}})",
+  "numerical_considerations": [],
+  "numerical_use_supported": false,
+  "numerical_use_warning": "Numerical use is not currently supported until units, boundary conditions, initial conditions, and validity ranges are completed.",
+  "operating_conditions": [],
+  "outputs": [
+    {
+      "description": null,
+      "name": "Effective absorptivity model",
+      "role": "output",
+      "source_evidence": [
+        "ev_831307e922f5"
+      ],
+      "symbol": null,
+      "unit": null,
+      "value": null
+    }
+  ],
+  "packet_signature": "7d51560d5e1ef02ae2586fdf93a7dcbeccec50105d6ebda695f1f64656aa994e",
+  "parameters": [],
+  "physical_meaning": "Represents the source-scoped behavior associated with laser absorption.",
+  "predicted_or_modeled_quantity": "Effective absorptivity model",
+  "prior_controller_decision_reference": {
+    "action": "HOLD_FOR_MORE_EVIDENCE",
+    "controller_decision_id": "controller_decision_2c7a1dc21830",
+    "controller_packet_id": "controller_packet_57157c208f4c",
+    "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered."
+  },
+  "recommended_decision_options": [
+    "APPROVE_WITH_LIMITATIONS",
+    "REQUEST_REVISION",
+    "HOLD_FOR_MORE_EVIDENCE",
+    "REJECT"
+  ],
+  "required_confirmation_text": "I explicitly approve only the scoped engineering knowledge and limitations stated in this decision.",
+  "required_inputs": [
+    "effective absorptivity",
+    "laser power",
+    "scanning speed",
+    "A_e",
+    "P",
+    "empirical transition/keyhole scaling law",
+    "u"
+  ],
+  "required_warning_candidates": [
+    "Implementation sequence is inferred from direct dependencies and requires human confirmation.",
+    "Document known unsupported regimes or state that they remain unknown."
+  ],
+  "schema_version": "phase3c3.human_approval_packet.v1",
+  "scientifically_defensible_approve_with_limitations_options": [
+    {
+      "approved_limitations": [
+        "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+        "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+        "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed."
+      ],
+      "option_id": "qualitative_source_scoped_only",
+      "promotion_eligible_now": true,
+      "required_warnings": [
+        "Implementation sequence is inferred from direct dependencies and requires human confirmation.",
+        "Document known unsupported regimes or state that they remain unknown.",
+        "Human approval cannot remove unresolved scientific gaps."
+      ],
+      "still_blocked_by": [
+        "boundary_conditions",
+        "initial_conditions",
+        "explicit coefficient units",
+        "full validity_ranges"
+      ],
+      "title": "Qualitative source-scoped approval only"
+    },
+    {
+      "approved_limitations": [
+        "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+        "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+        "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed.",
+        "Treat the relation as a pending candidate until the missing engineering constraints are resolved."
+      ],
+      "option_id": "implementation_waiting_for_evidence_completion",
+      "promotion_eligible_now": false,
+      "required_warnings": [
+        "Implementation sequence is inferred from direct dependencies and requires human confirmation.",
+        "Document known unsupported regimes or state that they remain unknown.",
+        "This model is not yet ready for governed numerical use."
+      ],
+      "still_blocked_by": [
+        "boundary_conditions",
+        "initial_conditions",
+        "explicit coefficient units",
+        "full validity_ranges"
+      ],
+      "title": "Prepare downstream display only after evidence completion"
+    }
+  ],
+  "source_passage": "The empirical model captures the change of laser absorptivity in transition-mode and keyhole regimes.",
+  "source_references": [
+    {
+      "chunk_id": "paper_02_p003_displayed_equation_b29ffaa233",
+      "page": 3,
+      "paper_id": "paper_02",
+      "section_id": "paper_02_section_model",
+      "section_name": "2. Analytical Modeling",
+      "source_file": "paper_02_analytical_molten_pool.pdf"
+    }
+  ],
+  "unresolved_fields": [
+    "boundary_conditions",
+    "initial_conditions",
+    "explicit coefficient units",
+    "full validity_ranges"
+  ],
+  "validation_requirements": [],
+  "validity_ranges": [],
+  "variables": [
+    {
+      "description": "effective absorptivity",
+      "name": "effective absorptivity",
+      "role": "variable",
+      "source_evidence": [
+        "ev_831307e922f5"
+      ],
+      "symbol": "A_e",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "laser power",
+      "name": "laser power",
+      "role": "variable",
+      "source_evidence": [
+        "ev_831307e922f5"
+      ],
+      "symbol": "P",
+      "unit": null,
+      "value": null
+    },
+    {
+      "description": "scanning speed",
+      "name": "scanning speed",
+      "role": "variable",
+      "source_evidence": [
+        "ev_831307e922f5"
+      ],
+      "symbol": "u",
+      "unit": null,
+      "value": null
+    }
+  ],
+  "verifier_result_reference": {
+    "reviewed_proposal_id": "proposal_bca82bb1ebfb",
+    "verification_result_id": "ver_d3e7f5001186"
+  }
+}

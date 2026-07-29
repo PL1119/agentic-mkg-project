@@ -133,17 +133,29 @@ def merge_structured_fields_into_query(engineering_query: dict[str, Any], form_s
 def describe_governed_graph_status(*, graph_output_root: Path = GRAPH_OUTPUT_ROOT) -> dict[str, Any]:
     graph_view = load_current_engineering_graph(output_root=graph_output_root)
     snapshot = getattr(graph_view, "_snapshot")
-    accepted_model_count = sum(
-        1
+    accepted_nodes = [
+        node
         for node in snapshot.nodes
         if getattr(node, "active", True) and getattr(node.node_type, "value", "") == "EquationModel"
-    )
+    ]
+    accepted_model_count = len(accepted_nodes)
+    lifecycle_candidates = load_pending_candidates(graph_output_root=graph_output_root, data_mode="REAL")
+    approved_count = sum(1 for item in lifecycle_candidates if item.get("lifecycle_status") == "APPROVED")
+    rejected_count = sum(1 for item in lifecycle_candidates if item.get("lifecycle_status") == "REJECTED")
+    revision_requested_count = sum(1 for item in lifecycle_candidates if item.get("lifecycle_status") == "REVISION_REQUESTED")
+    pending_review_count = sum(1 for item in lifecycle_candidates if item.get("approval_status") == "awaiting_human_approval")
     return {
         "graph_version": snapshot.graph_version,
         "snapshot_available": bool(snapshot.nodes or snapshot.edges or snapshot.graph_version),
         "accepted_model_count": accepted_model_count,
         "pending_count": len(graph_view.list_pending_items()),
         "rejected_count": len(graph_view.list_rejected_items()),
+        "pending_review_count": pending_review_count,
+        "approved_review_count": approved_count,
+        "rejected_review_count": rejected_count,
+        "revision_requested_review_count": revision_requested_count,
+        "materialized_count": accepted_model_count,
+        "approved_model_names": sorted({getattr(node, "label", "") for node in accepted_nodes if getattr(node, "label", "")}),
         "normal_empty_state": accepted_model_count == 0,
     }
 

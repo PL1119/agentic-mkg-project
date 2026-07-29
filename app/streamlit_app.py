@@ -310,7 +310,11 @@ def _render_status_panel(execution: dict) -> None:
     st.caption(
         f"Governed graph version: `{graph_status.get('graph_version') or 'none'}` | "
         f"Accepted models: `{graph_status.get('accepted_model_count', 0)}` | "
-        f"Pending items: `{graph_status.get('pending_count', 0)}`"
+        f"Pending items: `{graph_status.get('pending_count', 0)}` | "
+        f"Pending human review: `{graph_status.get('pending_review_count', 0)}` | "
+        f"Approved decisions: `{graph_status.get('approved_review_count', 0)}` | "
+        f"Rejected decisions: `{graph_status.get('rejected_review_count', 0)}` | "
+        f"Revision requested: `{graph_status.get('revision_requested_review_count', 0)}`"
     )
     if answer.get("outcome") == "NO_APPROVED_KNOWLEDGE":
         with st.expander("Why the governed assistant abstained", expanded=False):
@@ -438,6 +442,9 @@ def _render_pending_candidate_section(execution: dict) -> None:
         st.write(card["equation_label"])
         st.write("Status")
         st.write(card["review_status"])
+        if candidate.get("controller_recommendation"):
+            st.write("Review Recommendation")
+            st.write(candidate["controller_recommendation"])
         st.write("Reason")
         st.write(card["reason_not_approved"])
         st.write("Known Inputs")
@@ -451,6 +458,12 @@ def _render_pending_candidate_section(execution: dict) -> None:
         st.write(f"Section {card['section_title']}")
         st.write("Implementation Notes")
         _render_simple_list(card["implementation_notes"])
+        if candidate.get("limitations"):
+            st.write("Scientific Limitations")
+            _render_simple_list(candidate["limitations"])
+        if candidate.get("warnings"):
+            st.write("Required Warnings")
+            _render_simple_list(candidate["warnings"])
         st.write("Completeness")
         st.write(f"Provenance completeness: {card['provenance_completeness']}")
         st.write(f"Evidence completeness: {card['evidence_completeness']}")

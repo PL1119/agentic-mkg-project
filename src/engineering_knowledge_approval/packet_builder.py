@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from copy import deepcopy
 from pathlib import Path
 from typing import Any
@@ -27,6 +28,11 @@ from .constants import (
 def _stable_hash(parts: list[Any]) -> str:
     payload = json.dumps(parts, ensure_ascii=True, separators=(",", ":"), sort_keys=True)
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def _slugify(value: str, *, fallback: str) -> str:
+    normalized = re.sub(r"[^a-z0-9]+", "_", str(value or "").lower()).strip("_")
+    return normalized or fallback
 
 
 def _dedupe_strings(values: list[str]) -> list[str]:
@@ -162,12 +168,33 @@ def load_real_candidate_context(record_id: str = REAL_PILOT_RECORD_ID) -> dict[s
     implementation_verification_path = IMPLEMENTATION_VERIFIER_OUTPUT_ROOT / "real_evaluation" / "verification_results" / f"{REAL_PILOT_QUERY_SLUG}_verification.json"
     implementation_verification = load_json_file(implementation_verification_path) if implementation_verification_path.exists() else None
     return {
+        "record_id": record_id,
+        "slug": _slugify(bundle["record"].get("name", ""), fallback=record_id.lower()),
         "bundle": bundle,
         "repaired_record": repaired_record,
         "repair_review": repair_review,
         "repair_template": repair_template,
         "implementation_verification": implementation_verification,
     }
+
+
+def load_real_candidate_contexts(record_ids: list[str] | None = None) -> list[dict[str, Any]]:
+    bundles_by_record_id = {item["record_id"]: item for item in load_real_proposal_bundles()}
+    repaired_record_paths = sorted((REPAIR_OUTPUT_ROOT / "repaired_records").glob("*.json"))
+    contexts: list[dict[str, Any]] = []
+    for path in repaired_record_paths:
+        record_id = path.stem
+        if record_ids is not None and record_id not in record_ids:
+            continue
+        if record_id not in bundles_by_record_id:
+            continue
+        review_packet_path = REPAIR_OUTPUT_ROOT / "review_packets" / f"{record_id}.json"
+        approval_template_path = REPAIR_OUTPUT_ROOT / "approval_templates" / f"{record_id}.json"
+        if not review_packet_path.exists() or not approval_template_path.exists():
+            continue
+        contexts.append(load_real_candidate_context(record_id=record_id))
+    contexts.sort(key=lambda item: (str(item["slug"]), str(item["record_id"])))
+    return contexts
 
 
 def build_synthetic_candidate_context() -> dict[str, Any]:

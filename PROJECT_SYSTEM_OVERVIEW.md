@@ -1,6 +1,6 @@
 # PROJECT_SYSTEM_OVERVIEW
 
-Prepared from static repository inspection and a non-destructive test run on Wednesday, July 29, 2026. Updated on Wednesday, July 29, 2026 after enforcing human-only approval for the real recoil-pressure governed path.
+Prepared from static repository inspection and a non-destructive test run on Wednesday, July 29, 2026. Updated on Wednesday, July 29, 2026 after enforcing human-only approval for the real recoil-pressure governed path and extending the governed review workflow to multiple concurrent real candidates.
 
 # 1. Executive Summary
 
@@ -39,7 +39,8 @@ Best current description, based on code and artifacts:
 
 - the repository is a combination of an equation extraction pipeline, a mathematical knowledge graph platform, a staged multi-agent workflow, a retrieval system, and a partially realized engineering assistant
 - it is not yet a fully automatic or fully autonomous research assistant
-- the real temperature-dependent recoil-pressure model is packaged for review with a controller recommendation, but it is not currently approved or materialized
+- the repository currently contains three real governed-review-ready candidates packaged for explicit human review: temperature-dependent recoil pressure, effective absorptivity model, and porosity response surface
+- none of those three real candidates is currently approved or materialized
 
 # 2. Current User-Facing System
 

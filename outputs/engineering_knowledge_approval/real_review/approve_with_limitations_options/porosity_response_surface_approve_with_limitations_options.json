@@ -1,0 +1,45 @@
+[
+  {
+    "approved_limitations": [
+      "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+      "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+      "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed."
+    ],
+    "option_id": "qualitative_source_scoped_only",
+    "promotion_eligible_now": true,
+    "required_warnings": [
+      "Implementation sequence is inferred from direct source dependencies and requires human confirmation.",
+      "Document known unsupported regimes or state that they remain unknown.",
+      "Human approval cannot remove unresolved scientific gaps."
+    ],
+    "still_blocked_by": [
+      "physical parameter ranges",
+      "units for coded variables",
+      "boundary_conditions",
+      "initial_conditions"
+    ],
+    "title": "Qualitative source-scoped approval only"
+  },
+  {
+    "approved_limitations": [
+      "Use only as a source-scoped engineering relation tied to the cited LPBF SPH context.",
+      "Do not generalize to uncited materials, operating windows, or alternate physics regimes.",
+      "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed.",
+      "Treat the relation as a pending candidate until the missing engineering constraints are resolved."
+    ],
+    "option_id": "implementation_waiting_for_evidence_completion",
+    "promotion_eligible_now": false,
+    "required_warnings": [
+      "Implementation sequence is inferred from direct source dependencies and requires human confirmation.",
+      "Document known unsupported regimes or state that they remain unknown.",
+      "This model is not yet ready for governed numerical use."
+    ],
+    "still_blocked_by": [
+      "physical parameter ranges",
+      "units for coded variables",
+      "boundary_conditions",
+      "initial_conditions"
+    ],
+    "title": "Prepare downstream display only after evidence completion"
+  }
+]

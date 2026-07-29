@@ -4,7 +4,7 @@ Prepared from repository inspection on Wednesday, July 29, 2026.
 
 ## Scope
 
-This trace covers the real temperature-dependent recoil-pressure engineering model currently staged in the governed pipeline.
+This trace covers the real temperature-dependent recoil-pressure engineering model and records the current multi-model governed-review baseline around it.
 
 ## Current status
 
@@ -14,6 +14,11 @@ This trace covers the real temperature-dependent recoil-pressure engineering mod
 - Approval status: `AWAITING_HUMAN_APPROVAL`
 - Materialization status: not materialized into the active approved graph
 - Governed retrieval status in real mode: no approved answer; pending knowledge may be shown separately
+
+Other currently packetized real governed-review candidates discovered from repository artifacts on Wednesday, July 29, 2026:
+
+- `ekr_model_da243e9d3b62` - `Effective absorptivity model`
+- `ekr_model_e9d8ea42bf35` - `Porosity response surface`
 
 ## Required architecture
 
@@ -57,6 +62,15 @@ The packet includes:
 - available human decisions
 - blank human decision fields
 
+The same review-artifact pattern now exists for all three currently review-ready real candidates under:
+
+- `outputs/engineering_knowledge_approval/real_review/packets/`
+- `outputs/engineering_knowledge_approval/real_review/decision_templates/`
+- `outputs/engineering_knowledge_approval/real_review/reviewer_checklists/`
+- `outputs/engineering_knowledge_approval/real_review/blockers/`
+- `outputs/engineering_knowledge_approval/real_review/approve_with_limitations_options/`
+- `outputs/engineering_knowledge_approval/real_review/summaries/approval_status_summary.json`
+
 Current controller recommendation:
 
 - `RECOMMEND_APPROVE_WITH_LIMITATIONS`
@@ -74,6 +88,8 @@ Recommended limitations:
 ```powershell
 .\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow generate-real-review
 ```
+
+This command now generates every currently eligible real pending review packet rather than only the recoil-pressure packet.
 
 2. Open the blank decision template:
 
@@ -117,3 +133,11 @@ The current implementation preserves:
 - deterministic flat and hierarchical graph generation
 - Streamlit governed pending-knowledge transparency
 - deterministic grounded-answer behavior
+
+The current implementation also exposes repository-derived multi-model status counts for:
+
+- pending review
+- approved decisions
+- rejected decisions
+- revision requested decisions
+- materialized approved models

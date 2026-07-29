@@ -15,6 +15,7 @@ from .candidate_trace import build_workflow_trace
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 APPROVAL_REAL_PACKET_ROOT = PROJECT_ROOT / "outputs" / "engineering_knowledge_approval" / "real_review" / "packets"
 APPROVAL_REAL_TEMPLATE_ROOT = PROJECT_ROOT / "outputs" / "engineering_knowledge_approval" / "real_review" / "decision_templates"
+APPROVAL_REAL_DECISION_ROOT = PROJECT_ROOT / "outputs" / "engineering_knowledge_approval" / "real_review" / "decisions"
 REPAIR_PACKET_ROOT = PROJECT_ROOT / "outputs" / "engineering_knowledge_repair" / "review_packets"
 REPAIR_RECORD_ROOT = PROJECT_ROOT / "outputs" / "engineering_knowledge_repair" / "repaired_records"
 REPAIR_READINESS_ROOT = PROJECT_ROOT / "outputs" / "engineering_knowledge_repair" / "readiness"
@@ -62,6 +63,21 @@ def _approval_packet_index() -> tuple[dict[str, dict[str, Any]], dict[str, Path]
         packets[record_id] = payload
         paths[record_id] = path
     return packets, paths
+
+
+def _approval_decision_index() -> tuple[dict[str, dict[str, Any]], dict[str, Path]]:
+    decisions: dict[str, dict[str, Any]] = {}
+    paths: dict[str, Path] = {}
+    if not APPROVAL_REAL_DECISION_ROOT.exists():
+        return decisions, paths
+    for path in sorted(APPROVAL_REAL_DECISION_ROOT.glob("*_decision.json")):
+        payload = load_json_file(path)
+        record_id = payload.get("candidate_record_id")
+        if not record_id:
+            continue
+        decisions[record_id] = payload
+        paths[record_id] = path
+    return decisions, paths
 
 
 def _repair_review_index() -> tuple[dict[str, dict[str, Any]], dict[str, Path]]:
@@ -206,6 +222,7 @@ def load_pending_candidates(*, graph_output_root: Path, data_mode: str = "REAL")
     pending_items = {item.get("source_record_id"): item for item in graph_view.list_pending_items() if item.get("source_record_id")}
     bundles = {item["record_id"]: item for item in load_real_proposal_bundles(graph_output_root=graph_output_root)}
     approval_packets, approval_packet_paths = _approval_packet_index()
+    approval_decisions, approval_decision_paths = _approval_decision_index()
     repair_packets, repair_packet_paths = _repair_review_index()
     repaired_records, repaired_record_paths = _record_index(REPAIR_RECORD_ROOT, "record_id")
     repair_readiness, repair_readiness_paths = _record_index(REPAIR_READINESS_ROOT, "record_id")
@@ -218,6 +235,7 @@ def load_pending_candidates(*, graph_output_root: Path, data_mode: str = "REAL")
         pending_item = pending_items.get(record_id, {})
         bundle = bundles.get(record_id)
         approval_packet = approval_packets.get(record_id)
+        approval_decision = approval_decisions.get(record_id)
         repair_packet = repair_packets.get(record_id)
         repaired_record = repaired_records.get(record_id)
         readiness = repair_readiness.get(record_id)
@@ -279,6 +297,7 @@ def load_pending_candidates(*, graph_output_root: Path, data_mode: str = "REAL")
             next_steps.append("Complete explicit human review before any governed approval can occur.")
         source_artifacts = [str(path) for path in [
             approval_packet_paths.get(record_id),
+            approval_decision_paths.get(record_id),
             repair_packet_paths.get(record_id),
             repaired_record_paths.get(record_id),
             repair_readiness_paths.get(record_id),
@@ -287,18 +306,38 @@ def load_pending_candidates(*, graph_output_root: Path, data_mode: str = "REAL")
             template_paths.get(record_id),
             implementation_verifier_path,
         ] if path]
+        decision_value = str((approval_decision or {}).get("decision", "")).upper()
+        if decision_value in {"APPROVE", "APPROVE_WITH_LIMITATIONS"}:
+            approval_status = "approved_human_decision_recorded"
+        elif decision_value == "REJECT":
+            approval_status = "rejected_by_human_reviewer"
+        elif decision_value == "REQUEST_REVISION":
+            approval_status = "revision_requested_by_human_reviewer"
+        elif approval_packet:
+            approval_status = "awaiting_human_approval"
+        else:
+            approval_status = "no_human_approval_packet"
+        if decision_value in {"APPROVE", "APPROVE_WITH_LIMITATIONS"}:
+            lifecycle_status = "APPROVED"
+        elif decision_value == "REJECT":
+            lifecycle_status = "REJECTED"
+        elif decision_value == "REQUEST_REVISION":
+            lifecycle_status = "REVISION_REQUESTED"
+        else:
+            lifecycle_status = pending_item.get("decision_action") or (candidate_decision or {}).get("recommended_action") or (repair_packet.get("packet", {}) or {}).get("repair_status")
         candidate = {
             "candidate_id": record_id,
             "source_hierarchy_level": source_level,
             "source_artifacts": source_artifacts,
             "authoritative": False,
             "labels": ["Pending", "Not approved", "Informational only", "Human review required"],
-            "lifecycle_status": pending_item.get("decision_action") or (candidate_decision or {}).get("recommended_action") or (repair_packet.get("packet", {}) or {}).get("repair_status"),
+            "lifecycle_status": lifecycle_status,
             "controller_decision": pending_item.get("decision_action") or (bundle or {}).get("controller_decision", {}).get("action"),
             "controller_reasoning": pending_item.get("reason") or (bundle or {}).get("controller_decision", {}).get("reasoning_summary"),
+            "controller_recommendation": (approval_packet or {}).get("controller_recommendation"),
             "verification_status": (bundle or {}).get("verification_result", {}).get("overall_status") or (bundle or {}).get("reviewed_proposal", {}).get("verifier_recommendation"),
             "repair_status": (repair_packet.get("packet", {}) or {}).get("repair_status") if repair_packet else None,
-            "approval_status": "approval_packet_generated_pending_human_decision" if approval_packet else "no_human_approval_packet",
+            "approval_status": approval_status,
             "implementation_verifier_status": (implementation_verifier_reference or {}).get("overall_status"),
             "suitability_assessment": (implementation_verifier_reference or {}).get("suitability_status") or ("potentially suitable" if (approval_packet or {}).get("candidate_name") else None),
             "readiness_assessment": (candidate_decision or {}).get("readiness_class") or (repair_packet.get("packet", {}) or {}).get("readiness_outcome") if repair_packet else None,
@@ -328,6 +367,8 @@ def load_pending_candidates(*, graph_output_root: Path, data_mode: str = "REAL")
             },
             "approval_packet": approval_packet,
             "approval_packet_path": str(approval_packet_paths.get(record_id)) if approval_packet_paths.get(record_id) else None,
+            "approval_decision": approval_decision,
+            "approval_decision_path": str(approval_decision_paths.get(record_id)) if approval_decision_paths.get(record_id) else None,
             "repair_packet": repair_packet,
             "repair_packet_path": str(repair_packet_paths.get(record_id)) if repair_packet_paths.get(record_id) else None,
             "candidate_decision": candidate_decision,

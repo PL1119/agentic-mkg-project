@@ -122,7 +122,13 @@ The optional legacy OpenAI pathway remains in `src/llm_client.py`; it is not inv
 
 ## Governed approval milestone
 
-The repository also contains a governed engineering path for reviewed scientific models. The current real recoil-pressure model is not approved yet. Its state is:
+The repository also contains a governed engineering path for reviewed scientific models. Repository artifacts currently show three real reviewed candidates packaged for human review:
+
+- `Temperature-dependent recoil pressure`
+- `Effective absorptivity model`
+- `Porosity response surface`
+
+Their current governed state is:
 
 - verified
 - controller-recommended
@@ -151,10 +157,22 @@ To generate the real review packet and blank decision template:
 .\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow generate-real-review
 ```
 
+That command now generates one pending review packet set per governed-review-ready real candidate and writes an automatic repository summary to:
+
+- `outputs/engineering_knowledge_approval/real_review/summaries/approval_status_summary.json`
+- `outputs/engineering_knowledge_approval/real_review/summaries/approval_status_summary.md`
+
 To apply a completed human decision file:
 
 ```powershell
 .\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow apply-human-decision --decision-file <path-to-completed-decision-json>
 ```
 
-Only an explicit human `APPROVE` or `APPROVE_WITH_LIMITATIONS` decision can materialize governed knowledge. Controller recommendations and automated reviewer identities are rejected. See [docs/REAL_GOVERNED_MODEL_TRACE.md](docs/REAL_GOVERNED_MODEL_TRACE.md).
+Each candidate now has an independent lifecycle derived from repository artifacts:
+
+- pending
+- approved
+- rejected
+- revision requested
+
+Only an explicit human `APPROVE` or `APPROVE_WITH_LIMITATIONS` decision can materialize governed knowledge for that specific candidate. Controller recommendations and automated reviewer identities are rejected. See [docs/REAL_GOVERNED_MODEL_TRACE.md](docs/REAL_GOVERNED_MODEL_TRACE.md).
