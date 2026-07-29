@@ -12,6 +12,7 @@ from src.engineering_knowledge.serialization import load_json_file
 from src.engineering_knowledge_promotion.proposal_loader import load_real_proposal_bundles
 
 from .constants import (
+    APPROVAL_STATUS_AWAITING_HUMAN_APPROVAL,
     HUMAN_APPROVAL_PACKET_SCHEMA_VERSION,
     IMPLEMENTATION_VERIFIER_OUTPUT_ROOT,
     REAL_MODE,
@@ -116,8 +117,14 @@ def _blocking_issues(blocking_gaps: list[str], required_warnings: list[str]) -> 
 
 def _recommended_decisions(blocking_gaps: list[str]) -> list[str]:
     if blocking_gaps:
-        return ["REQUEST_REVISION", "HOLD_FOR_MORE_EVIDENCE", "REJECT"]
+        return ["APPROVE_WITH_LIMITATIONS", "REQUEST_REVISION", "HOLD_FOR_MORE_EVIDENCE", "REJECT"]
     return ["APPROVE", "APPROVE_WITH_LIMITATIONS", "REQUEST_REVISION", "HOLD_FOR_MORE_EVIDENCE", "REJECT"]
+
+
+def _controller_recommendation(blocking_gaps: list[str]) -> str:
+    if blocking_gaps:
+        return "RECOMMEND_APPROVE_WITH_LIMITATIONS"
+    return "RECOMMEND_APPROVE"
 
 
 def _approve_with_limitations_options(record: dict[str, Any], blocking_gaps: list[str], required_warnings: list[str]) -> list[dict[str, Any]]:
@@ -130,7 +137,7 @@ def _approve_with_limitations_options(record: dict[str, Any], blocking_gaps: lis
         {
             "option_id": "qualitative_source_scoped_only",
             "title": "Qualitative source-scoped approval only",
-            "promotion_eligible_now": False,
+            "promotion_eligible_now": True,
             "approved_limitations": base_limitations,
             "required_warnings": _dedupe_strings(required_warnings + ["Human approval cannot remove unresolved scientific gaps."]),
             "still_blocked_by": list(blocking_gaps),
@@ -326,6 +333,7 @@ def build_human_approval_packet(context: dict[str, Any], *, data_mode: str = REA
     packet_id = f"approval_packet_{_stable_hash([record['record_id'], data_mode, record.get('original_equation')])[:12]}"
     packet = {
         "approval_packet_id": packet_id,
+        "approval_status": APPROVAL_STATUS_AWAITING_HUMAN_APPROVAL,
         "candidate_record_id": record["record_id"],
         "candidate_name": record.get("name"),
         "candidate_record_type": record.get("record_type"),
@@ -358,6 +366,7 @@ def build_human_approval_packet(context: dict[str, Any], *, data_mode: str = REA
         "blocking_issues": _blocking_issues(blocking_gaps, required_warning_candidates),
         "required_warning_candidates": required_warning_candidates,
         "evidence_references": list(record.get("evidence", [])),
+        "source_passage": (record.get("evidence", [{}])[0] or {}).get("evidence_text"),
         "source_references": [
             {
                 "paper_id": record.get("provenance", {}).get("paper_id"),
@@ -386,12 +395,25 @@ def build_human_approval_packet(context: dict[str, Any], *, data_mode: str = REA
             "action": bundle["controller_decision"].get("action"),
             "reasoning_summary": bundle["controller_decision"].get("reasoning_summary"),
         },
+        "controller_recommendation": _controller_recommendation(blocking_gaps),
         "implementation_verification_reference": implementation_verification,
         "recommended_decision_options": _recommended_decisions(blocking_gaps),
+        "available_human_decisions": ["APPROVE", "APPROVE_WITH_LIMITATIONS", "REQUEST_REVISION", "REJECT"],
+        "numerical_use_supported": False,
+        "numerical_use_warning": "Numerical use is not currently supported until units, boundary conditions, initial conditions, and validity ranges are completed.",
         "scientifically_defensible_approve_with_limitations_options": _approve_with_limitations_options(record, blocking_gaps, required_warning_candidates),
         "content_support": support,
         "allowed_applicability": allowed_applicability,
         "required_confirmation_text": REQUIRED_CONFIRMATION_TEXT,
+        "human_decision_template_fields": [
+            "reviewer_name",
+            "reviewer_role",
+            "review_date",
+            "decision",
+            "rationale",
+            "approved_limitations",
+            "optional_comments",
+        ],
         "schema_version": HUMAN_APPROVAL_PACKET_SCHEMA_VERSION,
     }
     packet["packet_signature"] = _stable_hash([packet["approval_packet_id"], packet["candidate_record_id"], packet["data_mode"], packet["equation_text"], packet["required_inputs"], packet["unresolved_fields"]])
@@ -409,6 +431,8 @@ def render_packet_markdown(packet: dict[str, Any]) -> str:
             f"- Packet ID: `{packet['approval_packet_id']}`",
             f"- Candidate: `{packet['candidate_name']}` (`{packet['candidate_record_id']}`)",
             f"- Data mode: `{packet['data_mode']}`",
+            f"- Approval status: `{packet.get('approval_status', '')}`",
+            f"- Controller recommendation: `{packet.get('controller_recommendation', '')}`",
             "",
             "## Equation",
             packet.get("equation_text") or "UNKNOWN",
@@ -429,6 +453,7 @@ def render_packet_markdown(packet: dict[str, Any]) -> str:
     lines.extend([f"- {item['field']}: {item['reason']}" for item in packet.get("blocking_issues", [])] or ["- none"])
     lines.extend(["", "## Required warnings"])
     lines.extend([f"- {item}" for item in packet.get("required_warning_candidates", [])] or ["- none"])
+    lines.extend(["", "## Numerical use warning", packet.get("numerical_use_warning", "UNKNOWN")])
     lines.extend(["", "## Support classification"])
     for label, items in packet.get("content_support", {}).get("buckets", {}).items():
         lines.append(f"- {label}: {', '.join(items) if items else 'none'}")

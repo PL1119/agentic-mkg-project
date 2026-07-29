@@ -119,3 +119,42 @@ python src/main.py
 This heuristic baseline is useful for regression comparison, but it is not the Codex-orchestrated workflow and does not perform independent agent reasoning.
 
 The optional legacy OpenAI pathway remains in `src/llm_client.py`; it is not invoked by any Codex workflow command.
+
+## Governed approval milestone
+
+The repository also contains a governed engineering path for reviewed scientific models. The current real recoil-pressure model is not approved yet. Its state is:
+
+- verified
+- controller-recommended
+- packaged for human review
+- `AWAITING_HUMAN_APPROVAL`
+- not materialized into the active approved graph
+
+The current enforced path is:
+
+```text
+verified engineering record
+-> builder candidate
+-> verifier assessment
+-> controller recommendation
+-> human review packet
+-> AWAITING_HUMAN_APPROVAL
+-> explicit human decision
+-> graph materialization
+-> governed retrieval
+-> grounded answer
+```
+
+To generate the real review packet and blank decision template:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow generate-real-review
+```
+
+To apply a completed human decision file:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow apply-human-decision --decision-file <path-to-completed-decision-json>
+```
+
+Only an explicit human `APPROVE` or `APPROVE_WITH_LIMITATIONS` decision can materialize governed knowledge. Controller recommendations and automated reviewer identities are rejected. See [docs/REAL_GOVERNED_MODEL_TRACE.md](docs/REAL_GOVERNED_MODEL_TRACE.md).

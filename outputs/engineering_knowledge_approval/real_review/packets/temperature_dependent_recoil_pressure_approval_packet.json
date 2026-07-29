@@ -13,8 +13,15 @@
     "Source-scoped context involving recoil pressure"
   ],
   "approval_packet_id": "approval_packet_a9695538f27f",
+  "approval_status": "AWAITING_HUMAN_APPROVAL",
   "assumptions": [],
   "authoritative": false,
+  "available_human_decisions": [
+    "APPROVE",
+    "APPROVE_WITH_LIMITATIONS",
+    "REQUEST_REVISION",
+    "REJECT"
+  ],
   "blocking_issues": [
     {
       "field": "units",
@@ -158,6 +165,7 @@
       }
     ]
   },
+  "controller_recommendation": "RECOMMEND_APPROVE_WITH_LIMITATIONS",
   "data_mode": "REAL",
   "equation_text": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
   "evidence_references": [
@@ -227,6 +235,15 @@
     "review_packet_id": "repair_review_caba8212b7cb"
   },
   "expected_units": [],
+  "human_decision_template_fields": [
+    "reviewer_name",
+    "reviewer_role",
+    "review_date",
+    "decision",
+    "rationale",
+    "approved_limitations",
+    "optional_comments"
+  ],
   "implementation_procedure": [
     {
       "instruction": "Collect the source-scoped inputs and parameters needed to evaluate Temperature-dependent recoil pressure.",
@@ -412,6 +429,8 @@
   "limitations": [],
   "normalized_equation": "\\hat{p}(T)=0.54P_a\\exp[-H_vM_m/R(1/T-1/T_v)]",
   "numerical_considerations": [],
+  "numerical_use_supported": false,
+  "numerical_use_warning": "Numerical use is not currently supported until units, boundary conditions, initial conditions, and validity ranges are completed.",
   "operating_conditions": [],
   "outputs": [
     {
@@ -437,6 +456,7 @@
     "reasoning_summary": "Hold the proposal for more evidence before any graph action is considered."
   },
   "recommended_decision_options": [
+    "APPROVE_WITH_LIMITATIONS",
     "REQUEST_REVISION",
     "HOLD_FOR_MORE_EVIDENCE",
     "REJECT"
@@ -463,7 +483,7 @@
         "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed."
       ],
       "option_id": "qualitative_source_scoped_only",
-      "promotion_eligible_now": false,
+      "promotion_eligible_now": true,
       "required_warnings": [
         "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
         "Add numerical stability or singularity notes if relevant.",
@@ -504,6 +524,7 @@
       "title": "Prepare downstream display only after evidence completion"
     }
   ],
+  "source_passage": "The recoil pressure term is an exponential function of temperature and acts on melt-pool surface particles.",
   "source_references": [
     {
       "chunk_id": "paper_03_p003_displayed_equation_2b62e107e5",

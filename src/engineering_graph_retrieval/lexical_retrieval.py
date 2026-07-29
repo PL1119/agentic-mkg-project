@@ -29,7 +29,13 @@ def build_lexical_index(index: EngineeringRetrievalIndex) -> EngineeringLexicalI
     for field_name in LEXICAL_FIELD_WEIGHTS:
         documents = [candidate.field_texts.get(field_name, "") or " " for candidate in index.candidates]
         vectorizer = TfidfVectorizer(stop_words="english", ngram_range=(1, 2))
-        matrix = vectorizer.fit_transform(documents) if documents else None
+        if not documents:
+            matrix = None
+        else:
+            try:
+                matrix = vectorizer.fit_transform(documents)
+            except ValueError:
+                matrix = None
         field_indexes[field_name] = LexicalFieldIndex(vectorizer=vectorizer, matrix=matrix, candidate_ids=candidate_ids)
     return EngineeringLexicalIndex(field_indexes=field_indexes)
 

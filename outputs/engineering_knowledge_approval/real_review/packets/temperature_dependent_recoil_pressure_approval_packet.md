@@ -3,6 +3,8 @@
 - Packet ID: `approval_packet_a9695538f27f`
 - Candidate: `Temperature-dependent recoil pressure` (`ekr_eq_d7bc51d39e69`)
 - Data mode: `REAL`
+- Approval status: `AWAITING_HUMAN_APPROVAL`
+- Controller recommendation: `RECOMMEND_APPROVE_WITH_LIMITATIONS`
 
 ## Equation
 \hat{p}(T)=0.54P_a\exp[-H_vM_m/R(1/T-1/T_v)]
@@ -42,6 +44,9 @@ Represents the source-scoped behavior associated with metal evaporation, recoil 
 - Add numerical stability or singularity notes if relevant.
 - Document known unsupported regimes or state that they remain unknown.
 
+## Numerical use warning
+Numerical use is not currently supported until units, boundary conditions, initial conditions, and validity ranges are completed.
+
 ## Support classification
 - direct: applicable_materials, assumptions, variables
 - paraphrased: physical_meaning, purpose
@@ -50,6 +55,7 @@ Represents the source-scoped behavior associated with metal evaporation, recoil 
 - unsupported: none
 
 ## Recommended decision options
+- APPROVE_WITH_LIMITATIONS
 - REQUEST_REVISION
 - HOLD_FOR_MORE_EVIDENCE
 - REJECT

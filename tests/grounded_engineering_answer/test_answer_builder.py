@@ -33,3 +33,17 @@ class AnswerBuilderTests(unittest.TestCase):
         result = load_result("synthetic_mode_missing_inputs")
         answer = build_answer_from_retrieval_result(result, execution_mode="SYNTHETIC_EVALUATION")
         self.assertTrue(answer["missing_information"])
+
+    def test_find_equation_query_allows_qualitative_governed_answer(self):
+        result = copy.deepcopy(load_result("synthetic_mode_pressure_equation"))
+        result["query"]["natural_language_query"] = "How is recoil pressure modeled?"
+        result["query"]["requested_task_type"] = "find_equation"
+        result["query"]["implementation_requested"] = False
+        result["query"]["known_inputs"] = []
+        result["query"]["known_materials"] = []
+        result["query"]["known_operating_conditions"] = []
+        result["query"]["known_regimes"] = []
+        answer = build_answer_from_retrieval_result(result, execution_mode="REAL_GOVERNED")
+        self.assertIn(answer["outcome"], {"PARTIAL_ANSWER", "ANSWER_AVAILABLE"})
+        self.assertIsNotNone(answer["selected_model"])
+        self.assertIsNotNone(answer["equation"])

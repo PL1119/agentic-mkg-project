@@ -11,6 +11,12 @@ class RetrievalTests(unittest.TestCase):
         self.assertEqual(0, result.eligible_candidate_count)
         self.assertTrue(any("No Controller-accepted engineering knowledge" in item for item in result.global_warnings))
 
+    def test_real_pending_recoil_pressure_candidate_does_not_appear_as_approved_result(self):
+        result = retrieve_engineering_knowledge("How is recoil pressure modeled?", include_pending=True)
+        self.assertEqual(0, result.eligible_candidate_count)
+        self.assertEqual([], list(result.support_bundles))
+        self.assertTrue(any(item.get("source_record_id") == "ekr_eq_d7bc51d39e69" for item in result.pending_matches))
+
     def test_synthetic_records_excluded_from_real_mode(self):
         result = retrieve_engineering_knowledge("Find a pressure equation for SYNTHETIC_ALLOY_A.")
         self.assertEqual(0, result.eligible_candidate_count)

@@ -9,9 +9,8 @@ from pathlib import Path
 from typing import Any
 
 from src.engineering_knowledge import model_to_dict, write_json_file
-from src.engineering_knowledge_graph.constants import APPLY_MODE
-from src.engineering_knowledge_graph.materializer import build_synthetic_inputs, run_engineering_graph_materialization
 from src.engineering_knowledge_graph.serialization import load_graph_snapshot
+from src.engineering_knowledge_promotion.proposal_loader import load_real_proposal_bundles
 
 from .comparison import compare_with_legacy_retrieval
 from .constants import (
@@ -38,6 +37,7 @@ def _result_signature(payload: dict[str, Any]) -> str:
 
 def list_known_pending_matches(query, *, output_root: Path) -> list[dict[str, Any]]:
     index = build_engineering_retrieval_index(output_root=output_root, data_mode=DATA_MODE_REAL)
+    bundle_by_record_id = {bundle.get("record_id"): bundle for bundle in load_real_proposal_bundles(graph_output_root=output_root)}
     query_terms = {
         str(constraint.normalized_value).lower()
         for constraint in query.parsed_constraints
@@ -45,7 +45,15 @@ def list_known_pending_matches(query, *, output_root: Path) -> list[dict[str, An
     }
     matches = []
     for item in index.pending_items:
-        haystack = json.dumps(item, ensure_ascii=False).lower()
+        bundle = bundle_by_record_id.get(item.get("source_record_id"))
+        searchable_payload = item if bundle is None else {
+            "pending_item": item,
+            "record": bundle.get("record", {}),
+            "reviewed_proposal": bundle.get("reviewed_proposal", {}),
+            "verification_result": bundle.get("verification_result", {}),
+            "controller_decision": bundle.get("controller_decision", {}),
+        }
+        haystack = json.dumps(searchable_payload, ensure_ascii=False).lower()
         if query_terms and any(term in haystack for term in query_terms if len(term) > 3):
             matches.append(item)
     return matches
@@ -153,15 +161,11 @@ def _default_queries() -> list[dict[str, str]]:
 
 
 def _build_synthetic_graph_workspace(output_root: Path) -> Path:
-    graph_root = output_root / "_synthetic_graph_workspace"
-    inputs = build_synthetic_inputs()
-    run_engineering_graph_materialization(
-        output_root=graph_root,
-        mode=APPLY_MODE,
-        input_items=inputs,
-        run_label="phase3b1_synthetic_graph",
-    )
-    return graph_root
+    from src.engineering_knowledge_approval.workflow import run_phase3c3_workflow
+
+    approval_root = output_root / "_synthetic_approval_workspace"
+    run_phase3c3_workflow(approval_root)
+    return approval_root / "synthetic_evaluation" / "graph"
 
 
 def run_phase3b1_evaluation_suite(output_root: Path | None = None) -> dict[str, Any]:

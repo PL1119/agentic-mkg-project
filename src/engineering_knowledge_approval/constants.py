@@ -31,6 +31,19 @@ REAL_PILOT_SLUG = "temperature_dependent_recoil_pressure"
 SYNTHETIC_PILOT_SLUG = "synthetic_temperature_dependent_recoil_pressure"
 
 REQUIRED_CONFIRMATION_TEXT = "I explicitly approve only the scoped engineering knowledge and limitations stated in this decision."
+APPROVAL_STATUS_AWAITING_HUMAN_APPROVAL = "AWAITING_HUMAN_APPROVAL"
+
+DISALLOWED_HUMAN_REVIEWER_TOKENS = {
+    "ai",
+    "automated",
+    "automated reviewer",
+    "automation",
+    "codex",
+    "llm",
+    "model",
+    "openai",
+    "system",
+}
 
 PROTECTED_PATHS = [
     PROJECT_ROOT / "outputs" / "engineering_knowledge_builder_prototype",

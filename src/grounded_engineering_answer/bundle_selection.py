@@ -67,8 +67,19 @@ def select_engineering_support_bundles(request, retrieval_result: dict[str, Any]
             item.get("bundle_id", ""),
         )
     )
+    query_task_type = request.engineering_query.get("requested_task_type", "")
     for bundle in bundles:
         state, reasons = _bundle_recommendation_state(bundle, execution_mode=request.execution_mode)
+        if (
+            state == RECOMMENDATION_INSUFFICIENT_INFORMATION
+            and query_task_type == "find_equation"
+            and bundle.get("equation")
+            and bundle.get("evidence")
+            and bundle.get("governance_summary", {}).get("accepted_materialized")
+            and not bundle.get("applicability_judgment", {}).get("disqualifying_conditions")
+        ):
+            state = RECOMMENDATION_RECOMMENDED
+            reasons = ["Bundle is approved and evidence-backed for source-scoped equation identification, but not for unrestricted numerical use."]
         item = {
             "bundle_id": bundle.get("bundle_id"),
             "candidate_node_id": bundle.get("candidate_node_id"),

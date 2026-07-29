@@ -1,13 +1,13 @@
 # PROJECT_SYSTEM_OVERVIEW
 
-Prepared from static repository inspection and a non-destructive test run on Wednesday, July 29, 2026.
+Prepared from static repository inspection and a non-destructive test run on Wednesday, July 29, 2026. Updated on Wednesday, July 29, 2026 after enforcing human-only approval for the real recoil-pressure governed path.
 
 # 1. Executive Summary
 
 The repository currently contains two overlapping systems:
 
 - a legacy mathematical-knowledge-graph pipeline that starts from local PDFs, produces extracted JSON artifacts, synthesizes a flat and hierarchical graph, and supports deterministic TF-IDF retrieval plus a deterministic grounded-answer layer;
-- a newer governed engineering-knowledge stack that converts reviewed records into typed graph artifacts, retrieves only controller-approved models, and assembles deterministic engineering answers, but currently has no approved real graph content materialized.
+- a newer governed engineering-knowledge stack that converts reviewed records into typed graph artifacts, retrieves only human-approved governed models, and assembles deterministic engineering answers, but currently has no approved real graph content materialized.
 
 Repository evidence shows that the project addresses scientific-model extraction and retrieval for additive-manufacturing / LPBF literature, especially equations, model inputs/outputs, assumptions, applicability, and provenance. Evidence appears in `src/pdf_processing.py`, `src/prepare_codex_packets.py`, `src/graph_builder.py`, `src/graph_retrieval.py`, `src/engineering_graph_retrieval/retrieval.py`, and committed output artifacts under `outputs/`.
 
@@ -33,12 +33,13 @@ Not yet implemented or not confirmed as working end to end:
 Overall maturity:
 
 - legacy MKG path: implemented, artifact-backed, and tested, but partly heuristic and partly dependent on manual/Codex workflows
-- governed engineering path: substantial deterministic architecture and tests, but current real data state is still pre-approval, so the user-facing governed assistant mostly abstains
+- governed engineering path: substantial deterministic architecture and tests, but current real data state is still awaiting explicit human approval, so the user-facing governed assistant mostly abstains
 
 Best current description, based on code and artifacts:
 
 - the repository is a combination of an equation extraction pipeline, a mathematical knowledge graph platform, a staged multi-agent workflow, a retrieval system, and a partially realized engineering assistant
 - it is not yet a fully automatic or fully autonomous research assistant
+- the real temperature-dependent recoil-pressure model is packaged for review with a controller recommendation, but it is not currently approved or materialized
 
 # 2. Current User-Facing System
 

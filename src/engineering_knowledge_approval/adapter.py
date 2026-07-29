@@ -30,6 +30,8 @@ def adapt_human_decision_to_promotion(packet: dict[str, Any], decision: dict[str
         }
     )
     enriched_bundle["record"] = deepcopy(record)
+    enriched_bundle["materialization_input"]["materialization_authority"] = "HUMAN_APPROVAL"
+    enriched_bundle["materialization_input"]["human_approval_decision"] = deepcopy(decision)
     if decision["decision"] not in {"APPROVE", "APPROVE_WITH_LIMITATIONS"}:
         return None, enriched_bundle
 

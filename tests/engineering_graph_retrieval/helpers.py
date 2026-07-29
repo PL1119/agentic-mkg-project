@@ -4,19 +4,13 @@ import hashlib
 import tempfile
 from pathlib import Path
 
-from src.engineering_knowledge_graph.constants import APPLY_MODE
-from src.engineering_knowledge_graph.materializer import build_synthetic_inputs, run_engineering_graph_materialization
+from src.engineering_knowledge_approval.workflow import run_phase3c3_workflow
 
 
 def build_temp_synthetic_graph() -> Path:
-    root = Path(tempfile.mkdtemp(prefix="phase3b1_graph_"))
-    run_engineering_graph_materialization(
-        output_root=root,
-        mode=APPLY_MODE,
-        input_items=build_synthetic_inputs(),
-        run_label="phase3b1_test_graph",
-    )
-    return root
+    root = Path(tempfile.mkdtemp(prefix="phase3b1_graph_")) / "approval"
+    run_phase3c3_workflow(root)
+    return root / "synthetic_evaluation" / "graph"
 
 
 def sha256_tree(root: Path) -> dict[str, str]:

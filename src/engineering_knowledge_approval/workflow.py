@@ -2,25 +2,22 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 from typing import Any
 
-from app.streamlit_engineering import execute_governed_query
-from src.engineering_graph_retrieval import retrieve_engineering_knowledge
 from src.engineering_graph_retrieval.constants import DATA_MODE_REAL, DATA_MODE_SYNTHETIC, DEFAULT_RETRIEVAL_MODE
 from src.engineering_knowledge import model_to_dict
 from src.grounded_engineering_answer.constants import OUTCOME_SYNTHETIC_EVALUATION_ONLY, SYNTHETIC_EXECUTION_MODE as ANSWER_SYNTHETIC_EXECUTION_MODE
-from src.grounded_engineering_answer.answer_builder import build_answer_from_retrieval_result
 from src.engineering_implementer.constants import SYNTHETIC_EXECUTION_MODE as IMPLEMENTER_SYNTHETIC_EXECUTION_MODE
-from src.engineering_implementer.implementer import build_proposal_from_retrieval_result
 from src.engineering_implementation_verifier.input_packets import _graph_references, _governed_equation_record
 from src.engineering_implementation_verifier.constants import SYNTHETIC_EXECUTION_MODE as VERIFIER_SYNTHETIC_EXECUTION_MODE
-from src.engineering_implementation_verifier.verifier import build_verification_result
 
 from .adapter import apply_promotion_plan, build_promotion_plan_from_human_approval
 from .constants import (
     APPROVAL_RESULT_SCHEMA_VERSION,
+    GRAPH_OUTPUT_ROOT,
     OUTPUT_ROOT,
     REAL_MODE,
     REAL_PILOT_SLUG,
@@ -57,6 +54,67 @@ def _dirs(root: Path) -> dict[str, Path]:
     for path in mapping.values():
         path.mkdir(parents=True, exist_ok=True)
     return mapping
+
+
+def generate_real_review_artifacts(output_root: Path | None = None) -> dict[str, Any]:
+    root = output_root or OUTPUT_ROOT
+    dirs = _dirs(root)
+    real_context = load_real_candidate_context()
+    real_packet = build_human_approval_packet(real_context, data_mode=REAL_MODE)
+    real_packet_errors = validate_human_approval_packet(real_packet)
+    if real_packet_errors:
+        raise ValueError("Invalid real human approval packet:\n- " + "\n- ".join(real_packet_errors))
+    real_template = build_blank_human_decision_template(real_packet)
+    blank_template_errors = validate_human_approval_decision(real_template, packet=real_packet, mode=REAL_MODE)
+    write_json_document(real_packet, dirs["real_packets"] / f"{REAL_PILOT_SLUG}_approval_packet.json")
+    write_markdown(render_packet_markdown(real_packet), dirs["real_packets"] / f"{REAL_PILOT_SLUG}_approval_packet.md")
+    write_json_document(real_template, dirs["real_templates"] / f"{REAL_PILOT_SLUG}_blank_decision.json")
+    write_markdown(_reviewer_checklist(real_packet), dirs["real_checklists"] / f"{REAL_PILOT_SLUG}_checklist.md")
+    write_json_document(real_packet["blocking_issues"], dirs["real_blockers"] / f"{REAL_PILOT_SLUG}_blocking_issues.json")
+    write_json_document(
+        real_packet["scientifically_defensible_approve_with_limitations_options"],
+        dirs["real_options"] / f"{REAL_PILOT_SLUG}_approve_with_limitations_options.json",
+    )
+    return {
+        "packet": real_packet,
+        "blank_template": real_template,
+        "blank_template_errors": blank_template_errors,
+        "packet_path": dirs["real_packets"] / f"{REAL_PILOT_SLUG}_approval_packet.json",
+        "template_path": dirs["real_templates"] / f"{REAL_PILOT_SLUG}_blank_decision.json",
+    }
+
+
+def apply_real_human_decision(decision_path: Path, *, output_root: Path | None = None, graph_output_root: Path | None = None) -> dict[str, Any]:
+    root = output_root or OUTPUT_ROOT
+    graph_root = graph_output_root or GRAPH_OUTPUT_ROOT
+    generation = generate_real_review_artifacts(output_root=root)
+    packet = generation["packet"]
+    decision = json.loads(Path(decision_path).read_text(encoding="utf-8"))
+    errors = validate_human_approval_decision(decision, packet=packet, mode=REAL_MODE)
+    if errors:
+        raise ValueError("Invalid real human approval decision:\n- " + "\n- ".join(errors))
+    context = load_real_candidate_context()
+    promotion_decision, promotion_plan = build_promotion_plan_from_human_approval(
+        packet,
+        decision,
+        bundle=context["bundle"],
+        graph_output_root=graph_root,
+    )
+    if promotion_plan is None or not promotion_plan.get("eligible_for_apply"):
+        raise ValueError("Decision did not produce an eligible promotion plan.")
+    graph_version = apply_promotion_plan(promotion_plan, graph_output_root=graph_root)
+    decisions_dir = root / "real_review" / "decisions"
+    promotion_dir = root / "real_review" / "promotion"
+    decisions_dir.mkdir(parents=True, exist_ok=True)
+    promotion_dir.mkdir(parents=True, exist_ok=True)
+    write_json_document(decision, decisions_dir / f"{REAL_PILOT_SLUG}_decision.json")
+    write_json_document(promotion_decision, promotion_dir / f"{REAL_PILOT_SLUG}_promotion_decision.json")
+    write_json_document(promotion_plan, promotion_dir / f"{REAL_PILOT_SLUG}_promotion_plan.json")
+    return {
+        "graph_version": graph_version,
+        "decision_path": decisions_dir / f"{REAL_PILOT_SLUG}_decision.json",
+        "promotion_plan_path": promotion_dir / f"{REAL_PILOT_SLUG}_promotion_plan.json",
+    }
 
 
 def build_blank_human_decision_template(packet: dict[str, Any]) -> dict[str, Any]:
@@ -159,23 +217,19 @@ def _build_c2_packet(proposal: dict[str, Any], retrieval_result: dict[str, Any],
 
 
 def run_phase3c3_workflow(output_root: Path | None = None) -> dict[str, Any]:
+    from app.streamlit_engineering import execute_governed_query
+    from src.engineering_graph_retrieval.retrieval import retrieve_engineering_knowledge
+    from src.grounded_engineering_answer.answer_builder import build_answer_from_retrieval_result
+    from src.engineering_implementer.implementer import build_proposal_from_retrieval_result
+    from src.engineering_implementation_verifier.verifier import build_verification_result
+
     root = output_root or OUTPUT_ROOT
     dirs = _dirs(root)
     before = snapshot_protected_paths()
 
-    real_context = load_real_candidate_context()
-    real_packet = build_human_approval_packet(real_context, data_mode=REAL_MODE)
-    real_packet_errors = validate_human_approval_packet(real_packet)
-    if real_packet_errors:
-        raise ValueError("Invalid real human approval packet:\n- " + "\n- ".join(real_packet_errors))
-    real_template = build_blank_human_decision_template(real_packet)
-    blank_template_errors = validate_human_approval_decision(real_template, packet=real_packet, mode=REAL_MODE)
-    write_json_document(real_packet, dirs["real_packets"] / f"{REAL_PILOT_SLUG}_approval_packet.json")
-    write_markdown(render_packet_markdown(real_packet), dirs["real_packets"] / f"{REAL_PILOT_SLUG}_approval_packet.md")
-    write_json_document(real_template, dirs["real_templates"] / f"{REAL_PILOT_SLUG}_blank_decision.json")
-    write_markdown(_reviewer_checklist(real_packet), dirs["real_checklists"] / f"{REAL_PILOT_SLUG}_checklist.md")
-    write_json_document(real_packet["blocking_issues"], dirs["real_blockers"] / f"{REAL_PILOT_SLUG}_blocking_issues.json")
-    write_json_document(real_packet["scientifically_defensible_approve_with_limitations_options"], dirs["real_options"] / f"{REAL_PILOT_SLUG}_approve_with_limitations_options.json")
+    real_generation = generate_real_review_artifacts(output_root=root)
+    real_packet = real_generation["packet"]
+    blank_template_errors = real_generation["blank_template_errors"]
 
     synthetic_context = build_synthetic_candidate_context()
     synthetic_packet = build_human_approval_packet(synthetic_context, data_mode=SYNTHETIC_MODE)
@@ -268,3 +322,35 @@ def run_phase3c3_workflow(output_root: Path | None = None) -> dict[str, Any]:
     write_json_document(result, dirs["diagnostics"] / "summary.json")
     write_markdown(build_diagnostics_markdown(result), dirs["diagnostics"] / "summary.md")
     return result
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Generate real review artifacts or apply an explicit human approval decision.")
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    generate_parser = subparsers.add_parser("generate-real-review", help="Generate the real review packet and blank decision template.")
+    generate_parser.add_argument("--output-root", type=Path, default=OUTPUT_ROOT)
+
+    apply_parser = subparsers.add_parser("apply-human-decision", help="Validate and apply a completed human decision artifact.")
+    apply_parser.add_argument("--decision-file", type=Path, required=True)
+    apply_parser.add_argument("--output-root", type=Path, default=OUTPUT_ROOT)
+    apply_parser.add_argument("--graph-output-root", type=Path, default=GRAPH_OUTPUT_ROOT)
+
+    workflow_parser = subparsers.add_parser("run-phase3c3-workflow", help="Run the existing synthetic Phase 3C3 workflow.")
+    workflow_parser.add_argument("--output-root", type=Path, default=OUTPUT_ROOT)
+
+    args = parser.parse_args()
+    if args.command == "generate-real-review":
+        result = generate_real_review_artifacts(output_root=args.output_root)
+        print(json.dumps({"packet_path": str(result["packet_path"]), "template_path": str(result["template_path"])}, indent=2))
+        return
+    if args.command == "apply-human-decision":
+        result = apply_real_human_decision(args.decision_file, output_root=args.output_root, graph_output_root=args.graph_output_root)
+        print(json.dumps({"graph_version": result["graph_version"], "decision_path": str(result["decision_path"])}, indent=2))
+        return
+    result = run_phase3c3_workflow(output_root=args.output_root)
+    print(json.dumps(result, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

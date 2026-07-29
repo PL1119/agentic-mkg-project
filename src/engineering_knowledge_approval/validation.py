@@ -6,7 +6,13 @@ import json
 from pathlib import Path
 from typing import Any
 
-from .constants import REAL_MODE, REQUIRED_CONFIRMATION_TEXT, SCHEMA_ROOT, SYNTHETIC_MODE
+from .constants import (
+    DISALLOWED_HUMAN_REVIEWER_TOKENS,
+    REAL_MODE,
+    REQUIRED_CONFIRMATION_TEXT,
+    SCHEMA_ROOT,
+    SYNTHETIC_MODE,
+)
 
 
 def _load_schema(name: str) -> dict[str, Any]:
@@ -60,6 +66,39 @@ def _subset_errors(approved: list[str], allowed: list[str], *, field_name: str) 
     return [f"{field_name} contains unsupported values: {invalid}"]
 
 
+def _matches_limited_approval_option(document: dict[str, Any], packet: dict[str, Any]) -> bool:
+    approved_limitations = set(document.get("approved_limitations", []))
+    required_warnings = set(document.get("required_warnings", []))
+    blocking_items = set(document.get("blocking_items", []))
+    for option in packet.get("scientifically_defensible_approve_with_limitations_options", []):
+        if not option.get("promotion_eligible_now"):
+            continue
+        option_limitations = set(option.get("approved_limitations", []))
+        option_warnings = set(option.get("required_warnings", []))
+        option_blockers = set(option.get("still_blocked_by", []))
+        if (
+            blocking_items == option_blockers
+            and option_limitations.issubset(approved_limitations)
+            and option_warnings.issubset(required_warnings)
+        ):
+            return True
+    return False
+
+
+def _normalized_identity(value: Any) -> str:
+    return " ".join(str(value or "").strip().lower().split())
+
+
+def _automated_identity_error(field_name: str, value: Any) -> str | None:
+    normalized = _normalized_identity(value)
+    if not normalized:
+        return None
+    for token in DISALLOWED_HUMAN_REVIEWER_TOKENS:
+        if token in normalized:
+            return f"{field_name} must identify an explicit human reviewer and may not use automated identity {value!r}"
+    return None
+
+
 def validate_human_approval_packet(document: dict[str, Any]) -> list[str]:
     return _schema_errors(document, _load_schema("human_approval_packet.schema.json"))
 
@@ -71,6 +110,10 @@ def validate_human_approval_decision(document: dict[str, Any], *, packet: dict[s
     for field in ("reviewer_name", "reviewer_role", "decision_timestamp", "rationale"):
         if _is_placeholder(document.get(field)):
             errors.append(f"{field} must be completed explicitly by a human reviewer")
+    for field in ("reviewer_name", "reviewer_role"):
+        automated_error = _automated_identity_error(field, document.get(field))
+        if automated_error:
+            errors.append(automated_error)
     if document.get("explicit_confirmation") != REQUIRED_CONFIRMATION_TEXT:
         errors.append("explicit_confirmation must match the required confirmation text exactly")
     if document.get("authoritative") is not True:
@@ -87,8 +130,10 @@ def validate_human_approval_decision(document: dict[str, Any], *, packet: dict[s
     if mode == REAL_MODE and packet.get("data_mode") == SYNTHETIC_MODE:
         errors.append("synthetic approvals are not allowed in real mode")
     blocking_items = [item for item in packet.get("blocking_issues", []) if isinstance(item, dict) and item.get("severity") == "blocking"]
-    if document.get("decision") in {"APPROVE", "APPROVE_WITH_LIMITATIONS"} and blocking_items:
-        errors.append("approval decisions cannot bypass unresolved blocking issues")
+    if document.get("decision") == "APPROVE" and blocking_items:
+        errors.append("APPROVE cannot bypass unresolved blocking issues")
+    if document.get("decision") == "APPROVE_WITH_LIMITATIONS" and blocking_items and not _matches_limited_approval_option(document, packet):
+        errors.append("APPROVE_WITH_LIMITATIONS with unresolved blocking issues must match a promotion-eligible limited approval option")
     if document.get("decision") == "APPROVE_WITH_LIMITATIONS" and not document.get("approved_limitations"):
         errors.append("APPROVE_WITH_LIMITATIONS requires approved_limitations")
     if document.get("decision") == "APPROVE" and packet.get("required_warning_candidates"):

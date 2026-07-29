@@ -248,6 +248,7 @@ def build_synthetic_inputs() -> list[dict[str, Any]]:
                 category["required_follow_up"] = []
         item["synthetic_case_id"] = spec["case_id"]
         item["synthetic_label"] = spec["label"]
+        item["materialization_authority"] = "SYNTHETIC_HUMAN_APPROVAL"
         item["controller_decision"]["decision_id"] = f"synthetic_{spec['case_id']}"
         item["controller_decision_id"] = item["controller_decision"]["decision_id"]
         item["controller_packet_id"] = f"synthetic_packet_{spec['case_id']}"
@@ -796,6 +797,7 @@ def build_change_plan_for_input(
     decision = item["controller_decision"]
     reviewed = item["reviewed_proposal"]
     operation = reviewed["original_proposal"].get("operation", "ADD_RECORD")
+    materialization_authority = item.get("materialization_authority")
     plan = GraphChangePlan(
         change_plan_id=generate_change_plan_id(
             base_graph_version=base_graph_version or base_snapshot.graph_version,
@@ -812,8 +814,12 @@ def build_change_plan_for_input(
         created_at=created_at,
     )
 
+    if materialization_authority not in {"HUMAN_APPROVAL", "SYNTHETIC_HUMAN_APPROVAL"}:
+        plan.validation_warnings.append("controller recommendations cannot materialize knowledge without explicit human approval")
+        return plan
+
     if decision.get("action") != "ACCEPT":
-        plan.validation_warnings.append(f"controller gating blocked apply because action is {decision.get('action')}")
+        plan.validation_warnings.append(f"materialization blocked because controller action is {decision.get('action')}")
         return plan
 
     traceability_errors = _validate_traceability(item)

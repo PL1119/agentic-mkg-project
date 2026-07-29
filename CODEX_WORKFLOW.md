@@ -262,3 +262,23 @@ The future no-API Answer Agent should be a post-retrieval consumer that emits th
 - `schemas/answer.schema.json`
 
 It should not change the existing extraction, verification, analysis, synthesis, graph-generation, or retrieval contracts.
+
+## Governed engineering approval guardrail
+
+For the governed engineering path, approval provenance is stricter than controller recommendation:
+
+- AI may recommend
+- a human must review
+- only an explicit human decision artifact may approve or reject
+- only a valid human `APPROVE` or `APPROVE_WITH_LIMITATIONS` decision may materialize governed knowledge
+
+Do not treat controller recommendations, blank templates, or automated reviewer identities as final scientific approval.
+
+Minimal file-based workflow:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow generate-real-review
+.\.venv\Scripts\python.exe -m src.engineering_knowledge_approval.workflow apply-human-decision --decision-file <path-to-completed-decision-json>
+```
+
+The current real recoil-pressure model remains pending until that explicit human decision is supplied.

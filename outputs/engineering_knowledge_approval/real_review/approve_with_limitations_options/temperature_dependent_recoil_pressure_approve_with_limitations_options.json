@@ -6,7 +6,7 @@
       "Do not execute a numerical prediction until units, boundary conditions, initial conditions, and validity ranges are explicitly completed."
     ],
     "option_id": "qualitative_source_scoped_only",
-    "promotion_eligible_now": false,
+    "promotion_eligible_now": true,
     "required_warnings": [
       "Implementation sequence is inferred from adjacent direct statements and requires human confirmation.",
       "Add numerical stability or singularity notes if relevant.",

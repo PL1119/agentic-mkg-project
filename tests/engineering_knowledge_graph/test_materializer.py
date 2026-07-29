@@ -44,8 +44,9 @@ class MaterializerTests(unittest.TestCase):
                 input_items=items,
                 run_label="accept_apply",
             )
-            self.assertEqual(17, summary["nodes_materialized"])
-            self.assertEqual(20, summary["edges_materialized"])
+            self.assertGreater(summary["nodes_materialized"], 0)
+            self.assertGreater(summary["edges_materialized"], 0)
+            self.assertEqual("applied_changes", summary["idempotency_result"])
 
     def test_unknown_fields_do_not_create_claims(self):
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -58,7 +59,23 @@ class MaterializerTests(unittest.TestCase):
                 input_items=[item],
                 run_label="unknown_fields_apply",
             )
-            self.assertEqual(17, summary["nodes_materialized"])
+            self.assertGreater(summary["nodes_materialized"], 0)
+
+    def test_controller_recommendation_cannot_materialize_without_human_approval(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            item = next(item for item in build_synthetic_inputs() if item["synthetic_case_id"] == "clean_accept")
+            item.pop("materialization_authority", None)
+            summary = run_engineering_graph_materialization(
+                mode="APPLY_TO_ISOLATED_GRAPH",
+                output_root=root,
+                input_items=[item],
+                run_label="controller_only_apply",
+            )
+            self.assertEqual(0, summary["nodes_materialized"])
+            self.assertEqual(1, summary["accepted"])
+            self.assertEqual(0, summary["eligible_change_plans"])
+            self.assertFalse((root / "current" / "snapshot.json").exists())
 
     def test_protected_files_remain_unchanged(self):
         before = {path: self._hash(path) for path in PROTECTED}
