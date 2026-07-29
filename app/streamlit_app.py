@@ -19,6 +19,7 @@ if str(PROJECT_ROOT) not in sys.path:
 from app.streamlit_components import (
     DEFAULT_GOVERNED_FORM_STATE,
     GOVERNED_TASK_TYPES,
+    HUMAN_REVIEW_WORKBENCH_MODE,
     MODE_DESCRIPTIONS,
     MODE_LABELS,
     answer_status_metadata,
@@ -38,6 +39,7 @@ from app.streamlit_engineering import (
     ensure_phase3_session_state,
     execute_governed_query,
 )
+from app.streamlit_review_workbench import default_review_workbench_state, render_review_workbench
 from src.grounded_answer import generate_and_write_grounded_answer
 from src.graph_retrieval import (
     RETRIEVAL_DIR,
@@ -55,6 +57,7 @@ APP_DESCRIPTION = (
 
 LEGACY_MKG_MODE = "LEGACY_MKG"
 GOVERNED_ENGINEERING_MODE = "GOVERNED_ENGINEERING"
+REVIEW_WORKBENCH_MODE = HUMAN_REVIEW_WORKBENCH_MODE
 
 
 def render_result_summary(match: dict) -> str:
@@ -643,6 +646,12 @@ def main() -> None:
         )
     st.set_page_config(page_title=APP_TITLE, layout="wide")
     ensure_phase3_session_state(st.session_state)
+    st.session_state["review_workbench_state"].update(
+        {
+            **default_review_workbench_state(),
+            **st.session_state.get("review_workbench_state", {}),
+        }
+    )
 
     st.title(APP_TITLE)
     st.write(APP_DESCRIPTION)
@@ -650,8 +659,8 @@ def main() -> None:
 
     active_mode = st.radio(
         "Retrieval and answer mode",
-        options=[LEGACY_MKG_MODE, GOVERNED_ENGINEERING_MODE],
-        index=[LEGACY_MKG_MODE, GOVERNED_ENGINEERING_MODE].index(st.session_state["active_mode"]),
+        options=[LEGACY_MKG_MODE, GOVERNED_ENGINEERING_MODE, REVIEW_WORKBENCH_MODE],
+        index=[LEGACY_MKG_MODE, GOVERNED_ENGINEERING_MODE, REVIEW_WORKBENCH_MODE].index(st.session_state["active_mode"]),
         format_func=lambda mode: MODE_LABELS[mode],
         horizontal=True,
     )
@@ -660,8 +669,10 @@ def main() -> None:
 
     if active_mode == LEGACY_MKG_MODE:
         _render_legacy_view(st.session_state["legacy_state"])
-    else:
+    elif active_mode == GOVERNED_ENGINEERING_MODE:
         _render_governed_view(st.session_state["governed_state"])
+    else:
+        render_review_workbench(st.session_state["review_workbench_state"])
 
 
 if __name__ == "__main__":

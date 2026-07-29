@@ -136,6 +136,10 @@ def validate_human_approval_decision(document: dict[str, Any], *, packet: dict[s
         errors.append("APPROVE_WITH_LIMITATIONS with unresolved blocking issues must match a promotion-eligible limited approval option")
     if document.get("decision") == "APPROVE_WITH_LIMITATIONS" and not document.get("approved_limitations"):
         errors.append("APPROVE_WITH_LIMITATIONS requires approved_limitations")
+    if document.get("decision") == "REQUEST_REVISION":
+        requested_revisions = [item for item in document.get("requested_revisions", []) if isinstance(item, str) and item.strip()]
+        if not requested_revisions:
+            errors.append("REQUEST_REVISION requires at least one requested_revisions entry")
     if document.get("decision") == "APPROVE" and packet.get("required_warning_candidates"):
         if any(item not in document.get("required_warnings", []) for item in packet.get("required_warning_candidates", [])):
             errors.append("APPROVE must preserve all required warnings from the packet")
@@ -151,6 +155,12 @@ def validate_human_approval_decision(document: dict[str, Any], *, packet: dict[s
     for item in document.get("required_warnings", []):
         if not isinstance(item, str) or not item.strip():
             errors.append("required_warnings must contain only non-empty strings")
+    for item in document.get("approved_limitations", []):
+        if not isinstance(item, str) or not item.strip():
+            errors.append("approved_limitations must contain only non-empty strings")
+    for item in document.get("requested_revisions", []):
+        if not isinstance(item, str) or not item.strip():
+            errors.append("requested_revisions must contain only non-empty strings")
     return errors
 
 

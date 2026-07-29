@@ -369,11 +369,13 @@ def load_pending_candidates(*, graph_output_root: Path, data_mode: str = "REAL")
             "approval_packet_path": str(approval_packet_paths.get(record_id)) if approval_packet_paths.get(record_id) else None,
             "approval_decision": approval_decision,
             "approval_decision_path": str(approval_decision_paths.get(record_id)) if approval_decision_paths.get(record_id) else None,
+            "decision_template_path": str(template_paths.get(record_id)) if template_paths.get(record_id) else None,
             "repair_packet": repair_packet,
             "repair_packet_path": str(repair_packet_paths.get(record_id)) if repair_packet_paths.get(record_id) else None,
             "candidate_decision": candidate_decision,
             "implementation_verifier_reference": implementation_verifier_reference,
             "implementation_verifier_path": str(implementation_verifier_path) if implementation_verifier_path else None,
+            "predicted_or_modeled_quantity": (approval_packet or {}).get("predicted_or_modeled_quantity"),
             **base,
         }
         candidate["workflow_trace"] = build_workflow_trace(candidate)

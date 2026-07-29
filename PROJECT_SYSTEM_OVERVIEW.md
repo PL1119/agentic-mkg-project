@@ -20,7 +20,7 @@ Implemented major capabilities:
 - deterministic flat and hierarchical graph export in `src/graph_builder.py`, `src/tree_graph_builder.py`, and `src/generate_codex_graphs.py`
 - legacy TF-IDF retrieval over the flat MKG in `src/graph_retrieval.py`
 - deterministic grounded answer generation over legacy retrieval results in `src/grounded_answer.py`
-- a dual-mode Streamlit UI in `app/streamlit_app.py`
+- a three-mode Streamlit UI in `app/streamlit_app.py`
 - an offline governed engineering pipeline from builder through approval and implementation-verification prototypes in `src/engineering_knowledge_builder/`, `src/engineering_knowledge_verifier/`, `src/engineering_knowledge_controller/`, `src/engineering_knowledge_graph/`, `src/engineering_graph_retrieval/`, `src/grounded_engineering_answer/`, `src/engineering_implementer/`, `src/engineering_implementation_verifier/`, and `src/engineering_knowledge_approval/`
 
 Not yet implemented or not confirmed as working end to end:
@@ -52,12 +52,17 @@ Primary UI entry point:
 - file: `app/streamlit_app.py`
 - title: `Graph Retrieval Explorer`
 
-The UI is a two-mode application selected by a radio control in `app/streamlit_app.py` using labels from `app/streamlit_components/mode_selector.py`:
+The UI is a three-mode application selected by a radio control in `app/streamlit_app.py` using labels from `app/streamlit_components/mode_selector.py`:
 
 - `Legacy MKG Search`
 - `Governed Engineering Assistant`
+- `Human Review Workbench`
 
 There are no multiple pages; the interface is a single page with a top-level mode switch.
+
+## 2.1.1 Architecture history
+
+- Wednesday, July 29, 2026: the repository moved from a dual-mode Streamlit UI to a three-mode UI by adding a dedicated `Human Review Workbench` while preserving the existing legacy and governed query modes.
 
 ## 2.2 Legacy MKG Search
 
@@ -156,6 +161,38 @@ Current real behavior:
 - paired answer `outputs/grounded_engineering_answer/streamlit_sessions/answers/engr_answer_3a7f3fe21246_how_should_recoil_pressure_be_modeled.json` shows `outcome: "NO_APPROVED_KNOWLEDGE"`
 
 So the current governed assistant is a real retrieval-and-answer code path, but on real repository data it currently abstains rather than answering from approved knowledge.
+
+## 2.3.1 Human Review Workbench
+
+Evidence:
+
+- mode label and description: `app/streamlit_components/mode_selector.py`
+- rendering: `app/streamlit_review_workbench.py`
+- backend decision helpers: `src/engineering_knowledge_approval/review_workbench.py`
+
+Purpose:
+
+- browse repository-backed pending governed review candidates without mutating artifacts
+- inspect mathematical content, evidence, provenance, and controller guidance
+- submit only explicit human decisions through the existing approval workflow
+
+Current real behavior on Wednesday, July 29, 2026:
+
+- queue entries discovered from repository approval artifacts: 3
+- pending human review: 3
+- approved real decisions: 0
+- rejected real decisions: 0
+- revision-requested real decisions: 0
+- materialized real models: 0
+
+Guardrails:
+
+- reviewer name and role are not prefilled
+- automated reviewer identities are rejected
+- confirmation is required before submission
+- browsing the workbench alone does not write decision artifacts
+- duplicate active decisions for the same candidate are rejected
+- every submission attempt appends an audit event under `outputs/engineering_knowledge_approval/real_review/audit/`
 
 Pending-knowledge behavior:
 
@@ -1323,6 +1360,10 @@ flowchart LR
     GovernedGraph --> EngRetrieval[src/engineering_graph_retrieval/retrieval.py]
     EngRetrieval --> EngAnswer[src/grounded_engineering_answer/answer_builder.py]
     EngAnswer --> Streamlit
+    ApprovalPackets[real review packets] --> ReviewWorkbench[Human Review Workbench]
+    ReviewWorkbench --> HumanDecision[explicit human decision]
+    HumanDecision --> Validation[decision validation]
+    Validation --> Materializer
 ```
 
 ## 17.2 PDF-to-knowledge-graph data flow
@@ -1413,6 +1454,18 @@ flowchart TD
     StreamlitArtifacts --> UI
 ```
 
+## 17.6.1 Human Review Workbench path
+
+```mermaid
+flowchart TD
+    PacketArtifacts[real review packets and templates] --> Workbench[Human Review Workbench]
+    Workbench --> HumanDecision[explicit human decision]
+    HumanDecision --> Validation[validate_human_approval_decision]
+    Validation --> ApprovalWorkflow[apply_real_human_decision / submit_real_human_decision]
+    ApprovalWorkflow --> Materialization[graph materialization if approval is valid]
+    Materialization --> GovernedRetrieval[governed retrieval]
+```
+
 ## 17.7 Current artifact lifecycle
 
 ```mermaid
@@ -1430,7 +1483,11 @@ flowchart LR
     Builder --> Verifier2[verifier prototype]
     Verifier2 --> Controller[controller prototype]
     Controller --> PendingGraph[pending/rejected graph state]
+    PendingGraph --> ReviewWorkbench[Human Review Workbench]
+    ReviewWorkbench --> HumanDecision[explicit human decision]
+    HumanDecision --> Materializer2[validated materialization]
     PendingGraph --> GovernedArtifacts[governed retrieval + answers]
+    Materializer2 --> GovernedArtifacts
 ```
 
 ## 17.8 Proposed future architecture for user-uploaded papers

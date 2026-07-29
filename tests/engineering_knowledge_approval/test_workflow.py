@@ -6,7 +6,7 @@ from src.engineering_knowledge_approval.workflow import apply_real_human_decisio
 
 
 class ApprovalWorkflowTests(unittest.TestCase):
-    def _completed_decision(self, packet: dict, *, decision: str, approved_limitations: list[str] | None = None, required_warnings: list[str] | None = None) -> dict:
+    def _completed_decision(self, packet: dict, *, decision: str, approved_limitations: list[str] | None = None, required_warnings: list[str] | None = None, requested_revisions: list[str] | None = None) -> dict:
         return {
             "decision_id": f"{packet['candidate_record_id']}_{decision.lower()}",
             "approval_packet_id": packet["approval_packet_id"],
@@ -28,6 +28,7 @@ class ApprovalWorkflowTests(unittest.TestCase):
             "packet_signature": packet["packet_signature"],
             "schema_version": packet["schema_version"].replace("packet", "decision"),
             "authoritative": True,
+            "requested_revisions": list(requested_revisions or []),
         }
 
     def test_workflow_generates_real_review_and_synthetic_end_to_end_outputs(self):
@@ -74,7 +75,11 @@ class ApprovalWorkflowTests(unittest.TestCase):
             reject_artifact = next(item for item in generated["artifacts"] if item["slug"] == "effective_absorptivity_model")
             revision_artifact = next(item for item in generated["artifacts"] if item["slug"] == "porosity_response_surface")
             reject_decision = self._completed_decision(reject_artifact["packet"], decision="REJECT")
-            revision_decision = self._completed_decision(revision_artifact["packet"], decision="REQUEST_REVISION")
+            revision_decision = self._completed_decision(
+                revision_artifact["packet"],
+                decision="REQUEST_REVISION",
+                requested_revisions=["Clarify the missing operating envelope before any approval."],
+            )
             reject_path = root / "reject_decision.json"
             revision_path = root / "revision_decision.json"
             reject_path.write_text(__import__("json").dumps(reject_decision), encoding="utf-8")

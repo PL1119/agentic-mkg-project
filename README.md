@@ -89,7 +89,13 @@ After installing dependencies, launch the local retrieval interface with:
 .\.venv\Scripts\streamlit.exe run app\streamlit_app.py
 ```
 
-This Streamlit app is a local graph-retrieval interface over the existing synthesized MKG. It now adds a grounded scientific answer section before Ranked Matches, while keeping the existing retrieval ranking, saved outputs, interactive graph, and raw retrieval JSON unchanged.
+This Streamlit app now has three clearly separated modes:
+
+- `Legacy MKG Search`
+- `Governed Engineering Assistant`
+- `Human Review Workbench`
+
+The legacy retrieval behavior remains unchanged. The governed assistant remains read-only with respect to human approval. The Human Review Workbench is the only in-app path for browsing review packets and submitting a validated human decision.
 
 For every query, the app now:
 
@@ -176,3 +182,30 @@ Each candidate now has an independent lifecycle derived from repository artifact
 - revision requested
 
 Only an explicit human `APPROVE` or `APPROVE_WITH_LIMITATIONS` decision can materialize governed knowledge for that specific candidate. Controller recommendations and automated reviewer identities are rejected. See [docs/REAL_GOVERNED_MODEL_TRACE.md](docs/REAL_GOVERNED_MODEL_TRACE.md).
+
+## Human Review Workbench
+
+Launch the app with:
+
+```powershell
+.\.venv\Scripts\streamlit.exe run app\streamlit_app.py
+```
+
+Then switch to `Human Review Workbench`.
+
+The workbench:
+
+- loads pending governed-review candidates from repository approval artifacts
+- displays review queue filters and per-candidate scientific details
+- renders stored equations directly when possible
+- preserves the human-only approval architecture
+- validates reviewer identity, rationale, decision type, and confirmation before submission
+- writes append-only audit events for submission attempts
+
+The workbench does not:
+
+- auto-approve any model
+- create a real reviewer identity
+- materialize any model merely by opening the interface
+
+See [docs/HUMAN_REVIEW_WORKBENCH.md](docs/HUMAN_REVIEW_WORKBENCH.md) for the full workflow.

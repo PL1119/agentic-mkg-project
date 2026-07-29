@@ -35,7 +35,7 @@ from src.grounded_engineering_answer.validation import (
 )
 
 from .streamlit_components.engineering_query_form import DEFAULT_GOVERNED_FORM_STATE, build_governed_form_state
-from .streamlit_components.mode_selector import DEFAULT_MODE, GOVERNED_ENGINEERING_MODE, LEGACY_MKG_MODE
+from .streamlit_components.mode_selector import DEFAULT_MODE, GOVERNED_ENGINEERING_MODE, HUMAN_REVIEW_WORKBENCH_MODE, LEGACY_MKG_MODE
 
 
 LOGGER = logging.getLogger(__name__)
@@ -85,6 +85,7 @@ def ensure_phase3_session_state(session_state: dict[str, Any]) -> None:
     session_state.setdefault("active_mode", DEFAULT_MODE)
     session_state.setdefault("legacy_state", _mode_state())
     session_state.setdefault("governed_state", _mode_state())
+    session_state.setdefault("review_workbench_state", _mode_state())
     session_state["governed_state"].setdefault("form_inputs", dict(DEFAULT_GOVERNED_FORM_STATE))
 
 
@@ -443,6 +444,7 @@ def run_mode_execution(
     legacy_query: str | None = None,
     top_k: int = 5,
     governed_form_state: dict[str, Any] | None = None,
+    review_workbench_runner=None,
     legacy_runner=None,
     governed_runner=None,
 ) -> Any:
@@ -454,4 +456,8 @@ def run_mode_execution(
         if governed_runner is None:
             raise ValueError("A governed runner is required for governed mode.")
         return governed_runner(governed_form_state or {})
+    if mode == HUMAN_REVIEW_WORKBENCH_MODE:
+        if review_workbench_runner is None:
+            raise ValueError("A review workbench runner is required for workbench mode.")
+        return review_workbench_runner()
     raise ValueError(f"Unknown Streamlit mode {mode!r}.")

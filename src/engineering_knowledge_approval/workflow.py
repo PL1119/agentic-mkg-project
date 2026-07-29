@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -45,8 +47,10 @@ def _dirs(root: Path) -> dict[str, Path]:
         "real_blockers": root / "real_review" / "blockers",
         "real_options": root / "real_review" / "approve_with_limitations_options",
         "real_decisions": root / "real_review" / "decisions",
+        "real_submissions": root / "real_review" / "submitted_decisions",
         "real_promotion": root / "real_review" / "promotion",
         "real_summaries": root / "real_review" / "summaries",
+        "real_audit": root / "real_review" / "audit",
         "synthetic_fixtures": root / "synthetic_evaluation" / "fixtures",
         "synthetic_packets": root / "synthetic_evaluation" / "packets",
         "synthetic_decisions": root / "synthetic_evaluation" / "decisions",
@@ -62,6 +66,11 @@ def _dirs(root: Path) -> dict[str, Path]:
 
 def _real_artifact_slug(context: dict[str, Any]) -> str:
     return str(context.get("slug") or context.get("record_id") or "candidate")
+
+
+def _stable_hash(parts: list[Any]) -> str:
+    payload = json.dumps(parts, ensure_ascii=True, separators=(",", ":"), sort_keys=True)
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
 def _write_real_review_artifact_set(context: dict[str, Any], *, dirs: dict[str, Path]) -> dict[str, Any]:
@@ -107,6 +116,18 @@ def _load_real_review_decisions(decisions_dir: Path) -> dict[str, dict[str, Any]
     return decisions
 
 
+def _artifact_for_record_id(generation: dict[str, Any], record_id: str) -> dict[str, Any] | None:
+    return next((item for item in generation.get("artifacts", []) if item.get("record_id") == record_id), None)
+
+
+def _artifact_for_decision(generation: dict[str, Any], decision: dict[str, Any]) -> dict[str, Any] | None:
+    for item in generation.get("artifacts", []):
+        packet = item["packet"]
+        if decision.get("approval_packet_id") == packet.get("approval_packet_id") or decision.get("candidate_record_id") == packet.get("candidate_record_id"):
+            return item
+    return None
+
+
 def _materialized_record_ids(graph_output_root: Path) -> set[str]:
     graph_view = load_current_engineering_graph(output_root=graph_output_root)
     snapshot = getattr(graph_view, "_snapshot")
@@ -127,6 +148,42 @@ def _lifecycle_from_decision(decision: dict[str, Any] | None) -> str:
         "REQUEST_REVISION": "REVISION_REQUESTED",
     }
     return mapping.get(str(decision.get("decision", "")).upper(), "PENDING")
+
+
+def _submission_filename(record_id: str, decision_id: str) -> str:
+    digest = _stable_hash([record_id, decision_id])[:12]
+    return f"{record_id}_{digest}_submitted_decision.json"
+
+
+def _audit_log_path(dirs: dict[str, Path]) -> Path:
+    return dirs["real_audit"] / "human_decision_events.jsonl"
+
+
+def _append_audit_event(event: dict[str, Any], *, dirs: dict[str, Path]) -> Path:
+    audit_path = _audit_log_path(dirs)
+    audit_path.parent.mkdir(parents=True, exist_ok=True)
+    with audit_path.open("a", encoding="utf-8") as handle:
+        handle.write(json.dumps(event, ensure_ascii=False, sort_keys=True) + "\n")
+    return audit_path
+
+
+def _candidate_lifecycle_snapshot(record_id: str, *, dirs: dict[str, Path], graph_output_root: Path, generation: dict[str, Any] | None = None) -> dict[str, Any]:
+    summary = (
+        generation.get("status_summary")
+        if generation is not None and generation.get("status_summary")
+        else _build_real_review_status_summary(
+            generation.get("artifacts", []) if generation is not None else [],
+            decisions_dir=dirs["real_decisions"],
+            graph_output_root=graph_output_root,
+        )
+    )
+    for item in summary.get("candidates", []):
+        if item.get("record_id") == record_id:
+            return {
+                "lifecycle_status": item.get("lifecycle_status") or "PENDING",
+                "materialized": bool(item.get("materialized")),
+            }
+    return {"lifecycle_status": "PENDING", "materialized": False}
 
 
 def _build_real_review_status_summary(artifacts: list[dict[str, Any]], *, decisions_dir: Path, graph_output_root: Path) -> dict[str, Any]:
@@ -235,14 +292,8 @@ def apply_real_human_decision(decision_path: Path, *, output_root: Path | None =
     graph_root = graph_output_root or GRAPH_OUTPUT_ROOT
     generation = generate_real_review_artifacts(output_root=root, graph_output_root=graph_root)
     decision = json.loads(Path(decision_path).read_text(encoding="utf-8"))
-    packet = None
-    artifact = None
-    for item in generation["artifacts"]:
-        candidate_packet = item["packet"]
-        if decision.get("approval_packet_id") == candidate_packet.get("approval_packet_id") or decision.get("candidate_record_id") == candidate_packet.get("candidate_record_id"):
-            packet = candidate_packet
-            artifact = item
-            break
+    artifact = _artifact_for_decision(generation, decision)
+    packet = artifact["packet"] if artifact else None
     if packet is None or artifact is None:
         raise ValueError("Decision file does not match any generated real approval packet.")
     errors = validate_human_approval_decision(decision, packet=packet, mode=REAL_MODE)
@@ -275,6 +326,147 @@ def apply_real_human_decision(decision_path: Path, *, output_root: Path | None =
         "promotion_plan_path": promotion_plan_path,
         "record_id": artifact["record_id"],
         "decision": decision["decision"],
+    }
+
+
+def submit_real_human_decision(
+    decision: dict[str, Any],
+    *,
+    output_root: Path | None = None,
+    graph_output_root: Path | None = None,
+    submission_source: str = "HUMAN_REVIEW_WORKBENCH",
+) -> dict[str, Any]:
+    root = output_root or OUTPUT_ROOT
+    graph_root = graph_output_root or GRAPH_OUTPUT_ROOT
+    dirs = _dirs(root)
+    generation = generate_real_review_artifacts(output_root=root, graph_output_root=graph_root)
+    artifact = _artifact_for_decision(generation, decision)
+    if artifact is None:
+        errors = ["Decision document does not match any generated real approval packet."]
+        audit_path = _append_audit_event(
+            {
+                "event_id": f"audit_{_stable_hash([decision.get('candidate_record_id'), decision.get('decision_id'), 'unmatched'])[:12]}",
+                "event_timestamp": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+                "candidate_id": decision.get("candidate_record_id"),
+                "previous_lifecycle_state": "UNKNOWN",
+                "new_lifecycle_state": "UNKNOWN",
+                "reviewer_name": decision.get("reviewer_name"),
+                "reviewer_role": decision.get("reviewer_role"),
+                "decision": decision.get("decision"),
+                "decision_artifact_path": None,
+                "graph_version_created": None,
+                "success": False,
+                "validation_result": "FAILED",
+                "error_summary": "; ".join(errors),
+                "submission_source": submission_source,
+            },
+            dirs=dirs,
+        )
+        raise ValueError(f"{errors[0]} Audit log: {audit_path}")
+
+    packet = artifact["packet"]
+    record_id = artifact["record_id"]
+    previous_state = _candidate_lifecycle_snapshot(record_id, dirs=dirs, graph_output_root=graph_root, generation=generation)
+    decision_path = dirs["real_decisions"] / f"{artifact['slug']}_decision.json"
+    if decision_path.exists():
+        audit_path = _append_audit_event(
+            {
+                "event_id": f"audit_{_stable_hash([record_id, 'duplicate', decision.get('decision_id')])[:12]}",
+                "event_timestamp": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+                "candidate_id": record_id,
+                "previous_lifecycle_state": previous_state["lifecycle_status"],
+                "new_lifecycle_state": previous_state["lifecycle_status"],
+                "reviewer_name": decision.get("reviewer_name"),
+                "reviewer_role": decision.get("reviewer_role"),
+                "decision": decision.get("decision"),
+                "decision_artifact_path": str(decision_path),
+                "graph_version_created": None,
+                "success": False,
+                "validation_result": "FAILED",
+                "error_summary": "A human decision already exists for this candidate and duplicate active decisions are not supported.",
+                "submission_source": submission_source,
+            },
+            dirs=dirs,
+        )
+        raise ValueError(f"A human decision already exists for candidate {record_id}. Audit log: {audit_path}")
+
+    validation_errors = validate_human_approval_decision(decision, packet=packet, mode=REAL_MODE)
+    if validation_errors:
+        audit_path = _append_audit_event(
+            {
+                "event_id": f"audit_{_stable_hash([record_id, decision.get('decision_id'), 'validation_failed'])[:12]}",
+                "event_timestamp": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+                "candidate_id": record_id,
+                "previous_lifecycle_state": previous_state["lifecycle_status"],
+                "new_lifecycle_state": previous_state["lifecycle_status"],
+                "reviewer_name": decision.get("reviewer_name"),
+                "reviewer_role": decision.get("reviewer_role"),
+                "decision": decision.get("decision"),
+                "decision_artifact_path": None,
+                "graph_version_created": None,
+                "success": False,
+                "validation_result": "FAILED",
+                "error_summary": "; ".join(validation_errors),
+                "submission_source": submission_source,
+            },
+            dirs=dirs,
+        )
+        raise ValueError("Invalid real human approval decision:\n- " + "\n- ".join(validation_errors) + f"\nAudit log: {audit_path}")
+
+    submission_path = dirs["real_submissions"] / _submission_filename(record_id, str(decision.get("decision_id") or "decision"))
+    write_json_document(decision, submission_path)
+
+    try:
+        result = apply_real_human_decision(submission_path, output_root=root, graph_output_root=graph_root)
+    except Exception as exc:
+        audit_path = _append_audit_event(
+            {
+                "event_id": f"audit_{_stable_hash([record_id, decision.get('decision_id'), 'apply_failed'])[:12]}",
+                "event_timestamp": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+                "candidate_id": record_id,
+                "previous_lifecycle_state": previous_state["lifecycle_status"],
+                "new_lifecycle_state": previous_state["lifecycle_status"],
+                "reviewer_name": decision.get("reviewer_name"),
+                "reviewer_role": decision.get("reviewer_role"),
+                "decision": decision.get("decision"),
+                "decision_artifact_path": None,
+                "graph_version_created": None,
+                "success": False,
+                "validation_result": "PASSED",
+                "error_summary": str(exc),
+                "submission_source": submission_source,
+            },
+            dirs=dirs,
+        )
+        raise ValueError(f"{exc}\nAudit log: {audit_path}") from exc
+
+    refreshed = generate_real_review_artifacts(output_root=root, graph_output_root=graph_root)
+    new_state = _candidate_lifecycle_snapshot(record_id, dirs=dirs, graph_output_root=graph_root, generation=refreshed)
+    audit_event = {
+        "event_id": f"audit_{_stable_hash([record_id, decision.get('decision_id'), 'success'])[:12]}",
+        "event_timestamp": datetime.now(UTC).isoformat().replace("+00:00", "Z"),
+        "candidate_id": record_id,
+        "previous_lifecycle_state": previous_state["lifecycle_status"],
+        "new_lifecycle_state": new_state["lifecycle_status"],
+        "reviewer_name": decision.get("reviewer_name"),
+        "reviewer_role": decision.get("reviewer_role"),
+        "decision": decision.get("decision"),
+        "decision_artifact_path": str(result["decision_path"]),
+        "graph_version_created": result.get("graph_version"),
+        "success": True,
+        "validation_result": "PASSED",
+        "error_summary": None,
+        "submission_source": submission_source,
+    }
+    audit_path = _append_audit_event(audit_event, dirs=dirs)
+    return {
+        **result,
+        "submission_path": submission_path,
+        "validation_outcome": "PASSED",
+        "resulting_lifecycle_status": new_state["lifecycle_status"],
+        "materialized": bool(result.get("graph_version")),
+        "audit_log_path": audit_path,
+        "audit_event": audit_event,
     }
 
 

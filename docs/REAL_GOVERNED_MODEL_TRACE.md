@@ -20,6 +20,8 @@ Other currently packetized real governed-review candidates discovered from repos
 - `ekr_model_da243e9d3b62` - `Effective absorptivity model`
 - `ekr_model_e9d8ea42bf35` - `Porosity response surface`
 
+The Streamlit application now also contains a first in-app `Human Review Workbench` for these packetized candidates. The workbench remains a thin interface over the same repository approval packets, templates, validation rules, and explicit human-decision workflow described here.
+
 ## Required architecture
 
 The enforced path is:
@@ -112,6 +114,12 @@ This command now generates every currently eligible real pending review packet r
 
 5. Only a valid human `APPROVE` or `APPROVE_WITH_LIMITATIONS` decision can create a versioned governed graph snapshot.
 
+The workbench uses the same rule set, but it separates:
+
+1. browsing review evidence
+2. editing the decision form
+3. explicit confirmation and submission
+
 ## Invalidated approval path
 
 An earlier AI-generated final approval artifact for this real model was invalidated because it recorded an automated reviewer identity instead of an explicit human approver.
@@ -141,3 +149,7 @@ The current implementation also exposes repository-derived multi-model status co
 - rejected decisions
 - revision requested decisions
 - materialized approved models
+
+It also records append-only human decision audit events under:
+
+- `outputs/engineering_knowledge_approval/real_review/audit/`

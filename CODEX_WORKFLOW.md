@@ -295,3 +295,22 @@ In the current repository state on Wednesday, July 29, 2026, that produces three
 - `Porosity response surface`
 
 Each candidate remains pending until an explicit human decision artifact is supplied for that record. A rejection or revision request is recorded for that record only and does not materialize graph knowledge.
+
+## Human Review Workbench
+
+The Streamlit application now also exposes a dedicated `Human Review Workbench` mode alongside:
+
+- `Legacy MKG Search`
+- `Governed Engineering Assistant`
+
+The workbench is intentionally separate from governed question answering. It:
+
+- loads repository-backed governed review packets and templates
+- shows queue filters, review readiness, blockers, evidence completeness, source paper, and modeled phenomenon
+- displays direct evidence, paraphrased evidence, inferred metadata, and missing information separately
+- requires a human reviewer to type their own identity and rationale
+- requires explicit confirmation before submission
+- submits through the existing approval workflow rather than writing ad hoc final decision files
+- appends an audit event for each submission attempt
+
+The workbench must not be treated as implicit approval. A valid human decision remains the only path to real governed materialization.
