@@ -47,10 +47,23 @@ def _dedupe_strings(values: list[str]) -> list[str]:
     return result
 
 
+def _effective_repaired_record(repair_document: dict[str, Any]) -> dict[str, Any]:
+    current = deepcopy(repair_document.get("current_record", {}))
+    repaired = deepcopy(repair_document.get("repaired_record", {}))
+    if not repaired:
+        return current
+    merged = deepcopy(current)
+    for key, value in repaired.items():
+        if value in (None, "", [], {}):
+            continue
+        merged[key] = value
+    return merged
+
+
 def _labelled_quantities(values: list[dict[str, Any]]) -> list[str]:
     labels = []
     for item in values:
-        label = item.get("name") or item.get("symbol") or item.get("description")
+        label = item.get("symbol") or item.get("name") or item.get("description")
         if label:
             labels.append(str(label))
     return _dedupe_strings(labels)
@@ -334,7 +347,7 @@ def build_synthetic_candidate_context() -> dict[str, Any]:
 
 def build_human_approval_packet(context: dict[str, Any], *, data_mode: str = REAL_MODE) -> dict[str, Any]:
     bundle = context["bundle"]
-    record = deepcopy(context["repaired_record"]["current_record"])
+    record = _effective_repaired_record(context["repaired_record"])
     review_packet = context["repair_review"]["packet"]
     implementation_verification = context.get("implementation_verification")
     support_rows = list(review_packet.get("support_table", []))

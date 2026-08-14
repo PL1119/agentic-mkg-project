@@ -9,6 +9,7 @@ from src.engineering_knowledge_approval.review_workbench import (
     PENDING_FILTER_ALL,
     SORT_REVIEW_READINESS,
     build_candidate_detail,
+    candidate_accepts_new_human_decision,
     load_review_queue,
     preview_human_decision,
     submit_review_workbench_decision,
@@ -35,6 +36,26 @@ class ReviewWorkbenchTests(unittest.TestCase):
         detail = build_candidate_detail(selected, graph_output_root=Path("outputs/engineering_knowledge_graph"))
         self.assertEqual(selected, detail["identity"]["record_id"])
         self.assertEqual(selected, detail["packet"]["candidate_record_id"])
+
+    def test_recoil_packet_uses_repaired_structured_inputs(self):
+        detail = build_candidate_detail("ekr_eq_d7bc51d39e69", graph_output_root=Path("outputs/engineering_knowledge_graph"))
+        required_inputs = set(detail["packet"]["required_inputs"])
+        self.assertIn("T", required_inputs)
+        self.assertIn("T_v", required_inputs)
+        self.assertIn("P_a", required_inputs)
+        self.assertIn("H_v", required_inputs)
+        self.assertIn("M_m", required_inputs)
+        self.assertIn("R", required_inputs)
+        self.assertNotIn("The SPH kernel W is considered to be a Wendland quintic kernel [23] with", required_inputs)
+
+        symbols = {row["symbol"] for row in detail["mathematical_representation"]["variables"]}
+        self.assertTrue({"T", "T_v", "P_a", "H_v", "M_m", "R"}.issubset(symbols))
+
+    def test_pending_human_review_remains_submittable_without_prior_decision(self):
+        queue = load_review_queue(graph_output_root=Path("outputs/engineering_knowledge_graph"))
+        recoil = next(item for item in queue["queue"] if item["candidate_id"] == "ekr_eq_d7bc51d39e69")
+        self.assertEqual("HOLD_FOR_MORE_EVIDENCE", recoil["lifecycle_status"])
+        self.assertTrue(candidate_accepts_new_human_decision(recoil["candidate"]))
 
     def test_no_candidate_name_is_hard_coded_in_production_ui_logic(self):
         targets = [

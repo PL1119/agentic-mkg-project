@@ -42,6 +42,12 @@ SORT_LABELS = {
 }
 
 
+def _candidate_accepts_new_human_decision(candidate: dict[str, Any]) -> bool:
+    approval_decision = candidate.get("approval_decision")
+    approval_decision_path = candidate.get("approval_decision_path")
+    return not approval_decision and not approval_decision_path
+
+
 def default_review_workbench_state() -> dict[str, Any]:
     return {
         "queue_filter": PENDING_FILTER_ALL,
@@ -270,6 +276,12 @@ def render_review_workbench(state: dict[str, Any]) -> None:
         st.error(state["error"])
 
     if selected_entry.get("lifecycle_status") != "PENDING":
+        st.info(
+            "The controller has marked this candidate as non-pending for governed promotion. "
+            "Human review can still proceed when no prior human decision artifact exists."
+        )
+
+    if not _candidate_accepts_new_human_decision(selected_entry.get("candidate", {})):
         st.info("This candidate already has a non-pending lifecycle state. New duplicate active decisions are not supported.")
         return
 

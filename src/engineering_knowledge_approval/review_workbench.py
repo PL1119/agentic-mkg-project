@@ -11,6 +11,7 @@ from typing import Any
 from src.governed_transparency import load_pending_candidates
 
 from .constants import GRAPH_OUTPUT_ROOT, OUTPUT_ROOT, REQUIRED_CONFIRMATION_TEXT
+from .packet_builder import build_human_approval_packet, load_real_candidate_context
 from .serialization import load_json_document
 from .validation import validate_human_approval_decision
 from .workflow import submit_real_human_decision
@@ -146,6 +147,18 @@ def _controller_bucket(entry: dict[str, Any]) -> str:
     return PENDING_FILTER_INSUFFICIENT_EVIDENCE
 
 
+def candidate_accepts_new_human_decision(candidate: dict[str, Any]) -> bool:
+    return not bool(candidate.get("approval_decision"))
+
+
+def _fresh_packet(candidate_id: str, candidate: dict[str, Any]) -> dict[str, Any]:
+    try:
+        context = load_real_candidate_context(record_id=candidate_id)
+    except Exception:
+        return candidate.get("approval_packet") or {}
+    return build_human_approval_packet(context)
+
+
 def _queue_entry(candidate: dict[str, Any]) -> dict[str, Any]:
     packet_available = bool(candidate.get("approval_packet"))
     template_available = bool(candidate.get("decision_template_path"))
@@ -211,7 +224,7 @@ def load_review_queue(
 def build_candidate_detail(candidate_id: str, *, graph_output_root: Path = GRAPH_OUTPUT_ROOT) -> dict[str, Any]:
     candidates = load_pending_candidates(graph_output_root=graph_output_root, data_mode="REAL")
     candidate = next(item for item in candidates if item.get("candidate_id") == candidate_id)
-    packet = candidate.get("approval_packet") or {}
+    packet = _fresh_packet(candidate_id, candidate)
     source_reference = ((packet.get("source_references") or [{}])[0] if packet.get("source_references") else {})
     evidence_rows = _evidence_rows(packet)
     direct_rows = [item for item in evidence_rows if item["support_label"] == "DIRECT"]
