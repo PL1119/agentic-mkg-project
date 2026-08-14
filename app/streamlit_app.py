@@ -33,14 +33,24 @@ from app.streamlit_components.pending_candidate_view import (
     build_pending_candidate_summary,
 )
 from app.streamlit_components.workflow_trace_view import build_workflow_trace_rows
+from app.chat_components import (
+    render_advanced_engineering_context,
+    render_chat_message,
+    render_context_summary,
+    render_conversation_header,
+)
 from app.streamlit_engineering import (
     GovernedQueryExecutionError,
+    clear_governed_conversation,
+    create_new_governed_conversation,
     describe_governed_graph_status,
     ensure_phase3_session_state,
+    execute_governed_chat_turn,
     execute_governed_query,
 )
 from app.streamlit_review_workbench import default_review_workbench_state, render_review_workbench
 from src.grounded_answer import generate_and_write_grounded_answer
+from src.research_chat.serialization import conversation_from_dict, conversation_to_dict
 from src.graph_retrieval import (
     RETRIEVAL_DIR,
     resolve_output_paths,
@@ -510,105 +520,46 @@ def _render_governed_diagnostics(execution: dict) -> None:
 
 
 def _render_governed_view(state: dict) -> None:
+    conversation = conversation_from_dict(state["conversation"])
     current_graph_status = state.get("graph_status")
     if not current_graph_status:
         try:
             current_graph_status = describe_governed_graph_status()
         except Exception:
             current_graph_status = {"accepted_model_count": 0}
-    with st.form("governed_engineering_form"):
-        question = st.text_input(
-            "Engineering question",
-            value=state.get("form_inputs", {}).get("question", ""),
-            placeholder="How can I predict pressure for material X at temperature Y?",
-        )
-        material = st.text_input("Optional material", value=state.get("form_inputs", {}).get("material", ""))
-        operating_condition = st.text_input(
-            "Optional operating temperature or condition",
-            value=state.get("form_inputs", {}).get("operating_condition", ""),
-        )
-        known_inputs_text = st.text_area(
-            "Optional known inputs",
-            value=state.get("form_inputs", {}).get("known_inputs_text", ""),
-            placeholder="laser power, beam radius, ambient pressure",
-        )
-        task_type = st.selectbox(
-            "Requested task type",
-            options=list(GOVERNED_TASK_TYPES.keys()),
-            format_func=lambda item: GOVERNED_TASK_TYPES[item],
-            index=list(GOVERNED_TASK_TYPES.keys()).index(state.get("form_inputs", DEFAULT_GOVERNED_FORM_STATE).get("task_type", "general_engineering_answer")),
-        )
-        implementation_requested = st.checkbox(
-            "Include implementation guidance",
-            value=state.get("form_inputs", {}).get("implementation_requested", False),
-        )
-        comparison_requested = st.checkbox(
-            "Compare multiple governed models when available",
-            value=state.get("form_inputs", {}).get("comparison_requested", False),
-        )
-        maximum_models = st.slider(
-            "Maximum models to discuss",
-            min_value=1,
-            max_value=5,
-            value=int(state.get("form_inputs", {}).get("maximum_models", 2)),
-            step=1,
-        )
-        show_pending_knowledge = st.checkbox(
-            "Show pending knowledge as informational leads",
-            value=state.get("form_inputs", {}).get("show_pending_knowledge", current_graph_status.get("accepted_model_count", 0) == 0),
-        )
-        maximum_pending_candidates = st.slider(
-            "Maximum pending candidates to display",
-            min_value=1,
-            max_value=5,
-            value=int(state.get("form_inputs", {}).get("maximum_pending_candidates", 3)),
-            step=1,
-        )
-        pending_status_filter = st.selectbox(
-            "Optional pending-status filter",
-            options=["all", "hold_for_more_evidence", "request_revision", "partially_repaired"],
-            index=["all", "hold_for_more_evidence", "request_revision", "partially_repaired"].index(
-                str(state.get("form_inputs", {}).get("pending_status_filter", "all"))
-            ),
-        )
-        submitted = st.form_submit_button("Run Governed Engineering Query", type="primary")
 
-    if submitted:
-        form_state = {
-            "question": question,
-            "material": material,
-            "operating_condition": operating_condition,
-            "known_inputs_text": known_inputs_text,
-            "task_type": task_type,
-            "implementation_requested": implementation_requested,
-            "comparison_requested": comparison_requested,
-            "maximum_models": maximum_models,
-            "show_pending_knowledge": show_pending_knowledge,
-            "maximum_pending_candidates": maximum_pending_candidates,
-            "pending_status_filter": pending_status_filter,
-        }
-        state["form_inputs"] = form_state
-        state["latest_query"] = question
-        try:
-            with st.spinner("Running governed engineering retrieval and answer generation..."):
-                execution = execute_governed_query(form_state)
-            state["latest_retrieval_result"] = execution["retrieval_result"]
-            state["latest_answer"] = execution["answer"]
-            state["selected_model"] = execution["selected_model"]
-            state["artifact_paths"] = execution["artifact_paths"]
-            state["developer_diagnostics"] = execution["developer_diagnostics"]
-            state["comparison"] = execution.get("comparison")
-            state["graph_status"] = execution.get("graph_status")
-            state["error"] = None
-        except GovernedQueryExecutionError as exc:
-            state["latest_retrieval_result"] = None
-            state["latest_answer"] = None
-            state["selected_model"] = None
-            state["artifact_paths"] = {}
-            state["developer_diagnostics"] = None
-            state["comparison"] = None
-            state["graph_status"] = None
-            state["error"] = {"message": exc.user_message, "details": exc.details}
+    new_chat, clear_chat = render_conversation_header(
+        title=conversation.title,
+        conversation_id=conversation.conversation_id,
+        context_summary=render_context_summary(conversation.active_context.__dict__ if hasattr(conversation.active_context, "__dict__") else {
+            "current_subject": conversation.active_context.current_subject,
+            "material": conversation.active_context.material,
+            "operating_condition": conversation.active_context.operating_condition,
+        }),
+    )
+    if new_chat:
+        state["conversation"] = create_new_governed_conversation()
+        state["error"] = None
+        st.rerun()
+    if clear_chat:
+        state["conversation"] = clear_governed_conversation(conversation)
+        state["error"] = None
+        st.rerun()
+
+    state["form_inputs"] = render_advanced_engineering_context(state.get("form_inputs", {}))
+
+    if not conversation.messages:
+        with st.chat_message("assistant"):
+            st.markdown("What engineering problem are you working on?")
+
+    for message in conversation.messages:
+        render_chat_message(message_to_dict := {
+            "role": message.role,
+            "content": message.content,
+            "message_type": message.message_type,
+            "source_artifact_paths": message.source_artifact_paths,
+            "metadata": message.metadata,
+        })
 
     if state.get("error"):
         st.error(state["error"]["message"])
@@ -616,27 +567,39 @@ def _render_governed_view(state: dict) -> None:
             with st.expander("Debug details", expanded=False):
                 st.code(state["error"]["details"], language="text")
 
-    if not state.get("latest_answer"):
+    prompt = st.chat_input("Ask a governed engineering question")
+    if not prompt:
         return
 
-    execution = {
-        "answer": state["latest_answer"],
-        "retrieval_result": state["latest_retrieval_result"],
-        "selected_model": state["selected_model"],
-        "comparison": state.get("comparison"),
-        "graph_status": state.get("graph_status") or {},
-        "artifact_paths": state.get("artifact_paths") or {},
-        "developer_diagnostics": state.get("developer_diagnostics") or {},
-    }
-
-    _render_status_panel(execution)
-    st.caption("Governed artifacts are written to isolated Phase 3 output folders, not to legacy output paths.")
-    _render_saved_paths(list(execution["artifact_paths"].values()))
-    _render_answer_sections(execution["answer"])
-    _render_pending_candidate_section(execution)
-    _render_pending_matches(execution)
-    _render_comparison_table(execution)
-    _render_governed_diagnostics(execution)
+    state["latest_query"] = prompt
+    try:
+        with st.spinner("Running governed engineering retrieval and answer generation..."):
+            turn = execute_governed_chat_turn(
+                conversation=conversation,
+                user_message_text=prompt,
+                advanced_context=state["form_inputs"],
+            )
+        execution = turn["execution"]
+        state["conversation"] = conversation_to_dict(turn["conversation"])
+        state["latest_retrieval_result"] = execution["retrieval_result"]
+        state["latest_answer"] = execution["answer"]
+        state["selected_model"] = execution["selected_model"]
+        state["artifact_paths"] = execution["artifact_paths"]
+        state["developer_diagnostics"] = execution["developer_diagnostics"]
+        state["comparison"] = execution.get("comparison")
+        state["graph_status"] = execution.get("graph_status")
+        state["error"] = None
+        st.rerun()
+    except GovernedQueryExecutionError as exc:
+        state["conversation"] = conversation_to_dict(conversation)
+        state["latest_retrieval_result"] = None
+        state["latest_answer"] = None
+        state["selected_model"] = None
+        state["artifact_paths"] = {}
+        state["developer_diagnostics"] = None
+        state["comparison"] = None
+        state["graph_status"] = None
+        state["error"] = {"message": exc.user_message, "details": exc.details}
 
 
 def main() -> None:

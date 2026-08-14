@@ -6,6 +6,7 @@ import logging
 import re
 from pathlib import Path
 from typing import Any
+import json
 
 from src.engineering_graph_retrieval import compare_with_legacy_retrieval, parse_engineering_query, retrieve_engineering_knowledge
 from src.engineering_graph_retrieval.constants import DATA_MODE_REAL, DATA_MODE_SYNTHETIC, DEFAULT_RETRIEVAL_MODE
@@ -33,6 +34,17 @@ from src.grounded_engineering_answer.validation import (
     validate_engineering_answer_request,
     validate_grounded_engineering_answer_document,
 )
+from src.research_chat import (
+    append_message,
+    build_assistant_message_content,
+    build_assistant_message_metadata,
+    build_engineering_query_from_chat,
+    build_message,
+    clear_conversation,
+    conversation_to_dict,
+    create_conversation,
+    update_context_from_execution,
+)
 
 from .streamlit_components.engineering_query_form import DEFAULT_GOVERNED_FORM_STATE, build_governed_form_state
 from .streamlit_components.mode_selector import DEFAULT_MODE, GOVERNED_ENGINEERING_MODE, HUMAN_REVIEW_WORKBENCH_MODE, LEGACY_MKG_MODE
@@ -42,6 +54,7 @@ LOGGER = logging.getLogger(__name__)
 UI_RETRIEVAL_OUTPUT_ROOT = Path("outputs") / "engineering_graph_retrieval" / "streamlit_sessions"
 UI_ANSWER_OUTPUT_ROOT = Path("outputs") / "grounded_engineering_answer" / "streamlit_sessions"
 UI_TRANSPARENCY_OUTPUT_ROOT = Path("outputs") / "governed_transparency" / "streamlit_sessions"
+RESEARCH_CHAT_OUTPUT_ROOT = Path("outputs") / "research_chat"
 
 REQUESTED_ANSWER_TYPE_BY_TASK = {
     "general_engineering_answer": ANSWER_TYPE_ENGINEERING_ANSWER,
@@ -78,6 +91,9 @@ def _mode_state() -> dict[str, Any]:
         "artifact_paths": {},
         "error": None,
         "developer_diagnostics": None,
+        "comparison": None,
+        "graph_status": None,
+        "conversation": conversation_to_dict(create_conversation(GOVERNED_ENGINEERING_MODE)),
     }
 
 
@@ -87,6 +103,7 @@ def ensure_phase3_session_state(session_state: dict[str, Any]) -> None:
     session_state.setdefault("governed_state", _mode_state())
     session_state.setdefault("review_workbench_state", _mode_state())
     session_state["governed_state"].setdefault("form_inputs", dict(DEFAULT_GOVERNED_FORM_STATE))
+    session_state["governed_state"].setdefault("conversation", conversation_to_dict(create_conversation(GOVERNED_ENGINEERING_MODE)))
 
 
 def build_governed_query_text(form_state: dict[str, Any]) -> str:
@@ -129,6 +146,25 @@ def merge_structured_fields_into_query(engineering_query: dict[str, Any], form_s
     enriched["requested_task_type"] = form_state.get("task_type") or enriched.get("requested_task_type")
     enriched["implementation_requested"] = bool(form_state.get("implementation_requested"))
     return enriched
+
+
+def create_new_governed_conversation() -> dict[str, Any]:
+    return conversation_to_dict(create_conversation(GOVERNED_ENGINEERING_MODE))
+
+
+def clear_governed_conversation(conversation) -> dict[str, Any]:
+    return conversation_to_dict(clear_conversation(conversation))
+
+
+def write_research_chat_diagnostic(conversation, assistant_message) -> None:
+    root = RESEARCH_CHAT_OUTPUT_ROOT / "diagnostics"
+    root.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "conversation": conversation_to_dict(conversation),
+        "assistant_message_id": assistant_message.message_id,
+    }
+    path = root / f"{conversation.conversation_id}_{assistant_message.message_id}.json"
+    path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
 
 def describe_governed_graph_status(*, graph_output_root: Path = GRAPH_OUTPUT_ROOT) -> dict[str, Any]:
@@ -309,13 +345,14 @@ def execute_governed_query(
     developer_allow_synthetic: bool = False,
 ) -> dict[str, Any]:
     state = build_governed_form_state(**form_state)
-    question = str(state.get("question", "")).strip()
-    if not question:
+    raw_question = str(form_state.get("raw_user_message") or state.get("question", "")).strip()
+    if not raw_question:
         raise GovernedQueryExecutionError("Please enter a governed engineering question before running the query.")
     if data_mode == DATA_MODE_SYNTHETIC and not developer_allow_synthetic:
         raise GovernedQueryExecutionError("Synthetic governed evaluation is disabled in the normal Streamlit workflow.")
 
-    enriched_query_text = build_governed_query_text(state)
+    question = str(form_state.get("contextualized_question_override") or build_governed_query_text(state)).strip()
+    enriched_query_text = question
     execution_mode = SYNTHETIC_EXECUTION_MODE if data_mode == DATA_MODE_SYNTHETIC else REAL_EXECUTION_MODE
 
     try:
@@ -342,9 +379,9 @@ def execute_governed_query(
 
     try:
         request = build_engineering_answer_request(
-            question,
+            raw_question,
             retrieval_result,
-            retrieval_result_path=str((retrieval_output_root / "results" / f"{retrieval_result['result_id']}_{_slugify(question)}.json")),
+            retrieval_result_path=str((retrieval_output_root / "results" / f"{retrieval_result['result_id']}_{_slugify(raw_question)}.json")),
             requested_answer_type=REQUESTED_ANSWER_TYPE_BY_TASK.get(str(state.get("task_type")), ANSWER_TYPE_ENGINEERING_ANSWER),
             implementation_requested=bool(state.get("implementation_requested", False)),
             comparison_requested=bool(state.get("comparison_requested", False)),
@@ -399,7 +436,7 @@ def execute_governed_query(
     )
 
     artifact_paths = _write_governed_artifacts(
-        original_user_query=question,
+        original_user_query=raw_question,
         enriched_query_text=enriched_query_text,
         form_state=state,
         retrieval_result=retrieval_result,
@@ -435,6 +472,70 @@ def execute_governed_query(
             "timing": retrieval_result.get("timing", {}),
             "output_paths": artifact_paths,
         },
+    }
+
+
+def execute_governed_chat_turn(
+    *,
+    conversation,
+    user_message_text: str,
+    advanced_context: dict[str, Any],
+    graph_output_root: Path = GRAPH_OUTPUT_ROOT,
+    retrieval_output_root: Path = UI_RETRIEVAL_OUTPUT_ROOT,
+    answer_output_root: Path = UI_ANSWER_OUTPUT_ROOT,
+    transparency_output_root: Path = UI_TRANSPARENCY_OUTPUT_ROOT,
+    data_mode: str = DATA_MODE_REAL,
+    developer_allow_synthetic: bool = False,
+):
+    user_message = build_message(
+        conversation,
+        role="user",
+        content=user_message_text,
+        message_type="user_query",
+        metadata={"raw_user_message": user_message_text},
+    )
+    adapter_result = build_engineering_query_from_chat(
+        conversation=conversation,
+        latest_user_message=user_message,
+        advanced_context=advanced_context,
+    )
+    append_message(conversation, user_message)
+    execution = execute_governed_query(
+        adapter_result.form_state,
+        graph_output_root=graph_output_root,
+        retrieval_output_root=retrieval_output_root,
+        answer_output_root=answer_output_root,
+        transparency_output_root=transparency_output_root,
+        data_mode=data_mode,
+        developer_allow_synthetic=developer_allow_synthetic,
+    )
+    answer = execution["answer"]
+    retrieval_query = execution["retrieval_result"].get("query", {})
+    assistant_message = build_message(
+        conversation,
+        role="assistant",
+        content=build_assistant_message_content(execution),
+        message_type="abstention" if answer.get("outcome") == "NO_APPROVED_KNOWLEDGE" else "governed_answer",
+        metadata=build_assistant_message_metadata(execution, adapter_result),
+        engineering_query_id=str(retrieval_query.get("query_id", "")),
+        retrieval_result_id=str(execution["retrieval_result"].get("result_id", "")),
+        answer_id=str(answer.get("answer_id", "")),
+        source_artifact_paths=list(execution.get("artifact_paths", {}).values()),
+    )
+    append_message(conversation, assistant_message)
+    update_context_from_execution(
+        conversation.active_context,
+        adapter_result=adapter_result,
+        execution=execution,
+        assistant_message_id=assistant_message.message_id,
+    )
+    write_research_chat_diagnostic(conversation, assistant_message)
+    return {
+        "conversation": conversation,
+        "execution": execution,
+        "user_message": user_message,
+        "assistant_message": assistant_message,
+        "adapter_result": adapter_result,
     }
 
 
